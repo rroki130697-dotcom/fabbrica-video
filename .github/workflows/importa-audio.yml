@@ -1,0 +1,51 @@
+name: Importa audio già generato (una tantum)
+
+# Recupera nell'archivio permanente (ramo media) le scene generate il 17/12/2026,
+# così non vanno rigenerate. Gancio: versione #1, il ritmo approvato.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: media
+
+jobs:
+  importa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Recupera l'archivio
+        run: bash agenti/archivio.sh scarica
+
+      - name: Scena 1 (gancio, versione approvata)
+        uses: actions/download-artifact@v4
+        with:
+          name: voce-acquedotto_vergine
+          run-id: 50106057738
+          github-token: ${{ github.token }}
+          path: output/acquedotto_vergine/voce/
+
+      - name: Scena 2
+        uses: actions/download-artifact@v4
+        with:
+          name: voce-acquedotto_vergine
+          run-id: 50128063484
+          github-token: ${{ github.token }}
+          path: output/acquedotto_vergine/voce/
+
+      - name: Scene 3 e 4
+        uses: actions/download-artifact@v4
+        with:
+          name: voce-acquedotto_vergine
+          run-id: 50132765407
+          github-token: ${{ github.token }}
+          path: output/acquedotto_vergine/voce/
+
+      - name: Controlla e salva
+        run: |
+          ls -l output/acquedotto_vergine/voce/
+          bash agenti/archivio.sh salva "Importate scene 1-4 di acquedotto_vergine"

@@ -139,6 +139,7 @@ def main():
     p.add_argument("file_scene")
     p.add_argument("--scene", help="una o più scene separate da virgola (es. 02-archi,03-ingegneria)")
     p.add_argument("--prova", action="store_true", help="nessuna chiamata: mostra solo i caratteri che userebbe")
+    p.add_argument("--forza", action="store_true", help="rigenera anche le scene che esistono già (costa crediti)")
     a = p.parse_args()
 
     dati = json.loads(Path(a.file_scene).read_text(encoding="utf-8"))
@@ -149,6 +150,13 @@ def main():
         sys.exit(f"Scene non trovate: {', '.join(sconosciute)}")
     da_fare = [s for s in scene if not scelte or s["id"] in scelte]
 
+    uscita = Path("output") / dati["video"] / "voce"
+    if not a.forza:
+        gia_fatte = [s["id"] for s in da_fare if (uscita / f"{s['id']}.mp3").exists()]
+        if gia_fatte:
+            print(f"Già generate, le salto (usa --forza per rifarle): {', '.join(gia_fatte)}")
+        da_fare = [s for s in da_fare if s["id"] not in gia_fatte]
+
     caratteri = sum(len(s["testo"]) for s in da_fare)
     print(f"Video: {dati['video']} · scene: {len(da_fare)} · caratteri (circa crediti): {caratteri}")
     if a.prova:
@@ -158,7 +166,6 @@ def main():
     if not chiave:
         sys.exit("Manca ELEVENLABS_API_KEY: va messa nei Secrets di GitHub, non nel codice")
 
-    uscita = Path("output") / dati["video"] / "voce"
     uscita.mkdir(parents=True, exist_ok=True)
 
     for s in da_fare:

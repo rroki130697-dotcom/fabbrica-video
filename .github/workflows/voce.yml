@@ -8,9 +8,19 @@ on:
         required: true
         default: "acquedotto_vergine"
       scena:
-        description: "Scene separate da virgola (es. 02-archi,03-ingegneria). Vuoto = tutte"
+        description: "Scene separate da virgola (es. 02-archi,03-ingegneria). Vuoto = tutte quelle mancanti"
         required: false
         default: ""
+      forza:
+        description: "Rigenera anche le scene gi\u00e0 fatte (costa crediti)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # serve per salvare l'audio nel ramo "media"
+
+concurrency:
+  group: media      # due agenti non scrivono mai insieme nell'archivio
 
 jobs:
   voce:
@@ -28,17 +38,22 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install requests
 
+      - name: Recupera l'archivio audio (ramo media)
+        run: bash agenti/archivio.sh scarica
+
       - name: Genera la voce
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
-          if [ -n "${{ inputs.scena }}" ]; then
-            python agenti/voce.py "voce/${{ inputs.video }}.json" --scene "${{ inputs.scena }}"
-          else
-            python agenti/voce.py "voce/${{ inputs.video }}.json"
-          fi
+          ARGS=("voce/${{ inputs.video }}.json")
+          if [ -n "${{ inputs.scena }}" ]; then ARGS+=(--scene "${{ inputs.scena }}"); fi
+          if [ "${{ inputs.forza }}" = "true" ]; then ARGS+=(--forza); fi
+          python agenti/voce.py "${ARGS[@]}"
 
-      - name: Salva l'audio da scaricare
+      - name: Salva nell'archivio audio
+        run: bash agenti/archivio.sh salva "Voce: ${{ inputs.video }} ${{ inputs.scena }}"
+
+      - name: Audio da scaricare
         uses: actions/upload-artifact@v4
         with:
           name: voce-${{ inputs.video }}
