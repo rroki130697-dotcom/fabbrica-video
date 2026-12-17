@@ -17,6 +17,7 @@ Uso:
 """
 
 import argparse
+import re
 import base64
 import json
 import os
@@ -30,25 +31,33 @@ import requests
 API = "https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps"
 MODELLO = "eleven_multilingual_v2"
 FORMATO = "mp3_44100_128"
-IMPOSTAZIONI_VOCE = {
-    "stability": 0.55,         # narrazione calma, poche variazioni
+IMPOSTAZIONI_VOCE = {          # valori di riserva: di solito arrivano dal file del copione
+    "stability": 0.45,
     "similarity_boost": 0.8,
-    "style": 0.15,
+    "style": 0.2,
     "use_speaker_boost": True,
+    "speed": 0.92,
 }
 
 
-def genera_scena(chiave, voice_id, testo, prima, dopo):
+PAUSA = re.compile(r"\s*<break[^>]*/>\s*")
+
+
+def senza_pause(testo):
+    return PAUSA.sub(" ", testo)
+
+
+def genera_scena(chiave, voice_id, testo, prima, dopo, impostazioni=None):
     """Chiama ElevenLabs. 'prima' e 'dopo' aiutano a tenere lo stesso tono tra le scene."""
     corpo = {
         "text": testo,
         "model_id": MODELLO,
-        "voice_settings": IMPOSTAZIONI_VOCE,
+        "voice_settings": impostazioni or IMPOSTAZIONI_VOCE,
     }
     if prima:
-        corpo["previous_text"] = prima[-500:]
+        corpo["previous_text"] = senza_pause(prima)[-500:]
     if dopo:
-        corpo["next_text"] = dopo[:500]
+        corpo["next_text"] = senza_pause(dopo)[:500]
 
     for tentativo in range(3):
         r = requests.post(
@@ -88,7 +97,7 @@ def parole_da_caratteri(allineamento, inizio_scena):
         t1 = b
     if attuale:
         parole.append({"parola": attuale, "da": round(t0 + inizio_scena, 3), "a": round(t1 + inizio_scena, 3)})
-    return parole
+    return [p for p in parole if not (p["parola"].startswith("<") or "time=" in p["parola"] or p["parola"].endswith("/>"))]
 
 
 def durata_mp3(percorso):
@@ -154,7 +163,7 @@ def main():
         prima = scene[i - 1]["testo"] if i > 0 else ""
         dopo = scene[i + 1]["testo"] if i < len(scene) - 1 else ""
         print(f"- {s['id']}: genero {len(s['testo'])} caratteri")
-        r = genera_scena(chiave, dati["voice_id"], s["testo"], prima, dopo)
+        r = genera_scena(chiave, dati["voice_id"], s["testo"], prima, dopo, dati.get("impostazioni_voce"))
         (uscita / f"{s['id']}.mp3").write_bytes(base64.b64decode(r["audio_base64"]))
         (uscita / f"{s['id']}.json").write_text(
             json.dumps(r.get("alignment") or r.get("normalized_alignment"), ensure_ascii=False), encoding="utf-8"
