@@ -8,7 +8,7 @@ on:
         required: true
         default: "acquedotto_vergine"
       scena:
-        description: "Solo una scena (es. 01-gancio). Vuoto = tutte"
+        description: "Scene separate da virgola (es. 02-archi,03-ingegneria). Vuoto = tutte"
         required: false
         default: ""
 

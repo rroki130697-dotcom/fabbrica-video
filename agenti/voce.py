@@ -13,6 +13,7 @@ La chiave API arriva SOLO dalla variabile d'ambiente ELEVENLABS_API_KEY
 Uso:
   python agenti/voce.py voce/acquedotto_vergine.json                 # tutte le scene
   python agenti/voce.py voce/acquedotto_vergine.json --scene 01-gancio  # solo una scena
+  python agenti/voce.py voce/acquedotto_vergine.json --scene 02-archi,03-ingegneria  # più scene
   python agenti/voce.py voce/acquedotto_vergine.json --prova            # nessuna chiamata, solo conteggi
 """
 
@@ -136,15 +137,17 @@ def unisci(file_scene, pausa, destinazione):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("file_scene")
-    p.add_argument("--scene", help="genera solo questa scena (es. 01-gancio)")
+    p.add_argument("--scene", help="una o più scene separate da virgola (es. 02-archi,03-ingegneria)")
     p.add_argument("--prova", action="store_true", help="nessuna chiamata: mostra solo i caratteri che userebbe")
     a = p.parse_args()
 
     dati = json.loads(Path(a.file_scene).read_text(encoding="utf-8"))
     scene = dati["scene"]
-    da_fare = [s for s in scene if not a.scene or s["id"] == a.scene]
-    if not da_fare:
-        sys.exit(f"Scena '{a.scene}' non trovata")
+    scelte = [x.strip() for x in (a.scene or "").split(",") if x.strip()]
+    sconosciute = [x for x in scelte if x not in {s["id"] for s in scene}]
+    if sconosciute:
+        sys.exit(f"Scene non trovate: {', '.join(sconosciute)}")
+    da_fare = [s for s in scene if not scelte or s["id"] in scelte]
 
     caratteri = sum(len(s["testo"]) for s in da_fare)
     print(f"Video: {dati['video']} · scene: {len(da_fare)} · caratteri (circa crediti): {caratteri}")
