@@ -1,0 +1,186 @@
+"""Agente Voce — Fabbrica Video.
+
+Legge il file delle scene di un video, genera l'audio di ogni scena con ElevenLabs
+(con i tempi di ogni parola) e prepara:
+  - un MP3 per scena            -> output/<video>/voce/<scena>.mp3
+  - i tempi parola per parola    -> output/<video>/voce/<scena>.json
+  - la traccia voce completa     -> output/<video>/voce/voce_completa.mp3
+  - i tempi di tutto il video    -> output/<video>/voce/tempi.json   (per Montatore e sottotitoli)
+
+La chiave API arriva SOLO dalla variabile d'ambiente ELEVENLABS_API_KEY
+(su GitHub: Settings -> Secrets and variables -> Actions). Mai scritta nel codice.
+
+Uso:
+  python agenti/voce.py voce/acquedotto_vergine.json                 # tutte le scene
+  python agenti/voce.py voce/acquedotto_vergine.json --scene 01-gancio  # solo una scena
+  python agenti/voce.py voce/acquedotto_vergine.json --prova            # nessuna chiamata, solo conteggi
+"""
+
+import argparse
+import base64
+import json
+import os
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+import requests
+
+API = "https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps"
+MODELLO = "eleven_multilingual_v2"
+FORMATO = "mp3_44100_128"
+IMPOSTAZIONI_VOCE = {
+    "stability": 0.55,         # narrazione calma, poche variazioni
+    "similarity_boost": 0.8,
+    "style": 0.15,
+    "use_speaker_boost": True,
+}
+
+
+def genera_scena(chiave, voice_id, testo, prima, dopo):
+    """Chiama ElevenLabs. 'prima' e 'dopo' aiutano a tenere lo stesso tono tra le scene."""
+    corpo = {
+        "text": testo,
+        "model_id": MODELLO,
+        "voice_settings": IMPOSTAZIONI_VOCE,
+    }
+    if prima:
+        corpo["previous_text"] = prima[-500:]
+    if dopo:
+        corpo["next_text"] = dopo[:500]
+
+    for tentativo in range(3):
+        r = requests.post(
+            API.format(voice_id=voice_id),
+            params={"output_format": FORMATO},
+            headers={"xi-api-key": chiave, "Content-Type": "application/json"},
+            json=corpo,
+            timeout=180,
+        )
+        if r.status_code == 200:
+            return r.json()
+        if r.status_code in (429, 500, 502, 503):
+            attesa = 10 * (tentativo + 1)
+            print(f"  ElevenLabs occupato ({r.status_code}), riprovo tra {attesa}s")
+            time.sleep(attesa)
+            continue
+        # errori che non si risolvono riprovando: chiave, crediti, voce sbagliata
+        sys.exit(f"ERRORE ElevenLabs {r.status_code}: {r.text[:300]}")
+    sys.exit("ERRORE: ElevenLabs non risponde dopo 3 tentativi")
+
+
+def parole_da_caratteri(allineamento, inizio_scena):
+    """Trasforma i tempi per carattere in tempi per parola, spostati all'inizio della scena."""
+    car = allineamento["characters"]
+    ini = allineamento["character_start_times_seconds"]
+    fin = allineamento["character_end_times_seconds"]
+    parole, attuale, t0, t1 = [], "", None, None
+    for c, a, b in zip(car, ini, fin):
+        if c.isspace():
+            if attuale:
+                parole.append({"parola": attuale, "da": round(t0 + inizio_scena, 3), "a": round(t1 + inizio_scena, 3)})
+            attuale, t0 = "", None
+            continue
+        if t0 is None:
+            t0 = a
+        attuale += c
+        t1 = b
+    if attuale:
+        parole.append({"parola": attuale, "da": round(t0 + inizio_scena, 3), "a": round(t1 + inizio_scena, 3)})
+    return parole
+
+
+def durata_mp3(percorso):
+    out = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(percorso)],
+        capture_output=True, text=True, check=True,
+    )
+    return float(out.stdout.strip())
+
+
+def unisci(file_scene, pausa, destinazione):
+    """Unisce le scene con una pausa di silenzio tra l'una e l'altra."""
+    cartella = destinazione.parent
+    silenzio = cartella / "_silenzio.mp3"
+    subprocess.run(
+        ["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono",
+         "-t", str(pausa), "-b:a", "128k", str(silenzio)],
+        check=True,
+    )
+    lista = cartella / "_lista.txt"
+    righe = []
+    for i, f in enumerate(file_scene):
+        righe.append(f"file '{f.name}'")
+        if i < len(file_scene) - 1:
+            righe.append(f"file '{silenzio.name}'")
+    lista.write_text("\n".join(righe), encoding="utf-8")
+    subprocess.run(
+        ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lista),
+         "-ar", "44100", "-b:a", "128k", str(destinazione)],
+        check=True,
+    )
+    lista.unlink()
+    silenzio.unlink()
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("file_scene")
+    p.add_argument("--scene", help="genera solo questa scena (es. 01-gancio)")
+    p.add_argument("--prova", action="store_true", help="nessuna chiamata: mostra solo i caratteri che userebbe")
+    a = p.parse_args()
+
+    dati = json.loads(Path(a.file_scene).read_text(encoding="utf-8"))
+    scene = dati["scene"]
+    da_fare = [s for s in scene if not a.scene or s["id"] == a.scene]
+    if not da_fare:
+        sys.exit(f"Scena '{a.scene}' non trovata")
+
+    caratteri = sum(len(s["testo"]) for s in da_fare)
+    print(f"Video: {dati['video']} · scene: {len(da_fare)} · caratteri (circa crediti): {caratteri}")
+    if a.prova:
+        return
+
+    chiave = os.environ.get("ELEVENLABS_API_KEY")
+    if not chiave:
+        sys.exit("Manca ELEVENLABS_API_KEY: va messa nei Secrets di GitHub, non nel codice")
+
+    uscita = Path("output") / dati["video"] / "voce"
+    uscita.mkdir(parents=True, exist_ok=True)
+
+    for s in da_fare:
+        i = scene.index(s)
+        prima = scene[i - 1]["testo"] if i > 0 else ""
+        dopo = scene[i + 1]["testo"] if i < len(scene) - 1 else ""
+        print(f"- {s['id']}: genero {len(s['testo'])} caratteri")
+        r = genera_scena(chiave, dati["voice_id"], s["testo"], prima, dopo)
+        (uscita / f"{s['id']}.mp3").write_bytes(base64.b64decode(r["audio_base64"]))
+        (uscita / f"{s['id']}.json").write_text(
+            json.dumps(r.get("alignment") or r.get("normalized_alignment"), ensure_ascii=False), encoding="utf-8"
+        )
+
+    # Traccia completa e tempi: solo quando esistono tutte le scene
+    file_scene = [uscita / f"{s['id']}.mp3" for s in scene]
+    if not all(f.exists() for f in file_scene):
+        print("Scene mancanti: traccia completa non creata (normale se hai generato una sola scena)")
+        return
+
+    pausa = dati.get("pausa_tra_scene_secondi", 0.8)
+    tempi, t = {"video": dati["video"], "scene": []}, 0.0
+    for s, f in zip(scene, file_scene):
+        allin = json.loads((uscita / f"{s['id']}.json").read_text(encoding="utf-8"))
+        d = durata_mp3(f)
+        tempi["scene"].append({"id": s["id"], "da": round(t, 3), "a": round(t + d, 3),
+                               "parole": parole_da_caratteri(allin, t)})
+        t += d + pausa
+    tempi["durata_totale"] = round(t - pausa, 3)
+
+    unisci(file_scene, pausa, uscita / "voce_completa.mp3")
+    (uscita / "tempi.json").write_text(json.dumps(tempi, ensure_ascii=False, indent=1), encoding="utf-8")
+    m, sec = divmod(int(tempi["durata_totale"]), 60)
+    print(f"Fatto: voce_completa.mp3 ({m}:{sec:02d}) e tempi.json")
+
+
+if __name__ == "__main__":
+    main()
