@@ -12,7 +12,7 @@ on:
         required: false
         default: ""
       forza:
-        description: "Rigenera anche le scene gi\u00e0 fatte (costa crediti)"
+        description: "Rigenera anche le scene già fatte (costa crediti)"
         type: boolean
         default: false
 
@@ -51,7 +51,8 @@ jobs:
           python agenti/voce.py "${ARGS[@]}"
 
       - name: Salva nell'archivio audio
-        run: bash agenti/archivio.sh salva "Voce: ${{ inputs.video }} ${{ inputs.scena }}"
+        run: |
+          bash agenti/archivio.sh salva "Voce - ${{ inputs.video }} ${{ inputs.scena }}"
 
       - name: Audio da scaricare
         uses: actions/upload-artifact@v4
