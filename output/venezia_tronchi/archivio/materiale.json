@@ -1,0 +1,1020 @@
+[
+ {
+  "id": "r001",
+  "scena": "01-gancio",
+  "descrizione": "Inquadratura dal basso della monumentale cupola della Basilica della Salute a Venezia",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Dome_of_Cappella_Paolina_in_Santa_Maria_Maggiore_%28Roma%29.jpg/1920px-Dome_of_Cappella_Paolina_in_Santa_Maria_Maggiore_%28Roma%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 4555,
+  "altezza": 3595,
+  "autore": "Sconosciuto",
+  "titolo": "Dome of Cappella Paolina in Santa Maria Maggiore (Roma).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dome_of_Cappella_Paolina_in_Santa_Maria_Maggiore_(Roma).jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r001.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Wreck_of_Cabo_de_Santa_Maria,_2010_December_-_4.jpg",
+    "autore": "Ximonic (Simo Räsänen)",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Santa_Maria_della_Pace_altare_Presentazione_al_tempio_Batoni_Brescia.jpg",
+    "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_de_Huerta_Almacen.jpg",
+    "autore": "Willtron",
+    "licenza": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "r002",
+  "scena": "01-gancio",
+  "descrizione": "Dettaglio ravvicinato di fango denso, melma e acqua torbida in movimento",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2021/09/26/89769-615423174_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 16,
+  "autore": "Amirirani",
+  "pagina": "https://pixabay.com/videos/id-89769/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r002.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-2828/",
+    "autore": "InspiredImages",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-112219/",
+    "autore": "Paulo365",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-223667/",
+    "autore": "20463076",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r003",
+  "scena": "01-gancio",
+  "descrizione": "Sezione tecnica animata di un palo in legno con quota della punta tra 10 e 20 centimetri",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r004",
+  "scena": "01-gancio",
+  "descrizione": "Spaccato tridimensionale stilizzato che mostra centinaia di pali conficcati a testa in giù sotto la laguna",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r005",
+  "scena": "01-gancio",
+  "descrizione": "Spettacolare panoramica aerea di Venezia, del Canal Grande e dei tetti storici",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2022/10/18/135427-761676539_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 10,
+  "autore": "Kmeel_com",
+  "pagina": "https://pixabay.com/videos/id-135427/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r005.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-68518/",
+    "autore": "Kmeel_com",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r006",
+  "scena": "01-gancio",
+  "descrizione": "Macro di legno marcescente e disfatto dall'umidità e dal tempo",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/ge696f07e70693c9e0762110135324b941991f83d2b29dac84d38ff9f107c1bd666f5b2cb9823129d72c6f550694acc26f112e73f58267edccce13ca35865d0a6_1280.png",
+  "larghezza": 1948,
+  "altezza": 1300,
+  "autore": "Ralphs_Fotos",
+  "pagina": "https://pixabay.com/photos/tree-trunk-tribe-tree-wood-rotten-2656016/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r006.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/mushroom-disc-fungus-forest-mushroom-2636563/",
+    "autore": "Ralphs_Fotos",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/ring-eyelet-fastening-attach-metal-2710116/",
+    "autore": "Ralphs_Fotos",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/nature-scenery-forest-trunk-3442159/",
+    "autore": "JosepMonter",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r007",
+  "scena": "01-gancio",
+  "descrizione": "Schema con punto interrogativo sul legno immerso che non marcisce nei secoli",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r008",
+  "scena": "01-gancio",
+  "descrizione": "Scorrimento d'acqua contro le massicce facciate in pietra e marmo dei palazzi veneziani",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2022/08/24/128984-742902102_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 53,
+  "autore": "GAPR86",
+  "pagina": "https://pixabay.com/videos/id-128984/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r008.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-28298/",
+    "autore": "caelan",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-10662/",
+    "autore": "2427999",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-13566/",
+    "autore": "Stuchy",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r009",
+  "scena": "02-luogo-comune",
+  "descrizione": "Illustrazione del falso mito del legno pietrificato o della roccia solida sul fondale con croce rossa",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r010",
+  "scena": "02-luogo-comune",
+  "descrizione": "Ripresa subacquea nel fondale torbido lagunare privo di roccia solida",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r011",
+  "scena": "02-luogo-comune",
+  "descrizione": "Primo piano di legno massiccio naturale, con venature e fibre intatte",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g21fff6b17cd6ca5e59f7e78ce60a296f7f6520e6f5ff4827b687c730382a209dba0f69d6bce1ec9900d686ceda9949d16197849d00610e867c801718bcfeb524_1280.jpg",
+  "larghezza": 6000,
+  "altezza": 4000,
+  "autore": "kundennote_com",
+  "pagina": "https://pixabay.com/photos/wood-log-stump-tree-stump-wooden-366735/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r011.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/wood-pile-of-wood-firewood-stack-1884339/",
+    "autore": "LUM3N",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/tree-trunk-wood-wood-beat-cut-tree-2399680/",
+    "autore": "congerdesign",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/logs-wood-forest-nature-tree-3639211/",
+    "autore": "marijana1",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r012",
+  "scena": "02-luogo-comune",
+  "descrizione": "Infografica scientifica che evidenzia l'assenza di ossigeno nel fango argilloso",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r013",
+  "scena": "02-luogo-comune",
+  "descrizione": "Macrofotografia di funghi e muffe che crescono sul legno all'aria aperta nei boschi",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/gdd8e92c40aa992becafe18b05711db6a927c48d6fe523683516d3f9a766b3035ea7d6de7bc1caec5e5ff4240b4bad49391e9db0f080b20c1fe3d7aef54673a02_1280.jpg",
+  "larghezza": 6240,
+  "altezza": 4160,
+  "autore": "Couleur",
+  "pagina": "https://pixabay.com/photos/mushrooms-tree-texture-nature-10551941/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r013.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/mushroom-velvet-foot-oyster-mushroom-2306926/",
+    "autore": "adege",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/mushroom-mushrooms-sponge-2306924/",
+    "autore": "adege",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/mushroom-nature-wood-death-head-3043137/",
+    "autore": "DerWeg",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r014",
+  "scena": "02-luogo-comune",
+  "descrizione": "Sezione stratigrafica del terreno lagunare: acqua superficiale, caranto, fango sigillante e palo",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r015",
+  "scena": "02-luogo-comune",
+  "descrizione": "Animazione microscopica astratta di batteri inattivi in ambiente anossico",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2026/11/25/391307_large.mp4",
+  "larghezza": 2160,
+  "altezza": 2892,
+  "durata": 10,
+  "autore": "KAIRONVOSS",
+  "pagina": "https://pixabay.com/videos/id-391307/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r015.mp4",
+  "alternative": []
+ },
+ {
+  "id": "r016",
+  "scena": "02-luogo-comune",
+  "descrizione": "Schema a due pannelli: secco/bagnato che porta alla rottura vs sommersione continua stabile",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r017",
+  "scena": "02-luogo-comune",
+  "descrizione": "Tronchi massicci e compatti bagnati dall'acqua che resistono intatti",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2024/09/09/230496_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 19,
+  "autore": "DrohnenpilotDeutschland",
+  "pagina": "https://pixabay.com/videos/id-230496/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r017.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-150346/",
+    "autore": "blackmarketmusic",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-29445/",
+    "autore": "TheMarcKnight",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-150365/",
+    "autore": "blackmarketmusic",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r018",
+  "scena": "02-luogo-comune",
+  "descrizione": "Grafica concettuale con freccia di carico enorme e punto interrogativo sulla capacità portante",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r019",
+  "scena": "03-come-funziona",
+  "descrizione": "Schema ingegneristico della geotecnica: fondazione profonda su pali",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r020",
+  "scena": "03-come-funziona",
+  "descrizione": "Ricostruzione archeologica di palafitte preistoriche su pali di legno",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g74c8d7bbd36a992c22f1f5c94be95f4b5dfc5b4e76c22a1c9398ef5d05837521c3cd985a89984468dec7169bb4565750df0c502a970756f3ba08995ddfb6ad46_1280.jpg",
+  "larghezza": 4303,
+  "altezza": 2808,
+  "autore": "Tommy_Rau",
+  "pagina": "https://pixabay.com/photos/stilt-houses-germanic-tribes-2726815/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r020.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/neolithics-stilt-houses-neolithic-2485749/",
+    "autore": "adege",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/stilt-houses-germanic-tribes-2726812/",
+    "autore": "Tommy_Rau",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/stilt-houses-stilt-buildings-houses-228375/",
+    "autore": "Hans",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r021",
+  "scena": "03-come-funziona",
+  "descrizione": "Diagramma con freccia verticale alla punta: resistenza di base insufficiente da sola",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r022",
+  "scena": "03-come-funziona",
+  "descrizione": "Carotaggio del terreno che mostra strati molli di argilla e limo",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r023",
+  "scena": "03-come-funziona",
+  "descrizione": "Schema che evidenzia la punta conica penetrante tra 10 e 20 cm nello strato duro",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r024",
+  "scena": "03-come-funziona",
+  "descrizione": "Dettaglio di argilla densa e compatta compressa da una pressione esterna",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2020/07/24/45455-443133824_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 14,
+  "autore": "Josh_Malic",
+  "pagina": "https://pixabay.com/videos/id-45455/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r024.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-45457/",
+    "autore": "Josh_Malic",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-45456/",
+    "autore": "Josh_Malic",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-41391/",
+    "autore": "taliibaer",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r025",
+  "scena": "03-come-funziona",
+  "descrizione": "Animazione con frecce vettoriali lungo tutto il fusto del palo che mostrano la forza d'attrito laterale",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r026",
+  "scena": "03-come-funziona",
+  "descrizione": "Mappa satellitare con overlay che evidenzia le 120 isole della laguna collegate tra loro",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r027",
+  "scena": "03-come-funziona",
+  "descrizione": "Mappa idrografica animata con evidenziati i 158 canali minori attorno all'arteria del Canal Grande",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r028",
+  "scena": "03-come-funziona",
+  "descrizione": "Scorcio cinematografico della maestosa Basilica di Santa Maria della Salute vista dall'acqua",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2020/09/23/50680-461241930_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 22,
+  "autore": "Alexandra_Koch",
+  "pagina": "https://pixabay.com/videos/id-50680/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r028.mp4",
+  "alternative": []
+ },
+ {
+  "id": "r029",
+  "scena": "03-come-funziona",
+  "descrizione": "Dipinto d'epoca raffigurante Venezia devastata dalla peste del 1630",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r030",
+  "scena": "03-come-funziona",
+  "descrizione": "Confronto dati storici sul bilancio delle vittime della peste a Venezia e laguna",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r031",
+  "scena": "03-come-funziona",
+  "descrizione": "Ritratto o incisione architettonica d'epoca legata all'architetto Baldassare Longhena",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Frari_%28Venice%29_nave_left_-_Monument_to_Doge_Giovanni_Pesaro.jpg/1920px-Frari_%28Venice%29_nave_left_-_Monument_to_Doge_Giovanni_Pesaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 3888,
+  "altezza": 5776,
+  "autore": "Didier Descouens",
+  "titolo": "Frari (Venice) nave left - Monument to Doge Giovanni Pesaro.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Frari_(Venice)_nave_left_-_Monument_to_Doge_Giovanni_Pesaro.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r031.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_degli_Scalzi_(Venice)_-_Cappella_Mora.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Maria_Gloriosa_dei_Frari_-_The_monument_to_Doge_Giovanni_Pesaro.JPG",
+    "autore": "Divot",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Venezia_Basilica_Santa_Maria_Gloriosa_dei_Frari_Innen_Denkmal_des_Dogen_Giovanni_Pesaro_1.jpg",
+    "autore": "Zairon",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "r032",
+  "scena": "03-come-funziona",
+  "descrizione": "Stampa storica settecentesca della Punta da Màr e dell'area delle Dogane a Venezia",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Canaletto%2C_veduta_del_canal_grande_verso_la_punta_della_dogana_da_campo_san_vio%2C_02.jpg/1920px-Canaletto%2C_veduta_del_canal_grande_verso_la_punta_della_dogana_da_campo_san_vio%2C_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 3000,
+  "altezza": 2304,
+  "autore": "Francesco Bini",
+  "titolo": "Canaletto, veduta del canal grande verso la punta della dogana da campo san vio, 02.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Canaletto,_veduta_del_canal_grande_verso_la_punta_della_dogana_da_campo_san_vio,_02.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r032.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Canaletto,_veduta_del_canal_grande_verso_la_punta_della_dogana_da_campo_san_vio,_01.jpg",
+    "autore": "Francesco Bini",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Canaletto,_veduta_del_canal_grande_verso_la_punta_della_dogana_da_campo_san_vio,_03.jpg",
+    "autore": "Francesco Bini",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Canaletto,_veduta_del_bacino_di_san_marco_dalla_punta_della_dogana,_brera,_03.jpg",
+    "autore": "Francesco Bini",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "r033",
+  "scena": "03-come-funziona",
+  "descrizione": "Sezione tecnica della cupola della Salute con indicazione del diametro del tamburo di 21,55 metri e palificazione",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r034",
+  "scena": "03-come-funziona",
+  "descrizione": "Linea del tempo che copre la costruzione della Basilica dal 1631 al completamento",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r035",
+  "scena": "03-come-funziona",
+  "descrizione": "Dipinto di Canaletto che mostra la Basilica di Santa Maria della Salute completata",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/View_of_Santa_Maria_della_Salute_from_the_entrance_of_the_Great_Canal_-_Canaletto.jpg/1920px-View_of_Santa_Maria_della_Salute_from_the_entrance_of_the_Great_Canal_-_Canaletto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 5225,
+  "altezza": 4309,
+  "autore": "GoldenArtists",
+  "titolo": "View of Santa Maria della Salute from the entrance of the Great Canal - Canaletto.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:View_of_Santa_Maria_della_Salute_from_the_entrance_of_the_Great_Canal_-_Canaletto.jpg",
+  "licenza": "CC BY 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r035.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Venice-_Santa_Maria_della_Salute_MET_DT1582.jpg",
+    "autore": "Giovanni Antonio Canal",
+    "licenza": "CC0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Canaletto_-_The_Entrance_to_the_Canal_Grande_at_the_Punta_della_Dogana_and_the_Santa_Maria_della_Salute_Woburn.jpg",
+    "autore": "Giovanni Antonio Canal",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Canaletto_(1697-1768)_(imitator_of)_-_Santa_Maria_della_Salute,_Venice_-_1401113_-_National_Trust.jpg",
+    "autore": "anonymous",
+    "licenza": "Public domain"
+   }
+  ]
+ },
+ {
+  "id": "r036",
+  "scena": "03-come-funziona",
+  "descrizione": "Linea del tempo dell'ingegneria delle fondazioni con passaggio dal legno al cemento armato nel 1897",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r037",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Macchinario da cantiere e battipalo che spinge pali in profondità con forza meccanica",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2020/10/19/52895-471089127_large.mp4",
+  "larghezza": 2560,
+  "altezza": 1440,
+  "durata": 11,
+  "autore": "LadislavBur",
+  "pagina": "https://pixabay.com/videos/id-52895/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r037.mp4",
+  "alternative": []
+ },
+ {
+  "id": "r038",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Incisione antica di un battipalo tradizionale in legno azionato da operai e contrappeso",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Group_of_animals_group_of_animals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 1050,
+  "altezza": 788,
+  "autore": "Sebastian Münster",
+  "titolo": "Group of animals group of animals.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Group_of_animals_group_of_animals.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r038.jpg",
+  "alternative": []
+ },
+ {
+  "id": "r039",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Tronco di legno con crepe longitudinali causate da forte impatto meccanico",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/gbb3dbe15b2583cc150c955ae4451dfb83f6653b98b0e6e37d7ec5474df17f9096c7bca1546b5e4a9836033d2153431a0acfac0a812864c6a1b1315a32eabb7c7_1280.jpg",
+  "larghezza": 6000,
+  "altezza": 4000,
+  "autore": "congerdesign",
+  "pagina": "https://pixabay.com/photos/wood-old-broken-wooden-fence-1603144/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r039.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/wood-rotten-old-rotten-wood-broken-2698273/",
+    "autore": "cubicroot",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/china-camp-park-california-2098699/",
+    "autore": "lfrankbaum",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r040",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Schema del cedimento strutturale di un palo rotto sotto il carico dell'edificio",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r041",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Forgiatura a caldo del metallo per produrre elementi di rinforzo strutturale",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2016/08/06/4268-178210404_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 15,
+  "autore": "MixailMixail",
+  "pagina": "https://pixabay.com/videos/id-4268/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r041.mp4",
+  "alternative": []
+ },
+ {
+  "id": "r042",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Dettaglio schematico in 3D della ghiera in acciaio che fascia la testa del tronco",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r043",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Dettaglio schematico in 3D della puntazza in ghisa a cono fissata sull'estremità inferiore del tronco",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r044",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Superficie dell'acqua marina che bagna i pali di legno delle briccole lagunari",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 23,
+  "autore": "Mario_Krimer",
+  "pagina": "https://pixabay.com/videos/id-233867/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r044.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-286278/",
+    "autore": "Mario_Krimer",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-84026/",
+    "autore": "kaifkhan95071",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-42543/",
+    "autore": "rjbipul632",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r045",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Sezione di legno tarlato dalle gallerie scavate dal mollusco xilofago Teredo navalis",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/FMIB_49935_Wood_borings_ejected_by_Teredo_Observe_that_in_many_of_the_particles_the_cell_walls_are_visible.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 867,
+  "altezza": 667,
+  "autore": "San Francisco Bay Marine Piling Committee",
+  "titolo": "FMIB 49935 Wood borings ejected by Teredo Observe that in many of the particles the cell walls are visible.jpeg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:FMIB_49935_Wood_borings_ejected_by_Teredo_Observe_that_in_many_of_the_particles_the_cell_walls_are_visible.jpeg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r045.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:FMIB_49936_Siphons_protruding_from_blocks_of_wood_containing_Teredo_Photographed_in_aquarium_The_long_siphons_anre_the_incurrent_ones_The.jpeg",
+    "autore": "San Francisco Bay Marine Piling Committee",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gulf_of_Mexico_shipwreck_bow_2019.png",
+    "autore": "NOAA Office of Ocean Exploration and Research",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Conchological_Manual_Plate_02.png",
+    "autore": "George Brettingham Sowerby II, (1812–1884)",
+    "licenza": "Public domain"
+   }
+  ]
+ },
+ {
+  "id": "r046",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Incrostazioni di molluschi marini e piccoli crostacei su legno bagnato",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g49c5d872338e7e4f9e6f630a2dd45abac2c48c42557accfcb6e0630d5088fae05cafdc17f97b45df09da0176f6df86c5aa2d887945949237515e24207c9a4882_1280.jpg",
+  "larghezza": 3236,
+  "altezza": 2362,
+  "autore": "Salmonboy",
+  "pagina": "https://pixabay.com/photos/barnacles-shell-marine-crustacean-597854/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r046.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/kleiwerft-slip-system-dry-dock-1523576/",
+    "autore": "hpgruesen",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/star-fish-starfish-dock-shore-257707/",
+    "autore": "the_nautilus",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/pier-barnacles-coast-sea-water-281475/",
+    "autore": "Photoman",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r047",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Marea crescente che lambisce i gradini e le pietre dei palazzi veneziani",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r048",
+  "scena": "05-italia",
+  "descrizione": "Acqua della laguna che lambisce pericolosamente il bordo della banchina lastricata",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2019/10/30/28488-370050320_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 20,
+  "autore": "caelan",
+  "pagina": "https://pixabay.com/videos/id-28488/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r048.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-41830/",
+    "autore": "spalla67",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-25648/",
+    "autore": "AlfLucio",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-41832/",
+    "autore": "spalla67",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r049",
+  "scena": "05-italia",
+  "descrizione": "Schema combinato con freccia in giù (subsidenza) e freccia in su (eustatismo)",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r050",
+  "scena": "05-italia",
+  "descrizione": "Piazza San Marco parzialmente allagata con pedane per i passanti durante l'acqua alta",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r051",
+  "scena": "05-italia",
+  "descrizione": "Primo piano di un idrometro di riferimento con la scala millimetrica a Venezia",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r052",
+  "scena": "05-italia",
+  "descrizione": "Grafica della prima soglia critica di marea a +80 centimetri",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r053",
+  "scena": "05-italia",
+  "descrizione": "Mappa topografica di Venezia con il 5% di superficie calpestabile colorata in blu",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r054",
+  "scena": "05-italia",
+  "descrizione": "Mappa topografica con espansione dell'allagamento al 12% delle calli e piazze",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r055",
+  "scena": "05-italia",
+  "descrizione": "Mappa topografica con il 59% della superficie pedonale sommersa dall'acqua lagunare",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r056",
+  "scena": "05-italia",
+  "descrizione": "Dettaglio di mattoni corrosi dal sale marino e intonaci scrostati alla base di un palazzo veneziano",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2023/07/26/173363-849202646_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 15,
+  "autore": "OleksandrPidvalnyi",
+  "pagina": "https://pixabay.com/videos/id-173363/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r056.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-42891/",
+    "autore": "Ambient_Nature_Atmosphere",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-63749/",
+    "autore": "Matthias_Groeneveld",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-20466/",
+    "autore": "Matthias_Groeneveld",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r057",
+  "scena": "05-italia",
+  "descrizione": "Grafico a barre del calo demografico: popolazione di Venezia nel 1951 a 175.000 abitanti",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r058",
+  "scena": "05-italia",
+  "descrizione": "Crollo della popolazione residente nel 2016 a meno di 55.000 abitanti",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r059",
+  "scena": "06-finale",
+  "descrizione": "Dipinto di Vittore Carpaccio che mostra l'antico ponte di Rialto in legno prima della ricostruzione",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Ponte_di_Rialto_Venice_1.jpg/1920px-Ponte_di_Rialto_Venice_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 5100,
+  "altezza": 3385,
+  "autore": "kallerna",
+  "titolo": "Ponte di Rialto Venice 1.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ponte_di_Rialto_Venice_1.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r059.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rialto_Gondoliers.jpg",
+    "autore": "Saffron Blaze",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg",
+    "autore": "Martin Falbisoner",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bemberg_Fondation_Toulouse_-_Le_pont_du_Rialto_-_Francesco_Guardi_-_ca1775_Inv.1022.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "Public domain"
+   }
+  ]
+ },
+ {
+  "id": "r060",
+  "scena": "06-finale",
+  "descrizione": "Scorcio moderno del monumentale Ponte di Rialto in pietra d'Istria sul Canal Grande",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2019/10/25/28299-369325274_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 9,
+  "autore": "caelan",
+  "pagina": "https://pixabay.com/videos/id-28299/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r060.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-86632/",
+    "autore": "Kmeel_com",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-86739/",
+    "autore": "Kmeel_com",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r061",
+  "scena": "06-finale",
+  "descrizione": "Schema riassuntivo finale: pali protetti da anossia e fango a supporto dell'intera città",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r062",
+  "scena": "06-finale",
+  "descrizione": "Ampia panoramica aerea della laguna e dei tetti di Venezia illuminati dalla luce calda del tramonto",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r063",
+  "scena": "06-finale",
+  "descrizione": "Piloni massicci di un grande ponte immersi nell'acqua turbolenta",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r064",
+  "scena": "06-finale",
+  "descrizione": "Cartello finale del canale YtB.Vid. -AI con pulsante Iscriviti e invito al prossimo video",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ }
+]
