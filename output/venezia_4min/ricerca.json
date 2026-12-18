@@ -1,0 +1,245 @@
+{
+  "video": "venezia_4min",
+  "idea": "Come fa Venezia a non sprofondare su milioni di tronchi di legno? Le fondazioni su pali di Venezia",
+  "sintesi": "Venezia sorge su un arcipelago di circa 120 isole nella laguna, consolidate storicamente da una fitta opera palafitticola costituita da pali di legno infissi nel terreno. Contrariamente a quanto si pensa, il legno immerso costantemente in acqua non marcisce rapidamente ma si conserva per secoli, poiché il deperimento è causato dall'alternanza tra secco e umido e dall'attacco di agenti come funghi e insetti attivi sopra il pelo dell'acqua. I pali trasmettono il carico verticale combinando la resistenza di punta e l'attrito laterale. Esempi monumentali come la Basilica di Santa Maria della Salute poggiano su oltre 100.000 pali di legno.",
+  "cronologia": [
+    {
+      "quando": "Preistoria",
+      "fatto": "L'impiego dei pali in legno come struttura portante e di fondazione ha inizio nei tempi preistorici.",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "quando": "22-26 ottobre 1630",
+      "fatto": "In seguito all'epidemia di peste, il patriarca Giovanni Tiepolo e il Senato veneziano fanno voto solenne di erigere la Basilica di Santa Maria della Salute.",
+      "fonti": [
+        2
+      ]
+    },
+    {
+      "quando": "1631",
+      "fatto": "Viene scelto il progetto di Baldassare Longhena (allora under 30) per la chiesa della Salute; il doge Nicolò Contarini pone la prima pietra e muore il giorno seguente. L'opera richiede oltre 100.000 pali di fondazione in legno e bonifiche del suolo.",
+      "fonti": [
+        2,
+        5
+      ]
+    },
+    {
+      "quando": "1682",
+      "fatto": "Muore l'architetto Baldassare Longhena, prima di poter vedere consacrata la Basilica della Salute.",
+      "fonti": [
+        5
+      ]
+    },
+    {
+      "quando": "9 novembre 1687",
+      "fatto": "La Basilica di Santa Maria della Salute viene completata e benedetta dal patriarca Alvise Sagredo.",
+      "fonti": [
+        2
+      ]
+    },
+    {
+      "quando": "1897",
+      "fatto": "Hennebique introduce per la prima volta pali in calcestruzzo armato in sostituzione di quelli in legno per le fondazioni della compagnia Babcock-Wilcox.",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "quando": "1951 - 2016",
+      "fatto": "La popolazione residente nel centro storico veneziano scende da un picco di 175.000 abitanti nel 1951 a meno di 55.000 nel 2016 a causa degli alti costi di manutenzione e dei disagi abitativi.",
+      "fonti": [
+        4
+      ]
+    }
+  ],
+  "numeri": [
+    {
+      "dato": "Diametro compreso tra 10 e 20 cm alla punta dei pali in legno ricavati da tronchi d'albero (larice rosso, pino, quercia, olmo, castagno, ontano)",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "dato": "Oltre 100.000 pali di legno impiegati come fondazione per la Basilica di Santa Maria della Salute",
+      "fonti": [
+        5
+      ]
+    },
+    {
+      "dato": "Circa 120 isole consolidate da opera palafitticola e 158 canali minori (rii) compongono l'insediamento storico",
+      "fonti": [
+        4
+      ]
+    },
+    {
+      "dato": "+80 cm di marea è la soglia di attenzione per l'acqua alta; a +100 cm viene allagato il 5% del suolo pubblico, a +110 cm il 12%, a +140 cm il 59% della città",
+      "fonti": [
+        3
+      ]
+    },
+    {
+      "dato": "Tra 45.000 e 80.000 veneziani morti a causa della peste tra il 1630 e il 1631 (fino a 600.000 in tutto il territorio della Serenissima)",
+      "fonti": [
+        2,
+        5
+      ]
+    },
+    {
+      "dato": "21,55 metri: diametro della cupola della Basilica di Santa Maria della Salute",
+      "fonti": [
+        2
+      ]
+    }
+  ],
+  "luogo_comune": {
+    "cosa_si_crede": "Si ritiene comunemente che i tronchi di legno immersi nell'acqua marciscano e si degradino velocemente a causa dell'umidità costante.",
+    "verita": "I pali di legno se costantemente immersi in acqua si conservano molto più a lungo. Il deterioramento rapido avviene per l'alternanza di secco e umido dovuta alla variazione del livello della falda, oppure sopra il pelo dell'acqua a causa di funghi (carie) e insetti xilofagi.",
+    "fonti": [
+      1
+    ]
+  },
+  "colpo_di_scena": {
+    "fatto": "Il doge Nicolò Contarini, che aveva promosso il voto solenne e posato la prima pietra della Basilica di Santa Maria della Salute (costruita su oltre 100.000 pali), morì il giorno successivo alla cerimonia di posa; lo stesso architetto Longhena morì nel 1682 senza riuscire a vedere l'opera completata e consacrata nel 1687.",
+    "fonti": [
+      2,
+      5
+    ]
+  },
+  "italia_oggi": [
+    {
+      "fatto": "Venezia poggia tuttora su circa 120 isole artificializzate e consolidate da palificate e coperture lapidee, ma affronta gravissimi problemi conservativi ed economico-gestionali legati agli alti costi di manutenzione strutturale.",
+      "fonti": [
+        4
+      ]
+    },
+    {
+      "fatto": "La combinazione di subsidenza ed eustatismo aumenta la frequenza dei fenomeni di acqua alta (che allagano fino al 59% del suolo pubblico a +140 cm), mettendo a rischio la conservazione e accelerando lo spopolamento dei residenti.",
+      "fonti": [
+        3,
+        4
+      ]
+    }
+  ],
+  "contraddizioni": [
+    {
+      "tema": "Bilancio delle vittime della peste del 1630 a Venezia",
+      "versioni": [
+        "La peste uccise 80.000 veneziani (e 600.000 nel territorio della Serenissima).",
+        "La peste uccise più di 45.000 veneziani (circa un terzo della popolazione)."
+      ],
+      "fonti": [
+        2,
+        5
+      ]
+    }
+  ],
+  "da_verificare": [
+    "Il numero complessivo totale stimato di pali di legno piantati sotto l'intera città di Venezia (i testi riportano solo il dato puntuale di oltre 100.000 pali per la singola Basilica della Salute).",
+    "La profondità esatta di penetrazione dei pali nello strato portante lagunare (caranto) per i singoli edifici storici veneziani."
+  ],
+  "immagini_archivio": [
+    "Incisioni d'epoca della costruzione e delle sezioni della Basilica di Santa Maria della Salute di Baldassare Longhena.",
+    "Disegni tecnici e illustrazioni storiche raffiguranti le macchine battipalo a maglio e l'infissione dei pali di fondazione in legno.",
+    "Mappe storiche e vedute aeree dell'assetto lagunare delle circa 120 isole e dei canali di Venezia.",
+    "Ritratti storici del doge Nicolò Contarini e dell'architetto Baldassare Longhena."
+  ],
+  "fonti": [
+    {
+      "n": 1,
+      "titolo": "Wikipedia (it): Palo di fondazione",
+      "url": "https://it.wikipedia.org/wiki/Palo_di_fondazione",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 2,
+      "titolo": "Wikipedia (it): Basilica di Santa Maria della Salute",
+      "url": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_della_Salute",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 3,
+      "titolo": "Wikipedia (it): Venezia",
+      "url": "https://it.wikipedia.org/wiki/Venezia",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 4,
+      "titolo": "Fonte originale: Venezia - Enciclopedia - Treccani",
+      "url": "http://www.treccani.it/enciclopedia/venezia/#musica-1",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 5,
+      "titolo": "Fonte originale: Salute Exterior - The Plague - Baldsarre Longhena -- Basilica di Santa Maria Della Salute, Venice, Italy at Museum Plan",
+      "url": "https://web.archive.org/web/20080611121235/http://www.museumplanet.com/tour.php/venice/sal/0",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 6,
+      "titolo": "Fonte originale: archeosub.it greci laguna",
+      "url": "http://www.archeosub.it/lgngreca.htm",
+      "letta_dal_ricercatore": true
+    }
+  ],
+  "discussioni_reddit": [],
+  "approfondimenti_da_wikipedia": [
+    "http://basilicasalutevenezia.it/",
+    "http://caccia.provincia.venezia.it/v_pesca.asp?M=6",
+    "http://correr.visitmuve.it/it/il-museo/servizi-agli-studiosi/biblioteca/",
+    "http://digilander.libero.it/pinkside/venezia_1989.htm",
+    "http://en.structurae.de/structures/data/index.cfm?ID=20011777",
+    "http://id.loc.gov/authorities/names/n79018142",
+    "http://id.loc.gov/authorities/names/n83048362",
+    "http://marciana.venezia.sbn.it/catalogazione.php?sottocat=3",
+    "http://nuovavenezia.gelocal.it/",
+    "http://polovea.sebina.it/SebinaOpac/library/biblioteca-iuav/VEAAC",
+    "http://www.accademiavenezia.it/",
+    "http://www.accademiavenezia.it/servizi-culturali/biblioteca-11.html",
+    "http://www.archeosub.it/articoli/laguna/lgnrmn.htm",
+    "http://www.archeosub.it/lgngreca.htm",
+    "http://www.archiviodistatovenezia.it/",
+    "http://www.cini.it/biblioteche",
+    "http://www.cittadinanzadigitale.it/",
+    "http://www.comune.venezia.it/",
+    "http://www.conservatoriovenezia.net/portale/index.php/it/aree-tematiche/conservatorio/biblioteca.html",
+    "http://www.corriere.it/edizioni-locali/?fr=tcol",
+    "http://www.cusvenezia.it/",
+    "http://www.feem-project.net/pandora/scheda.php?ids=42",
+    "http://www.gcatholic.org/c/393",
+    "http://www.gcatholic.org/churches/data/basITX.htm",
+    "http://www.ilgiornale.it/a.pic1?ID=41436",
+    "http://www.ilmestre.it/",
+    "http://www.iuav.it/",
+    "http://www.labiennale.org/it/musica/",
+    "http://www.petrolchimico.it/",
+    "http://www.piovesan.net/Vere%20da%20pozzo/Vere%20da%20pozzo2.htm"
+  ],
+  "pagine_lette": [
+    {
+      "titolo": "Wikipedia (it): Palo di fondazione",
+      "url": "https://it.wikipedia.org/wiki/Palo_di_fondazione"
+    },
+    {
+      "titolo": "Wikipedia (it): Basilica di Santa Maria della Salute",
+      "url": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_della_Salute"
+    },
+    {
+      "titolo": "Wikipedia (it): Venezia",
+      "url": "https://it.wikipedia.org/wiki/Venezia"
+    },
+    {
+      "titolo": "Fonte originale: Venezia - Enciclopedia - Treccani",
+      "url": "http://www.treccani.it/enciclopedia/venezia/#musica-1"
+    },
+    {
+      "titolo": "Fonte originale: Salute Exterior - The Plague - Baldsarre Longhena  -- Basilica di Santa Maria Della Salute, Venice, Italy at Museum Plan",
+      "url": "https://web.archive.org/web/20080611121235/http://www.museumplanet.com/tour.php/venice/sal/0"
+    },
+    {
+      "titolo": "Fonte originale: archeosub.it greci laguna",
+      "url": "http://www.archeosub.it/lgngreca.htm"
+    }
+  ]
+}
