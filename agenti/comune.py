@@ -72,6 +72,11 @@ GEMINI_MODELLI = [m.strip() for m in os.environ.get(
     "GEMINI_MODELLI", "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").split(",") if m.strip()]
 
 
+# la ricerca Google nel piano gratuito non c'e' su tutti i modelli: questi si provano per primi
+GEMINI_MODELLI_RICERCA = [m.strip() for m in os.environ.get(
+    "GEMINI_MODELLI_RICERCA", "gemini-2.5-flash-lite,gemini-3.1-flash-lite,gemini-3.5-flash-lite").split(",") if m.strip()]
+
+
 def chiedi_gemini(istruzioni, richiesta, max_token=8000, cerca_google=False, fonti_trovate=None):
     """Gemini API, piano gratuito di Google AI Studio (chiave GEMINI_API_KEY nei Secrets, nessuna carta)."""
     chiave = os.environ.get("GEMINI_API_KEY")
@@ -83,7 +88,7 @@ def chiedi_gemini(istruzioni, richiesta, max_token=8000, cerca_google=False, fon
     if cerca_google:
         corpo["tools"] = [{"google_search": {}}]
     ultimo = ""
-    for modello in GEMINI_MODELLI:
+    for modello in (GEMINI_MODELLI_RICERCA if cerca_google else GEMINI_MODELLI):
         for tentativo in range(3):
             r = requests.post(GEMINI_API.format(modello=modello), params={"key": chiave}, json=corpo, timeout=300)
             if r.status_code == 200:
@@ -104,7 +109,10 @@ def chiedi_gemini(istruzioni, richiesta, max_token=8000, cerca_google=False, fon
                 uso = dati.get("usageMetadata") or {}
                 print(f"  {modello}: {uso.get('promptTokenCount', 0)} token in, {uso.get('candidatesTokenCount', 0)} token out (piano gratuito)")
                 return testo
-            ultimo = f"{modello} HTTP {r.status_code}: {r.text[:300]}"
+            try:
+                ultimo = f"{modello} HTTP {r.status_code}: " + r.json()["error"]["message"][:160].replace("\n", " ")
+            except Exception:
+                ultimo = f"{modello} HTTP {r.status_code}: {r.text[:160]}"
             if r.status_code in (500, 502, 503, 504) or (r.status_code == 429 and "PerMinute" in r.text):
                 print(f"  {modello} occupato ({r.status_code}), riprovo tra {30 * (tentativo + 1)}s")
                 time.sleep(30 * (tentativo + 1))

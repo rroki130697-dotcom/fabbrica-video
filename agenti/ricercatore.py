@@ -245,11 +245,13 @@ def wikipedia(cerca, lingua, quante=2, caratteri=5500):
     pagine = []
     for risultato in r.get("query", {}).get("search", []):
         titolo = risultato["title"]
-        d = requests.get(api, params={"action": "query", "prop": "extracts|extlinks|info", "explaintext": 1,
+        d = requests.get(api, params={"action": "query", "prop": "extracts|extlinks|info|pageprops", "explaintext": 1,
                                       "exlimit": 1, "ellimit": 30, "inprop": "url", "titles": titolo, "format": "json"},
                          headers=WIKI_UA, timeout=60).json()
         pg = next(iter(d.get("query", {}).get("pages", {}).values()), {})
         testo = (pg.get("extract") or "").strip()
+        if "disambiguation" in (pg.get("pageprops") or {}):
+            continue
         if len(testo) < 300 or cerca.lower() not in (titolo + " " + testo[:3000]).lower():
             continue
         link_esterni = [x.get("*") or x.get("url") for x in pg.get("extlinks", []) if (x.get("*") or x.get("url", "")).startswith("http")]
