@@ -272,8 +272,8 @@ def leggi_pagina(url, caratteri=5000):
     return titolo[:120], testo[:caratteri]
 
 
-def fonti_originali(link, termine, massimo=5):
-    parole = [w for w in termine.lower().replace("-", " ").split() if len(w) > 3] or [termine.lower()]
+def fonti_originali(link, termini, massimo=5):
+    gruppi = [[w[:-1] for w in t.lower().replace("-", " ").split() if len(w) > 3] or [t.lower()] for t in termini]
     candidati = sorted({l for l in link if punteggio_fonte(l) >= 0}, key=punteggio_fonte, reverse=True)
     lette = []
     for url in candidati[:massimo * 3]:
@@ -284,7 +284,7 @@ def fonti_originali(link, termine, massimo=5):
         except Exception as e:
             print(f"  non letta: {url[:80]} ({type(e).__name__})")
             continue
-        if len(testo) < 500 or not any(w in testo.lower() for w in parole):
+        if len(testo) < 500 or not any(all(w in testo.lower() for w in g) for g in gruppi):
             print(f"  scartata (fuori tema o vuota): {url[:80]}")
             continue
         lette.append({"titolo": f"Fonte originale: {titolo}", "url": url, "testo": testo})
@@ -310,7 +310,8 @@ def wikipedia(cerca, lingua, quante=2, caratteri=5500):
         if "disambiguation" in (pg.get("pageprops") or {}):
             continue
         parole = [w for w in cerca.lower().split() if len(w) > 3] or [cerca.lower()]
-        if len(testo) < 300 or not all(w[:-1] in (titolo + " " + testo).lower() for w in parole):
+        inizio = (titolo + " " + testo[:1500]).lower()
+        if len(testo) < 300 or not all(w[:-1] in inizio for w in parole):
             continue
         link_esterni = [x.get("*") or x.get("url") for x in pg.get("extlinks", []) if (x.get("*") or x.get("url", "")).startswith("http")]
         pagine.append({"titolo": f"Wikipedia ({lingua}): {titolo}", "url": pg.get("fullurl", f"https://{lingua}.wikipedia.org/wiki/{titolo}"),
@@ -353,7 +354,14 @@ Formato:
     if FORNITORE == "anthropic":
         testo, pagine = chiedi_ai(istruzioni, richiesta, ricerca_web=True, max_token=12000)
     else:
-        termini = [t.strip() for t in (cerca or idea).split("|") if t.strip()]
+        if not cerca:
+            scelta, _ = chiedi_ai("Conosci bene Wikipedia in italiano. Rispondi solo con JSON valido.",
+                                  f"""Argomento di un documentario: {idea}
+Dammi 3 titoli ESATTI di voci esistenti di Wikipedia in italiano che contengono i fatti principali
+(l'opera stessa, la tecnica costruttiva, il luogo). Formato: {{"voci":["","",""]}}""", max_token=500)
+            cerca = "|".join(estrai_json(scelta).get("voci", [])) or idea
+            print(f"  termini scelti dal Ricercatore: {cerca}")
+        termini = [t.strip() for t in cerca.split("|") if t.strip()]
         termine = termini[0]
         materiale, visti = [], set()
         for t in termini:
@@ -366,7 +374,7 @@ Formato:
             sys.exit(f"Nessuna pagina Wikipedia trovata per \"{termine}\": prova con --cerca e un termine piu' semplice")
         print(f"  lette {len(materiale)} pagine Wikipedia: " + ", ".join(m["titolo"] for m in materiale))
         citati = [u for m in materiale for u in m["fonti_citate_da_wikipedia"]]
-        originali = fonti_originali(citati, " ".join(termini))
+        originali = fonti_originali(citati, termini)
         print(f"  {len(originali)} fonti originali lette (siti e documenti citati da Wikipedia)")
         materiale += originali
         testi = "\n\n".join(f"[FONTE {i}] {m['titolo']} - {m['url']}\n{m['testo']}" for i, m in enumerate(materiale, 1))
@@ -392,7 +400,7 @@ quali domande fa e quali convinzioni sbagliate ha. Aggiungi al JSON il campo
         testo, _ = chiedi_ai(istruzioni, richiesta, max_token=8000)
         pagine = [{"titolo": m["titolo"], "url": m["url"]} for m in materiale]
     ricerca = estrai_json(testo)
-    if FORNITORE != "anthropic" and not discussioni:
+    if FORNITORE != "anthropic" and not discussioni and os.environ.get("RICERCA_GOOGLE") == "si":
         pubblico = pubblico_da_google(idea)
         if pubblico:
             ricerca["pubblico"] = pubblico

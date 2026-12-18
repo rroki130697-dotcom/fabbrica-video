@@ -34,6 +34,12 @@ Regole di scrittura per la viralità (non negoziabili):
 - Ogni numero detto a voce deve essere arrotondato in modo pronunciabile e deve venire dalla ricerca.
 - Niente fatti inventati: usi SOLO i fatti della ricerca fornita. Se un fatto e' incerto, lo dici a voce ("secondo le stime").
 - Niente invito a iscriversi a meta' video; un solo invito breve alla fine, legato al prossimo mistero.
+- Il titolo e il gancio promettono SOLO cio' che il copione mantiene con un fatto della ricerca. Ogni domanda aperta
+  nel gancio o nel luogo comune DEVE avere la sua risposta esplicita piu' avanti (es. se dici "il legno marcisce",
+  devi spiegare perche' li' non marcisce). Se la ricerca non ha la risposta, non aprire quella domanda.
+- Anche l'anticipazione finale del prossimo video non contiene fatti non presenti nella ricerca: niente record
+  ("il piu' grande del mondo") senza fonte. Puoi anticipare solo con una domanda.
+- Resta sull'argomento: ogni scena deve servire alla domanda del gancio. Niente statistiche fuori tema.
 - Scrivi in italiano naturale, numeri a parole quando suonano meglio letti.
 Rispondi solo con JSON valido."""
 
@@ -61,6 +67,7 @@ Formato:
  "scene":[{{"id":"01-gancio","titolo":"","testo":"testo da leggere, paragrafi separati da \\n\\n",
            "immagini":["cosa mostrare mentre si sente questa parte"]}}],
  "fatti_usati":[{{"frase":"frase del copione con un fatto","fonti":[1]}}],
+ "domande_aperte":[{{"domanda":"domanda aperta nel gancio o nel luogo comune","risposta_in_scena":"id scena","risposta":""}}],
  "descrizione":"descrizione YouTube di 3-4 righe, senza fonti (le aggiunge il programma)"}}
 Gli id delle scene: 01-gancio, 02-luogo-comune, 03-come-funziona, 04-colpo-di-scena, 05-italia, 06-finale."""
     testo, _ = chiedi_ai(ISTRUZIONI, richiesta, max_token=16000)
@@ -84,6 +91,9 @@ def controlla(copione, ricerca):
     for f in copione.get("fatti_usati", []):
         if not f.get("fonti") or not set(f["fonti"]) <= n_fonti:
             problemi.append(f"fatto senza fonte valida: {f.get('frase', '')[:80]}")
+    for d in copione.get("domande_aperte", []):
+        if not d.get("risposta"):
+            problemi.append(f"domanda lasciata senza risposta: {d.get('domanda', '')[:80]}")
     for t in copione.get("titoli", []):
         if len(t) > 70:
             problemi.append(f"titolo troppo lungo ({len(t)}): {t}")
@@ -127,7 +137,7 @@ def main():
     for tentativo in range(2):  # se i controlli trovano problemi gravi, riscrive una volta
         copione = scrivi_copione(a.video, canale, ricerca, a.parole)
         problemi = controlla(copione, ricerca)
-        gravi = [x for x in problemi if "scene sono" in x or "gancio" in x]
+        gravi = [x for x in problemi if "scene sono" in x or "gancio" in x or "senza risposta" in x]
         if not gravi:
             break
         print(f"  tentativo {tentativo + 1}: {'; '.join(gravi)} -> riscrivo")
@@ -144,6 +154,9 @@ def main():
         f.write(in_markdown(copione, ricerca, problemi))
     print(f"  salvato: output/{a.video}/copione.json e copione.md")
     print(f"  {copione['parole']} parole, circa {copione['minuti']} minuti, {copione['caratteri']} caratteri per la voce")
+    for d in copione.get("domande_aperte", []):
+        if not d.get("risposta"):
+            problemi.append(f"domanda lasciata senza risposta: {d.get('domanda', '')[:80]}")
     for t in copione.get("titoli", []):
         print(f"  titolo: {t}")
     print("  gancio: " + " ".join(copione["scene"][0]["testo"].split()[:45]) + " ...")
