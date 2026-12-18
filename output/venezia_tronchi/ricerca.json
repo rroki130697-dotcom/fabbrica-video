@@ -1,0 +1,261 @@
+{
+  "video": "venezia_tronchi",
+  "idea": "Come fa Venezia a non sprofondare su milioni di tronchi di legno? Le fondazioni su pali di Venezia",
+  "sintesi": "Venezia sorge su una laguna composta da circa 120 isole, consolidate nel corso dei secoli da un'intensa opera palafitticola e da coperture lapidee. Per sostenere carichi imponenti in terreni instabili privi di portanza superficiale sufficiente, l'ingegneria storica veneziana ha fatto ricorso alle fondazioni indirette: fitti reticoli di pali in legno duro e resinoso battuti nel sottosuolo fino a strati solidi o stabilizzati per attrito laterale, sopra i quali sono state erette le strutture in muratura, come la monumentale Basilica di Santa Maria della Salute.",
+  "cronologia": [
+    {
+      "quando": "1180",
+      "fatto": "Viene realizzato il primo ponte ligneo di Rialto, asse dell'attività commerciale cittadina [FONTE 9]."
+    },
+    {
+      "quando": "1591",
+      "fatto": "Viene edificato l'attuale Ponte di Rialto in pietra, sostituendo la precedente struttura in legno [FONTE 9]."
+    },
+    {
+      "quando": "22 ottobre 1630",
+      "fatto": "Il Senato veneziano e il patriarca Giovanni Tiepolo pronunciano il voto solenne di erigere una chiesa dedicata a Santa Maria della Salute per implorare la fine della devastante epidemia di peste [FONTE 1, 6]."
+    },
+    {
+      "quando": "1630-1631",
+      "fatto": "L'epidemia di peste decima la popolazione di Venezia e della laguna [FONTE 1, 6]."
+    },
+    {
+      "quando": "1631",
+      "fatto": "Iniziano i lavori per la Salute con la demolizione dell'antico complesso della Santissima Trinità, la vasta bonifica dell'area di Punta della Dogana e l'infissione di un gran numero di pali di fondazione nel terreno [FONTE 1, 6]."
+    },
+    {
+      "quando": "1681 / 1687",
+      "fatto": "La Basilica di Santa Maria della Salute viene completata nel 1681 [FONTE 6] e benedetta ufficialmente il 9 novembre 1687 dal patriarca Alvise Sagredo [FONTE 1]."
+    },
+    {
+      "quando": "Maggio 1783",
+      "fatto": "L'organaro Nicolò Moscatelli subentra nel collaudo dell'organo costruito da Francesco Antonio Dacci nella Basilica di Santa Maria della Salute [FONTE 7]."
+    },
+    {
+      "quando": "Maggio 1921",
+      "fatto": "Papa Benedetto XV eleva la chiesa di Santa Maria della Salute al rango di basilica minore [FONTE 1]."
+    },
+    {
+      "quando": "1951",
+      "fatto": "La popolazione residente nel centro storico di Venezia raggiunge il suo picco massimo moderno di 175.000 unità [FONTE 9]."
+    }
+  ],
+  "numeri": [
+    {
+      "dato": "Circa 120 isole aggregate attorno al Canal Grande e a 158 canali minori (rii), consolidate da intensa opera palafitticola [FONTE 9]."
+    },
+    {
+      "dato": "21,55 metri: diametro interno della cupola della Basilica di Santa Maria della Salute [FONTE 1]."
+    },
+    {
+      "dato": "80.000 morti nella sola Venezia e 600.000 nel territorio della Serenissima causati dall'epidemia di peste del 1630-1631 (46.000 in città e 94.000 nella laguna secondo altra stima) [FONTE 1, 6]."
+    },
+    {
+      "dato": "+80 cm: livello di marea che segna la soglia di attenzione dell'acqua alta nei percorsi pedonali bassi di Venezia [FONTE 3]."
+    },
+    {
+      "dato": "5% del suolo pubblico allagato con marea a +100 cm; 12% a quota +110 cm; 59% della città allagata con marea a +140 cm [FONTE 3]."
+    },
+    {
+      "dato": "1.100 anni di Venezia come capitale della Serenissima Repubblica [FONTE 3]."
+    },
+    {
+      "dato": "Sotto i 55.000 abitanti: consistenza della popolazione residente nel centro storico veneziano nel 2016, a fronte dei 175.000 del 1951 [FONTE 9]."
+    }
+  ],
+  "luogo_comune": {
+    "cosa_si_crede": "Si crede comunemente che i palazzi di Venezia poggino direttamente sull'acqua o sulla fanghiglia instabile della laguna senza supporti profondi, oppure che i pali di legno utilizzati come base marciscano e cedano a contatto continuo con l'ambiente umido sotterraneo.",
+    "verita": "Le strutture storiche veneziane non poggiano su suolo superficiale debole, ma adottano fondazioni indirette e profonde costituite da pali in essenze dure e resinose (come quercia o rovere), spesso muniti di puntazza metallica e conficcati tramite macchine battipalo fino a raggiungere gli strati solidi o a resistere per attrito laterale del terreno, consolidando circa 120 isole [FONTE 2, 9].",
+    "fonti": [
+      2,
+      9
+    ]
+  },
+  "colpo_di_scena": {
+    "fatto": "Per poter sostenere il colossale peso in muratura e la cupola da 21,55 metri di Santa Maria della Salute sull'angusta lingua di fango della Punta da Màr, fu indispensabile abbattere un intero convento preesistente, avviare un'imponente bonifica del suolo e conficcare una selva fittissima di pali nel sottosuolo lagunare per impedire il collasso strutturale dell'edificio [FONTE 1, 6].",
+    "fonti": [
+      1,
+      6
+    ]
+  },
+  "italia_oggi": [
+    {
+      "fatto": "Il centro storico di Venezia soffre di un drammatico esodo demografico causato anche dagli altissimi costi di manutenzione e restauro del patrimonio immobiliare aggredito dall'ambiente umido e dal degrado fisico-funzionale, con residenti crollati da 175.000 nel 1951 a meno di 55.000 nel 2016 [FONTE 9]."
+    },
+    {
+      "fatto": "Le fondazioni e i piani stradali della città affrontano le ricorrenti maree eccezionali alimentate da eustatismo e subsidenza: superati i 140 cm, il 59% del suolo urbano viene completamente sommerso dall'acqua alta [FONTE 3]."
+    }
+  ],
+  "contraddizioni": [
+    {
+      "tema": "Anno di conclusione dei lavori della Basilica di Santa Maria della Salute",
+      "versioni": [
+        "Completata nel 1681, l'anno precedente alla morte dell'architetto Baldassare Longhena [FONTE 6].",
+        "Conclusa e benedetta dal patriarca Alvise Sagredo il 9 novembre 1687 [FONTE 1]."
+      ],
+      "fonti": [
+        1,
+        6
+      ]
+    },
+    {
+      "tema": "Conteggio dei decessi durante la peste del 1630-1631 a Venezia e nel suo territorio",
+      "versioni": [
+        "80.000 morti a Venezia e 600.000 nell'intero territorio della Serenissima [FONTE 1].",
+        "46.000 morti nella città di Venezia e 94.000 nelle lagune [FONTE 6]."
+      ],
+      "fonti": [
+        1,
+        6
+      ]
+    },
+    {
+      "tema": "Popolazione residente totale del Comune di Venezia",
+      "versioni": [
+        "249.984 abitanti registrati nella scheda generale di Wikipedia [FONTE 3].",
+        "261.362 abitanti al censimento 2011 e 258.685 secondo le rilevazioni ISTAT del 2020 riportate dall'Enciclopedia Treccani [FONTE 9]."
+      ],
+      "fonti": [
+        3,
+        9
+      ]
+    }
+  ],
+  "da_verificare": [
+    "Il computo quantitativo esatto dei pali di legno impiegati sotto l'intera città di Venezia o nello specifico sotto la Basilica della Salute (nei testi forniti si parla solo genericamente di 'gran numero di pali' e 'intensa opera palafitticola').",
+    "La spiegazione chimico-biologica dettagliata del perché il legno immerso nella melma lagunare non marcisce (assenza di ossigeno e processo di mineralizzazione), non descritta nei testi d'esame.",
+    "La provenienza geografica specifica dei tronchi d'albero impiegati nei secoli per la palificazione della Serenissima."
+  ],
+  "immagini_archivio": [
+    "Dipinto o veduta settecentesca della Basilica di Santa Maria della Salute e Punta della Dogana dal Canal Grande (Canaletto o Francesco Guardi) [FONTE 6].",
+    "Pianta storica della laguna di Venezia con evidenziate le 120 isole e i sei sestieri urbani [FONTE 9].",
+    "Disegno o incisione tecnica d'epoca raffigurante un macchinario battipalo e lo schema delle fondazioni indirette su pali di legno [FONTE 2]."
+  ],
+  "fonti": [
+    {
+      "n": 1,
+      "titolo": "Basilica di Santa Maria della Salute - Wikipedia (it)",
+      "url": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_della_Salute",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 2,
+      "titolo": "Fondazione (edilizia) - Wikipedia (it)",
+      "url": "https://it.wikipedia.org/wiki/Fondazione_(edilizia)",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 3,
+      "titolo": "Venezia - Wikipedia (it)",
+      "url": "https://it.wikipedia.org/wiki/Venezia",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 4,
+      "titolo": "Ferrovia Ferrara-Rimini - Wikipedia (it)",
+      "url": "https://it.wikipedia.org/wiki/Ferrovia_Ferrara-Rimini",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 5,
+      "titolo": "Basilica di Santa Maria Maggiore - Wikipedia (it)",
+      "url": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Maggiore",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 6,
+      "titolo": "Santa Maria della Salute - Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 7,
+      "titolo": "Moscatelli - Enciclopedia - Treccani",
+      "url": "http://www.treccani.it/enciclopedia/moscatelli_(Dizionario-Biografico)",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 8,
+      "titolo": "Biblioteca del Museo Correr - Museo Correr",
+      "url": "http://correr.visitmuve.it/it/il-museo/servizi-agli-studiosi/biblioteca/",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 9,
+      "titolo": "Venezia - Enciclopedia - Treccani",
+      "url": "http://www.treccani.it/enciclopedia/venezia/#musica-1",
+      "letta_dal_ricercatore": true
+    }
+  ],
+  "discussioni_reddit": [],
+  "approfondimenti_da_wikipedia": [
+    "http://basilicasalutevenezia.it/",
+    "http://caccia.provincia.venezia.it/v_pesca.asp?M=6",
+    "http://cardinals.fiu.edu/essay.htm",
+    "http://correr.visitmuve.it/it/il-museo/servizi-agli-studiosi/biblioteca/",
+    "http://digilander.libero.it/pinkside/venezia_1989.htm",
+    "http://en.structurae.de/structures/data/index.cfm?ID=20011777",
+    "http://en.structurae.de/structures/data/index.cfm?ID=20014752",
+    "http://ferrara.comune.fe.it/index.phtml?id=1146",
+    "http://filipini.gostyn.pl/english/english.php",
+    "http://id.loc.gov/authorities/names/n79018142",
+    "http://id.loc.gov/authorities/names/n83048362",
+    "http://id.loc.gov/authorities/names/n88227199",
+    "http://id.loc.gov/authorities/subjects/sh85051049",
+    "http://marciana.venezia.sbn.it/catalogazione.php?sottocat=3",
+    "http://nuovavenezia.gelocal.it/",
+    "http://pallant.org.uk/exhibitions/current-exhibitions/main-galleries/john-piper-the-fabric-of-modernism/john-piper-the-fabric-of-modernism",
+    "http://polovea.sebina.it/SebinaOpac/library/biblioteca-iuav/VEAAC",
+    "http://rubens.anu.edu.au/htdocs/bycountry/italy/rome/popolo/pics/0037/P3737.JPG",
+    "http://wwk.kathimerini.gr/kath/7days/1998/01/25011998.pdf",
+    "http://www.accademiavenezia.it/",
+    "http://www.accademiavenezia.it/servizi-culturali/biblioteca-11.html",
+    "http://www.archeosub.it/articoli/laguna/lgnrmn.htm",
+    "http://www.archeosub.it/lgngreca.htm",
+    "http://www.archiviodistatovenezia.it/",
+    "http://www.bollettinodarte.beniculturali.it/opencms/multimedia/BollettinoArteIt/documents/1344436828145_2_-_G._Biasotti_p.74.pdf",
+    "http://www.bollettinodarte.beniculturali.it/opencms/multimedia/BollettinoArteIt/documents/1344509187619_03_-_Giovanni_Biasiotti_p._76.pdf",
+    "http://www.cini.it/biblioteche",
+    "http://www.cittadinanzadigitale.it/",
+    "http://www.comune.venezia.it/",
+    "http://www.conservatoriovenezia.net/portale/index.php/it/aree-tematiche/conservatorio/biblioteca.html"
+  ],
+  "pagine_lette": [
+    {
+      "titolo": "Wikipedia (it): Basilica di Santa Maria della Salute",
+      "url": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_della_Salute"
+    },
+    {
+      "titolo": "Wikipedia (it): Fondazione (edilizia)",
+      "url": "https://it.wikipedia.org/wiki/Fondazione_(edilizia)"
+    },
+    {
+      "titolo": "Wikipedia (it): Venezia",
+      "url": "https://it.wikipedia.org/wiki/Venezia"
+    },
+    {
+      "titolo": "Wikipedia (it): Ferrovia Ferrara-Rimini",
+      "url": "https://it.wikipedia.org/wiki/Ferrovia_Ferrara-Rimini"
+    },
+    {
+      "titolo": "Wikipedia (it): Basilica di Santa Maria Maggiore",
+      "url": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Maggiore"
+    },
+    {
+      "titolo": "Wikipedia (en): Santa Maria della Salute",
+      "url": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute"
+    },
+    {
+      "titolo": "Fonte originale: Moscatelli - Enciclopedia - Treccani",
+      "url": "http://www.treccani.it/enciclopedia/moscatelli_(Dizionario-Biografico)"
+    },
+    {
+      "titolo": "Fonte originale: Biblioteca del Museo Correr - Museo Correr",
+      "url": "http://correr.visitmuve.it/it/il-museo/servizi-agli-studiosi/biblioteca/"
+    },
+    {
+      "titolo": "Fonte originale: Venezia - Enciclopedia - Treccani",
+      "url": "http://www.treccani.it/enciclopedia/venezia/#musica-1"
+    }
+  ]
+}
