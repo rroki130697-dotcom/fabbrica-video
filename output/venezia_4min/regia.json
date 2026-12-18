@@ -1,0 +1,333 @@
+{
+  "video": "venezia_4min",
+  "nota": "Generata dal Regista. fonte: pixabay_video | pixabay_foto | wikimedia | grafica (le grafiche le disegna il Montatore, l'Archivista le salta).",
+  "scene": [
+    {
+      "id": "01-gancio",
+      "riprese": [
+        {
+          "id": "r001",
+          "fonte": "wikimedia",
+          "cerca": "Santa Maria della Salute",
+          "descrizione": "Veduta dal Canal Grande della maestosa cupola barocca della Basilica di Santa Maria della Salute.",
+          "da_frase": "Immagina una basilica imponente con",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r002",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Numero dinamico a schermo intero con silhouette di tronchi d'albero stilizzati conficcati nel fondale.",
+          "da_frase": "Ora immagina che l'intera struttura",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "100.000+ TRONCHI NEL FANGO"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r003",
+          "fonte": "pixabay_video",
+          "cerca": "venice aerial canal",
+          "descrizione": "Ripresa aerea panoramica su Venezia che mostra il dedalo di canali e isole affioranti.",
+          "da_frase": "Sotto le circa centoventi isole",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r004",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Schema a sezione della stratigrafia lagunare con fondazioni sommerse e punto interrogativo sulla durabilità.",
+          "da_frase": "Ma come fa una città",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "COME FA IL LEGNO A NON MARCIRE?"
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "02-luogo-comune",
+      "riprese": [
+        {
+          "id": "r005",
+          "fonte": "pixabay_video",
+          "cerca": "water wood reflection",
+          "descrizione": "Dettaglio di pali di legno che emergono lentamente dall'acqua con riflessi e onde lagunari.",
+          "da_frase": "La risposta che quasi tutti",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r006",
+          "fonte": "pixabay_foto",
+          "cerca": "rotting wood log",
+          "descrizione": "Dettaglio ravvicinato di legno marcito ed esposto alle intemperie all'aria aperta.",
+          "da_frase": "Si crede comunemente che il",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r007",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Confronto visivo diviso in due: a sinistra legno esposto ad aria/funghi, a destra ambiente anaerobico privo di ossigeno.",
+          "da_frase": "Il legno non marcisce perché",
+          "grafica": {
+            "tipo": "confronto",
+            "testo": "IN SUPERFICIE: OSSIGENO = FUNGHI E MARCIUME\nNEL FANGO: AMBIENTE ANAEROBICO = CONSERVAZIONE"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r008",
+          "fonte": "pixabay_video",
+          "cerca": "underwater dark lake",
+          "descrizione": "Visuale subacquea nel fango scuro e denso, a evocare la totale assenza di ossigeno e luce.",
+          "da_frase": "Ma nel fondale della laguna,",
+          "grafica": null,
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "03-come-funziona",
+      "riprese": [
+        {
+          "id": "r009",
+          "fonte": "pixabay_video",
+          "cerca": "venice water palace",
+          "descrizione": "Base in pietra massiccia d'Istria di un palazzo veneziano lambito dall'acqua dei canali.",
+          "da_frase": "Ma qui c'è un problema.",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r010",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Sezione tecnica animata che mostra la palificata, lo zatterone in tavole di rovere e la muratura sovrastante.",
+          "da_frase": "Guarda questo schema animato.",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "SEZIONE STRUTTURALE:\nPALIFICATA > ZATTERONE > BASAMENTO IN PIETRA"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r011",
+          "fonte": "pixabay_foto",
+          "cerca": "pine logs forest",
+          "descrizione": "Catasta di tronchi di pino e larice scortecciati pronti per essere utilizzati in carpenteria.",
+          "da_frase": "I costruttori utilizzavano pali ricavati",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r012",
+          "fonte": "wikimedia",
+          "cerca": "Prehistoric pile dwellings",
+          "descrizione": "Illustrazione o reperto storico di antiche palafitte preistoriche dell'arco alpino.",
+          "da_frase": "Questa tecnica ha origine fin",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r013",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Schema vettoriale con freccia verso il basso del peso e frecce blu verso l'alto sulla punta del palo piantato nel caranto.",
+          "da_frase": "Quando il palo viene piantato",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "FORZA 1: RESISTENZA DI PUNTA\nAPPOGGIO SULLO STRATO RIGIDO (CARANTO)"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r014",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Schema con frecce laterali contrapposte lungo tutto il tronco che mostrano la presa per attrito nel limo.",
+          "da_frase": "Il secondo è l'attrito laterale:",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "FORZA 2: ATTRITO LATERALE\nADESIONE MECCANICA CON IL FANGO DENSO"
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "04-colpo-di-scena",
+      "riprese": [
+        {
+          "id": "r015",
+          "fonte": "pixabay_video",
+          "cerca": "venice gondola mist",
+          "descrizione": "Gondola che scivola lenta nella nebbia lagunare con atmosfera misteriosa e drammatica.",
+          "da_frase": "Eppure, dietro una delle più",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r016",
+          "fonte": "wikimedia",
+          "cerca": "Plague Venice 1630",
+          "descrizione": "Dipinto d'epoca seicentesca raffigurante la tragica peste a Venezia nel 1630.",
+          "da_frase": "Tra il 1630 e il",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r017",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Statistica drammatica con numero grande che compare su sfondo nero con pergamena.",
+          "da_frase": "Per chiedere la fine della",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "PESTE DEL 1630: 45.000 - 80.000 MORTI"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r018",
+          "fonte": "wikimedia",
+          "cerca": "Baldassarre Longhena",
+          "descrizione": "Ritratto d'epoca dell'architetto Baldassare Longhena, ideatore della Salute.",
+          "da_frase": "Nel 1631 venne scelto il",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r019",
+          "fonte": "wikimedia",
+          "cerca": "Nicolo Contarini doge",
+          "descrizione": "Dipinto del Doge Nicolò Contarini in abiti cerimoniali.",
+          "da_frase": "Il doge Nicolò Contarini pose",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r020",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Linea del tempo che evidenzia i 56 anni tra la prima pietra e il completamento della basilica.",
+          "da_frase": "E il dramma non finì",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1631: POSA PRIMA PIETRA | 1682: MORTE LONGHENA | 1687: CONSACRAZIONE FINALE"
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "05-italia",
+      "riprese": [
+        {
+          "id": "r021",
+          "fonte": "pixabay_video",
+          "cerca": "venice grand canal",
+          "descrizione": "Ripresa sul Canal Grande all'altezza dell'imboccatura del bacino di San Marco.",
+          "da_frase": "E oggi? Come sta tenendo",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r022",
+          "fonte": "wikimedia",
+          "cerca": "Jacopo de Barbari map",
+          "descrizione": "Dettaglio della celebre veduta a volo d'uccello di Venezia incisa da Jacopo de' Barbari con le isole e i canali.",
+          "da_frase": "Venezia poggia ancora su circa",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r023",
+          "fonte": "pixabay_video",
+          "cerca": "venice high water",
+          "descrizione": "Piazza San Marco allagata durante una marea di acqua alta con passerelle pedonali.",
+          "da_frase": "La combinazione di subsidenza ed",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r024",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Mappa coropletica di Venezia con la superficie calpestabile che si colora di blu all'aumentare della marea.",
+          "da_frase": "Ma quando la marea raggiunge",
+          "grafica": {
+            "tipo": "mappa",
+            "testo": "MAREA A +140 CM: 59% DEL SUOLO URBANO SOMMERSO"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r025",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Grafico a barre animate a confronto con il drastico crollo degli abitanti nel centro storico veneziano.",
+          "da_frase": "Gli incredibili costi di manutenzione",
+          "grafica": {
+            "tipo": "confronto",
+            "testo": "POPOLAZIONE CENTRO STORICO:\n1951: 175.000 ABITANTI\n2016: < 55.000 ABITANTI (-68%)"
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "06-finale",
+      "riprese": [
+        {
+          "id": "r026",
+          "fonte": "pixabay_video",
+          "cerca": "venice salute sunset",
+          "descrizione": "Suggestiva inquadratura della Basilica della Salute illuminata dalla luce dorata del tramonto sulla laguna.",
+          "da_frase": "Da centosettantacinquemila a meno di",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r027",
+          "fonte": "pixabay_video",
+          "cerca": "concrete foundation construction",
+          "descrizione": "Cantiere contemporaneo con colata di cemento armato su pali di fondazione moderni.",
+          "da_frase": "Nel 1897 il calcestruzzo armato",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r028",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Confronto iconico tra il palo in legno millenario e il blocco di calcestruzzo armato con punto di domanda.",
+          "da_frase": "Ma il cemento di oggi",
+          "grafica": {
+            "tipo": "confronto",
+            "testo": "PALI IN LEGNO: OLTRE 4 SECOLI\nCEMENTO ARMATO: RESISTERÀ COSÌ A LUNGO?"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r029",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Schermata call-to-action con bottoni animati per iscrizione al canale e commento della sfida ingegneristica.",
+          "da_frase": "Scrivilo nei commenti e iscriviti",
+          "grafica": {
+            "tipo": "titolo",
+            "testo": "ISCRIVITI AL CANALE | COSA NE PENSI NEI COMMENTI?"
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    }
+  ]
+}
