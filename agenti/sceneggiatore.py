@@ -44,7 +44,7 @@ Regole di scrittura per la viralità (non negoziabili):
 Rispondi solo con JSON valido."""
 
 
-def scrivi_copione(video, canale, ricerca, parole):
+def scrivi_copione(video, canale, ricerca, parole, note=None):
     richiesta = f"""Canale: {canale['nome']} — nicchia: {canale['nicchia']}
 Serie disponibili: {', '.join(canale['serie'])}
 Struttura obbligatoria in 6 scene, in quest'ordine:
@@ -70,6 +70,11 @@ Formato:
  "domande_aperte":[{{"domanda":"domanda aperta nel gancio o nel luogo comune","risposta_in_scena":"id scena","risposta":""}}],
  "descrizione":"descrizione YouTube di 3-4 righe, senza fonti (le aggiunge il programma)"}}
 Gli id delle scene: 01-gancio, 02-luogo-comune, 03-come-funziona, 04-colpo-di-scena, 05-italia, 06-finale."""
+    if note:
+        richiesta += f"""
+
+ATTENZIONE: il Controllo qualità ha bocciato la versione precedente. Risolvi TUTTI questi problemi:
+{json.dumps(note, ensure_ascii=False)}"""
     testo, _ = chiedi_ai(ISTRUZIONI, richiesta, max_token=16000)
     return estrai_json(testo)
 
@@ -124,7 +129,13 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--video", required=True)
     p.add_argument("--parole", type=int, default=1300, help="lunghezza del copione (circa 150 parole al minuto)")
+    p.add_argument("--tentativo", type=int, default=1)
     a = p.parse_args()
+    note = None
+    if a.tentativo > 1 and os.path.exists(f"output/{a.video}/controllo_copione.json"):
+        cq = leggi_json(f"output/{a.video}/controllo_copione.json")
+        note = cq.get("problemi_gravi", []) + [f"{c.get('vecchia')} -> {c.get('nuova')}" for c in cq.get("correzioni_applicate", [])]
+        print(f"  riscrittura richiesta dal Controllo qualità: {len(note)} note")
 
     canale = leggi_json("config/canale.json")
     percorso = f"output/{a.video}/ricerca.json"
@@ -135,7 +146,7 @@ def main():
 
     copione, problemi = None, []
     for tentativo in range(2):  # se i controlli trovano problemi gravi, riscrive una volta
-        copione = scrivi_copione(a.video, canale, ricerca, a.parole)
+        copione = scrivi_copione(a.video, canale, ricerca, a.parole, note)
         problemi = controlla(copione, ricerca)
         gravi = [x for x in problemi if "scene sono" in x or "gancio" in x or "senza risposta" in x]
         if not gravi:

@@ -10,9 +10,14 @@ on:
         description: "Lunghezza del copione in parole (150 = circa 1 minuto)"
         required: false
         default: "1300"
+      tentativo:
+        description: "Numero di stesura (lo aumenta il Controllo qualità quando rimanda indietro)"
+        required: false
+        default: "1"
 
 permissions:
   contents: write   # salva il copione nel ramo "media"
+  actions: write    # passa il lavoro al Controllo qualità
 
 concurrency:
   group: media
@@ -35,11 +40,12 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           VIDEO: ${{ inputs.video }}
           PAROLE: ${{ inputs.parole }}
-        run: python agenti/sceneggiatore.py --video "$VIDEO" --parole "$PAROLE"
+          TENTATIVO: ${{ inputs.tentativo }}
+        run: python agenti/sceneggiatore.py --video "$VIDEO" --parole "$PAROLE" --tentativo "$TENTATIVO"
       - name: Salva nell'archivio
         run: |
           bash agenti/archivio.sh salva "Sceneggiatore - ${{ inputs.video }}"
-      - name: Tocca a te
-        run: |
-          echo "Copione pronto: output/${{ inputs.video }}/copione.md nel ramo media."
-          echo "La catena si ferma qui: dopo la tua approvazione parte il Regista."
+      - name: Passa al Controllo qualità
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash agenti/passa.sh controllo-copione.yml "video=${{ inputs.video }}" "tentativo=${{ inputs.tentativo }}"

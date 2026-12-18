@@ -1,0 +1,58 @@
+name: YtB.Vid. -AI Controllo qualità copione
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Nome del video (es. venezia_tronchi)"
+        required: true
+      tentativo:
+        description: "Numero di stesura del copione"
+        required: false
+        default: "1"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: media
+
+jobs:
+  controllo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Recupera l'archivio
+        run: bash agenti/archivio.sh scarica
+      - name: Controlla il copione
+        id: cq
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          VIDEO: ${{ inputs.video }}
+          TENTATIVO: ${{ inputs.tentativo }}
+        run: python agenti/controllo_copione.py --video "$VIDEO" --tentativo "$TENTATIVO"
+      - name: Salva nell'archivio
+        run: |
+          bash agenti/archivio.sh salva "Controllo qualità copione - ${{ inputs.video }}"
+      - name: Rimanda al Sceneggiatore
+        if: steps.cq.outputs.esito == 'da_riscrivere' && inputs.tentativo < 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          prossimo=$(( ${{ inputs.tentativo }} + 1 ))
+          bash agenti/passa.sh sceneggiatore.yml "video=${{ inputs.video }}" "tentativo=$prossimo"
+      - name: Bocciato dopo 3 stesure
+        if: steps.cq.outputs.esito == 'da_riscrivere' && inputs.tentativo >= 3
+        run: |
+          echo "::error::Copione bocciato 3 volte: la catena si ferma. Vedi output/${{ inputs.video }}/controllo_copione.json"
+          exit 1
+      - name: Approvato
+        if: steps.cq.outputs.esito == 'approvato'
+        run: echo "Copione approvato. Prossimo agente: Regista."
