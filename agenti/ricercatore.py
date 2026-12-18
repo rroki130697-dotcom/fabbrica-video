@@ -97,7 +97,7 @@ def raccogli_video(canale):
     return righe
 
 
-def trend(canale):
+def trend(canale, senza_ai=False):
     print("Ricercatore · trend")
     tutti = raccogli_video(canale)
     anomali = [v for v in tutti if v["visualizzazioni"] >= canale["minimo_visualizzazioni"]
@@ -106,6 +106,12 @@ def trend(canale):
     print(f"  {len(anomali)} video anomali (almeno {canale['soglia_anomalia']}x gli iscritti, "
           f"almeno {canale['minimo_visualizzazioni']} visualizzazioni)")
     campione = anomali[:25] or sorted(tutti, key=lambda v: v["visualizzazioni"], reverse=True)[:15]
+    if senza_ai:
+        oggi = dt.date.today().isoformat()
+        scrivi_json(f"output/_ricerca/dati_youtube_{oggi}.json", {"data": oggi, "video_analizzati": len(tutti), "video_anomali": anomali})
+        for v in anomali[:10]:
+            print(f"  {v['anomalia']}x · {v['visualizzazioni']:,} viste · {v['canale']} · {v['titolo'][:70]}")
+        return
 
     istruzioni = (
         "Sei il Ricercatore di YtB.Vid. -AI, un canale YouTube italiano di documentari. "
@@ -199,10 +205,11 @@ def main():
     p.add_argument("--video", help="nome del video (per 'fonti')")
     p.add_argument("--idea", help="argomento del video (per 'fonti')")
     p.add_argument("--canale", default="config/canale.json")
+    p.add_argument("--senza-ai", action="store_true", help="solo i dati di YouTube, senza Claude")
     a = p.parse_args()
     canale = leggi_json(a.canale)
     if a.compito == "trend":
-        trend(canale)
+        trend(canale, a.senza_ai)
     else:
         if not a.video or not a.idea:
             sys.exit("Per 'fonti' servono --video e --idea")

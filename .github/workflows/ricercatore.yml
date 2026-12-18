@@ -6,7 +6,7 @@ on:
       compito:
         description: "trend = video virali e idee · fonti = fatti con fonte per un video"
         type: choice
-        options: [trend, fonti]
+        options: [trend, solo-dati-youtube, fonti]
         default: trend
       video:
         description: "Solo per 'fonti': nome del video (es. acquedotto_vergine)"
@@ -45,6 +45,8 @@ jobs:
         run: |
           if [ "$COMPITO" = "trend" ]; then
             python agenti/ricercatore.py trend
+          elif [ "$COMPITO" = "solo-dati-youtube" ]; then
+            python agenti/ricercatore.py trend --senza-ai
           else
             python agenti/ricercatore.py fonti --video "$VIDEO" --idea "$IDEA"
           fi
