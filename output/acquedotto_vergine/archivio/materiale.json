@@ -1,0 +1,512 @@
+[
+ {
+  "id": "g1",
+  "scena": "01-gancio",
+  "descrizione": "Linea di 21 km che scende di 4 m, numero 4 METRI",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "g2",
+  "scena": "01-gancio",
+  "descrizione": "Fontana di Trevi con turisti, acqua che cade",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2021/08/16/85339-590730585_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 15,
+  "autore": "AlexKopeykin",
+  "pagina": "https://pixabay.com/videos/id-85339/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "g2.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-85338/",
+    "autore": "AlexKopeykin",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-33241/",
+    "autore": "caelan",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-39778/",
+    "autore": "P_Wagenmakers",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "g3",
+  "scena": "01-gancio",
+  "descrizione": "La scena diventa schema, freccia circolare",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "a1",
+  "scena": "02-archi",
+  "descrizione": "Archi nella campagna romana",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Rome_-_Parco_degli_Acquedotti%2C_Aqua_Claudia_across_the_fields.jpg/1920px-Rome_-_Parco_degli_Acquedotti%2C_Aqua_Claudia_across_the_fields.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 7008,
+  "altezza": 4672,
+  "autore": "SRP1998",
+  "titolo": "Rome - Parco degli Acquedotti, Aqua Claudia across the fields.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rome_-_Parco_degli_Acquedotti,_Aqua_Claudia_across_the_fields.jpg",
+  "licenza": "CC BY 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "a1.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rome_-_Parco_degli_Acquedotti,_Aqua_Claudia_arches_against_the_sky.jpg",
+    "autore": "SRP1998",
+    "licenza": "CC BY 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rome_-_Parco_degli_Acquedotti,_Aqua_Claudia_arches.jpg",
+    "autore": "SRP1998",
+    "licenza": "CC BY 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rome_-_Parco_degli_Acquedotti,_Aqua_Claudia_in_perspective.jpg",
+    "autore": "SRP1998",
+    "licenza": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "a2",
+  "scena": "02-archi",
+  "descrizione": "Acquedotto romano, ripresa ampia",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2022/07/31/126231-735976653_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 29,
+  "autore": "Matthias_Groeneveld",
+  "pagina": "https://pixabay.com/videos/id-126231/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "a2.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-8026/",
+    "autore": "glorydays2012pro",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-149700/",
+    "autore": "davide_giordani",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-1563/",
+    "autore": "Peggy_Marco",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "a3",
+  "scena": "02-archi",
+  "descrizione": "Percorso: 20 km sottoterra, 1,8 km su archi; sezione del canale",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "i1",
+  "scena": "03-ingegneria",
+  "descrizione": "Mappa: Roma, via Collatina, Salone",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "i2",
+  "scena": "03-ingegneria",
+  "descrizione": "Busto di Agrippa",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "i3",
+  "scena": "03-ingegneria",
+  "descrizione": "Pianta del Campo Marzio",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Map_3-5_CAMPUS_MARTIUS_Rome.jpg/1920px-Map_3-5_CAMPUS_MARTIUS_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 4979,
+  "altezza": 6600,
+  "autore": "Franz X. Schütz and Chrystina Häuber",
+  "titolo": "Map 3-5 CAMPUS MARTIUS Rome.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Map_3-5_CAMPUS_MARTIUS_Rome.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "i3.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pons_Cestius,_Fields_of_Mars_(Campus_Martius),_Rome_(9102116394).jpg",
+    "autore": "Carole Raddato from FRANKFURT, Germany",
+    "licenza": "CC BY-SA 2.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pons_Cestius,_Fields_of_Mars_(Campus_Martius),_Rome_(9102114016).jpg",
+    "autore": "Carole Raddato from FRANKFURT, Germany",
+    "licenza": "CC BY-SA 2.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Plan_champ_de_mars_centre.png",
+    "autore": "Cassius Ahenobarbus",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "i4",
+  "scena": "03-ingegneria",
+  "descrizione": "Profilo della pendenza 24 m - 20 m, 19 cm per km, campo da calcio 2 cm",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "i5",
+  "scena": "03-ingegneria",
+  "descrizione": "Acqua che scorre in un canale",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2024/06/09/216013_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 20,
+  "autore": "baranova_n",
+  "pagina": "https://pixabay.com/videos/id-216013/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "i5.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-126224/",
+    "autore": "Matthias_Groeneveld",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-126234/",
+    "autore": "Matthias_Groeneveld",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-7452/",
+    "autore": "Espace-Aventures",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "i6",
+  "scena": "03-ingegneria",
+  "descrizione": "Piscina, per il paragone delle 40 piscine",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2024/10/20/237279_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 23,
+  "autore": "Radds",
+  "pagina": "https://pixabay.com/videos/id-237279/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "i6.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-6394/",
+    "autore": "Coverr-Free-Footage",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-25907/",
+    "autore": "Engin_Akyurt",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-13459/",
+    "autore": "Citor3",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "i7",
+  "scena": "03-ingegneria",
+  "descrizione": "Tubo di piombo romano",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2s5v6n-_Fistula%2C_segmento_di_condotto_idrico%2C_da_Tusculum%2C_125-150_d.C._-FG02.jpg/1920px-2s5v6n-_Fistula%2C_segmento_di_condotto_idrico%2C_da_Tusculum%2C_125-150_d.C._-FG02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 3375,
+  "altezza": 2250,
+  "autore": "Fabrizio Garrisi",
+  "titolo": "2s5v6n- Fistula, segmento di condotto idrico, da Tusculum, 125-150 d.C. -FG02.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:2s5v6n-_Fistula,_segmento_di_condotto_idrico,_da_Tusculum,_125-150_d.C._-FG02.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "i7.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:2s5v6n-_Fistula,_segmento_di_condotto_idrico,_da_Tusculum,_125-150_d.C._-FG01.jpg",
+    "autore": "Fabrizio Garrisi",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:2s5v7n-_Fistula,_segmento_di_condotto_idrico,_da_Ostia_Tor_Boacciana,_II_sec._d.C._-FG01.jpg",
+    "autore": "Fabrizio Garrisi",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:2s5v8n-_Fistula,_segmento_di_condotto_idrico,_da_Ostia_Tor_Boacciana,_fine_del_II_sec._d.C._-FG.jpg",
+    "autore": "Fabrizio Garrisi",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "c1",
+  "scena": "04-crisi",
+  "descrizione": "Sezione del canale che si riempie di calcare; linea del tempo 19 a.C. - 1762",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "c2",
+  "scena": "04-crisi",
+  "descrizione": "Arco di via del Nazareno",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "c3",
+  "scena": "04-crisi",
+  "descrizione": "Mappa antica di Roma",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nolli_Map_Rome%2C_%281748%29_Cutout_with_Palazzo_Zuccari.jpg/1920px-Nolli_Map_Rome%2C_%281748%29_Cutout_with_Palazzo_Zuccari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 2873,
+  "altezza": 3041,
+  "autore": "Romplan des Giovanni Battista Nolli (1701-1756)",
+  "titolo": "Nolli Map Rome, (1748) Cutout with Palazzo Zuccari.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Nolli_Map_Rome,_(1748)_Cutout_with_Palazzo_Zuccari.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "c3.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nolli_1748_Santa_Maria_in_Via.JPG",
+    "autore": "Giovanni Battista Nolli",
+    "licenza": "Public domain"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "scena": "04-crisi",
+  "descrizione": "Ritratto di Niccolo V",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Paus_Nicolaas_V_door_Peter_Paul_Rubens.jpg/1920px-Paus_Nicolaas_V_door_Peter_Paul_Rubens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 2369,
+  "altezza": 3181,
+  "autore": "Peter Paul Rubens",
+  "titolo": "Paus Nicolaas V door Peter Paul Rubens.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Paus_Nicolaas_V_door_Peter_Paul_Rubens.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "c4.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pope_Nicholas_V,_Giovio_Collection.jpg",
+    "autore": "Collected by Giovio, Paolo, 1483-1552",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Portret_van_Paus_Nicolaas_V,_Peter_Paul_Rubens,_schilderij,_Museum_Plantin-Moretus_(Antwerpen)_-_MPM_V_IV_066.jpg",
+    "autore": "Peter Paul Rubens",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Popes_and_other_churchmen;_twenty_portraits._Engraving_by_J._Wellcome_V0006826.jpg",
+    "autore": "Sconosciuto",
+    "licenza": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "scena": "04-crisi",
+  "descrizione": "Ritratto di Pio V",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Chapel_of_Pius_V_Santi_Giovanni_e_Paolo_%28Venice%29_-_Pope_Pius_V_by_Bartolomeo_Letterini.jpg/1920px-Chapel_of_Pius_V_Santi_Giovanni_e_Paolo_%28Venice%29_-_Pope_Pius_V_by_Bartolomeo_Letterini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 4042,
+  "altezza": 6800,
+  "autore": "Didier Descouens",
+  "titolo": "Chapel of Pius V Santi Giovanni e Paolo (Venice) - Pope Pius V by Bartolomeo Letterini.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Chapel_of_Pius_V_Santi_Giovanni_e_Paolo_(Venice)_-_Pope_Pius_V_by_Bartolomeo_Letterini.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "c5.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bartolomeo_Passarotti_-_Portrait_of_Pope_Pius_V_-_Walters_37453.jpg",
+    "autore": "Bartolomeo Passarotti and workshop",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bartolomeo_Passarotti_Pope_Pius_V.jpg",
+    "autore": "Bartolomeo Passarotti and workshop",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bartolomeo_Passarotti_-_Pius_V.jpg",
+    "autore": "Bartolomeo Passarotti and workshop",
+    "licenza": "Public domain"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "scena": "04-crisi",
+  "descrizione": "Timbro rosso FALLITO, 1560 - 1570",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "o1",
+  "scena": "05-oggi",
+  "descrizione": "Incisione di Piranesi della Fontana di Trevi",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "o2",
+  "scena": "05-oggi",
+  "descrizione": "La fontana oggi",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2021/08/16/85339-590730585_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 15,
+  "autore": "AlexKopeykin",
+  "pagina": "https://pixabay.com/videos/id-85339/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "o2.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-85338/",
+    "autore": "AlexKopeykin",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-107240/",
+    "autore": "mootlak",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-163160/",
+    "autore": "livesmart",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "o3",
+  "scena": "05-oggi",
+  "descrizione": "Piazza Navona",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2021/08/16/85339-590730585_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 15,
+  "autore": "AlexKopeykin",
+  "pagina": "https://pixabay.com/videos/id-85339/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "o3.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-85338/",
+    "autore": "AlexKopeykin",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-107240/",
+    "autore": "mootlak",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-163160/",
+    "autore": "livesmart",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "o4",
+  "scena": "05-oggi",
+  "descrizione": "Palazzo Poli, la base con le grate",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "o5",
+  "scena": "05-oggi",
+  "descrizione": "Circuito di ricircolo con le pompe, 126 litri al secondo",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "f1",
+  "scena": "06-chiusura",
+  "descrizione": "Ritorno alla linea iniziale, 4 m e 2.000 anni",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "f2",
+  "scena": "06-chiusura",
+  "descrizione": "Moneta lanciata in una fontana",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2020/03/30/34616-402679736_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 7,
+  "autore": "Monoar_CGI_Artist",
+  "pagina": "https://pixabay.com/videos/id-34616/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "f2.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-85339/",
+    "autore": "AlexKopeykin",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-85338/",
+    "autore": "AlexKopeykin",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-12923/",
+    "autore": "QuinceCreative",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ }
+]
