@@ -12,7 +12,7 @@
   "serie": "Giganti italiani",
   "titoli": [
     "Perché i tronchi sotto Venezia non sono mai marciti?",
-    "Come fa Venezia a poggiare su 100.000 tronchi di legno?",
+    "Come fa una basilica a poggiare su 100.000 tronchi di legno?",
     "Il segreto ingegneristico delle fondazioni di Venezia"
   ],
   "testo_miniatura": [
@@ -25,7 +25,7 @@
     {
       "id": "01-gancio",
       "titolo": "Una città sopra centomila tronchi",
-      "testo": "Immagina una basilica imponente con una cupola di oltre ventuno metri di diametro, pesante migliaia di tonnellate. Ora immagina che l'intera struttura poggi su oltre centomila tronchi d'albero piantati nel fango di una laguna.\n\nSotto le circa centoventi isole di Venezia si nasconde una foresta sotterranea invisibile, spinta a forza nel terreno per sostenere palazzi e canali.\n\nMa come fa una città intera a non sprofondare? E soprattutto, com'è possibile che milioni di tronchi immersi nell'acqua salata per secoli non siano marciti, trasformando Venezia in una trappola mortale?",
+      "testo": "Immagina una basilica imponente con una cupola di oltre ventuno metri di diametro, pesante migliaia di tonnellate. Ora immagina che l'intera struttura poggi su oltre centomila tronchi d'albero piantati nel fango di una laguna.\n\nSotto le circa centoventi isole di Venezia si nasconde una foresta sotterranea invisibile, spinta a forza nel terreno per sostenere palazzi e canali.\n\nMa come fa una città intera a non sprofondare? E soprattutto, com'è possibile che tronchi di legno immersi costantemente in acqua per secoli non siano marciti, trasformando Venezia in una trappola mortale?",
       "immagini": [
         "Animazione 3D dinamica che mostra la sezione sotterranea di Venezia con migliaia di pali conficcati nella laguna.",
         "Primo piano sulla cupola della Basilica della Salute e zoom drammatico verso il fondale fango-acqueo."
@@ -43,7 +43,7 @@
     {
       "id": "03-come-funziona",
       "titolo": "Come funzionano i pali di fondazione",
-      "testo": "Ma qui c'è un problema. Il terreno della laguna è morbido. Come fa un semplice palo di legno a sorreggere tonnellate di pietra?\n\nGuarda questo schema animato.\n\nI costruttori utilizzavano tronchi di larice, pino, quercia, olmo o castagno, scorticati e appuntiti, con un diametro tra dieci e venti centimetri alla punta. Questa tecnica ha origine fin dai tempi preistorici.\n\nQuando il palo viene piantato nel suolo lagunare, trasmette il carico verticale dell'edificio in due modi combinati. Il primo è la resistenza di punta: la parte inferiore del palo spinge contro gli strati di terreno più compatti. Il secondo è l'attrito laterale: la superficie del tronco sfrega contro il fango denso circondante, creando una presa meccanica formidabile che impedisce al palazzo di scivolare in basso.",
+      "testo": "Ma qui c'è un problema. Il terreno della laguna è morbido. Come fa un semplice palo di legno a sorreggere tonnellate di pietra?\n\nGuarda questo schema animato.\n\nI costruttori utilizzavano pali ricavati da tronchi d'albero come larice, pino, quercia, olmo o castagno, con un diametro tra dieci e venti centimetri alla punta. Questa tecnica ha origine fin dai tempi preistorici.\n\nQuando il palo viene piantato nel suolo lagunare, trasmette il carico verticale dell'edificio in due modi combinati. Il primo è la resistenza di punta: la parte inferiore del palo spinge contro gli strati di terreno più compatti. Il secondo è l'attrito laterale: la superficie del tronco sfrega contro il fango denso circondante, creando una presa meccanica formidabile che impedisce al palazzo di scivolare in basso.",
       "immagini": [
         "Schema animato ingegneristico che illustra le forze: frecce rosse per il carico verticale, frecce blu per la resistenza di punta e frecce verdi per l'attrito laterale lungo le pareti del palo.",
         "Sezione stratigrafica del terreno della laguna con l'inserimento dei tronchi da 10-20 cm."
@@ -187,9 +187,9 @@
     }
   ],
   "descrizione": "Come fa una città monumento come Venezia a poggiare su oltre centomila tronchi di legno senza sprofondare nella laguna? In questo episodio di Giganti Italiani analizziamo i segreti ingegneristici delle fondazioni su pali, dal mito del legno che non marcisce sott'acqua fino alla drammatica storia della Basilica di Santa Maria della Salute.",
-  "parole": 643,
+  "parole": 645,
   "minuti": 4.3,
-  "caratteri": 4175,
+  "caratteri": 4182,
   "video": "venezia_4min",
   "fonti": [
     {
@@ -230,5 +230,15 @@
     }
   ],
   "controlli": [],
-  "approvato": false
+  "approvato": true,
+  "controllo_qualita": {
+    "esito": "approvato",
+    "voti": {
+      "gancio": 9,
+      "ritmo": 9,
+      "chiarezza": 9,
+      "accuratezza": 8
+    },
+    "correzioni_applicate": 3
+  }
 }

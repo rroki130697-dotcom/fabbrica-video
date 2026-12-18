@@ -1,0 +1,33 @@
+{
+  "video": "venezia_4min",
+  "tentativo": 1,
+  "esito": "approvato",
+  "voti": {
+    "gancio": 9,
+    "ritmo": 9,
+    "chiarezza": 9,
+    "accuratezza": 8
+  },
+  "giudizio": "Copione molto efficace, ben ritmato e perfettamente allineato alla struttura narrativa richiesta. Pochi dettagli numerici non verificati (la stima di milioni di pali per l'intera città) richiedevano correzione per evitare imprecisioni fattuali.",
+  "correzioni_applicate": [
+    {
+      "dove": "titoli",
+      "vecchia": "Come fa Venezia a poggiare su 100.000 tronchi di legno?",
+      "nuova": "Come fa una basilica a poggiare su 100.000 tronchi di legno?",
+      "motivo": "La ricerca specifica che i 100.000 pali appartengono alla sola Basilica di Santa Maria della Salute, mentre il numero complessivo per l'intera Venezia non è quantificato nelle fonti."
+    },
+    {
+      "dove": "01-gancio",
+      "vecchia": "E soprattutto, com'è possibile che milioni di tronchi immersi nell'acqua salata per secoli non siano marciti, trasformando Venezia in una trappola mortale?",
+      "nuova": "E soprattutto, com'è possibile che tronchi di legno immersi costantemente in acqua per secoli non siano marciti, trasformando Venezia in una trappola mortale?",
+      "motivo": "La stima di 'milioni di tronchi' non è presente nella ricerca (segnalata espressamente come dato non verificato) e l'espressione 'acqua salata' non compare nelle fonti, che indicano la conservazione dovuta alla costante immersione in acqua."
+    },
+    {
+      "dove": "03-come-funziona",
+      "vecchia": "I costruttori utilizzavano tronchi di larice, pino, quercia, olmo o castagno, scorticati e appuntiti, con un diametro tra dieci e venti centimetri alla punta.",
+      "nuova": "I costruttori utilizzavano pali ricavati da tronchi d'albero come larice, pino, quercia, olmo o castagno, con un diametro tra dieci e venti centimetri alla punta.",
+      "motivo": "Il dettaglio 'scorticati e appuntiti' non è attestato nella ricerca, che parla semplicemente di pali ricavati da tronchi d'albero con diametro compreso tra 10 e 20 cm alla punta."
+    }
+  ],
+  "problemi_gravi": []
+}
