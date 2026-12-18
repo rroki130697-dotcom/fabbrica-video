@@ -78,3 +78,14 @@ Rroki riceve solo il video finito. Tutto il resto gira da solo:
 11. **Tocca a te**: un solo controllo, il video finito e i 3 Shorts
 
 Ogni agente passa il lavoro al successivo con `agenti/passa.sh` (workflow_dispatch). Già collegato: Ricercatore → Sceneggiatore.
+
+## Dashboard 3D e agenti personalizzati (richiesta di Rroki)
+
+- **Sala di controllo in 3D** (Three.js nel browser): ogni reparto è una zona con il suo colore (Ricerca, Scrittura,
+  Controllo qualità, Produzione, Montaggio, Social). Gli agenti sono personaggi 3D: quando un agente lavora si anima
+  alla sua postazione; quando finisce cammina e porta un "pacco" di lavoro all'agente successivo. Gli stati sono
+  quelli **reali** dei run su GitHub Actions, non animazioni finte.
+- **Agenti aggiunti a piacere**: dalla dashboard si crea un agente scegliendo nome, reparto, istruzioni, da chi
+  riceve e a chi passa il lavoro. Viene salvato in `config/agenti.json` e lo esegue un motore generico
+  (`agenti/personalizzato.py`, da fare) con Gemini, che legge l'uscita dell'agente precedente e scrive la propria.
+- Registro di agenti e reparti: `config/agenti.json`.

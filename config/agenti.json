@@ -1,0 +1,23 @@
+{
+  "nota": "Registro degli agenti di YtB.Vid. -AI. Aggiungere un agente = aggiungere una voce qui (dalla dashboard). La dashboard 3D legge questo file per disegnare reparti, agenti e passaggi di lavoro.",
+  "reparti": [
+    {"id": "ricerca",     "nome": "Ricerca",          "colore": "#3BA4FF"},
+    {"id": "scrittura",   "nome": "Scrittura",        "colore": "#B57CFF"},
+    {"id": "qualita",     "nome": "Controllo qualità","colore": "#FF5C7A"},
+    {"id": "produzione",  "nome": "Produzione",       "colore": "#FFB547"},
+    {"id": "montaggio",   "nome": "Montaggio",        "colore": "#3DDC97"},
+    {"id": "social",      "nome": "Social",           "colore": "#FF7AC6"}
+  ],
+  "agenti": [
+    {"id": "ricercatore",       "nome": "Ricercatore",        "reparto": "ricerca",    "workflow": "ricercatore.yml",       "passa_a": ["sceneggiatore"],        "stato": "operativo"},
+    {"id": "sceneggiatore",     "nome": "Sceneggiatore",      "reparto": "scrittura",  "workflow": "sceneggiatore.yml",     "passa_a": ["controllo_copione"],    "stato": "operativo"},
+    {"id": "controllo_copione", "nome": "Controllo copione",  "reparto": "qualita",    "workflow": "controllo-copione.yml", "passa_a": ["regista"],              "stato": "operativo"},
+    {"id": "regista",           "nome": "Regista",            "reparto": "produzione", "workflow": "regista.yml",           "passa_a": ["voce", "archivista"],   "stato": "operativo"},
+    {"id": "voce",              "nome": "Voce",               "reparto": "produzione", "workflow": "voce.yml",              "passa_a": ["montatore"],            "stato": "operativo"},
+    {"id": "archivista",        "nome": "Archivista",         "reparto": "produzione", "workflow": "archivista.yml",        "passa_a": ["montatore"],            "stato": "operativo"},
+    {"id": "montatore",         "nome": "Montatore",          "reparto": "montaggio",  "workflow": "montatore.yml",         "passa_a": ["shorts", "controllo_finale"], "stato": "da fare"},
+    {"id": "shorts",            "nome": "Editor Shorts",      "reparto": "montaggio",  "workflow": "shorts.yml",            "passa_a": ["copywriter"],           "stato": "da fare"},
+    {"id": "copywriter",        "nome": "Copywriter",         "reparto": "social",     "workflow": "copywriter.yml",        "passa_a": ["controllo_finale"],     "stato": "da fare"},
+    {"id": "controllo_finale",  "nome": "Controllo finale",   "reparto": "qualita",    "workflow": "controllo-finale.yml",  "passa_a": [],                       "stato": "da fare"}
+  ]
+}
