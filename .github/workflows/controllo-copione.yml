@@ -55,4 +55,4 @@ jobs:
           exit 1
       - name: Approvato
         if: steps.cq.outputs.esito == 'approvato'
-        run: echo "Copione approvato. Prossimo agente: Regista."
+        run: echo "Copione approvato - prossimo agente Regista"
