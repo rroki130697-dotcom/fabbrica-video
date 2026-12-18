@@ -131,7 +131,33 @@
   "scena": "03-ingegneria",
   "descrizione": "Busto di Agrippa",
   "fonte_richiesta": "wikimedia",
-  "fonte": "da trovare"
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Marcus_agrippa_louvre_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 960,
+  "altezza": 1280,
+  "autore": "Sconosciuto",
+  "titolo": "Marcus agrippa louvre portrait.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Marcus_agrippa_louvre_portrait.jpg",
+  "licenza": "CC BY-SA 3.0",
+  "fonte": "Wikimedia Commons",
+  "file": "i2.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Marcus_V_Agrippa_Louvre.JPG",
+    "autore": "Sconosciuto",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Marcus_Agrippa_Louvre_Ma3554.jpg",
+    "autore": "Sconosciuto",
+    "licenza": "CC BY 2.5"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Agrippa_Gabii_Louvre_Ma1208.jpg",
+    "autore": "Sconosciuto",
+    "licenza": "CC BY 2.5"
+   }
+  ]
  },
  {
   "id": "i3",
@@ -507,7 +533,33 @@
   "scena": "05-oggi",
   "descrizione": "Palazzo Poli, la base con le grate",
   "fonte_richiesta": "wikimedia",
-  "fonte": "da trovare"
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Trevi_Fountain%2C_Rome%2C_Italy_2_-_May_2007.jpg/1920px-Trevi_Fountain%2C_Rome%2C_Italy_2_-_May_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 3500,
+  "altezza": 2325,
+  "autore": "Diliff",
+  "titolo": "Trevi Fountain, Rome, Italy 2 - May 2007.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain,_Rome,_Italy_2_-_May_2007.jpg",
+  "licenza": "CC BY 3.0",
+  "fonte": "Wikimedia Commons",
+  "file": "o4.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_HD.jpg",
+    "autore": "Livioandronico2013",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Panorama_of_Trevi_fountain_2015.jpg",
+    "autore": "Livioandronico2013",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Trevi-Brunnen_abends.jpg",
+    "autore": "Thomas Wolf, www.foto-tw.de",
+    "licenza": "CC BY-SA 3.0 de"
+   }
+  ]
  },
  {
   "id": "o5",
