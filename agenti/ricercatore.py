@@ -358,8 +358,11 @@ Formato:
             scelta, _ = chiedi_ai("Conosci bene Wikipedia in italiano. Rispondi solo con JSON valido.",
                                   f"""Argomento di un documentario: {idea}
 Dammi 3 titoli ESATTI di voci esistenti di Wikipedia in italiano che contengono i fatti principali
-(l'opera stessa, la tecnica costruttiva, il luogo). Formato: {{"voci":["","",""]}}""", max_token=500)
-            cerca = "|".join(estrai_json(scelta).get("voci", [])) or idea
+(l'opera stessa, la tecnica costruttiva, il luogo). Formato: {{"voci":["","",""]}}""", max_token=4000)
+            try:
+                cerca = "|".join(estrai_json(scelta).get("voci", [])) or idea
+            except SystemExit:
+                cerca = idea  # piano di riserva: si cerca con l'idea stessa
             print(f"  termini scelti dal Ricercatore: {cerca}")
         termini = [t.strip() for t in cerca.split("|") if t.strip()]
         termine = termini[0]
