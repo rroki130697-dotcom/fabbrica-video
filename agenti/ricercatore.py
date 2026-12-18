@@ -309,7 +309,8 @@ def wikipedia(cerca, lingua, quante=2, caratteri=5500):
         testo = (pg.get("extract") or "").strip()
         if "disambiguation" in (pg.get("pageprops") or {}):
             continue
-        if len(testo) < 300 or cerca.lower() not in (titolo + " " + testo[:3000]).lower():
+        parole = [w for w in cerca.lower().split() if len(w) > 3] or [cerca.lower()]
+        if len(testo) < 300 or not all(w[:-1] in (titolo + " " + testo).lower() for w in parole):
             continue
         link_esterni = [x.get("*") or x.get("url") for x in pg.get("extlinks", []) if (x.get("*") or x.get("url", "")).startswith("http")]
         pagine.append({"titolo": f"Wikipedia ({lingua}): {titolo}", "url": pg.get("fullurl", f"https://{lingua}.wikipedia.org/wiki/{titolo}"),
@@ -352,13 +353,20 @@ Formato:
     if FORNITORE == "anthropic":
         testo, pagine = chiedi_ai(istruzioni, richiesta, ricerca_web=True, max_token=12000)
     else:
-        termine = cerca or idea
-        materiale = wikipedia(termine, "it") + wikipedia(termine, "en", quante=1)
+        termini = [t.strip() for t in (cerca or idea).split("|") if t.strip()]
+        termine = termini[0]
+        materiale, visti = [], set()
+        for t in termini:
+            for m in wikipedia(t, "it") + wikipedia(t, "en", quante=1):
+                if m["url"] not in visti:
+                    visti.add(m["url"])
+                    materiale.append(m)
+        materiale = materiale[:6]
         if not materiale:
             sys.exit(f"Nessuna pagina Wikipedia trovata per \"{termine}\": prova con --cerca e un termine piu' semplice")
         print(f"  lette {len(materiale)} pagine Wikipedia: " + ", ".join(m["titolo"] for m in materiale))
         citati = [u for m in materiale for u in m["fonti_citate_da_wikipedia"]]
-        originali = fonti_originali(citati, termine)
+        originali = fonti_originali(citati, " ".join(termini))
         print(f"  {len(originali)} fonti originali lette (siti e documenti citati da Wikipedia)")
         materiale += originali
         testi = "\n\n".join(f"[FONTE {i}] {m['titolo']} - {m['url']}\n{m['testo']}" for i, m in enumerate(materiale, 1))

@@ -17,12 +17,17 @@ on:
         required: false
         default: ""
       cerca:
-        description: "Solo per 'fonti': termine semplice da cercare su Wikipedia (es. Acquedotto Vergine)"
+        description: "Solo per 'fonti': termini da cercare su Wikipedia, separati da | (es. Acquedotto Vergine|Fontana di Trevi)"
         required: false
         default: ""
+      catena:
+        description: "Solo per 'fonti': a fine lavoro passa al Sceneggiatore"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
+  actions: write    # per passare il lavoro all'agente successivo
 
 concurrency:
   group: media
@@ -65,3 +70,8 @@ jobs:
       - name: Salva nell'archivio
         run: |
           bash agenti/archivio.sh salva "Ricercatore - ${{ inputs.compito }} ${{ inputs.video }}"
+      - name: Passa al Sceneggiatore
+        if: inputs.compito == 'fonti' && inputs.catena
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash agenti/passa.sh sceneggiatore.yml "video=${{ inputs.video }}"

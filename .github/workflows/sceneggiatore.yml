@@ -1,0 +1,45 @@
+name: YtB.Vid. -AI Sceneggiatore
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Nome del video (es. venezia_tronchi). Serve la ricerca del Ricercatore"
+        required: true
+      parole:
+        description: "Lunghezza del copione in parole (150 = circa 1 minuto)"
+        required: false
+        default: "1300"
+
+permissions:
+  contents: write   # salva il copione nel ramo "media"
+
+concurrency:
+  group: media
+
+jobs:
+  sceneggiatore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Recupera l'archivio
+        run: bash agenti/archivio.sh scarica
+      - name: Scrivi il copione
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          VIDEO: ${{ inputs.video }}
+          PAROLE: ${{ inputs.parole }}
+        run: python agenti/sceneggiatore.py --video "$VIDEO" --parole "$PAROLE"
+      - name: Salva nell'archivio
+        run: |
+          bash agenti/archivio.sh salva "Sceneggiatore - ${{ inputs.video }}"
+      - name: Tocca a te
+        run: |
+          echo "Copione pronto: output/${{ inputs.video }}/copione.md nel ramo media."
+          echo "La catena si ferma qui: dopo la tua approvazione parte il Regista."
