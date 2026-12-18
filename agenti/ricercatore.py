@@ -26,6 +26,7 @@ import sys
 import time
 
 import requests
+from urllib.parse import urlparse
 
 from comune import FORNITORE, chiedi_ai, chiedi_gemini, estrai_json, leggi_json, scrivi_json
 
@@ -274,6 +275,8 @@ def leggi_pagina(url, caratteri=5000):
 
 def fonti_originali(link, termini, massimo=5):
     gruppi = [[w[:-1] for w in t.lower().replace("-", " ").split() if len(w) > 3] or [t.lower()] for t in termini]
+    gruppi = [g for g in gruppi if len(g) > 1] or gruppi
+    link = [l for l in link if urlparse(l).path.strip("/") not in ("", "index.html", "index.php", "it", "en")]
     candidati = sorted({l for l in link if punteggio_fonte(l) >= 0}, key=punteggio_fonte, reverse=True)
     lette = []
     for url in candidati[:massimo * 3]:
@@ -297,11 +300,15 @@ WIKI_UA = {"User-Agent": "YtBVid-AI/1.0 (https://github.com/rroki130697-dotcom/f
 
 def wikipedia(cerca, lingua, quante=2, caratteri=5500):
     api = f"https://{lingua}.wikipedia.org/w/api.php"
-    r = requests.get(api, params={"action": "query", "list": "search", "srsearch": cerca, "srlimit": quante,
-                                  "format": "json"}, headers=WIKI_UA, timeout=60).json()
+    esatta = requests.get(api, params={"action": "query", "titles": cerca, "redirects": 1, "format": "json"},
+                          headers=WIKI_UA, timeout=60).json()
+    titoli = [pg["title"] for pg in esatta.get("query", {}).get("pages", {}).values() if "missing" not in pg]
+    if not titoli:
+        r = requests.get(api, params={"action": "query", "list": "search", "srsearch": cerca, "srlimit": quante,
+                                      "format": "json"}, headers=WIKI_UA, timeout=60).json()
+        titoli = [x["title"] for x in r.get("query", {}).get("search", [])][:1]
     pagine = []
-    for risultato in r.get("query", {}).get("search", []):
-        titolo = risultato["title"]
+    for titolo in titoli:
         d = requests.get(api, params={"action": "query", "prop": "extracts|extlinks|info|pageprops", "explaintext": 1,
                                       "exlimit": 1, "ellimit": 60, "inprop": "url", "titles": titolo, "format": "json"},
                          headers=WIKI_UA, timeout=60).json()
@@ -368,7 +375,7 @@ Dammi 3 titoli ESATTI di voci esistenti di Wikipedia in italiano che contengono 
         termine = termini[0]
         materiale, visti = [], set()
         for t in termini:
-            for m in wikipedia(t, "it") + wikipedia(t, "en", quante=1):
+            for m in wikipedia(t, "it") + (wikipedia(t, "en", quante=1) if t == termini[0] else []):
                 if m["url"] not in visti:
                     visti.add(m["url"])
                     materiale.append(m)
