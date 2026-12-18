@@ -1,7 +1,12 @@
 {
   "nome": "YtB.Vid. -AI",
   "nicchia": "Grandi opere e ingegneria raccontate in italiano: come sono state costruite, come funzionano, cosa è andato storto, con un'attenzione speciale ai giganti costruiti dagli italiani",
-  "serie": ["Giganti italiani", "Fallimenti ingegneristici", "Perché non lo fanno?", "Funziona davvero?"],
+  "serie": [
+    "Giganti italiani",
+    "Fallimenti ingegneristici",
+    "Perché non lo fanno?",
+    "Funziona davvero?"
+  ],
   "lingua": "it",
   "regione": "IT",
   "ricerche_trend": [
@@ -28,5 +33,13 @@
     "Ogni fatto deve avere una fonte; ciò che è incerto va segnalato",
     "Niente consigli finanziari o di investimento",
     "Niente volti generati con l'AI di persone reali"
+  ],
+  "ricerche_reddit": [
+    "ingegneria Italia opera",
+    "Roman engineering still works",
+    "how was it built Italy",
+    "biggest engineering failure",
+    "perché in Italia non si costruisce",
+    "megastructure engineering"
   ]
 }

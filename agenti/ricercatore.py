@@ -114,9 +114,16 @@ def trend(canale, senza_ai=False):
             print(f"  {v['anomalia']}x · {v['visualizzazioni']:,} viste · {v['canale']} · {v['titolo'][:70]}")
         return
 
+    discussioni = []
+    for q in canale.get("ricerche_reddit", []):
+        discussioni += reddit(q, quanti=6)
+    visti = set()
+    discussioni = [d for d in sorted(discussioni, key=lambda d: -d["voti"]) if not (d["url"] in visti or visti.add(d["url"]))][:30]
+    print(f"  {len(discussioni)} discussioni Reddit raccolte")
+
     istruzioni = (
         "Sei il Ricercatore di YtB.Vid. -AI, un canale YouTube italiano di documentari. "
-        "Analizzi dati reali di YouTube e proponi idee originali. Non copi mai titoli o contenuti: "
+        "Analizzi dati reali di YouTube e di Reddit e proponi idee originali. Non copi mai titoli o contenuti: "
         "estrai il TIPO di domanda, di gancio e di struttura che funziona. Rispondi solo con JSON valido."
     )
     richiesta = f"""Nicchia del canale: {canale['nicchia']}
@@ -127,24 +134,79 @@ Regole: {' | '.join(canale['regole'])}
 Video reali degli ultimi {canale['giorni_trend']} giorni, ordinati per "anomalia" (visualizzazioni divise per iscritti del canale):
 {json_compatto(campione)}
 
+Discussioni Reddit dell'ultimo anno sugli stessi temi (cosa chiede e cosa discute la gente; voti = interesse):
+{json_compatto(discussioni) if discussioni else "nessuna disponibile"}
+
 Compito:
 1. Estrai 3-5 schemi che spiegano perché questi video sono andati oltre il loro canale (tipo di domanda, gancio, tema, durata, formula del titolo).
 2. Proponi 5 idee NUOVE per il nostro canale: argomenti diversi da quelli già trattati nei video sopra, adatti alle nostre serie, preferibilmente con un legame con l'Italia, evergreen (validi anche tra 3 anni), realizzabili con foto d'archivio libere, filmati stock e grafiche.
-3. Per ogni idea indica quale schema usa e quale video della lista la ispira (solo come tipo, non come contenuto), e un rischio (argomento già coperto, poche immagini libere, fatti difficili da verificare...).
+3. Se una domanda ricorre su Reddit ed e' poco coperta su YouTube, e' un'occasione: segnalala in "reddit_ispirazione".
+4. Per ogni idea indica quale schema usa e quale video della lista la ispira (solo come tipo, non come contenuto), e un rischio (argomento già coperto, poche immagini libere, fatti difficili da verificare...).
 
 Formato:
 {{"schemi":[{{"nome":"","spiegazione":"","esempi":["id video"]}}],
- "idee":[{{"titolo_lavoro":"","serie":"","domanda_gancio":"","perche_funziona":"","schema":"","ispirato_da":["id video"],"legame_italia":"","rischio":"","punteggio":1}}]}}
+ "idee":[{{"titolo_lavoro":"","serie":"","domanda_gancio":"","perche_funziona":"","schema":"","ispirato_da":["id video"],"legame_italia":"","reddit_ispirazione":"","rischio":"","punteggio":1}}]}}
 "punteggio" da 1 a 10 = potenziale secondo i dati."""
     testo, _ = chiedi_ai(istruzioni, richiesta, max_token=8000)
     analisi = estrai_json(testo)
     oggi = dt.date.today().isoformat()
     scrivi_json(f"output/_ricerca/trend_{oggi}.json", {
         "data": oggi, "parametri": {k: canale[k] for k in ("ricerche_trend", "giorni_trend", "minimo_visualizzazioni", "soglia_anomalia")},
-        "video_analizzati": len(tutti), "video_anomali": anomali, **analisi,
+        "video_analizzati": len(tutti), "video_anomali": anomali, "discussioni_reddit": discussioni, **analisi,
     })
     for i, idea in enumerate(sorted(analisi.get("idee", []), key=lambda x: -x.get("punteggio", 0)), 1):
         print(f"  {i}. [{idea.get('punteggio')}] {idea.get('titolo_lavoro')}")
+
+
+REDDIT_UA = {"User-Agent": "linux:ytbvid-ai-ricercatore:1.0 (by /u/ytbvid_ai)"}
+_reddit_token = None
+
+
+def _reddit_get(percorso, parametri):
+    """Reddit: prima l'accesso pubblico; se Reddit lo rifiuta e ci sono REDDIT_CLIENT_ID/SECRET, usa l'app ufficiale."""
+    global _reddit_token
+    if _reddit_token is None:
+        r = requests.get(f"https://www.reddit.com{percorso}.json", params={**parametri, "raw_json": 1},
+                         headers=REDDIT_UA, timeout=60)
+        if r.status_code == 200 and r.headers.get("content-type", "").startswith("application/json"):
+            return r.json()
+        cid, seg = os.environ.get("REDDIT_CLIENT_ID"), os.environ.get("REDDIT_CLIENT_SECRET")
+        if not (cid and seg):
+            raise RuntimeError(f"accesso pubblico rifiutato (HTTP {r.status_code}) e nessuna app Reddit nei Secrets")
+        t = requests.post("https://www.reddit.com/api/v1/access_token", auth=(cid, seg),
+                          data={"grant_type": "client_credentials"}, headers=REDDIT_UA, timeout=60)
+        t.raise_for_status()
+        _reddit_token = t.json()["access_token"]
+    r = requests.get(f"https://oauth.reddit.com{percorso}", params={**parametri, "raw_json": 1},
+                     headers={**REDDIT_UA, "Authorization": f"bearer {_reddit_token}"}, timeout=60)
+    r.raise_for_status()
+    return r.json()
+
+
+def reddit(cerca, quanti=8, periodo="year", commenti=0):
+    """Discussioni reali su Reddit: titolo, voti, commenti; con commenti>0 legge i commenti migliori dei primi post.
+    Serve a capire cosa chiede e cosa sbaglia il pubblico, NON come fonte dei fatti."""
+    try:
+        dati = _reddit_get("/search", {"q": cerca, "sort": "top", "t": periodo, "limit": quanti, "type": "link"})
+    except Exception as e:
+        print(f"  Reddit non disponibile per \"{cerca}\": {e}")
+        return []
+    post = []
+    for figlio in dati.get("data", {}).get("children", []):
+        d = figlio.get("data", {})
+        if d.get("over_18"):
+            continue
+        post.append({"titolo": d.get("title", ""), "subreddit": d.get("subreddit_name_prefixed", ""),
+                     "voti": d.get("score", 0), "commenti": d.get("num_comments", 0),
+                     "testo": (d.get("selftext") or "")[:400], "url": "https://www.reddit.com" + d.get("permalink", "")})
+    for p in post[:commenti]:
+        try:
+            thread = _reddit_get(p["url"].replace("https://www.reddit.com", "").rstrip("/"), {"sort": "top", "limit": 8, "depth": 1})
+            p["commenti_migliori"] = [c["data"].get("body", "")[:300] for c in thread[1]["data"]["children"]
+                                      if c.get("kind") == "t1"][:5]
+        except Exception as e:
+            print(f"  commenti Reddit non letti: {e}")
+    return post
 
 
 WIKI_UA = {"User-Agent": "YtBVid-AI/1.0 (https://github.com/rroki130697-dotcom/fabbrica-video)"}
@@ -218,10 +280,21 @@ Nell'elenco "fonti" metti esattamente queste pagine con lo stesso numero. Se un 
 mettilo in "da_verificare".
 
 {testi}"""
+        discussioni = reddit(termine, quanti=8, periodo="all", commenti=3)
+        print(f"  {len(discussioni)} discussioni Reddit lette")
+        if discussioni:
+            richiesta += f"""
+
+Discussioni Reddit sull'argomento. NON sono fonti di fatti: usale solo per capire cosa incuriosisce la gente,
+quali domande fa e quali convinzioni sbagliate ha. Aggiungi al JSON il campo
+"pubblico": {{"domande":[""],"convinzioni_sbagliate":[""],"curiosita":[""]}}.
+
+{json_compatto(discussioni)}"""
         testo, _ = chiedi_ai(istruzioni, richiesta, max_token=8000)
         pagine = [{"titolo": m["titolo"], "url": m["url"]} for m in materiale]
     ricerca = estrai_json(testo)
     if FORNITORE != "anthropic":
+        ricerca["discussioni_reddit"] = [{k: d[k] for k in ("titolo", "subreddit", "voti", "commenti", "url")} for d in discussioni]
         ricerca["approfondimenti_da_wikipedia"] = sorted({u for m in materiale for u in m["fonti_citate_da_wikipedia"]})[:30]
     # controllo: ogni fonte citata deve essere una pagina davvero letta
     lette = {p["url"] for p in pagine}
