@@ -1,0 +1,702 @@
+{
+  "video": "venezia_tronchi",
+  "nota": "Generata dal Regista. fonte: pixabay_video | pixabay_foto | wikimedia | grafica (le grafiche le disegna il Montatore, l'Archivista le salta).",
+  "scene": [
+    {
+      "id": "01-gancio",
+      "riprese": [
+        {
+          "id": "r001",
+          "fonte": "wikimedia",
+          "cerca": "Santa Maria della Salute dome",
+          "descrizione": "Inquadratura dal basso della monumentale cupola della Basilica della Salute a Venezia",
+          "da_frase": "Immagina di voler costruire una cattedrale",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r002",
+          "fonte": "pixabay_video",
+          "cerca": "mud water river",
+          "descrizione": "Dettaglio ravvicinato di fango denso, melma e acqua torbida in movimento",
+          "da_frase": "Ora immagina di farlo senza avere",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r003",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Sezione tecnica animata di un palo in legno con quota della punta tra 10 e 20 centimetri",
+          "da_frase": "Come fondamenta, decidi di usare dei",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "PUNTA DEL PALO: 10 - 20 CM"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r004",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Spaccato tridimensionale stilizzato che mostra centinaia di pali conficcati a testa in giù sotto la laguna",
+          "da_frase": "Ne pianti una foresta intera a",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "FORESTA SOTTOSOPRA NEL FANGO"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r005",
+          "fonte": "pixabay_video",
+          "cerca": "venice aerial canal",
+          "descrizione": "Spettacolare panoramica aerea di Venezia, del Canal Grande e dei tetti storici",
+          "da_frase": "Questo è esattamente il modo in",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r006",
+          "fonte": "pixabay_foto",
+          "cerca": "rotten wood texture",
+          "descrizione": "Macro di legno marcescente e disfatto dall'umidità e dal tempo",
+          "da_frase": "Secondo le leggi elementari della fisica",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r007",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Schema con punto interrogativo sul legno immerso che non marcisce nei secoli",
+          "da_frase": "Com'è possibile che un gran numero",
+          "grafica": {
+            "tipo": "confronto",
+            "testo": "LEGNO + ACQUA = DECOMPOSIZIONE?"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r008",
+          "fonte": "pixabay_video",
+          "cerca": "venice grand canal",
+          "descrizione": "Scorrimento d'acqua contro le massicce facciate in pietra e marmo dei palazzi veneziani",
+          "da_frase": "E come fanno dei bastoni di",
+          "grafica": null,
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "02-luogo-comune",
+      "riprese": [
+        {
+          "id": "r009",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Illustrazione del falso mito del legno pietrificato o della roccia solida sul fondale con croce rossa",
+          "da_frase": "Se fai questa domanda in giro,",
+          "grafica": {
+            "tipo": "confronto",
+            "testo": "MITO: LEGNO PIETRIFICATO O ROCCIA SOTTOSTANTE"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r010",
+          "fonte": "pixabay_video",
+          "cerca": "underwater lagoon murky",
+          "descrizione": "Ripresa subacquea nel fondale torbido lagunare privo di roccia solida",
+          "da_frase": "È una spiegazione affascinante, ma",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r011",
+          "fonte": "pixabay_foto",
+          "cerca": "timber texture log",
+          "descrizione": "Primo piano di legno massiccio naturale, con venature e fibre intatte",
+          "da_frase": "I tronchi sotto Venezia non sono",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r012",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Infografica scientifica che evidenzia l'assenza di ossigeno nel fango argilloso",
+          "da_frase": "Il vero motivo per cui non",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "AMBIENTE ANAEROBICO (O2 ≈ 0%)"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r013",
+          "fonte": "pixabay_foto",
+          "cerca": "fungus wood bark",
+          "descrizione": "Macrofotografia di funghi e muffe che crescono sul legno all'aria aperta nei boschi",
+          "da_frase": "I funghi che distruggono il legname",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r014",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Sezione stratigrafica del terreno lagunare: acqua superficiale, caranto, fango sigillante e palo",
+          "da_frase": "Se un pezzo di legno rimane",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "FANGO ARGILLOSO SIGILLANTE: NESSUN CONTATTO CON L'ARIA"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r015",
+          "fonte": "pixabay_video",
+          "cerca": "bacteria microbiology cells",
+          "descrizione": "Animazione microscopica astratta di batteri inattivi in ambiente anossico",
+          "da_frase": "Senza ossigeno, i microrganismi della",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r016",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Schema a due pannelli: secco/bagnato che porta alla rottura vs sommersione continua stabile",
+          "da_frase": "Il legno deperisce rapidamente solo se",
+          "grafica": {
+            "tipo": "confronto",
+            "testo": "SECCO/BAGNATO = DEGRADO | COSTANTEMENTE SOMMERSO = INALTERATO"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r017",
+          "fonte": "pixabay_video",
+          "cerca": "wood timber pile",
+          "descrizione": "Tronchi massicci e compatti bagnati dall'acqua che resistono intatti",
+          "da_frase": "Ma finché resta costantemente sott'acqua,",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r018",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Grafica concettuale con freccia di carico enorme e punto interrogativo sulla capacità portante",
+          "da_frase": "Ma qui c'è un secondo problema,",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "COME REGGE MILIONI DI TONNELLATE?"
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "03-come-funziona",
+      "riprese": [
+        {
+          "id": "r019",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Schema ingegneristico della geotecnica: fondazione profonda su pali",
+          "da_frase": "Per capire come funziona davvero, dobbiamo",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "GEOTECNICA DEI PALI DI FONDAZIONE"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r020",
+          "fonte": "pixabay_foto",
+          "cerca": "prehistoric stilt house",
+          "descrizione": "Ricostruzione archeologica di palafitte preistoriche su pali di legno",
+          "da_frase": "Una tecnica antichissima, documentata fin",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r021",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Diagramma con freccia verticale alla punta: resistenza di base insufficiente da sola",
+          "da_frase": "Quando un palo di legno viene",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "RESISTENZA DI PUNTA (SOLO PARZIALE)"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r022",
+          "fonte": "pixabay_video",
+          "cerca": "soil core sample",
+          "descrizione": "Carotaggio del terreno che mostra strati molli di argilla e limo",
+          "da_frase": "Non è semplicemente una colonna che",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r023",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Schema che evidenzia la punta conica penetrante tra 10 e 20 cm nello strato duro",
+          "da_frase": "Certo, la punta da dieci a",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "PENETRAZIONE STRATO RESISTENTE (CARANTO)"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r024",
+          "fonte": "pixabay_video",
+          "cerca": "clay pottery hands",
+          "descrizione": "Dettaglio di argilla densa e compatta compressa da una pressione esterna",
+          "da_frase": "Immagina di infilare un bastoncino",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r025",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Animazione con frecce vettoriali lungo tutto il fusto del palo che mostrano la forza d'attrito laterale",
+          "da_frase": "È la superficie del fusto del",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "ATTRITO LATERALE LUNGO IL FUSTO"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r026",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Mappa satellitare con overlay che evidenzia le 120 isole della laguna collegate tra loro",
+          "da_frase": "Centoventi isole sono state letteralmente",
+          "grafica": {
+            "tipo": "mappa",
+            "testo": "120 ISOLE CONSOLIDATE"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r027",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Mappa idrografica animata con evidenziati i 158 canali minori attorno all'arteria del Canal Grande",
+          "da_frase": "attraversate da centocinquantotto canali minori",
+          "grafica": {
+            "tipo": "mappa",
+            "testo": "158 CANALI MINORI"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r028",
+          "fonte": "pixabay_video",
+          "cerca": "venice salute basilica",
+          "descrizione": "Scorcio cinematografico della maestosa Basilica di Santa Maria della Salute vista dall'acqua",
+          "da_frase": "L'esempio più grandioso di questa",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r029",
+          "fonte": "wikimedia",
+          "cerca": "Peste Venezia 1630",
+          "descrizione": "Dipinto d'epoca raffigurante Venezia devastata dalla peste del 1630",
+          "da_frase": "Nel 1630 la città è",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r030",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Confronto dati storici sul bilancio delle vittime della peste a Venezia e laguna",
+          "da_frase": "Le fonti storiche divergono sul",
+          "grafica": {
+            "tipo": "confronto",
+            "testo": "CRONACHE: 46.000 - 94.000 MORTI | ALTRE STIME: 80.000 - 600.000"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r031",
+          "fonte": "wikimedia",
+          "cerca": "Baldassare Longhena Santa Maria della Salute",
+          "descrizione": "Ritratto o incisione architettonica d'epoca legata all'architetto Baldassare Longhena",
+          "da_frase": "Il ventidue ottobre 1630 il",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r032",
+          "fonte": "wikimedia",
+          "cerca": "Punta della Dogana historic",
+          "descrizione": "Stampa storica settecentesca della Punta da Màr e dell'area delle Dogane a Venezia",
+          "da_frase": "L'anno seguente, nel 1631, viene",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r033",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Sezione tecnica della cupola della Salute con indicazione del diametro del tamburo di 21,55 metri e palificazione",
+          "da_frase": "Per sostenere quella mole titanica,",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "DIAMETRO TAMBURO: 21,55 METRI"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r034",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Linea del tempo che copre la costruzione della Basilica dal 1631 al completamento",
+          "da_frase": "I lavori furono così ciclopici",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1631 - 1681/1687: 50 ANNI DI CANTIERE"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r035",
+          "fonte": "wikimedia",
+          "cerca": "Santa Maria della Salute Canaletto",
+          "descrizione": "Dipinto di Canaletto che mostra la Basilica di Santa Maria della Salute completata",
+          "da_frase": "Sulla data esatta di conclusione",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r036",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Linea del tempo dell'ingegneria delle fondazioni con passaggio dal legno al cemento armato nel 1897",
+          "da_frase": "Il legno è rimasto l'unico",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1897: FRANÇOIS HENNEBIQUE INTRODUCE IL CALCESTRUZZO ARMATO"
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "04-colpo-di-scena",
+      "riprese": [
+        {
+          "id": "r037",
+          "fonte": "pixabay_video",
+          "cerca": "heavy pile driver",
+          "descrizione": "Macchinario da cantiere e battipalo che spinge pali in profondità con forza meccanica",
+          "da_frase": "Durante la fase di posa, conficcare",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r038",
+          "fonte": "wikimedia",
+          "cerca": "pile driver woodcut historic",
+          "descrizione": "Incisione antica di un battipalo tradizionale in legno azionato da operai e contrappeso",
+          "da_frase": "I costruttori usavano il battipalo,",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r039",
+          "fonte": "pixabay_foto",
+          "cerca": "cracked wood splinter",
+          "descrizione": "Tronco di legno con crepe longitudinali causate da forte impatto meccanico",
+          "da_frase": "Ma qui c'è un paradosso",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r040",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Schema del cedimento strutturale di un palo rotto sotto il carico dell'edificio",
+          "da_frase": "Un tronco spaccato sottoterra avrebbe",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "RISCHIO: FRATTURA SOTTERRANEA DEL PALO"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r041",
+          "fonte": "pixabay_video",
+          "cerca": "blacksmith forge hammer",
+          "descrizione": "Forgiatura a caldo del metallo per produrre elementi di rinforzo strutturale",
+          "da_frase": "Per impedire questo disastro, i",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r042",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Dettaglio schematico in 3D della ghiera in acciaio che fascia la testa del tronco",
+          "da_frase": "In testa al tronco veniva",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "TESTA: GHIERA IN ACCIAIO ANTI-SFONDAMENTO"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r043",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Dettaglio schematico in 3D della puntazza in ghisa a cono fissata sull'estremità inferiore del tronco",
+          "da_frase": "All'estremità opposta, sulla punta, veniva",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "PUNTA: PUNTAZZA IN GHISA PERFORANTE"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r044",
+          "fonte": "pixabay_video",
+          "cerca": "sea water surface",
+          "descrizione": "Superficie dell'acqua marina che bagna i pali di legno delle briccole lagunari",
+          "da_frase": "Eppure, anche dopo aver superato",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r045",
+          "fonte": "wikimedia",
+          "cerca": "Teredo navalis wood",
+          "descrizione": "Sezione di legno tarlato dalle gallerie scavate dal mollusco xilofago Teredo navalis",
+          "da_frase": "Se nella fanghiglia anossica i",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r046",
+          "fonte": "pixabay_foto",
+          "cerca": "marine barnacles wood",
+          "descrizione": "Incrostazioni di molluschi marini e piccoli crostacei su legno bagnato",
+          "da_frase": "Creature in grado di scavare",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r047",
+          "fonte": "pixabay_video",
+          "cerca": "venice high water tide",
+          "descrizione": "Marea crescente che lambisce i gradini e le pietre dei palazzi veneziani",
+          "da_frase": "Se i tronchi hanno resistito",
+          "grafica": null,
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "05-italia",
+      "riprese": [
+        {
+          "id": "r048",
+          "fonte": "pixabay_video",
+          "cerca": "venice water reflection",
+          "descrizione": "Acqua della laguna che lambisce pericolosamente il bordo della banchina lastricata",
+          "da_frase": "Il fragile equilibrio su cui",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r049",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Schema combinato con freccia in giù (subsidenza) e freccia in su (eustatismo)",
+          "da_frase": "Il suolo di Venezia subisce",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "SUBSIDENZA (SPROFONDAMENTO) + EUSTATISMO (INNALZAMENTO MARE)"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r050",
+          "fonte": "pixabay_video",
+          "cerca": "venice aqua alta",
+          "descrizione": "Piazza San Marco parzialmente allagata con pedane per i passanti durante l'acqua alta",
+          "da_frase": "Questa combinazione altera le condizioni",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r051",
+          "fonte": "wikimedia",
+          "cerca": "Idrometro Venezia acqua alta",
+          "descrizione": "Primo piano di un idrometro di riferimento con la scala millimetrica a Venezia",
+          "da_frase": "A Venezia le quote dell'acqua",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r052",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Grafica della prima soglia critica di marea a +80 centimetri",
+          "da_frase": "La soglia di attenzione scatta",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "+80 CM: SOGLIA DI ATTENZIONE"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r053",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Mappa topografica di Venezia con il 5% di superficie calpestabile colorata in blu",
+          "da_frase": "Quando la marea tocca i",
+          "grafica": {
+            "tipo": "mappa",
+            "testo": "+100 CM = 5% DELLA CITTÀ ALLAGATA"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r054",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Mappa topografica con espansione dell'allagamento al 12% delle calli e piazze",
+          "da_frase": "Se sale a più centodieci",
+          "grafica": {
+            "tipo": "mappa",
+            "testo": "+110 CM = 12% DELLA CITTÀ ALLAGATA"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r055",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Mappa topografica con il 59% della superficie pedonale sommersa dall'acqua lagunare",
+          "da_frase": "Ma quando le maree eccezionali",
+          "grafica": {
+            "tipo": "mappa",
+            "testo": "+140 CM = 59% DELLA CITTÀ ALLAGATA"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r056",
+          "fonte": "pixabay_video",
+          "cerca": "old wall brick erosion",
+          "descrizione": "Dettaglio di mattoni corrosi dal sale marino e intonaci scrostati alla base di un palazzo veneziano",
+          "da_frase": "La pietra si logora, l'acqua",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r057",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Grafico a barre del calo demografico: popolazione di Venezia nel 1951 a 175.000 abitanti",
+          "da_frase": "Nel 1951 il centro storico",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "1951: 175.000 RESIDENTI"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r058",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Crollo della popolazione residente nel 2016 a meno di 55.000 abitanti",
+          "da_frase": "Nel 2016 quel numero è",
+          "grafica": {
+            "tipo": "confronto",
+            "testo": "2016: < 55.000 RESIDENTI (-68%)"
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "06-finale",
+      "riprese": [
+        {
+          "id": "r059",
+          "fonte": "wikimedia",
+          "cerca": "Rialto bridge Carpaccio",
+          "descrizione": "Dipinto di Vittore Carpaccio che mostra l'antico ponte di Rialto in legno prima della ricostruzione",
+          "da_frase": "Perfino il celeberrimo ponte di",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r060",
+          "fonte": "pixabay_video",
+          "cerca": "venice rialto stone",
+          "descrizione": "Scorcio moderno del monumentale Ponte di Rialto in pietra d'Istria sul Canal Grande",
+          "da_frase": "Venezia non è soltanto un",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r061",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Schema riassuntivo finale: pali protetti da anossia e fango a supporto dell'intera città",
+          "da_frase": "Una metropoli di pietra che",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "500 ANNI DI EQUILIBRIO: LEGNO + ANOSSIA + ATTRITO"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r062",
+          "fonte": "pixabay_video",
+          "cerca": "venice sunset aerial",
+          "descrizione": "Ampia panoramica aerea della laguna e dei tetti di Venezia illuminati dalla luce calda del tramonto",
+          "da_frase": "Un'opera che continua a sfidare",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r063",
+          "fonte": "pixabay_video",
+          "cerca": "bridge foundation underwater",
+          "descrizione": "Piloni massicci di un grande ponte immersi nell'acqua turbolenta",
+          "da_frase": "Ma cosa succederebbe se le",
+          "grafica": null,
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r064",
+          "fonte": "grafica",
+          "cerca": "",
+          "descrizione": "Cartello finale del canale YtB.Vid. -AI con pulsante Iscriviti e invito al prossimo video",
+          "da_frase": "Lo scopriremo nel prossimo video.",
+          "grafica": {
+            "tipo": "titolo",
+            "testo": "ISCRIVITI A YtB.Vid. -AI"
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    }
+  ]
+}
