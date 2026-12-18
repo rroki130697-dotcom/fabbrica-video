@@ -203,6 +203,17 @@ def sottotitoli(tempi, velocita, destinazione):
     return len(righe)
 
 
+def provino(video, d, destinazione, n=6):
+    """6 fotogrammi presi a intervalli regolari, in una griglia 3x2."""
+    foglio = Image.new("RGB", (640 * 3, 360 * 2))
+    for k in range(n):
+        tmp = destinazione.with_name(f"_f{k}.jpg")
+        ff("-ss", f"{d * (k + 0.5) / n:.2f}", "-i", str(video), "-frames:v", "1", "-vf", "scale=640:360", str(tmp))
+        foglio.paste(Image.open(tmp), (640 * (k % 3), 360 * (k // 3)))
+        tmp.unlink()
+    foglio.save(destinazione, quality=85)
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--video", required=True)
@@ -296,10 +307,9 @@ def main():
     # provino: 6 fotogrammi per controllare a colpo d'occhio
     d = durata(finale)
     try:
-        ff("-i", str(finale), "-vf", f"fps=6.6/{d:.2f},scale=640:360,tile=3x2,format=yuvj420p", "-frames:v", "1",
-           "-q:v", "3", str(base / "video" / "provino.jpg"))
-    except subprocess.CalledProcessError:
-        print("  provino non creato (il video e' comunque pronto)")
+        provino(finale, d, base / "video" / "provino.jpg")
+    except Exception as e:
+        print(f"  provino non creato ({e}); il video e' comunque pronto")
     shutil.rmtree(lavoro)
     conta = {t: sum(x["tipo"] == t for x in montaggio) for t in ("video", "foto", "grafica")}
     mm, ss = divmod(int(d), 60)
