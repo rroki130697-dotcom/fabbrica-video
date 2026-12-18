@@ -118,6 +118,36 @@ def cerca_wikimedia(testo):
     return candidati
 
 
+def varianti(testo):
+    """La frase intera, poi via via piu' corta (minimo 2 parole): Wikimedia trova poco con frasi lunghe."""
+    vuote = {"di", "del", "della", "dei", "e", "a", "the", "of", "in", "via", "da"}
+    parole = testo.split()
+    risultato = []
+    for n in range(len(parole), 1, -1):
+        pezzo = parole[:n]
+        if pezzo[-1].lower() in vuote or sum(w.lower() not in vuote for w in pezzo) < 2:
+            continue
+        risultato.append(" ".join(pezzo))
+    return risultato or [testo]
+
+
+def cerca(fonte, chiave, testo, gia_usate):
+    for q in varianti(testo):
+        if fonte == "pixabay_video":
+            candidati = cerca_pixabay_video(chiave, q)
+        elif fonte == "pixabay_foto":
+            candidati = cerca_pixabay_foto(chiave, q)
+        else:
+            candidati = cerca_wikimedia(q)
+        candidati = [c for c in candidati if c["pagina"] not in gia_usate]
+        if candidati:
+            if q != testo:
+                print(f"  trovato con la ricerca piu' corta: \"{q}\"")
+            return candidati
+        time.sleep(0.5)
+    return []
+
+
 # ---------- preparazione file ----------
 def prepara_video(sorgente, dest):
     """Max DURATA_MAX secondi dal centro della clip, 1080p, senza audio."""
@@ -213,13 +243,13 @@ def main():
                 materiale.append(vecchio)
                 continue
             print(f"- {r['id']} ({r['fonte']}): cerco \"{r['cerca']}\"")
+            if r["fonte"].startswith("pixabay") and not chiave:
+                sys.exit("Manca PIXABAY_API_KEY nei Secrets")
+            # niente doppioni: escludi cio' che e' gia' usato in altre riprese di questo video
+            gia_usate = {m.get("pagina") for m in materiale if m.get("file")}
+            gia_usate |= {m.get("pagina") for k, m in precedente.items() if k != r["id"] and m.get("file")}
             try:
-                if r["fonte"].startswith("pixabay"):
-                    if not chiave:
-                        sys.exit("Manca PIXABAY_API_KEY nei Secrets")
-                    candidati = (cerca_pixabay_video if r["fonte"] == "pixabay_video" else cerca_pixabay_foto)(chiave, r["cerca"])
-                else:
-                    candidati = cerca_wikimedia(r["cerca"])
+                candidati = cerca(r["fonte"], chiave, r["cerca"], gia_usate)
             except Exception as e:
                 print(f"  errore nella ricerca: {e}")
                 candidati = []

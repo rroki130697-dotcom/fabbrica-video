@@ -5,57 +5,178 @@
     {
       "id": "01-gancio",
       "riprese": [
-        {"id": "g1", "fonte": "grafica", "descrizione": "Linea di 21 km che scende di 4 m, numero 4 METRI"},
-        {"id": "g2", "fonte": "pixabay_video", "cerca": "trevi fountain rome", "descrizione": "Fontana di Trevi con turisti, acqua che cade"},
-        {"id": "g3", "fonte": "grafica", "descrizione": "La scena diventa schema, freccia circolare"}
+        {
+          "id": "g1",
+          "fonte": "grafica",
+          "descrizione": "Linea di 21 km che scende di 4 m, numero 4 METRI"
+        },
+        {
+          "id": "g2",
+          "fonte": "pixabay_video",
+          "cerca": "trevi fountain rome",
+          "descrizione": "Fontana di Trevi con turisti, acqua che cade"
+        },
+        {
+          "id": "g3",
+          "fonte": "grafica",
+          "descrizione": "La scena diventa schema, freccia circolare"
+        }
       ]
     },
     {
       "id": "02-archi",
       "riprese": [
-        {"id": "a1", "fonte": "wikimedia", "cerca": "Parco degli Acquedotti Aqua Claudia arches", "descrizione": "Archi nella campagna romana"},
-        {"id": "a2", "fonte": "pixabay_video", "cerca": "roman aqueduct", "descrizione": "Acquedotto romano, ripresa ampia"},
-        {"id": "a3", "fonte": "grafica", "descrizione": "Percorso: 20 km sottoterra, 1,8 km su archi; sezione del canale"}
+        {
+          "id": "a1",
+          "fonte": "wikimedia",
+          "cerca": "Parco degli Acquedotti Aqua Claudia arches",
+          "descrizione": "Archi nella campagna romana"
+        },
+        {
+          "id": "a2",
+          "fonte": "pixabay_video",
+          "cerca": "roman aqueduct",
+          "descrizione": "Acquedotto romano, ripresa ampia"
+        },
+        {
+          "id": "a3",
+          "fonte": "grafica",
+          "descrizione": "Percorso: 20 km sottoterra, 1,8 km su archi; sezione del canale"
+        }
       ]
     },
     {
       "id": "03-ingegneria",
       "riprese": [
-        {"id": "i1", "fonte": "grafica", "descrizione": "Mappa: Roma, via Collatina, Salone"},
-        {"id": "i2", "fonte": "wikimedia", "cerca": "Marcus Agrippa bust", "descrizione": "Busto di Agrippa"},
-        {"id": "i3", "fonte": "wikimedia", "cerca": "Campus Martius ancient Rome map", "descrizione": "Pianta del Campo Marzio"},
-        {"id": "i4", "fonte": "grafica", "descrizione": "Profilo della pendenza 24 m - 20 m, 19 cm per km, campo da calcio 2 cm"},
-        {"id": "i5", "fonte": "pixabay_video", "cerca": "water flowing channel", "descrizione": "Acqua che scorre in un canale"},
-        {"id": "i6", "fonte": "pixabay_video", "cerca": "swimming pool water", "descrizione": "Piscina, per il paragone delle 40 piscine"},
-        {"id": "i7", "fonte": "wikimedia", "cerca": "Roman lead water pipe fistula", "descrizione": "Tubo di piombo romano"}
+        {
+          "id": "i1",
+          "fonte": "grafica",
+          "descrizione": "Mappa: Roma, via Collatina, Salone"
+        },
+        {
+          "id": "i2",
+          "fonte": "wikimedia",
+          "cerca": "Agrippa bust",
+          "descrizione": "Busto di Agrippa"
+        },
+        {
+          "id": "i3",
+          "fonte": "wikimedia",
+          "cerca": "Campus Martius ancient Rome map",
+          "descrizione": "Pianta del Campo Marzio"
+        },
+        {
+          "id": "i4",
+          "fonte": "grafica",
+          "descrizione": "Profilo della pendenza 24 m - 20 m, 19 cm per km, campo da calcio 2 cm"
+        },
+        {
+          "id": "i5",
+          "fonte": "pixabay_video",
+          "cerca": "water flowing channel",
+          "descrizione": "Acqua che scorre in un canale"
+        },
+        {
+          "id": "i6",
+          "fonte": "pixabay_video",
+          "cerca": "swimming pool water",
+          "descrizione": "Piscina, per il paragone delle 40 piscine"
+        },
+        {
+          "id": "i7",
+          "fonte": "wikimedia",
+          "cerca": "Roman lead water pipe fistula",
+          "descrizione": "Tubo di piombo romano"
+        }
       ]
     },
     {
       "id": "04-crisi",
       "riprese": [
-        {"id": "c1", "fonte": "grafica", "descrizione": "Sezione del canale che si riempie di calcare; linea del tempo 19 a.C. - 1762"},
-        {"id": "c2", "fonte": "wikimedia", "cerca": "Arco di Claudio Acqua Vergine via del Nazareno", "descrizione": "Arco di via del Nazareno"},
-        {"id": "c3", "fonte": "wikimedia", "cerca": "Nolli map Rome 1748", "descrizione": "Mappa antica di Roma"},
-        {"id": "c4", "fonte": "wikimedia", "cerca": "Pope Nicholas V portrait", "descrizione": "Ritratto di Niccolo V"},
-        {"id": "c5", "fonte": "wikimedia", "cerca": "Pope Pius V portrait", "descrizione": "Ritratto di Pio V"},
-        {"id": "c6", "fonte": "grafica", "descrizione": "Timbro rosso FALLITO, 1560 - 1570"}
+        {
+          "id": "c1",
+          "fonte": "grafica",
+          "descrizione": "Sezione del canale che si riempie di calcare; linea del tempo 19 a.C. - 1762"
+        },
+        {
+          "id": "c2",
+          "fonte": "wikimedia",
+          "cerca": "Aqua Virgo arch Claudius",
+          "descrizione": "Arco di via del Nazareno"
+        },
+        {
+          "id": "c3",
+          "fonte": "wikimedia",
+          "cerca": "Nolli map Rome 1748",
+          "descrizione": "Mappa antica di Roma"
+        },
+        {
+          "id": "c4",
+          "fonte": "wikimedia",
+          "cerca": "Pope Nicholas V portrait",
+          "descrizione": "Ritratto di Niccolo V"
+        },
+        {
+          "id": "c5",
+          "fonte": "wikimedia",
+          "cerca": "Pope Pius V portrait",
+          "descrizione": "Ritratto di Pio V"
+        },
+        {
+          "id": "c6",
+          "fonte": "grafica",
+          "descrizione": "Timbro rosso FALLITO, 1560 - 1570"
+        }
       ]
     },
     {
       "id": "05-oggi",
       "riprese": [
-        {"id": "o1", "fonte": "wikimedia", "cerca": "Piranesi Fontana di Trevi veduta", "descrizione": "Incisione di Piranesi della Fontana di Trevi"},
-        {"id": "o2", "fonte": "pixabay_video", "cerca": "trevi fountain", "descrizione": "La fontana oggi"},
-        {"id": "o3", "fonte": "pixabay_video", "cerca": "piazza navona fountain", "descrizione": "Piazza Navona"},
-        {"id": "o4", "fonte": "wikimedia", "cerca": "Palazzo Poli Trevi windows", "descrizione": "Palazzo Poli, la base con le grate"},
-        {"id": "o5", "fonte": "grafica", "descrizione": "Circuito di ricircolo con le pompe, 126 litri al secondo"}
+        {
+          "id": "o1",
+          "fonte": "wikimedia",
+          "cerca": "Piranesi Trevi fountain",
+          "descrizione": "Incisione di Piranesi della Fontana di Trevi"
+        },
+        {
+          "id": "o2",
+          "fonte": "pixabay_video",
+          "cerca": "trevi fountain",
+          "descrizione": "La fontana oggi"
+        },
+        {
+          "id": "o3",
+          "fonte": "pixabay_video",
+          "cerca": "Navona fountain Rome",
+          "descrizione": "Piazza Navona"
+        },
+        {
+          "id": "o4",
+          "fonte": "wikimedia",
+          "cerca": "Palazzo Poli Rome",
+          "descrizione": "Palazzo Poli, la base con le grate"
+        },
+        {
+          "id": "o5",
+          "fonte": "grafica",
+          "descrizione": "Circuito di ricircolo con le pompe, 126 litri al secondo"
+        }
       ]
     },
     {
       "id": "06-chiusura",
       "riprese": [
-        {"id": "f1", "fonte": "grafica", "descrizione": "Ritorno alla linea iniziale, 4 m e 2.000 anni"},
-        {"id": "f2", "fonte": "pixabay_video", "cerca": "coin fountain", "descrizione": "Moneta lanciata in una fontana"}
+        {
+          "id": "f1",
+          "fonte": "grafica",
+          "descrizione": "Ritorno alla linea iniziale, 4 m e 2.000 anni"
+        },
+        {
+          "id": "f2",
+          "fonte": "pixabay_video",
+          "cerca": "coin fountain",
+          "descrizione": "Moneta lanciata in una fontana"
+        }
       ]
     }
   ]
