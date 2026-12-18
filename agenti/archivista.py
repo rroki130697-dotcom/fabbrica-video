@@ -140,6 +140,8 @@ def cerca_wikimedia(testo):
             "autore": pulisci_html(meta.get("Artist", {}).get("value")) or "Sconosciuto",
             "titolo": p.get("title", "").replace("File:", ""),
             "pagina": ii.get("descriptionurl"), "licenza": licenza, "fonte": "Wikimedia Commons",
+            "_testo": " ".join([p.get("title", ""), pulisci_html(meta.get("ImageDescription", {}).get("value")) or "",
+                                pulisci_html(meta.get("Categories", {}).get("value")) or ""]).lower(),
         })
     return candidati
 
@@ -157,6 +159,17 @@ def varianti(testo):
     return risultato or [testo]
 
 
+GENERICHE = {"santa", "santo", "san", "maria", "chiesa", "church", "basilica", "historic", "historical", "storico",
+             "storica", "antico", "antica", "old", "view", "veduta", "map", "mappa", "dome", "cupola", "photo", "foto",
+             "painting", "dipinto", "engraving", "incisione", "city", "città", "italy", "italia", "della", "delle", "degli",
+             "the", "and", "with", "from"}
+
+
+def distintive(testo):
+    """Le parole che identificano davvero il soggetto (nomi propri, luoghi): almeno una deve comparire nel file."""
+    return [w for w in re.findall(r"\w+", testo.lower()) if len(w) > 3 and w not in GENERICHE]
+
+
 def cerca(fonte, chiave, testo, gia_usate):
     for q in (varianti(testo) if fonte == "wikimedia" else [testo]):
         if fonte == "pixabay_video":
@@ -166,6 +179,12 @@ def cerca(fonte, chiave, testo, gia_usate):
         else:
             candidati = cerca_wikimedia(q)
         candidati = [c for c in candidati if c["pagina"] not in gia_usate]
+        if fonte == "wikimedia":
+            chiavi = distintive(testo)
+            # la ricerca accorciata non deve portare a un soggetto diverso (es. un'altra chiesa "Santa Maria")
+            candidati = [c for c in candidati if not chiavi or any(k in c["_testo"] for k in chiavi)]
+        for c in candidati:
+            c.pop("_testo", None)
         if candidati:
             if q != testo:
                 print(f"  trovato con la ricerca piu' corta: \"{q}\"")
