@@ -189,29 +189,29 @@
   "descrizione": "Acqua che scorre in un canale",
   "fonte_richiesta": "pixabay_video",
   "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2022/05/31/118816-715736327_large.mp4",
-  "larghezza": 1920,
-  "altezza": 1080,
-  "durata": 5,
-  "autore": "hirken8",
-  "pagina": "https://pixabay.com/videos/id-118816/",
+  "url": "https://cdn.pixabay.com/video/2023/06/28/169249-840702546_large.mp4",
+  "larghezza": 4096,
+  "altezza": 2160,
+  "durata": 30,
+  "autore": "Leolo212",
+  "pagina": "https://pixabay.com/videos/id-169249/",
   "licenza": "Pixabay Content License",
   "fonte": "Pixabay",
   "file": "i5.mp4",
   "alternative": [
    {
-    "pagina": "https://pixabay.com/videos/id-10785/",
-    "autore": "Coverr-Free-Footage",
+    "pagina": "https://pixabay.com/videos/id-47213/",
+    "autore": "Ambient_Nature_Atmosphere",
     "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://pixabay.com/videos/id-94418/",
-    "autore": "Animationpicture",
+    "pagina": "https://pixabay.com/videos/id-158229/",
+    "autore": "JayShawflybydrones",
     "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://pixabay.com/videos/id-216013/",
-    "autore": "baranova_n",
+    "pagina": "https://pixabay.com/videos/id-287510/",
+    "autore": "Thamnguyen_TBVN",
     "licenza": "Pixabay Content License"
    }
   ]
@@ -219,35 +219,9 @@
  {
   "id": "i6",
   "scena": "03-ingegneria",
-  "descrizione": "Piscina, per il paragone delle 40 piscine",
-  "fonte_richiesta": "pixabay_video",
-  "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2024/10/20/237279_large.mp4",
-  "larghezza": 3840,
-  "altezza": 2160,
-  "durata": 23,
-  "autore": "Radds",
-  "pagina": "https://pixabay.com/videos/id-237279/",
-  "licenza": "Pixabay Content License",
-  "fonte": "Pixabay",
-  "file": "i6.mp4",
-  "alternative": [
-   {
-    "pagina": "https://pixabay.com/videos/id-6394/",
-    "autore": "Coverr-Free-Footage",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-40289/",
-    "autore": "Peggy_Marco",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-25907/",
-    "autore": "Engin_Akyurt",
-    "licenza": "Pixabay Content License"
-   }
-  ]
+  "descrizione": "40 piscine olimpioniche che si riempiono una dopo l'altra (animazione)",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "i7",
@@ -547,18 +521,8 @@
  {
   "id": "f2",
   "scena": "06-chiusura",
-  "descrizione": "Moneta lanciata in una fontana",
-  "fonte_richiesta": "pixabay_video",
-  "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2026/02/06/332891_large.mp4",
-  "larghezza": 2160,
-  "altezza": 3840,
-  "durata": 12,
-  "autore": "TonyDias7",
-  "pagina": "https://pixabay.com/videos/id-332891/",
-  "licenza": "Pixabay Content License",
-  "fonte": "Pixabay",
-  "file": "f2.mp4",
-  "alternative": []
+  "descrizione": "Ralenti della clip g2 (Fontana di Trevi) con il testo finale",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  }
 ]
