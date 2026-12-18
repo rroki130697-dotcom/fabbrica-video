@@ -5,30 +5,30 @@
   "descrizione": "Inquadratura dal basso della monumentale cupola della Basilica della Salute a Venezia",
   "fonte_richiesta": "wikimedia",
   "tipo": "foto",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Dome_of_Cappella_Paolina_in_Santa_Maria_Maggiore_%28Roma%29.jpg/1920px-Dome_of_Cappella_Paolina_in_Santa_Maria_Maggiore_%28Roma%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "larghezza": 4555,
-  "altezza": 3595,
-  "autore": "Sconosciuto",
-  "titolo": "Dome of Cappella Paolina in Santa Maria Maggiore (Roma).jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Dome_of_Cappella_Paolina_in_Santa_Maria_Maggiore_(Roma).jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%28Venice%29_-_Santa_Maria_della_Salute_-_Le_due_cupole_e_i_due_campanili.jpg/1920px-%28Venice%29_-_Santa_Maria_della_Salute_-_Le_due_cupole_e_i_due_campanili.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 11518,
+  "altezza": 7730,
+  "autore": "Didier Descouens",
+  "titolo": "(Venice) - Santa Maria della Salute - Le due cupole e i due campanili.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:(Venice)_-_Santa_Maria_della_Salute_-_Le_due_cupole_e_i_due_campanili.jpg",
   "licenza": "CC BY-SA 4.0",
   "fonte": "Wikimedia Commons",
   "file": "r001.jpg",
   "alternative": [
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Wreck_of_Cabo_de_Santa_Maria,_2010_December_-_4.jpg",
-    "autore": "Ximonic (Simo Räsänen)",
-    "licenza": "CC BY-SA 4.0"
+    "pagina": "https://commons.wikimedia.org/wiki/File:Venice,_Santa_Maria_della_Salute_-_12775048934.jpg",
+    "autore": "bradhostetler",
+    "licenza": "CC BY 2.0"
    },
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Santa_Maria_della_Pace_altare_Presentazione_al_tempio_Batoni_Brescia.jpg",
-    "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
-    "licenza": "CC BY-SA 3.0"
+    "pagina": "https://commons.wikimedia.org/wiki/File:Venice,_Santa_Maria_della_Salute_-_12774777563.jpg",
+    "autore": "bradhostetler",
+    "licenza": "CC BY 2.0"
    },
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_de_Huerta_Almacen.jpg",
-    "autore": "Willtron",
-    "licenza": "CC BY-SA 3.0"
+    "pagina": "https://commons.wikimedia.org/wiki/File:Venice,_Santa_Maria_della_Salute_-_12775038544.jpg",
+    "autore": "bradhostetler",
+    "licenza": "CC BY 2.0"
    }
   ]
  },
@@ -466,7 +466,33 @@
   "scena": "03-come-funziona",
   "descrizione": "Dipinto d'epoca raffigurante Venezia devastata dalla peste del 1630",
   "fonte_richiesta": "wikimedia",
-  "fonte": "da trovare"
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Peste_del_1630_a_Venezia%2C_Bozzetto_-_Zanchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 1676,
+  "altezza": 1258,
+  "autore": "Antonio Zanchi",
+  "titolo": "Peste del 1630 a Venezia, Bozzetto - Zanchi.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Peste_del_1630_a_Venezia,_Bozzetto_-_Zanchi.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r029.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:La_Peste_del_1630_(dettaglio_tela_sinistra)_-_Zanchi.jpg",
+    "autore": "Antonio Zanchi",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Francesco_guardi,_il_doge_di_venezia_si_reca_alla_salute_nell%27anniversario_della_fine_della_peste_del_21_nov_1630,_1775-80_ca..JPG",
+    "autore": "Sailko",
+    "licenza": "CC BY 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Antonio_zanchi,_la_peste,_1666.jpg",
+    "autore": "Sailko",
+    "licenza": "CC BY 3.0"
+   }
+  ]
  },
  {
   "id": "r030",
@@ -481,30 +507,30 @@
   "descrizione": "Ritratto o incisione architettonica d'epoca legata all'architetto Baldassare Longhena",
   "fonte_richiesta": "wikimedia",
   "tipo": "foto",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Frari_%28Venice%29_nave_left_-_Monument_to_Doge_Giovanni_Pesaro.jpg/1920px-Frari_%28Venice%29_nave_left_-_Monument_to_Doge_Giovanni_Pesaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "larghezza": 3888,
-  "altezza": 5776,
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Santa_Maria_della_Salute_%28Venice%29_-_Main_altar.jpg/1920px-Santa_Maria_della_Salute_%28Venice%29_-_Main_altar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 4678,
+  "altezza": 5700,
   "autore": "Didier Descouens",
-  "titolo": "Frari (Venice) nave left - Monument to Doge Giovanni Pesaro.jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Frari_(Venice)_nave_left_-_Monument_to_Doge_Giovanni_Pesaro.jpg",
+  "titolo": "Santa Maria della Salute (Venice) - Main altar.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_(Venice)_-_Main_altar.jpg",
   "licenza": "CC BY-SA 4.0",
   "fonte": "Wikimedia Commons",
   "file": "r031.jpg",
   "alternative": [
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_degli_Scalzi_(Venice)_-_Cappella_Mora.jpg",
-    "autore": "Didier Descouens",
-    "licenza": "CC BY-SA 4.0"
-   },
-   {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Maria_Gloriosa_dei_Frari_-_The_monument_to_Doge_Giovanni_Pesaro.JPG",
-    "autore": "Divot",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Chiesa_di_S._Maria_della_Salute_Architettura_di_Baldisera_Longhena.jpg",
+    "autore": "Ughi, Lodovico (16..-17..). Cartographe. Dédicateur",
     "licenza": "Public domain"
    },
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Venezia_Basilica_Santa_Maria_Gloriosa_dei_Frari_Innen_Denkmal_des_Dogen_Giovanni_Pesaro_1.jpg",
-    "autore": "Zairon",
-    "licenza": "CC BY-SA 4.0"
+    "pagina": "https://commons.wikimedia.org/wiki/File:Josse_le_court_su_disegno_di_Baldassare_Longhena,_altare_della_chiesa_della_salute,_1660-80_ca..JPG",
+    "autore": "Sailko",
+    "licenza": "CC BY 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_Della_Salute_(8614779068).jpg",
+    "autore": "Peter Broster",
+    "licenza": "CC BY 2.0"
    }
   ]
  },
@@ -618,16 +644,32 @@
   "descrizione": "Incisione antica di un battipalo tradizionale in legno azionato da operai e contrappeso",
   "fonte_richiesta": "wikimedia",
   "tipo": "foto",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Group_of_animals_group_of_animals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "larghezza": 1050,
-  "altezza": 788,
-  "autore": "Sebastian Münster",
-  "titolo": "Group of animals group of animals.jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Group_of_animals_group_of_animals.jpg",
-  "licenza": "Public domain",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Caterpillar_385C_L_with_Junttan_pile_driver_%28owner_Cofra%29_p3.JPG/1920px-Caterpillar_385C_L_with_Junttan_pile_driver_%28owner_Cofra%29_p3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 3142,
+  "altezza": 2362,
+  "autore": "AlfvanBeem",
+  "titolo": "Caterpillar 385C L with Junttan pile driver (owner Cofra) p3.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Caterpillar_385C_L_with_Junttan_pile_driver_(owner_Cofra)_p3.JPG",
+  "licenza": "CC0",
   "fonte": "Wikimedia Commons",
   "file": "r038.jpg",
-  "alternative": []
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:ABI_TM_13-16_SL_Pile_Driver,_June_2021.jpg",
+    "autore": "Fletcher",
+    "licenza": "CC BY 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Prinses_Margriettunnel_(Aquaduct)_18-06-2023._(d.j.b.)_04.jpg",
+    "autore": "Dominicus Johannes Bergsma",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Prinses_Margriettunnel_(Aquaduct)_28-07-2024._(actm.)_16.jpg",
+    "autore": "Agnes Monkelbaan",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
  },
  {
   "id": "r039",
