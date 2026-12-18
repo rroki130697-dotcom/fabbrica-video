@@ -297,7 +297,7 @@ def main():
     d = durata(finale)
     try:
         ff("-i", str(finale), "-vf", f"fps=6.6/{d:.2f},scale=640:360,tile=3x2,format=yuvj420p", "-frames:v", "1",
-           "-q:v", "3", "-update", "1", str(base / "video" / "provino.jpg"))
+           "-q:v", "3", str(base / "video" / "provino.jpg"))
     except subprocess.CalledProcessError:
         print("  provino non creato (il video e' comunque pronto)")
     shutil.rmtree(lavoro)
