@@ -12,29 +12,29 @@
   "descrizione": "Fontana di Trevi con turisti, acqua che cade",
   "fonte_richiesta": "pixabay_video",
   "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2021/08/16/85339-590730585_large.mp4",
+  "url": "https://cdn.pixabay.com/video/2022/03/22/111615-692613009_large.mp4",
   "larghezza": 1920,
   "altezza": 1080,
-  "durata": 15,
-  "autore": "AlexKopeykin",
-  "pagina": "https://pixabay.com/videos/id-85339/",
+  "durata": 20,
+  "autore": "fabionegozio",
+  "pagina": "https://pixabay.com/videos/id-111615/",
   "licenza": "Pixabay Content License",
   "fonte": "Pixabay",
   "file": "g2.mp4",
   "alternative": [
    {
-    "pagina": "https://pixabay.com/videos/id-85338/",
-    "autore": "AlexKopeykin",
+    "pagina": "https://pixabay.com/videos/id-127669/",
+    "autore": "ghasoub",
     "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://pixabay.com/videos/id-33241/",
-    "autore": "caelan",
+    "pagina": "https://pixabay.com/videos/id-111605/",
+    "autore": "fabionegozio",
     "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://pixabay.com/videos/id-39778/",
-    "autore": "P_Wagenmakers",
+    "pagina": "https://pixabay.com/videos/id-130201/",
+    "autore": "VisualArtistFrame",
     "licenza": "Pixabay Content License"
    }
   ]
@@ -85,32 +85,16 @@
   "descrizione": "Acquedotto romano, ripresa ampia",
   "fonte_richiesta": "pixabay_video",
   "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2022/07/31/126231-735976653_large.mp4",
+  "url": "https://cdn.pixabay.com/video/2023/02/07/149700-796873457_large.mp4",
   "larghezza": 1920,
   "altezza": 1080,
-  "durata": 29,
-  "autore": "Matthias_Groeneveld",
-  "pagina": "https://pixabay.com/videos/id-126231/",
+  "durata": 60,
+  "autore": "davide_giordani",
+  "pagina": "https://pixabay.com/videos/id-149700/",
   "licenza": "Pixabay Content License",
   "fonte": "Pixabay",
   "file": "a2.mp4",
-  "alternative": [
-   {
-    "pagina": "https://pixabay.com/videos/id-8026/",
-    "autore": "glorydays2012pro",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-149700/",
-    "autore": "davide_giordani",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-1563/",
-    "autore": "Peggy_Marco",
-    "licenza": "Pixabay Content License"
-   }
-  ]
+  "alternative": []
  },
  {
   "id": "a3",
@@ -205,29 +189,29 @@
   "descrizione": "Acqua che scorre in un canale",
   "fonte_richiesta": "pixabay_video",
   "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2024/06/09/216013_large.mp4",
+  "url": "https://cdn.pixabay.com/video/2022/05/31/118816-715736327_large.mp4",
   "larghezza": 1920,
   "altezza": 1080,
-  "durata": 20,
-  "autore": "baranova_n",
-  "pagina": "https://pixabay.com/videos/id-216013/",
+  "durata": 5,
+  "autore": "hirken8",
+  "pagina": "https://pixabay.com/videos/id-118816/",
   "licenza": "Pixabay Content License",
   "fonte": "Pixabay",
   "file": "i5.mp4",
   "alternative": [
    {
-    "pagina": "https://pixabay.com/videos/id-126224/",
-    "autore": "Matthias_Groeneveld",
+    "pagina": "https://pixabay.com/videos/id-10785/",
+    "autore": "Coverr-Free-Footage",
     "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://pixabay.com/videos/id-126234/",
-    "autore": "Matthias_Groeneveld",
+    "pagina": "https://pixabay.com/videos/id-94418/",
+    "autore": "Animationpicture",
     "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://pixabay.com/videos/id-7452/",
-    "autore": "Espace-Aventures",
+    "pagina": "https://pixabay.com/videos/id-216013/",
+    "autore": "baranova_n",
     "licenza": "Pixabay Content License"
    }
   ]
@@ -254,13 +238,13 @@
     "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://pixabay.com/videos/id-25907/",
-    "autore": "Engin_Akyurt",
+    "pagina": "https://pixabay.com/videos/id-40289/",
+    "autore": "Peggy_Marco",
     "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://pixabay.com/videos/id-13459/",
-    "autore": "Citor3",
+    "pagina": "https://pixabay.com/videos/id-25907/",
+    "autore": "Engin_Akyurt",
     "licenza": "Pixabay Content License"
    }
   ]
@@ -468,29 +452,24 @@
   "descrizione": "La fontana oggi",
   "fonte_richiesta": "pixabay_video",
   "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2021/08/16/85338-590730584_large.mp4",
-  "larghezza": 1920,
-  "altezza": 1080,
-  "durata": 12,
-  "autore": "AlexKopeykin",
-  "pagina": "https://pixabay.com/videos/id-85338/",
+  "url": "https://cdn.pixabay.com/video/2022/08/12/127669-739144713_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 31,
+  "autore": "ghasoub",
+  "pagina": "https://pixabay.com/videos/id-127669/",
   "licenza": "Pixabay Content License",
   "fonte": "Pixabay",
   "file": "o2.mp4",
   "alternative": [
    {
-    "pagina": "https://pixabay.com/videos/id-107240/",
-    "autore": "mootlak",
+    "pagina": "https://pixabay.com/videos/id-111605/",
+    "autore": "fabionegozio",
     "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://pixabay.com/videos/id-163160/",
-    "autore": "livesmart",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-46343/",
-    "autore": "caelan",
+    "pagina": "https://pixabay.com/videos/id-130201/",
+    "autore": "VisualArtistFrame",
     "licenza": "Pixabay Content License"
    }
   ]
@@ -501,29 +480,19 @@
   "descrizione": "Piazza Navona",
   "fonte_richiesta": "pixabay_video",
   "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2020/03/04/33241-395657683_large.mp4",
+  "url": "https://cdn.pixabay.com/video/2022/03/22/111616-692613010_large.mp4",
   "larghezza": 1920,
   "altezza": 1080,
-  "durata": 16,
-  "autore": "caelan",
-  "pagina": "https://pixabay.com/videos/id-33241/",
+  "durata": 26,
+  "autore": "fabionegozio",
+  "pagina": "https://pixabay.com/videos/id-111616/",
   "licenza": "Pixabay Content License",
   "fonte": "Pixabay",
   "file": "o3.mp4",
   "alternative": [
    {
-    "pagina": "https://pixabay.com/videos/id-39778/",
-    "autore": "P_Wagenmakers",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-33239/",
-    "autore": "caelan",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-110731/",
-    "autore": "rocky789",
+    "pagina": "https://pixabay.com/videos/id-114408/",
+    "autore": "fabionegozio",
     "licenza": "Pixabay Content License"
    }
   ]
@@ -581,31 +550,15 @@
   "descrizione": "Moneta lanciata in una fontana",
   "fonte_richiesta": "pixabay_video",
   "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2020/03/30/34616-402679736_large.mp4",
-  "larghezza": 1920,
-  "altezza": 1080,
-  "durata": 7,
-  "autore": "Monoar_CGI_Artist",
-  "pagina": "https://pixabay.com/videos/id-34616/",
+  "url": "https://cdn.pixabay.com/video/2026/02/06/332891_large.mp4",
+  "larghezza": 2160,
+  "altezza": 3840,
+  "durata": 12,
+  "autore": "TonyDias7",
+  "pagina": "https://pixabay.com/videos/id-332891/",
   "licenza": "Pixabay Content License",
   "fonte": "Pixabay",
   "file": "f2.mp4",
-  "alternative": [
-   {
-    "pagina": "https://pixabay.com/videos/id-85339/",
-    "autore": "AlexKopeykin",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-85338/",
-    "autore": "AlexKopeykin",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-12923/",
-    "autore": "QuinceCreative",
-    "licenza": "Pixabay Content License"
-   }
-  ]
+  "alternative": []
  }
 ]
