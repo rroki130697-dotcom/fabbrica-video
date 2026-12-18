@@ -1,4 +1,4 @@
-"""Agente Archivista — Fabbrica Video.
+"""YtB.Vid. -AI Archivista — agente Archivista.
 
 Per ogni ripresa della regia cerca materiale libero, lo scarica e registra la licenza:
   - pixabay_video / pixabay_foto -> Pixabay (chiave PIXABAY_API_KEY nei Secrets)
@@ -28,7 +28,7 @@ from pathlib import Path
 
 import requests
 
-UA = {"User-Agent": "FabbricaVideo/1.0 (https://github.com/rroki130697-dotcom/fabbrica-video)"}
+UA = {"User-Agent": "YtBVid-AI/1.0 (https://github.com/rroki130697-dotcom/fabbrica-video)"}
 PIXABAY_VIDEO = "https://pixabay.com/api/videos/"
 PIXABAY_FOTO = "https://pixabay.com/api/"
 COMMONS = "https://commons.wikimedia.org/w/api.php"

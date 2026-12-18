@@ -1,0 +1,32 @@
+{
+  "nome": "YtB.Vid. -AI",
+  "nicchia": "Grandi opere e ingegneria raccontate in italiano: come sono state costruite, come funzionano, cosa è andato storto, con un'attenzione speciale ai giganti costruiti dagli italiani",
+  "serie": ["Giganti italiani", "Fallimenti ingegneristici", "Perché non lo fanno?", "Funziona davvero?"],
+  "lingua": "it",
+  "regione": "IT",
+  "ricerche_trend": [
+    "come è stato costruito",
+    "ingegneria documentario",
+    "grandi opere italiane",
+    "fallimento ingegneristico",
+    "come funziona davvero",
+    "la più grande del mondo"
+  ],
+  "giorni_trend": 60,
+  "minimo_visualizzazioni": 20000,
+  "soglia_anomalia": 3,
+  "struttura_video": [
+    "Gancio 0-20 secondi: domanda assurda + numero che sconvolge",
+    "La risposta che tutti danno è sbagliata",
+    "Come funziona davvero, con schema animato",
+    "Colpo di scena: fallimento, costo, errore",
+    "E in Italia?",
+    "Chiusura con un numero finale"
+  ],
+  "regole": [
+    "Mai copiare titoli, testi o struttura specifica di un altro video: si prende il tipo di domanda, non il contenuto",
+    "Ogni fatto deve avere una fonte; ciò che è incerto va segnalato",
+    "Niente consigli finanziari o di investimento",
+    "Niente volti generati con l'AI di persone reali"
+  ]
+}

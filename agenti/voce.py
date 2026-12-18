@@ -1,4 +1,4 @@
-"""Agente Voce — Fabbrica Video.
+"""YtB.Vid. -AI Voce — agente Voce.
 
 Legge il file delle scene di un video, genera l'audio di ogni scena con ElevenLabs
 (con i tempi di ogni parola) e prepara:

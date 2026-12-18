@@ -1,0 +1,53 @@
+name: YtB.Vid. -AI Researcher
+
+on:
+  workflow_dispatch:
+    inputs:
+      compito:
+        description: "trend = video virali e idee · fonti = fatti con fonte per un video"
+        type: choice
+        options: [trend, fonti]
+        default: trend
+      video:
+        description: "Solo per 'fonti': nome del video (es. acquedotto_vergine)"
+        required: false
+        default: ""
+      idea:
+        description: "Solo per 'fonti': l'argomento del video"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: media
+
+jobs:
+  ricercatore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Recupera l'archivio
+        run: bash agenti/archivio.sh scarica
+      - name: Ricerca
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          COMPITO: ${{ inputs.compito }}
+          VIDEO: ${{ inputs.video }}
+          IDEA: ${{ inputs.idea }}
+        run: |
+          if [ "$COMPITO" = "trend" ]; then
+            python agenti/ricercatore.py trend
+          else
+            python agenti/ricercatore.py fonti --video "$VIDEO" --idea "$IDEA"
+          fi
+      - name: Salva nell'archivio
+        run: |
+          bash agenti/archivio.sh salva "Ricercatore - ${{ inputs.compito }} ${{ inputs.video }}"

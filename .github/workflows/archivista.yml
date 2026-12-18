@@ -1,4 +1,4 @@
-name: Agente Archivista
+name: YtB.Vid. -AI Archivista
 
 on:
   workflow_dispatch:

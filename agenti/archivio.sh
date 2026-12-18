@@ -10,8 +10,8 @@ RAMO=media
 CARTELLA=.archivio
 
 prepara() {
-  git config user.name "Fabbrica Video"
-  git config user.email "fabbrica-video@users.noreply.github.com"
+  git config user.name "YtB.Vid. -AI"
+  git config user.email "ytbvid-ai@users.noreply.github.com"
   rm -rf "$CARTELLA"
   if git fetch --depth 1 origin "$RAMO" 2>/dev/null; then
     git worktree add -q "$CARTELLA" FETCH_HEAD

@@ -1,0 +1,62 @@
+# YtB.Vid. -AI — Architettura
+
+YtB.Vid. -AI Production Studio è una fabbrica di video gestita da agenti AI. Ogni agente fa un solo lavoro, scrive il risultato nella memoria condivisa e il Cervello (YtB.Vid. -AI Brain) decide chi lavora dopo. L'utente interviene solo nei punti "Tocca a te" e sul video finito.
+
+## Scelte tecniche
+
+| Pezzo | Scelta | Perché |
+| --- | --- | --- |
+| Lavoratori (agenti) | Python su **GitHub Actions** | Gratis, con ffmpeg, niente server da tenere acceso |
+| Memoria persistente e coda | **Supabase (PostgreSQL)** | Produzioni, compiti, risultati degli agenti, idee; la coda è una tabella |
+| File (audio, clip, immagini) | Ramo `media` del repository | Gratis; da spostare su Supabase Storage o R2 oltre ~1 GB |
+| Cervello | Funzione di orchestrazione + `pg_cron` su Supabase | Legge la coda, avvia l'agente giusto, gestisce errori e ripetizioni |
+| AI testo | **Anthropic API** (Claude), con ricerca web per le fonti | Un solo fornitore da pagare e controllare; OpenAI solo se serve |
+| Voce | ElevenLabs | Già operativo |
+| Immagini | Pixabay + Wikimedia Commons | Già operativo, licenze registrate |
+| Montaggio | ffmpeg (poi Remotion per le grafiche) | Gira su GitHub Actions |
+| Dashboard | Next.js + React + TypeScript, statico | Legge Supabase in tempo reale; ospitato gratis |
+
+**Rimandati, non scartati:** FastAPI e Docker. Servono quando ci sarà un server sempre acceso (per esempio rendering pesanti o più canali). Oggi aggiungerebbero costi e manutenzione senza fare niente che GitHub Actions e Supabase non facciano già.
+
+## La squadra (ordine del giro)
+
+| # | Agente | Entra | Esce | Stato |
+| --- | --- | --- | --- | --- |
+| 0 | Cervello | Coda dei compiti | Avvia l'agente successivo | da fare |
+| 1 | Ricercatore | Nicchia del canale | Video anomali, schemi virali, idee; poi fatti con fonti | in costruzione |
+| 2 | Sceneggiatore | Idea + ricerca | Copione in 6 parti, diviso in scene | da fare |
+| 3 | Regista | Copione | Riprese per scena, titolo, miniatura | da fare |
+| 4 | Voce | Copione | MP3 per scena + tempi parola per parola | **operativo** |
+| 5 | Archivista | Regia | Foto e clip con licenze, crediti, provino | **operativo** |
+| 6 | Montatore | Voce + archivio + regia | Video 16:9 | da fare |
+| 7 | Controllo qualità | Tutto | Esito e correzioni, rimanda indietro se serve | da fare |
+| 8 | Regista YouTube | Video | Capitoli, scelta dei momenti per gli Short | da fare |
+| 9 | Copywriter YouTube | Copione + ricerca | Titoli, descrizione con fonti e crediti, tag | da fare |
+| 10 | Ottimizzatore YouTube | Titoli + miniature | Varianti per il test A/B, orario di pubblicazione | da fare |
+| 11 | Editor TikTok | Video + tempi | 3 clip 9:16 rifatte, non ritagliate | da fare |
+| 12 | Copywriter TikTok | Clip | Testi a schermo, caption, hashtag | da fare |
+| 13 | Editor Instagram | Video + tempi | Reel 9:16 e carosello | da fare |
+| 14 | Copywriter Instagram | Reel | Didascalie, storie | da fare |
+
+Dopo il Controllo qualità, i rami YouTube, TikTok e Instagram lavorano **in parallelo**.
+
+## Regole
+
+- Ogni agente legge e scrive solo file JSON con un formato fisso: è il contratto tra agenti.
+- Nessun dato simulato per dichiarare un'integrazione operativa: un agente è "operativo" solo dopo un'esecuzione reale riuscita.
+- Le chiavi stanno solo nei Secrets di GitHub e di Supabase.
+- Ogni agente non rifà il lavoro già fatto, a meno che non lo si chieda (risparmio crediti).
+- Punti "Tocca a te": scelta dell'idea, approvazione del copione, video finito.
+
+## Fasi
+
+1. Analisi ✅
+2. Architettura ✅ (questo documento)
+3. Infrastruttura: progetto Supabase, tabelle, chiavi
+4. Cervello
+5. Ricercatore
+6. Squadra di produzione (Sceneggiatore → Controllo qualità)
+7. Squadre social
+8. Dashboard
+9. Automazione giornaliera
+10. Test e ottimizzazione, con quattro revisioni: codice, architettura, funzionalità, affidabilità e sicurezza

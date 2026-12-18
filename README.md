@@ -1,14 +1,14 @@
-# Fabbrica Video
+# YtB.Vid. -AI Production Studio
 
-Agenti che producono i video del canale. Ogni agente fa un solo lavoro e passa il risultato al successivo.
+Fabbrica di video gestita da una squadra di agenti AI: ricerca, copione, regia, voce, immagini, montaggio, controllo qualità e versioni per YouTube, TikTok e Instagram. L'architettura completa è in [ARCHITETTURA.md](ARCHITETTURA.md).
 
 | Cartella | Contenuto |
 | --- | --- |
-| `agenti/` | il codice degli agenti: Voce, Archivista |
-| `regia/` | per ogni video, le immagini da cercare scena per scena |
+| `agenti/` | il codice degli agenti (YtB.Vid. -AI Agents) |
+| `config/canale.json` | nicchia, serie, struttura fissa e regole del canale |
 | `voce/` | i copioni divisi in scene, uno per video |
-| `.github/workflows/` | i pulsanti che fanno partire gli agenti su GitHub |
+| `regia/` | per ogni video, le immagini da cercare scena per scena |
+| `.github/workflows/` | i pulsanti che avviano gli agenti su GitHub |
 
-Le chiavi (ElevenLabs, Pexels, Claude) stanno **solo** nei Secrets di GitHub, mai nei file.
-
-I file prodotti (audio, immagini, clip) stanno nel ramo `media`, non qui.
+Le chiavi (ElevenLabs, Pixabay, YouTube, Anthropic) stanno **solo** nei Secrets di GitHub, mai nei file.
+I file prodotti (ricerche, audio, immagini, clip) stanno nel ramo `media`.
