@@ -13,7 +13,7 @@
   "titoli": [
     "Perché Venezia non sprofonda sui tronchi di legno?",
     "Il segreto ingegneristico sotto i palazzi di Venezia",
-    "Come reggono milioni di pali di legno sotto Venezia?"
+    "Come reggono i pali di legno sotto Venezia?"
   ],
   "testo_miniatura": [
     "IL SEGRETO SOTTO VENEZIA",
@@ -25,7 +25,7 @@
     {
       "id": "01-gancio",
       "titolo": "La città costruita sul fango",
-      "testo": "Immagina di voler costruire una cattedrale monumentale in pietra, pesante decine di migliaia di tonnellate, con una cupola che poggia su un tamburo largo più di ventuno metri e mezzo. Ora immagina di farlo senza avere un solo centimetro quadrato di roccia solida sotto i piedi, ma soltanto fango, melma e acqua salmastra.\n\nCome fondamenta, decidi di usare dei semplici tronchi d'albero con una punta spessa appena tra i dieci e i venti centimetri. Ne pianti una foresta intera a testa in giù, dentro la laguna, e sopra ci tiri su palazzi, ponti e basiliche.\n\nQuesto è esattamente il modo in cui è nata Venezia, distribuita su circa centoventi isole consolidate dall'ingegno umano. Secondo le leggi elementari della fisica e della biologia che impariamo a scuola, il legno a contatto con l'acqua marcisce e il fango cede. Eppure queste strutture sono ancora lì dopo centinaia di anni.\n\nCom'è possibile che milioni di tronchi conficcati nella fanghiglia non siano marciti nel giro di pochi decenni? E come fanno dei bastoni di legno a non sprofondare sotto il peso mostruoso del marmo?",
+      "testo": "Immagina di voler costruire una cattedrale monumentale in pietra, con una cupola che poggia su un tamburo largo più di ventuno metri e mezzo. Ora immagina di farlo senza avere un solo centimetro quadrato di roccia solida sotto i piedi, ma soltanto fango, melma e acqua salmastra.\n\nCome fondamenta, decidi di usare dei semplici tronchi d'albero con una punta spessa appena tra i dieci e i venti centimetri. Ne pianti una foresta intera a testa in giù, dentro la laguna, e sopra ci tiri su palazzi, ponti e basiliche.\n\nQuesto è esattamente il modo in cui è nata Venezia, distribuita su circa centoventi isole consolidate dall'ingegno umano. Secondo le leggi elementari della fisica e della biologia che impariamo a scuola, il legno a contatto con l'acqua marcisce e il fango cede. Eppure queste strutture sono ancora lì dopo centinaia di anni.\n\nCom'è possibile che un gran numero di tronchi conficcati nella fanghiglia non siano marciti nel giro di pochi decenni? E come fanno dei bastoni di legno a non sprofondare sotto il peso mostruoso del marmo?",
       "immagini": [
         "Visuale aerea cinematografica di Venezia e del Canal Grande all'alba",
         "Spaccato 3D che scende sotto il pelo dell'acqua mostrando le fondamenta invisibili",
@@ -46,7 +46,7 @@
     {
       "id": "03-come-funziona",
       "titolo": "La doppia fisica della palificata",
-      "testo": "Per capire come funziona davvero, dobbiamo guardare alla geotecnica dei pali di fondazione profonda. Una tecnica antichissima, documentata fin dalla preistoria, che i veneziani hanno portato al massimo livello.\n\nQuando un palo di legno viene conficcato nel terreno, non lavora solo per appoggio di punta. Non è semplicemente una colonna che tocca uno strato resistente sul fondo. Certo, la punta da dieci a venti centimetri penetra fino a strati di terreno più compatti, ma una parte determinante del carico viene sostenuta dall'attrito laterale.\n\nImmagina di infilare un bastoncino levigato in un blocco di argilla bagnata: all'inizio scivola, ma più va a fondo, più il fango compresso attorno alla corteccia lo stringe in una morsa. È la superficie del fusto del tronco che sfrega contro il fango denso, distribuendo l'enorme peso dell'edificio non su un unico punto, ma lungo tutta la lunghezza del palo.\n\nCentoventi isole sono state letteralmente cucite insieme e consolidate da questa selva invisibile, attraversate da centocinquantotto canali minori che regolano il flusso delle maree attorno al Canal Grande.\n\nL'esempio più grandioso di questa sfida ingegneristica è la Basilica di Santa Maria della Salute. Nel 1630 la città è in ginocchio a causa di una spaventosa epidemia di peste. Le fonti storiche divergono sul bilancio: secondo alcune cronache le vittime furono quarantaseimila all'interno della città e novantaquattromila nelle lagune, mentre altre stime parlano di ben ottantamila morti a Venezia e seicentomila nell'intero territorio della Serenissima.\n\nIl ventidue ottobre 1630 il patriarca Tiepolo e il Senato fanno un voto solenne: se l'epidemia cesserà, erigeranno una chiesa votiva senza precedenti. L'anno seguente, nel 1631, viene demolito il complesso religioso alla Punta da Màr e si apre il cantiere affidato all'architetto Baldassare Longhena. Per sostenere quella mole titanica, viene avviata una bonifica colossale con l'infissione nel terreno di un numero immenso di pali.\n\nI lavori furono così ciclopici che richiesero mezzo secolo. Sulla data esatta di conclusione le fonti si dividono: secondo la storiografia anglosassone fu terminata nel 1681, l'anno prima della morte di Longhena, mentre altre fonti documentano la solenne benedizione del patriarca Alvise Sagredo il nove novembre 1687.\n\nIl legno è rimasto l'unico padrone assoluto delle fondazioni lagunari fino al 1897, quando l'ingegnere Hennebique introdusse per la prima volta i pali in calcestruzzo armato. Ma piantare milioni di pali di legno non era una passeggiata. Anzi, c'era un pericolo distruttivo nascosto che rischiava di distruggere l'opera prima ancora di iniziare.",
+      "testo": "Per capire come funziona davvero, dobbiamo guardare alla geotecnica dei pali di fondazione profonda. Una tecnica antichissima, documentata fin dalla preistoria, che i veneziani hanno portato al massimo livello.\n\nQuando un palo di legno viene conficcato nel terreno, non lavora solo per appoggio di punta. Non è semplicemente una colonna che tocca uno strato resistente sul fondo. Certo, la punta da dieci a venti centimetri penetra fino a strati di terreno più compatti, ma una parte determinante del carico viene sostenuta dall'attrito laterale.\n\nImmagina di infilare un bastoncino levigato in un blocco di argilla bagnata: all'inizio scivola, ma più va a fondo, più il fango compresso attorno alla corteccia lo stringe in una morsa. È la superficie del fusto del tronco che sfrega contro il fango denso, distribuendo l'enorme peso dell'edificio non su un unico punto, ma lungo tutta la lunghezza del palo.\n\nCentoventi isole sono state letteralmente cucite insieme e consolidate da questa selva invisibile, attraversate da centocinquantotto canali minori che regolano il flusso delle maree attorno al Canal Grande.\n\nL'esempio più grandioso di questa sfida ingegneristica è la Basilica di Santa Maria della Salute. Nel 1630 la città è in ginocchio a causa di una spaventosa epidemia di peste. Le fonti storiche divergono sul bilancio: secondo alcune cronache le vittime furono quarantaseimila all'interno della città e novantaquattromila nelle lagune, mentre altre stime parlano di ben ottantamila morti a Venezia e seicentomila nell'intero territorio della Serenissima.\n\nIl ventidue ottobre 1630 il patriarca Tiepolo e il Senato fanno un voto solenne: se l'epidemia cesserà, erigeranno una chiesa votiva senza precedenti. L'anno seguente, nel 1631, viene demolito il complesso religioso alla Punta da Màr e si apre il cantiere affidato all'architetto Baldassare Longhena. Per sostenere quella mole titanica, viene avviata una bonifica colossale con l'infissione nel terreno di un numero immenso di pali.\n\nI lavori furono così ciclopici che richiesero mezzo secolo. Sulla data esatta di conclusione le fonti si dividono: secondo la storiografia anglosassone fu terminata nel 1681, l'anno prima della morte di Longhena, mentre altre fonti documentano la solenne benedizione del patriarca Alvise Sagredo il nove novembre 1687.\n\nIl legno è rimasto l'unico padrone assoluto delle fondazioni lagunari fino al 1897, quando l'ingegnere Hennebique introdusse per la prima volta i pali in calcestruzzo armato. Ma piantare un gran numero di pali di legno non era una passeggiata. Anzi, c'era un pericolo distruttivo nascosto che rischiava di distruggere l'opera prima ancora di iniziare.",
       "immagini": [
         "Animazione 3D della geotecnica: frecce che mostrano la forza d'attrito laterale lungo il fusto del palo e la resistenza di punta sul fondale",
         "Mappa animata delle circa 120 isole storiche e dei 158 canali minori attorno al Canal Grande",
@@ -224,9 +224,9 @@
     }
   ],
   "descrizione": "Come fa una città monumentale come Venezia a restare in piedi su milioni di tronchi di legno senza marcire né sprofondare nella laguna? Dalle fondazioni della Basilica della Salute ai segreti geotecnici dell'attrito laterale, scopriamo l'incredibile ingegneria sotterranea che ha reso possibile l'impossibile.",
-  "parole": 1404,
-  "minuti": 9.4,
-  "caratteri": 9259,
+  "parole": 1402,
+  "minuti": 9.3,
+  "caratteri": 9231,
   "video": "venezia_tronchi",
   "fonti": [
     {
@@ -285,5 +285,15 @@
     }
   ],
   "controlli": [],
-  "approvato": false
+  "approvato": true,
+  "controllo_qualita": {
+    "esito": "approvato",
+    "voti": {
+      "gancio": 9,
+      "ritmo": 9,
+      "chiarezza": 9,
+      "accuratezza": 8
+    },
+    "correzioni_applicate": 4
+  }
 }

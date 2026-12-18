@@ -1,0 +1,39 @@
+{
+  "video": "venezia_tronchi",
+  "tentativo": 1,
+  "esito": "approvato",
+  "voti": {
+    "gancio": 9,
+    "ritmo": 9,
+    "chiarezza": 9,
+    "accuratezza": 8
+  },
+  "giudizio": "Copione molto efficace, ben ritmato e capace di rispondere chiaramente a tutti i quesiti aperti nel gancio spiegando sia la parte geotecnica che quella storica.\nServono solo piccole rettifiche per eliminare la quantificazione non certificata dei pali totali e del peso della cattedrale.",
+  "correzioni_applicate": [
+    {
+      "dove": "titoli",
+      "vecchia": "Come reggono milioni di pali di legno sotto Venezia?",
+      "nuova": "Come reggono i pali di legno sotto Venezia?",
+      "motivo": "La ricerca non fornisce la stima globale dei 'milioni di pali' sotto l'intera città (dato espressamente citato tra gli elementi non verificati)."
+    },
+    {
+      "dove": "01-gancio",
+      "vecchia": "Immagina di voler costruire una cattedrale monumentale in pietra, pesante decine di migliaia di tonnellate, con una cupola che poggia su un tamburo largo più di ventuno metri e mezzo.",
+      "nuova": "Immagina di voler costruire una cattedrale monumentale in pietra, con una cupola che poggia su un tamburo largo più di ventuno metri e mezzo.",
+      "motivo": "La ricerca attesta il diametro del tamburo (21,55 m), ma non menziona il peso dell'edificio."
+    },
+    {
+      "dove": "01-gancio",
+      "vecchia": "Com'è possibile che milioni di tronchi conficcati nella fanghiglia non siano marciti nel giro di pochi decenni? E come fanno dei bastoni di legno a non sprofondare sotto il peso mostruoso del marmo?",
+      "nuova": "Com'è possibile che un gran numero di tronchi conficcati nella fanghiglia non siano marciti nel giro di pochi decenni? E come fanno dei bastoni di legno a non sprofondare sotto il peso mostruoso del marmo?",
+      "motivo": "Sostituito 'milioni di tronchi' con la formulazione della ricerca ('gran numero di pali'), dato che la stima in milioni non è presente nel documento."
+    },
+    {
+      "dove": "03-come-funziona",
+      "vecchia": "Ma piantare milioni di pali di legno non era una passeggiata. Anzi, c'era un pericolo distruttivo nascosto che rischiava di distruggere l'opera prima ancora di iniziare.",
+      "nuova": "Ma piantare un gran numero di pali di legno non era una passeggiata. Anzi, c'era un pericolo distruttivo nascosto che rischiava di distruggere l'opera prima ancora di iniziare.",
+      "motivo": "Rettificato il riferimento non verificato ai 'milioni di pali'."
+    }
+  ],
+  "problemi_gravi": []
+}
