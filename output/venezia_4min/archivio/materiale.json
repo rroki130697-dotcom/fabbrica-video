@@ -1,0 +1,453 @@
+[
+ {
+  "id": "r001",
+  "scena": "01-gancio",
+  "descrizione": "Veduta dal Canal Grande della maestosa cupola barocca della Basilica di Santa Maria della Salute.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r002",
+  "scena": "01-gancio",
+  "descrizione": "Numero dinamico a schermo intero con silhouette di tronchi d'albero stilizzati conficcati nel fondale.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r003",
+  "scena": "01-gancio",
+  "descrizione": "Ripresa aerea panoramica su Venezia che mostra il dedalo di canali e isole affioranti.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2022/10/18/135427-761676539_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 10,
+  "autore": "Kmeel_com",
+  "pagina": "https://pixabay.com/videos/id-135427/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r003.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-68518/",
+    "autore": "Kmeel_com",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r004",
+  "scena": "01-gancio",
+  "descrizione": "Schema a sezione della stratigrafia lagunare con fondazioni sommerse e punto interrogativo sulla durabilità.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r005",
+  "scena": "02-luogo-comune",
+  "descrizione": "Dettaglio di pali di legno che emergono lentamente dall'acqua con riflessi e onde lagunari.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2021/10/06/91064-625091880_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 29,
+  "autore": "NickyPe",
+  "pagina": "https://pixabay.com/videos/id-91064/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r005.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-109457/",
+    "autore": "Joe_hackney",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-45140/",
+    "autore": "AndyFaeth",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-108514/",
+    "autore": "Engin_Akyurt",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r006",
+  "scena": "02-luogo-comune",
+  "descrizione": "Dettaglio ravvicinato di legno marcito ed esposto alle intemperie all'aria aperta.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g91510d5fb2eb2abdba0f008ebf493f836380ca115507d22acb9234c9e239096fbebbf2379d1e1160ec204f72671e0dd19c6c60f651bb3db9808b7796302a4ac6_1280.jpg",
+  "larghezza": 4000,
+  "altezza": 3000,
+  "autore": "LittleGreen",
+  "pagina": "https://pixabay.com/photos/tree-fallen-dead-dead-wood-250224/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r006.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/mushroom-wild-nature-forest-food-411732/",
+    "autore": "Mhy",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/nature-tree-fungi-bryophyta-3245020/",
+    "autore": "KIMDAEJEUNG",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/tree-tribe-tree-stump-storm-damage-1221740/",
+    "autore": "Antranias",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r007",
+  "scena": "02-luogo-comune",
+  "descrizione": "Confronto visivo diviso in due: a sinistra legno esposto ad aria/funghi, a destra ambiente anaerobico privo di ossigeno.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r008",
+  "scena": "02-luogo-comune",
+  "descrizione": "Visuale subacquea nel fango scuro e denso, a evocare la totale assenza di ossigeno e luce.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r009",
+  "scena": "03-come-funziona",
+  "descrizione": "Base in pietra massiccia d'Istria di un palazzo veneziano lambito dall'acqua dei canali.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2020/10/21/53023-471336858_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 12,
+  "autore": "Alexandra_Koch",
+  "pagina": "https://pixabay.com/videos/id-53023/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r009.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-50095/",
+    "autore": "Alexandra_Koch",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-212268/",
+    "autore": "detait",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-68318/",
+    "autore": "Kmeel_com",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r010",
+  "scena": "03-come-funziona",
+  "descrizione": "Sezione tecnica animata che mostra la palificata, lo zatterone in tavole di rovere e la muratura sovrastante.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r011",
+  "scena": "03-come-funziona",
+  "descrizione": "Catasta di tronchi di pino e larice scortecciati pronti per essere utilizzati in carpenteria.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/gac94787d197b104e706845e85f0e04e9bd5853fb888afa8f280abd91d9dda1856d749ae19d8d193274b0290c7df79af42a1fcfe340258267b506e6f748c739b2_1280.jpg",
+  "larghezza": 2201,
+  "altezza": 1467,
+  "autore": "12019",
+  "pagina": "https://pixabay.com/photos/log-cabin-cottage-house-home-1886620/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r011.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/log-cabin-house-home-rural-rustic-1594361/",
+    "autore": "12019",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/png-trunk-lena-tree-2653383/",
+    "autore": "Angeleses",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/autumn-fall-foliage-landscape-1748644/",
+    "autore": "12019",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r012",
+  "scena": "03-come-funziona",
+  "descrizione": "Illustrazione o reperto storico di antiche palafitte preistoriche dell'arco alpino.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Photo_Remains_of_a_prehistoric_pile_dwelling_found_on_Isolone_del_Mincio_near_Volta_Mantovana_1957_-_Touring_Club_Italiano_07_0566.jpg/1920px-Photo_Remains_of_a_prehistoric_pile_dwelling_found_on_Isolone_del_Mincio_near_Volta_Mantovana_1957_-_Touring_Club_Italiano_07_0566.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 3124,
+  "altezza": 3439,
+  "autore": "Unknown authorUnknown author",
+  "titolo": "Photo Remains of a prehistoric pile dwelling found on Isolone del Mincio near Volta Mantovana 1957 - Touring Club Italiano 07 0566.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Photo_Remains_of_a_prehistoric_pile_dwelling_found_on_Isolone_del_Mincio_near_Volta_Mantovana_1957_-_Touring_Club_Italiano_07_0566.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r012.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Photo_Isolino_Virginia_on_Lake_Varese._Excavations_of_a_prehistoric_pile_dwelling_dating_back_to_3000_B.C._1957_-_Touring_Club_Italiano_07_0563.jpg",
+    "autore": "Unknown authorUnknown author",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ig_Pile-Dwellings.jpg",
+    "autore": "Greg-si",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:WV_banner_Prehistoric_Pile_Dwellings_Around_the_Alps_Replicas_in_Unteruhldingen.jpg",
+    "autore": "Nikater",
+    "licenza": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "r013",
+  "scena": "03-come-funziona",
+  "descrizione": "Schema vettoriale con freccia verso il basso del peso e frecce blu verso l'alto sulla punta del palo piantato nel caranto.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r014",
+  "scena": "03-come-funziona",
+  "descrizione": "Schema con frecce laterali contrapposte lungo tutto il tronco che mostrano la presa per attrito nel limo.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r015",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Gondola che scivola lenta nella nebbia lagunare con atmosfera misteriosa e drammatica.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r016",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Dipinto d'epoca seicentesca raffigurante la tragica peste a Venezia nel 1630.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Pietro_Negri_-_The_Madonna_Saves_Venice_from_the_Plague_of_1630_-_WGA16506.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 1237,
+  "altezza": 1009,
+  "autore": "Pietro Negri",
+  "titolo": "Pietro Negri - The Madonna Saves Venice from the Plague of 1630 - WGA16506.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pietro_Negri_-_The_Madonna_Saves_Venice_from_the_Plague_of_1630_-_WGA16506.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r016.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Peste_del_1630_a_Venezia,_Bozzetto_-_Zanchi.jpg",
+    "autore": "Antonio Zanchi",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:La_Peste_del_1630_(dettaglio_tela_sinistra)_-_Zanchi.jpg",
+    "autore": "Antonio Zanchi",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_-_Marco_Gussoni_nel_Lazzaretto_di_Ferrara_(Inv.069)_-_Pietro_Vecchia.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "Public domain"
+   }
+  ]
+ },
+ {
+  "id": "r017",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Statistica drammatica con numero grande che compare su sfondo nero con pergamena.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r018",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Ritratto d'epoca dell'architetto Baldassare Longhena, ideatore della Salute.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%28Venise%29_Monument_to_general_Orazio_Farnese_by_Baldassarre_Longhena.jpg/1920px-%28Venise%29_Monument_to_general_Orazio_Farnese_by_Baldassarre_Longhena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 2022,
+  "altezza": 3836,
+  "autore": "Didier Descouens",
+  "titolo": "(Venise) Monument to general Orazio Farnese by Baldassarre Longhena.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:(Venise)_Monument_to_general_Orazio_Farnese_by_Baldassarre_Longhena.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r018.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ca%27Pesaro_di_Baldassarre_Longhena_facciata_sul_Canal_Grande.jpg",
+    "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Santa_Giustina_(Venezia).jpg",
+    "autore": "Didier Descouens",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_degli_Scalzi_(Venice)_-_Cappella_Mora.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "r019",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Dipinto del Doge Nicolò Contarini in abiti cerimoniali.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r020",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Linea del tempo che evidenzia i 56 anni tra la prima pietra e il completamento della basilica.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r021",
+  "scena": "05-italia",
+  "descrizione": "Ripresa sul Canal Grande all'altezza dell'imboccatura del bacino di San Marco.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2022/08/24/128984-742902102_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 53,
+  "autore": "GAPR86",
+  "pagina": "https://pixabay.com/videos/id-128984/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r021.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-28298/",
+    "autore": "caelan",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-10662/",
+    "autore": "2427999",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-13566/",
+    "autore": "Stuchy",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r022",
+  "scena": "05-italia",
+  "descrizione": "Dettaglio della celebre veduta a volo d'uccello di Venezia incisa da Jacopo de' Barbari con le isole e i canali.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r023",
+  "scena": "05-italia",
+  "descrizione": "Piazza San Marco allagata durante una marea di acqua alta con passerelle pedonali.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r024",
+  "scena": "05-italia",
+  "descrizione": "Mappa coropletica di Venezia con la superficie calpestabile che si colora di blu all'aumentare della marea.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r025",
+  "scena": "05-italia",
+  "descrizione": "Grafico a barre animate a confronto con il drastico crollo degli abitanti nel centro storico veneziano.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r026",
+  "scena": "06-finale",
+  "descrizione": "Suggestiva inquadratura della Basilica della Salute illuminata dalla luce dorata del tramonto sulla laguna.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r027",
+  "scena": "06-finale",
+  "descrizione": "Cantiere contemporaneo con colata di cemento armato su pali di fondazione moderni.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2020/06/12/41826-431406547_large.mp4",
+  "larghezza": 2560,
+  "altezza": 1440,
+  "durata": 16,
+  "autore": "LadislavBur",
+  "pagina": "https://pixabay.com/videos/id-41826/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r027.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-52888/",
+    "autore": "LadislavBur",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-73468/",
+    "autore": "zbswdzh",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-73469/",
+    "autore": "zbswdzh",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r028",
+  "scena": "06-finale",
+  "descrizione": "Confronto iconico tra il palo in legno millenario e il blocco di calcestruzzo armato con punto di domanda.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r029",
+  "scena": "06-finale",
+  "descrizione": "Schermata call-to-action con bottoni animati per iscrizione al canale e commento della sfida ingegneristica.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ }
+]
