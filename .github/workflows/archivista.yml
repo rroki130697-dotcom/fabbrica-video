@@ -1,0 +1,65 @@
+name: Agente Archivista
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Nome del file di regia, senza .json (es. acquedotto_vergine)"
+        required: true
+        default: "acquedotto_vergine"
+      solo:
+        description: "Solo queste riprese, separate da virgola (es. g2,a1). Vuoto = tutte quelle mancanti"
+        required: false
+        default: ""
+      forza:
+        description: "Rifai anche le riprese già trovate"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # salva il materiale nel ramo "media"
+
+concurrency:
+  group: media
+
+jobs:
+  archivista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa strumenti
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install requests
+
+      - name: Recupera l'archivio (ramo media)
+        run: bash agenti/archivio.sh scarica
+
+      - name: Cerca e scarica il materiale
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          ARGS=("regia/${{ inputs.video }}.json")
+          if [ -n "${{ inputs.solo }}" ]; then ARGS+=(--solo "${{ inputs.solo }}"); fi
+          if [ "${{ inputs.forza }}" = "true" ]; then ARGS+=(--forza); fi
+          python agenti/archivista.py "${ARGS[@]}"
+
+      - name: Salva nell'archivio
+        run: |
+          bash agenti/archivio.sh salva "Archivista - ${{ inputs.video }} ${{ inputs.solo }}"
+
+      - name: Provino da scaricare
+        uses: actions/upload-artifact@v4
+        with:
+          name: archivio-${{ inputs.video }}
+          path: |
+            output/${{ inputs.video }}/archivio/provino.jpg
+            output/${{ inputs.video }}/archivio/crediti.txt
+            output/${{ inputs.video }}/archivio/materiale.json
+          retention-days: 14
