@@ -1,228 +1,176 @@
 {
   "video": "acquedotto_vergine",
   "idea": "Acquedotto Vergine: l acquedotto romano di 2000 anni che alimenta ancora la Fontana di Trevi",
-  "sintesi": "L'Aqua Virgo (poi Acqua Vergine), sesto acquedotto dell'antica Roma inaugurato nel 19 a.C. da Marco Vipsanio Agrippa per le sue terme in Campo Marzio, è un'opera ingegneristica quasi totalmente sotterranea che copre oltre 20 km con un dislivello di soli 4 metri. Restaurato a più riprese dall'epoca imperiale al Rinascimento fino al Novecento, è l'unico antico acquedotto romano tuttora in funzione e continua ad alimentare la Fontana di Trevi.",
+  "sintesi": "L'Acquedotto Vergine (Aqua Virgo) è il sesto antico acquedotto romano, fatto costruire da Marco Vipsanio Agrippa e inaugurato il 9 giugno del 19 a.C. per alimentare le sue Terme in Campo Marzio. Celebre per la straordinaria purezza e leggerezza delle sue acque prive di calcare, è l'unico dei grandi acquedotti di Roma antica a essere rimasto ininterrottamente in funzione fino a oggi, alimentando tra l'altro la Fontana di Trevi.",
   "cronologia": [
     {
       "quando": "19 a.C. (9 giugno)",
-      "fatto": "L'acquedotto viene completato e inaugurato da Marco Vipsanio Agrippa sotto il principato di Augusto, principalmente per rifornire le sue terme in Campo Marzio",
+      "fatto": "Inaugurazione dell'Aqua Virgo da parte di Marco Vipsanio Agrippa per rifornire le Terme in Campo Marzio.",
       "fonti": [
         1,
-        2
-      ]
-    },
-    {
-      "quando": "37 d.C.",
-      "fatto": "Primo intervento di manutenzione documentato sotto l'imperatore Tiberio",
-      "fonti": [
-        1,
-        2
+        4
       ]
     },
     {
       "quando": "45-46 d.C.",
-      "fatto": "L'imperatore Claudio effettua importanti restauri; un'iscrizione attesta la ricostruzione di ampie sezioni dopo che Caligola aveva asportato pietre per edificare un anfiteatro",
+      "fatto": "L'imperatore Claudio restaura radicalmente l'acquedotto e ne ricostruisce gli archi danneggiati da Caligola.",
       "fonti": [
         1,
-        2
-      ]
-    },
-    {
-      "quando": "Epoca tardo-imperiale e gota",
-      "fatto": "Subisce interventi di manutenzione sotto Costantino I e successivamente sotto Teodorico",
-      "fonti": [
-        1,
-        2
+        2,
+        4,
+        6
       ]
     },
     {
       "quando": "537 d.C.",
-      "fatto": "Durante l'assedio di Roma da parte dei Goti di Vitige si verifica la prima grave interruzione dell'acquedotto, che tuttavia continua a erogare acqua in epoca bizantina",
+      "fatto": "Durante l'assedio dei Goti di Vitige, l'acquedotto subisce gravi danni e i Goti tentano di usarne il canale sotterraneo per entrare in città.",
       "fonti": [
         1,
-        2
+        2,
+        4
       ]
     },
     {
-      "quando": "Secolo VIII",
-      "fatto": "Papa Adriano I compie importanti lavori di restauro",
+      "quando": "VIII secolo",
+      "fatto": "Importanti restauri dell'acquedotto eseguiti da papa Adriano I.",
       "fonti": [
         1,
-        2
-      ]
-    },
-    {
-      "quando": "Secolo XII",
-      "fatto": "Nuovo restauro a cura del Comune di Roma",
-      "fonti": [
-        1
+        2,
+        4
       ]
     },
     {
       "quando": "1453",
-      "fatto": "Papa Niccolò V realizza estesi restauri al condotto, incrementa la portata captando nuove sorgenti, incarica Leon Battista Alberti e ripara la Fontana di Trevi",
+      "fatto": "Papa Niccolò V compie estesi restauri sul canale e porta l'acqua fino alla zona dell'attuale Fontana di Trevi.",
       "fonti": [
-        1,
-        2
+        2,
+        3,
+        4
       ]
     },
     {
-      "quando": "Epoca moderna (XV-XVIII secolo)",
-      "fatto": "Seguono ulteriori rifacimenti a opera dei papi Paolo IV, Sisto IV, Pio IV, Pio V, Benedetto XIV e Pio VI",
+      "quando": "1570",
+      "fatto": "L'acquedotto viene completamente ricostruito da papa Pio V.",
       "fonti": [
-        1
+        4
       ]
     },
     {
-      "quando": "1840",
-      "fatto": "Viene realizzato un ampliamento dell'acquedotto",
+      "quando": "1930s",
+      "fatto": "Viene realizzata una versione pressurizzata separata, l'Acqua Vergine Nuovo.",
       "fonti": [
-        1
-      ]
-    },
-    {
-      "quando": "Anni '30 del Novecento (1936)",
-      "fatto": "L'acquedotto viene prolungato fino al Pincio (1936) e viene costruita una versione pressurizzata indipendente, l'Acqua Vergine Nuovo",
-      "fonti": [
-        1,
         2
       ]
     }
   ],
   "numeri": [
     {
-      "dato": "14,105 miglia romane (20,471 km o circa 20,5 km) di lunghezza totale del tracciato",
+      "dato": "20,471 km (14,105 miglia romane o circa 12,7/13 miglia) di lunghezza totale del percorso.",
+      "fonti": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "dato": "1.835 metri (o 1.800/700 paces) l'ultimo tratto all'aperto o su arcuazioni.",
+      "fonti": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "dato": "24 metri s.l.m. l'altitudine della sorgente, molto bassa.",
       "fonti": [
         1,
         2
       ]
     },
     {
-      "dato": "1.835 metri (FONTE 1) o 1.800 metri (FONTE 2) di percorso finale all'aperto o su arcate, a fronte di un tragitto quasi interamente sotterraneo",
+      "dato": "4 metri di dislivello totale lungo tutto il percorso.",
+      "fonti": [
+        2
+      ]
+    },
+    {
+      "dato": "2.504 quinarie, pari a 103.916 metri cubi al giorno (1.202 litri al secondo), la portata giornaliera antica secondo Frontino.",
       "fonti": [
         1,
-        2
+        4
       ]
     },
     {
-      "dato": "4 metri di dislivello complessivo perso lungo l'intera lunghezza dell'opera fino a Campo Marzio",
+      "dato": "131.000 cubi yard (circa 100.160 metri cubi al giorno) secondo un'altra stima.",
       "fonti": [
         2
       ]
     },
     {
-      "dato": "24 metri sopra il livello del mare: la quota altimetrica molto bassa del bacino di sorgente al km 10,5 (VIII miglio) della via Collatina",
-      "fonti": [
-        1,
-        2
-      ]
-    },
-    {
-      "dato": "Da 30 a 40 metri di profondità media della galleria extraurbana, raggiungendo una punta di 43 metri in corrispondenza di viale Romania",
+      "dato": "43 metri la profondità massima della galleria extraurbana (in corrispondenza di viale Romania).",
       "fonti": [
         1
       ]
     },
     {
-      "dato": "1,50 metri di larghezza media del condotto sotterraneo (in diversi tratti navigabile)",
+      "dato": "1,50 metri la larghezza media del condotto sotterraneo.",
       "fonti": [
         1
-      ]
-    },
-    {
-      "dato": "Portata giornaliera antica: 2504 quinarie, pari a 103.916 m³ al giorno (1202 l/s) secondo la FONTE 1, oppure 100.160 m³ al giorno secondo la FONTE 2",
-      "fonti": [
-        1,
-        2
-      ]
-    },
-    {
-      "dato": "Ripartizione della portata secondo Frontino: 200 quinarie al suburbio, 1457 alle opere pubbliche, 509 alla casa imperiale e 338 ai privati, smistate da 18 castella (centri di distribuzione)",
-      "fonti": [
-        1,
-        2
       ]
     }
   ],
   "luogo_comune": {
-    "cosa_si_crede": "Si tende a immaginare che gli acquedotti romani fossero maestose strutture visibili sopraelevate su arcate che tagliavano il territorio in linea retta",
-    "verita": "L'Aqua Virgo scorreva quasi interamente sottoterra (solo 1,8 km circa su arcate) e compiva un amplissimo giro ad arco da nord per aggirare le alture e non superare dislivelli impossibili, dato che la sorgente si trovava a soli 24 m s.l.m. e l'intero condotto scendeva di appena 4 metri in oltre 20 km",
+    "cosa_si_crede": "Si crede che l'acquedotto entrasse a Roma compiendo il percorso più breve e diretto dalle sorgenti a est verso il centro.",
+    "verita": "L'acquedotto compie un arco larghissimo, partendo da est (via Collatina) ed entrando a Roma da nord, passando per i Parioli e il Pincio; questo giro lunghissimo serviva a servire il suburbio nord privo di acqua e a evitare forti dislivelli, trovandosi la sorgente a soli 24 metri s.l.m.",
     "fonti": [
       1,
-      2
+      2,
+      5
     ]
   },
   "colpo_di_scena": {
-    "fatto": "Nel 46 d.C. l'imperatore Claudio dovette ricostruire ampie porzioni dell'acquedotto perché il suo predecessore Caligola ne aveva letteralmente asportato i blocchi di pietra per usarli nella costruzione di un anfiteatro, come attesta l'iscrizione superstite di via del Nazareno",
+    "fatto": "L'imperatore Caligola aveva rimosso blocchi di pietra dall'acquedotto per costruire un anfiteatro (mai terminato) nel Campo Marzio, danneggiando gravemente la struttura, tanto che il successore Claudio dovette ricostruire gli archi dalle fondamenta nel 46 d.C.",
     "fonti": [
-      1,
-      2
+      2,
+      4,
+      6
     ]
   },
   "italia_oggi": [
     {
-      "fatto": "L'acquedotto è tuttora conservato, funzionante e ispezionabile: a Villa Medici, la scala a chiocciola cinquecentesca ('Chiocciola del Pincio') permette ancora di raggiungere il condotto sotterraneo",
+      "fatto": "L'Acquedotto Vergine è ancora perfettamente funzionante e alimenta le celebri fontane barocche di Roma, inclusa la Fontana di Trevi (sua mostra terminale).",
       "fonti": [
         1,
-        2
+        6
       ]
     },
     {
-      "fatto": "L'acqua non è più potabile a causa dell'inquinamento delle falde e del canale dovuto alla forte urbanizzazione; buona parte delle strutture storiche è stata rimpiazzata da tubi in cemento e l'acqua viene usata unicamente per fini irrigui e per alimentare fontane monumentali romane come Fontana di Trevi",
+      "p": "A causa dell'elevata urbanizzazione e dell'inquinamento delle falde e del canale originario, oggi l'acqua dell'Acqua Vergine non è destinata al consumo umano diretto, ma viene impiegata per usi irrigui e per alimentare i monumenti.",
       "fonti": [
-        1,
-        2
+        1
       ]
     }
   ],
   "contraddizioni": [
     {
-      "tema": "Portata volumetrica giornaliera dell'acquedotto",
+      "tema": "Anno di costruzione attribuito da Plinio",
       "versioni": [
-        "FONTE 1 stima la portata di 2504 quinarie in 103.916 m³ al giorno (1202 litri al secondo)",
-        "FONTE 2 indica una capacità di 100.160 m³ al giorno (131.000 cu yd)"
+        "Plinio il Vecchio attribuisce erroneamente la costruzione al 33 a.C., mentre la data storicamente accettata e confermata da Frontino e Ovidio è il 19 a.C."
       ],
       "fonti": [
-        1,
-        2
-      ]
-    },
-    {
-      "tema": "Lunghezza del tratto terminale all'aperto o su arcate",
-      "versioni": [
-        "FONTE 1 specifica esattamente 1.835 metri",
-        "FONTE 2 riporta una misura arrotondata di 1.800 metri (5.900 piedi)"
-      ],
-      "fonti": [
-        1,
-        2
-      ]
-    },
-    {
-      "tema": "Origine del nome 'Virgo'",
-      "versioni": [
-        "FONTE 1 attribuisce il nome primariamente alla purezza e leggerezza delle acque prive di calcare, citando poi come alternative l'edicola con la ninfa delle sorgenti o la leggenda della fanciulla",
-        "FONTE 2 attribuisce direttamente l'origine del nome alla sola leggenda della giovane fanciulla che indicò la sorgente ai soldati assetati"
-      ],
-      "fonti": [
-        1,
-        2
+        4
       ]
     }
   ],
   "da_verificare": [
-    {
-      "dettaglio": "L'elenco completo dei monumenti romani attualmente alimentati dall'Acqua Vergine oltre alla Fontana di Trevi (il testo di FONTE 1 si interrompe bruscamente con 'l')",
-      "fonti": [
-        1
-      ]
-    }
+    "Dettagli precisi sui costi originari di costruzione sostenuti da Agrippa."
   ],
   "immagini_archivio": [
-    "Incisioni o rilievi storici delle tre arcate in travertino dell'Aqua Virgo in via del Nazareno con l'iscrizione dell'imperatore Claudio",
-    "Mappa d'archivio del percorso dell'acquedotto che evidenzia l'ampia ansa dal Salone/via Collatina fino al Pincio e Campo Marzio",
-    "Disegni storici o fotografie della 'Chiocciola del Pincio' presso Villa Medici",
-    "Stampe o dipinti d'epoca della Fontana di Trevi e dell'arco di Claudio su via del Corso"
+    "Incisioni di Piranesi raffiguranti l'Acquedotto Vergine o la Fontana di Trevi",
+    "Mappe storiche di Roma con il percorso dell'Aqua Virgo",
+    "Foto storiche d'archivio degli archi di Claudio in via del Nazareno",
+    "La scala a chiocciola del Pincio (Chiocciola del Pincio)"
   ],
   "fonti": [
     {
@@ -235,6 +183,36 @@
       "n": 2,
       "titolo": "Wikipedia (en): Aqua Virgo",
       "url": "https://en.wikipedia.org/wiki/Aqua_Virgo",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 3,
+      "titolo": "The Waters of Rome: Number 3, August 2005 - David Karmon",
+      "url": "https://waters.iath.virginia.edu/Journal3KarmonNew.pdf",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 4,
+      "titolo": "LacusCurtius • Aqua Virgo (Platner & Ashby, 1929)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP*/Aqua_Virgo.html",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 5,
+      "titolo": "Encyclopaedia Romana: Aqua Virgo",
+      "url": "http://penelope.uchicago.edu/~grout/encyclopaedia_romana/romanforum/aquavirgo.html",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 6,
+      "titolo": "Sovrintendenza Capitolina - Acquedotto Vergine",
+      "url": "http://www.sovraintendenzaroma.it/i_luoghi/roma_antica/monumenti/acquedotto_vergine",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 7,
+      "titolo": "Roma Segreta - Acquedotti",
+      "url": "https://www.romasegreta.it/rubriche/acquedotti.html#acqua6",
       "letta_dal_ricercatore": true
     }
   ],
@@ -254,14 +232,19 @@
     "https://doi.org/10.2307%2F504901",
     "https://edcs.hist.uzh.ch/de/search?citation=CIL+06,+31564",
     "https://geohack.toolforge.org/geohack.php?pagename=Aqua_Virgo&params=41_54_37_N_12_37_37_E_",
+    "https://news.bbc.co.uk/2/hi/europe/6749471.stm",
     "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP*/Aqua_Virgo.html",
+    "https://pleiades.stoa.org/places/423568",
     "https://theculturetrip.com/europe/italy/articles/romes-newest-department-store-features-an-ancient-aqueduct/",
     "https://viaf.org/viaf/240127945",
+    "https://waters.iath.virginia.edu/Journal3KarmonNew.pdf",
     "https://web.archive.org/web/20120702073825/http://www.aqueducthunter.com/virgo.html",
     "https://www.archeoroma.com/gli_acquedotti.htm",
     "https://www.britannica.com/topic/Aqua-Virgo",
     "https://www.jstor.org/stable/504901",
+    "https://www.loebclassics.com/view/LCL174/1925/volume.xml",
     "https://www.romasegreta.it/rubriche/acquedotti.html#acqua6",
+    "https://www.theguardian.com/world/2007/jun/13/italy.international",
     "https://www.webcitation.org/query.php?url=http://it.geocities.com/mp_pollett/romaaq1i.htm"
   ],
   "pagine_lette": [
@@ -272,6 +255,26 @@
     {
       "titolo": "Wikipedia (en): Aqua Virgo",
       "url": "https://en.wikipedia.org/wiki/Aqua_Virgo"
+    },
+    {
+      "titolo": "Fonte originale: Journal3KarmonNew.pdf",
+      "url": "https://waters.iath.virginia.edu/Journal3KarmonNew.pdf"
+    },
+    {
+      "titolo": "Fonte originale: LacusCurtius • Aqua Virgo (Platner & Ashby, 1929)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP*/Aqua_Virgo.html"
+    },
+    {
+      "titolo": "Fonte originale: Aqua Virgo",
+      "url": "http://penelope.uchicago.edu/~grout/encyclopaedia_romana/romanforum/aquavirgo.html"
+    },
+    {
+      "titolo": "Fonte originale: Acquedotto Vergine | sovraintendenzaroma",
+      "url": "http://www.sovraintendenzaroma.it/i_luoghi/roma_antica/monumenti/acquedotto_vergine"
+    },
+    {
+      "titolo": "Fonte originale: Acquedotti | Roma Segreta",
+      "url": "https://www.romasegreta.it/rubriche/acquedotti.html#acqua6"
     }
   ]
 }
