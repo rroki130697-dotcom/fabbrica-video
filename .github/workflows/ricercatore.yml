@@ -20,6 +20,10 @@ on:
         description: "Solo per 'fonti': termini da cercare su Wikipedia, separati da | (es. Acquedotto Vergine|Fontana di Trevi)"
         required: false
         default: ""
+      parole:
+        description: "Solo per 'fonti': lunghezza del copione in parole (600 = circa 4 minuti)"
+        required: false
+        default: "1300"
       catena:
         description: "Solo per 'fonti': a fine lavoro passa al Sceneggiatore"
         type: boolean
@@ -74,4 +78,4 @@ jobs:
         if: inputs.compito == 'fonti' && inputs.catena
         env:
           GH_TOKEN: ${{ github.token }}
-        run: bash agenti/passa.sh sceneggiatore.yml "video=${{ inputs.video }}"
+        run: bash agenti/passa.sh sceneggiatore.yml "video=${{ inputs.video }}" "parole=${{ inputs.parole }}"

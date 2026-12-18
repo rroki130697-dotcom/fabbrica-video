@@ -11,6 +11,11 @@ on:
         description: "Scene separate da virgola (es. 02-archi,03-ingegneria). Vuoto = tutte quelle mancanti"
         required: false
         default: ""
+      fornitore:
+        description: "gemini (gratis) oppure elevenlabs (crediti)"
+        type: choice
+        options: [gemini, elevenlabs]
+        default: gemini
       forza:
         description: "Rigenera anche le scene già fatte (costa crediti)"
         type: boolean
@@ -42,6 +47,8 @@ jobs:
       - name: Genera la voce
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          VOCE_FORNITORE: ${{ inputs.fornitore }}
         run: |
           FILE="output/${{ inputs.video }}/copione.json"
           [ -f "$FILE" ] || FILE="voce/${{ inputs.video }}.json"

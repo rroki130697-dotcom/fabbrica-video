@@ -134,6 +134,97 @@ def unisci(file_scene, pausa, destinazione):
     silenzio.unlink()
 
 
+# ---- Voce gratuita: Gemini TTS (piano gratuito di Google AI Studio, chiave GEMINI_API_KEY) ----
+GEMINI_TTS_MODELLI = [m.strip() for m in os.environ.get(
+    "GEMINI_TTS_MODELLI", "gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts,gemini-3.1-flash-tts-preview").split(",") if m.strip()]
+GEMINI_VOCE = os.environ.get("GEMINI_VOCE", "Charon")
+STILE_GEMINI = ("Leggi in italiano come il narratore di un documentario YouTube di successo: voce calda e sicura, "
+                "ritmo coinvolgente, pause brevi dopo le frasi a effetto, enfasi sui numeri. Testo da leggere:\n\n")
+
+
+def _trova_audio(dati):
+    """Cerca nella risposta il primo blocco audio in base64 (formati diversi tra le versioni dell'API)."""
+    if isinstance(dati, dict):
+        for k in ("data", "audio", "audioContent"):
+            v = dati.get(k)
+            if isinstance(v, str) and len(v) > 1000:
+                return v
+        for v in dati.values():
+            t = _trova_audio(v)
+            if t:
+                return t
+    elif isinstance(dati, list):
+        for v in dati:
+            t = _trova_audio(v)
+            if t:
+                return t
+    return None
+
+
+def gemini_tts(testo, voce):
+    chiave = os.environ.get("GEMINI_API_KEY")
+    if not chiave:
+        sys.exit("Manca GEMINI_API_KEY nei Secrets di GitHub")
+    ultimo = ""
+    for modello in GEMINI_TTS_MODELLI:
+        richieste = [
+            ("https://generativelanguage.googleapis.com/v1beta/interactions",
+             {"model": modello, "input": [{"type": "user_input", "content": [{"type": "text", "text": STILE_GEMINI + testo}]}],
+              "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": voce}]}}),
+            (f"https://generativelanguage.googleapis.com/v1beta/models/{modello}:generateContent",
+             {"contents": [{"parts": [{"text": STILE_GEMINI + testo}]}],
+              "generationConfig": {"responseModalities": ["AUDIO"],
+                                   "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voce}}}}}),
+        ]
+        for url, corpo in richieste:
+            for tentativo in range(3):
+                r = requests.post(url, headers={"x-goog-api-key": chiave, "Content-Type": "application/json"},
+                                  json=corpo, timeout=300)
+                if r.status_code in (500, 502, 503, 504) or (r.status_code == 429 and "PerMinute" in r.text):
+                    time.sleep(20 * (tentativo + 1))
+                    continue
+                break
+            if r.status_code == 200:
+                audio = _trova_audio(r.json())
+                if audio:
+                    print(f"  voce Gemini: {modello}, voce {voce}")
+                    return base64.b64decode(audio)
+                ultimo = f"{modello}: risposta senza audio"
+            else:
+                try:
+                    ultimo = f"{modello} HTTP {r.status_code}: {r.json()['error']['message'][:160]}"
+                except Exception:
+                    ultimo = f"{modello} HTTP {r.status_code}: {r.text[:160]}"
+            print(f"  {ultimo}")
+    sys.exit(f"ERRORE voce Gemini: {ultimo}")
+
+
+def salva_mp3(audio, destinazione):
+    """L'audio arriva come WAV o PCM 24 kHz mono 16 bit: diventa MP3."""
+    grezzo = destinazione.with_suffix(".raw")
+    grezzo.write_bytes(audio)
+    if audio[:4] == b"RIFF":
+        ingresso = ["-i", str(grezzo)]
+    else:
+        ingresso = ["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(grezzo)]
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ingresso, "-ar", "44100", "-b:a", "128k", str(destinazione)], check=True)
+    grezzo.unlink()
+
+
+def tempi_stimati(testo, durata):
+    """Gemini non da' i tempi parola per parola: li stima distribuendo la durata sui caratteri,
+    con piu' peso alla punteggiatura (pause). Stesso formato dei tempi di ElevenLabs."""
+    pesi = [6.0 if c in ".!?" else 3.0 if c in ",;:" else 1.6 if c == "\n" else 1.0 for c in testo]
+    scala = durata / sum(pesi)
+    ini, fin, t = [], [], 0.0
+    for w in pesi:
+        ini.append(round(t, 3))
+        t += w * scala
+        fin.append(round(t, 3))
+    return {"characters": list(testo.replace("\n", " ")), "character_start_times_seconds": ini,
+            "character_end_times_seconds": fin, "stimati": True}
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("file_scene")
@@ -162,11 +253,21 @@ def main():
     if a.prova:
         return
 
-    chiave = os.environ.get("ELEVENLABS_API_KEY")
-    if not chiave:
-        sys.exit("Manca ELEVENLABS_API_KEY: va messa nei Secrets di GitHub, non nel codice")
-
+    fornitore = os.environ.get("VOCE_FORNITORE", "gemini")
+    print(f"Voce: {fornitore}")
     uscita.mkdir(parents=True, exist_ok=True)
+    if fornitore == "gemini":
+        for s in da_fare:
+            print(f"- {s['id']}: genero {len(s['testo'])} caratteri (gratis)")
+            mp3 = uscita / f"{s['id']}.mp3"
+            salva_mp3(gemini_tts(s["testo"], dati.get("voce_gemini", GEMINI_VOCE)), mp3)
+            (uscita / f"{s['id']}.json").write_text(
+                json.dumps(tempi_stimati(s["testo"], durata_mp3(mp3)), ensure_ascii=False), encoding="utf-8")
+        da_fare = []
+
+    chiave = os.environ.get("ELEVENLABS_API_KEY")
+    if da_fare and not chiave:
+        sys.exit("Manca ELEVENLABS_API_KEY: va messa nei Secrets di GitHub, non nel codice")
 
     for s in da_fare:
         i = scene.index(s)
