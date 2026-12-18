@@ -17,6 +17,7 @@ on:
         default: false
 
 permissions:
+  actions: write    # passa il lavoro al Montatore
   contents: write   # salva il materiale nel ramo "media"
 
 
@@ -63,3 +64,8 @@ jobs:
             output/${{ inputs.video }}/archivio/crediti.txt
             output/${{ inputs.video }}/archivio/materiale.json
           retention-days: 14
+      - name: Passa al Montatore
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash agenti/passa.sh montatore.yml "video=${{ inputs.video }}"

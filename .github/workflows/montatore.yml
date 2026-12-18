@@ -1,0 +1,55 @@
+name: YtB.Vid. -AI Montatore
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Nome del video (es. venezia_4min)"
+        required: true
+      forza:
+        description: "Rimonta anche se gli ingressi non sono cambiati"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # archivio nel ramo media + video nelle Releases
+  actions: write
+
+concurrency:
+  group: montatore-${{ inputs.video }}   # Voce e Archivista lo chiamano entrambi: uno alla volta
+
+jobs:
+  montatore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installa strumenti
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install pillow
+      - name: Recupera l'archivio
+        run: bash agenti/archivio.sh scarica
+      - name: Monta il video
+        id: monta
+        env:
+          VIDEO: ${{ inputs.video }}
+          FORZA: ${{ inputs.forza && '1' || '' }}
+        run: python agenti/montatore.py --video "$VIDEO"
+      - name: Pubblica il video nelle Releases
+        if: steps.monta.outputs.montato == 'si'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VIDEO: ${{ inputs.video }}
+        run: |
+          D=output/$VIDEO/video
+          gh release delete "video-$VIDEO" -y --cleanup-tag 2>/dev/null || true
+          gh release create "video-$VIDEO" --title "Video $VIDEO" --notes-file "$D/crediti.txt" \
+            "$D/video.mp4" "$D/provino.jpg" "$D/sottotitoli.srt" "$D/crediti.txt"
+          rm "$D/video.mp4"
+      - name: Salva nell'archivio
+        if: steps.monta.outputs.montato == 'si'
+        run: bash agenti/archivio.sh salva "Montatore - ${{ inputs.video }}" "${{ inputs.video }}/video"
