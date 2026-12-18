@@ -284,7 +284,28 @@
   "scena": "04-crisi",
   "descrizione": "Arco di via del Nazareno",
   "fonte_richiesta": "wikimedia",
-  "fonte": "da trovare"
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Jean_%28Giovanni%29_Faure_%281806-1867%29_-_Arch_of_Claudius_%28on_the_Aqua_Virgo_in_Rome%29_-_LDSAL_512%2C_Scharf_LXVIII_-_Burlington_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 800,
+  "altezza": 637,
+  "autore": "Jean Faure",
+  "titolo": "Jean (Giovanni) Faure (1806-1867) - Arch of Claudius (on the Aqua Virgo in Rome) - LDSAL 512, Scharf LXVIII - Burlington House.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jean_(Giovanni)_Faure_(1806-1867)_-_Arch_of_Claudius_(on_the_Aqua_Virgo_in_Rome)_-_LDSAL_512,_Scharf_LXVIII_-_Burlington_House.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "c2.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Piranesi-1018.jpg",
+    "autore": "Giovanni Battista Piranesi",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Relief_Agrippa_fontana_di_Trevi_Roma.jpg",
+    "autore": "Marie-Lan Nguyen",
+    "licenza": "CC BY 2.5"
+   }
+  ]
  },
  {
   "id": "c3",
@@ -387,7 +408,33 @@
   "scena": "05-oggi",
   "descrizione": "Incisione di Piranesi della Fontana di Trevi",
   "fonte_richiesta": "wikimedia",
-  "fonte": "da trovare"
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Fontana_di_Trevi_%28Piranesi_50%29.jpg/1920px-Fontana_di_Trevi_%28Piranesi_50%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 4700,
+  "altezza": 3613,
+  "autore": "Giovanni Battista Piranesi",
+  "titolo": "Fontana di Trevi (Piranesi 50).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Fontana_di_Trevi_(Piranesi_50).jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "o1.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Piranesi_Trevi-Brunnen@Residenzmuseum_Celle20160708.jpg",
+    "autore": "Giovanni Battista Piranesi",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Giovanni-Battista_Piranesi_-_Side_View_of_the_Trevi_Fountain,_formerly_the_Acqua_Vergine_from_Vedute_di_Roma_(Views_of_Rome)_-_Google_Art_Project.jpg",
+    "autore": "Giovanni-Battista Piranesi (1720 - 1778)  (Italian) Details on Google Art Project",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Print,_Fountain_of_Trevi,_1748%E2%80%9378_(printed_date)_(CH_18369635).jpg",
+    "autore": "Giovanni Battista Piranesi",
+    "licenza": "Public domain"
+   }
+  ]
  },
  {
   "id": "o2",
@@ -395,21 +442,16 @@
   "descrizione": "La fontana oggi",
   "fonte_richiesta": "pixabay_video",
   "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2021/08/16/85339-590730585_large.mp4",
+  "url": "https://cdn.pixabay.com/video/2021/08/16/85338-590730584_large.mp4",
   "larghezza": 1920,
   "altezza": 1080,
-  "durata": 15,
+  "durata": 12,
   "autore": "AlexKopeykin",
-  "pagina": "https://pixabay.com/videos/id-85339/",
+  "pagina": "https://pixabay.com/videos/id-85338/",
   "licenza": "Pixabay Content License",
   "fonte": "Pixabay",
   "file": "o2.mp4",
   "alternative": [
-   {
-    "pagina": "https://pixabay.com/videos/id-85338/",
-    "autore": "AlexKopeykin",
-    "licenza": "Pixabay Content License"
-   },
    {
     "pagina": "https://pixabay.com/videos/id-107240/",
     "autore": "mootlak",
@@ -418,6 +460,11 @@
    {
     "pagina": "https://pixabay.com/videos/id-163160/",
     "autore": "livesmart",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-46343/",
+    "autore": "caelan",
     "licenza": "Pixabay Content License"
    }
   ]
@@ -428,29 +475,29 @@
   "descrizione": "Piazza Navona",
   "fonte_richiesta": "pixabay_video",
   "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2021/08/16/85339-590730585_large.mp4",
+  "url": "https://cdn.pixabay.com/video/2020/03/04/33241-395657683_large.mp4",
   "larghezza": 1920,
   "altezza": 1080,
-  "durata": 15,
-  "autore": "AlexKopeykin",
-  "pagina": "https://pixabay.com/videos/id-85339/",
+  "durata": 16,
+  "autore": "caelan",
+  "pagina": "https://pixabay.com/videos/id-33241/",
   "licenza": "Pixabay Content License",
   "fonte": "Pixabay",
   "file": "o3.mp4",
   "alternative": [
    {
-    "pagina": "https://pixabay.com/videos/id-85338/",
-    "autore": "AlexKopeykin",
+    "pagina": "https://pixabay.com/videos/id-39778/",
+    "autore": "P_Wagenmakers",
     "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://pixabay.com/videos/id-107240/",
-    "autore": "mootlak",
+    "pagina": "https://pixabay.com/videos/id-33239/",
+    "autore": "caelan",
     "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://pixabay.com/videos/id-163160/",
-    "autore": "livesmart",
+    "pagina": "https://pixabay.com/videos/id-110731/",
+    "autore": "rocky789",
     "licenza": "Pixabay Content License"
    }
   ]
