@@ -1,171 +1,195 @@
 {
   "video": "venezia_tronchi",
   "idea": "Come fa Venezia a non sprofondare su milioni di tronchi di legno? Le fondazioni su pali di Venezia",
-  "sintesi": "Venezia sorge su una laguna composta da circa 120 isole, consolidate nel corso dei secoli da un'intensa opera palafitticola e da coperture lapidee. Per sostenere carichi imponenti in terreni instabili privi di portanza superficiale sufficiente, l'ingegneria storica veneziana ha fatto ricorso alle fondazioni indirette: fitti reticoli di pali in legno duro e resinoso battuti nel sottosuolo fino a strati solidi o stabilizzati per attrito laterale, sopra i quali sono state erette le strutture in muratura, come la monumentale Basilica di Santa Maria della Salute.",
+  "sintesi": "Venezia poggia su un arcipelago di circa 120 isole consolidate da un'intensa opera palafitticola. Grandi opere come la Basilica di Santa Maria della Salute richiedevano una vasta bonifica e l'infissione nel terreno di un gran numero di pali di fondazione in legno (tronchi con punta da 10 a 20 cm). Tali fondazioni profonde reggono il carico sia per appoggio di punta su strati resistenti sia per attrito lungo la superficie laterale. Il legno immerso costantemente in acqua si conserva molto a lungo rispetto all'alternanza secco-umido, evitando i funghi e gli insetti xilofagi che agiscono solo all'aria.",
   "cronologia": [
     {
-      "quando": "1180",
-      "fatto": "Viene realizzato il primo ponte ligneo di Rialto, asse dell'attività commerciale cittadina [FONTE 9]."
+      "quando": "Preistoria",
+      "fatto": "Primo impiego documentato di pali in legno come struttura portante e di fondazione profonda.",
+      "fonti": [
+        3
+      ]
     },
     {
-      "quando": "1591",
-      "fatto": "Viene edificato l'attuale Ponte di Rialto in pietra, sostituendo la precedente struttura in legno [FONTE 9]."
+      "quando": "1180",
+      "fatto": "Costruzione del ponte ligneo di Rialto, poi sostituito da quello in pietra nel 1591.",
+      "fonti": [
+        8
+      ]
     },
     {
       "quando": "22 ottobre 1630",
-      "fatto": "Il Senato veneziano e il patriarca Giovanni Tiepolo pronunciano il voto solenne di erigere una chiesa dedicata a Santa Maria della Salute per implorare la fine della devastante epidemia di peste [FONTE 1, 6]."
-    },
-    {
-      "quando": "1630-1631",
-      "fatto": "L'epidemia di peste decima la popolazione di Venezia e della laguna [FONTE 1, 6]."
+      "fatto": "Voto solenne del patriarca Tiepolo e decreto del Senato veneziano per erigere la chiesa votiva di Santa Maria della Salute a seguito dell'epidemia di peste.",
+      "fonti": [
+        1,
+        2
+      ]
     },
     {
       "quando": "1631",
-      "fatto": "Iniziano i lavori per la Salute con la demolizione dell'antico complesso della Santissima Trinità, la vasta bonifica dell'area di Punta della Dogana e l'infissione di un gran numero di pali di fondazione nel terreno [FONTE 1, 6]."
+      "fatto": "Demolizione del complesso religioso alla Punta da Màr e avvio del cantiere della Salute con vasta bonifica e infissione di pali nel terreno; affidamento del progetto a Baldassare Longhena.",
+      "fonti": [
+        1,
+        2
+      ]
     },
     {
-      "quando": "1681 / 1687",
-      "fatto": "La Basilica di Santa Maria della Salute viene completata nel 1681 [FONTE 6] e benedetta ufficialmente il 9 novembre 1687 dal patriarca Alvise Sagredo [FONTE 1]."
+      "quando": "1681",
+      "fatto": "Completamento della Basilica di Santa Maria della Salute secondo la storiografia anglosassone, l'anno prima della morte di Longhena.",
+      "fonti": [
+        2
+      ]
     },
     {
-      "quando": "Maggio 1783",
-      "fatto": "L'organaro Nicolò Moscatelli subentra nel collaudo dell'organo costruito da Francesco Antonio Dacci nella Basilica di Santa Maria della Salute [FONTE 7]."
+      "quando": "9 novembre 1687",
+      "fatto": "Benedizione solenne della Basilica di Santa Maria della Salute da parte del patriarca Alvise Sagredo che ne sancisce la conclusione dei lavori.",
+      "fonti": [
+        1
+      ]
     },
     {
-      "quando": "Maggio 1921",
-      "fatto": "Papa Benedetto XV eleva la chiesa di Santa Maria della Salute al rango di basilica minore [FONTE 1]."
-    },
-    {
-      "quando": "1951",
-      "fatto": "La popolazione residente nel centro storico di Venezia raggiunge il suo picco massimo moderno di 175.000 unità [FONTE 9]."
+      "quando": "1897",
+      "fatto": "Hennebique introduce per la prima volta i pali di fondazione in calcestruzzo armato in sostituzione di quelli in legno.",
+      "fonti": [
+        3
+      ]
     }
   ],
   "numeri": [
     {
-      "dato": "Circa 120 isole aggregate attorno al Canal Grande e a 158 canali minori (rii), consolidate da intensa opera palafitticola [FONTE 9]."
+      "dato": "Diametro alla punta dei pali in legno da fondazione: da 10 a 20 cm",
+      "fonti": [
+        3
+      ]
     },
     {
-      "dato": "21,55 metri: diametro interno della cupola della Basilica di Santa Maria della Salute [FONTE 1]."
+      "dato": "Circa 120 isole costituiscono il nucleo storico di Venezia, consolidate da palificazioni e copertura lapidea",
+      "fonti": [
+        8
+      ]
     },
     {
-      "dato": "80.000 morti nella sola Venezia e 600.000 nel territorio della Serenissima causati dall'epidemia di peste del 1630-1631 (46.000 in città e 94.000 nella laguna secondo altra stima) [FONTE 1, 6]."
+      "dato": "158 canali minori (rii) organizzano la rete idraulica e viaria attorno al Canal Grande",
+      "fonti": [
+        8
+      ]
     },
     {
-      "dato": "+80 cm: livello di marea che segna la soglia di attenzione dell'acqua alta nei percorsi pedonali bassi di Venezia [FONTE 3]."
+      "dato": "21,55 metri di diametro per il tamburo della cupola semisferica di Santa Maria della Salute",
+      "fonti": [
+        1
+      ]
     },
     {
-      "dato": "5% del suolo pubblico allagato con marea a +100 cm; 12% a quota +110 cm; 59% della città allagata con marea a +140 cm [FONTE 3]."
+      "dato": "Quote dell'acqua alta: soglia di attenzione a +80 cm; allagamento del 5% del suolo pubblico a +100 cm, del 12% a +110 cm e del 59% a +140 cm",
+      "fonti": [
+        4
+      ]
     },
     {
-      "dato": "1.100 anni di Venezia come capitale della Serenissima Repubblica [FONTE 3]."
-    },
-    {
-      "dato": "Sotto i 55.000 abitanti: consistenza della popolazione residente nel centro storico veneziano nel 2016, a fronte dei 175.000 del 1951 [FONTE 9]."
+      "dato": "Popolazione del centro storico scesa da 175.000 unità nel 1951 a meno di 55.000 nel 2016",
+      "fonti": [
+        8
+      ]
     }
   ],
   "luogo_comune": {
-    "cosa_si_crede": "Si crede comunemente che i palazzi di Venezia poggino direttamente sull'acqua o sulla fanghiglia instabile della laguna senza supporti profondi, oppure che i pali di legno utilizzati come base marciscano e cedano a contatto continuo con l'ambiente umido sotterraneo.",
-    "verita": "Le strutture storiche veneziane non poggiano su suolo superficiale debole, ma adottano fondazioni indirette e profonde costituite da pali in essenze dure e resinose (come quercia o rovere), spesso muniti di puntazza metallica e conficcati tramite macchine battipalo fino a raggiungere gli strati solidi o a resistere per attrito laterale del terreno, consolidando circa 120 isole [FONTE 2, 9].",
+    "cosa_si_crede": "Si crede comunemente che i pali di legno immersi nell'acqua marciscano rapidamente o che reggano gli edifici semplicemente appoggiandosi su un fondale solido.",
+    "verita": "I pali in legno si conservano molto più a lungo se costantemente immersi in acqua, mentre deperiscono rapidamente solo se esposti all'alternanza di secco e umido (variazioni di falda); inoltre trasmettono una parte non trascurabile del carico verticale per attrito laterale lungo il fusto oltre che per pressione di punta.",
     "fonti": [
-      2,
-      9
+      3
     ]
   },
   "colpo_di_scena": {
-    "fatto": "Per poter sostenere il colossale peso in muratura e la cupola da 21,55 metri di Santa Maria della Salute sull'angusta lingua di fango della Punta da Màr, fu indispensabile abbattere un intero convento preesistente, avviare un'imponente bonifica del suolo e conficcare una selva fittissima di pali nel sottosuolo lagunare per impedire il collasso strutturale dell'edificio [FONTE 1, 6].",
+    "fatto": "Durante la posa per infissione tramite battitura, i pali in legno rischiano gravi danneggiamenti strutturali a causa dei colpi del maglio, richiedendo protezioni metalliche sia in testa (ghiera in acciaio) sia all'estremità (puntazza in ghisa o acciaio); inoltre, nella parte sommersa, rimangono esposti all'aggressione distruttiva di molluschi e crostacei marini.",
     "fonti": [
-      1,
-      6
+      3
     ]
   },
   "italia_oggi": [
     {
-      "fatto": "Il centro storico di Venezia soffre di un drammatico esodo demografico causato anche dagli altissimi costi di manutenzione e restauro del patrimonio immobiliare aggredito dall'ambiente umido e dal degrado fisico-funzionale, con residenti crollati da 175.000 nel 1951 a meno di 55.000 nel 2016 [FONTE 9]."
+      "fatto": "La subsidenza naturale e antropica unita all'eustatismo abbassa il suolo ed esaspera il fenomeno dell'acqua alta, con picchi a +140 cm in grado di sommergere il 59% della superficie pedonale urbana.",
+      "fonti": [
+        4
+      ]
     },
     {
-      "fatto": "Le fondazioni e i piani stradali della città affrontano le ricorrenti maree eccezionali alimentate da eustatismo e subsidenza: superati i 140 cm, il 59% del suolo urbano viene completamente sommerso dall'acqua alta [FONTE 3]."
+      "fatto": "Gli altissimi costi di manutenzione e restauro delle strutture storiche lagunari alimentano un esodo demografico costante nel centro storico (sceso sotto i 55.000 residenti).",
+      "fonti": [
+        8
+      ]
     }
   ],
   "contraddizioni": [
     {
-      "tema": "Anno di conclusione dei lavori della Basilica di Santa Maria della Salute",
+      "tema": "Data di completamento della Basilica di Santa Maria della Salute",
       "versioni": [
-        "Completata nel 1681, l'anno precedente alla morte dell'architetto Baldassare Longhena [FONTE 6].",
-        "Conclusa e benedetta dal patriarca Alvise Sagredo il 9 novembre 1687 [FONTE 1]."
+        "Completata nel 1681, l'anno prima della morte dell'architetto Longhena.",
+        "Completata e benedetta dal patriarca Alvise Sagredo il 9 novembre 1687."
       ],
       "fonti": [
         1,
-        6
+        2
       ]
     },
     {
-      "tema": "Conteggio dei decessi durante la peste del 1630-1631 a Venezia e nel suo territorio",
+      "tema": "Bilancio dei morti causati dall'epidemia di peste del 1630 a Venezia",
       "versioni": [
-        "80.000 morti a Venezia e 600.000 nell'intero territorio della Serenissima [FONTE 1].",
-        "46.000 morti nella città di Venezia e 94.000 nelle lagune [FONTE 6]."
+        "80.000 vittime nella città di Venezia e 600.000 nel territorio complessivo della Serenissima.",
+        "46.000 morti all'interno della città di Venezia e circa 94.000 nelle lagune."
       ],
       "fonti": [
         1,
-        6
-      ]
-    },
-    {
-      "tema": "Popolazione residente totale del Comune di Venezia",
-      "versioni": [
-        "249.984 abitanti registrati nella scheda generale di Wikipedia [FONTE 3].",
-        "261.362 abitanti al censimento 2011 e 258.685 secondo le rilevazioni ISTAT del 2020 riportate dall'Enciclopedia Treccani [FONTE 9]."
-      ],
-      "fonti": [
-        3,
-        9
+        2
       ]
     }
   ],
   "da_verificare": [
-    "Il computo quantitativo esatto dei pali di legno impiegati sotto l'intera città di Venezia o nello specifico sotto la Basilica della Salute (nei testi forniti si parla solo genericamente di 'gran numero di pali' e 'intensa opera palafitticola').",
-    "La spiegazione chimico-biologica dettagliata del perché il legno immerso nella melma lagunare non marcisce (assenza di ossigeno e processo di mineralizzazione), non descritta nei testi d'esame.",
-    "La provenienza geografica specifica dei tronchi d'albero impiegati nei secoli per la palificazione della Serenissima."
+    "Numero esatto documentato di pali di fondazione utilizzati specificamente per la Basilica di Santa Maria della Salute (il testo menziona solo 'un gran numero di pali conficcati').",
+    "Stima complessiva dei milioni di tronchi presenti sotto l'intera città storica (il testo certifica il consolidamento di 120 isole, ma non fornisce il conteggio globale dei tronchi).",
+    "Specie lignee specifiche impiegate per la Basilica della Salute rispetto alle essenze generiche citate per i pali (larice, pino, quercia, olmo, castagno, ontano)."
   ],
   "immagini_archivio": [
-    "Dipinto o veduta settecentesca della Basilica di Santa Maria della Salute e Punta della Dogana dal Canal Grande (Canaletto o Francesco Guardi) [FONTE 6].",
-    "Pianta storica della laguna di Venezia con evidenziate le 120 isole e i sei sestieri urbani [FONTE 9].",
-    "Disegno o incisione tecnica d'epoca raffigurante un macchinario battipalo e lo schema delle fondazioni indirette su pali di legno [FONTE 2]."
+    "Veduta storica di Punta della Dogana e Santa Maria della Salute dipinta da Canaletto o Francesco Guardi.",
+    "Mappa e pianta prospettica cinquecentesca o seicentesca di Venezia che illustri le circa 120 isole e i canali.",
+    "Tavola tecnica o incisione d'epoca che mostri il funzionamento di un maglio per l'infissione di pali di legno con puntazza e ghiera.",
+    "Rilievo architettonico e spaccato della cupola e delle fondazioni barocche di Baldassare Longhena."
   ],
   "fonti": [
     {
       "n": 1,
-      "titolo": "Basilica di Santa Maria della Salute - Wikipedia (it)",
+      "titolo": "Wikipedia (it): Basilica di Santa Maria della Salute",
       "url": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_della_Salute",
       "letta_dal_ricercatore": true
     },
     {
       "n": 2,
-      "titolo": "Fondazione (edilizia) - Wikipedia (it)",
-      "url": "https://it.wikipedia.org/wiki/Fondazione_(edilizia)",
+      "titolo": "Wikipedia (en): Santa Maria della Salute",
+      "url": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute",
       "letta_dal_ricercatore": true
     },
     {
       "n": 3,
-      "titolo": "Venezia - Wikipedia (it)",
-      "url": "https://it.wikipedia.org/wiki/Venezia",
+      "titolo": "Wikipedia (it): Palo di fondazione",
+      "url": "https://it.wikipedia.org/wiki/Palo_di_fondazione",
       "letta_dal_ricercatore": true
     },
     {
       "n": 4,
-      "titolo": "Ferrovia Ferrara-Rimini - Wikipedia (it)",
-      "url": "https://it.wikipedia.org/wiki/Ferrovia_Ferrara-Rimini",
+      "titolo": "Wikipedia (it): Venezia",
+      "url": "https://it.wikipedia.org/wiki/Venezia",
       "letta_dal_ricercatore": true
     },
     {
       "n": 5,
-      "titolo": "Basilica di Santa Maria Maggiore - Wikipedia (it)",
-      "url": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Maggiore",
+      "titolo": "Wikipedia (it): Venezia Football Club",
+      "url": "https://it.wikipedia.org/wiki/Venezia_Football_Club",
       "letta_dal_ricercatore": true
     },
     {
       "n": 6,
-      "titolo": "Santa Maria della Salute - Wikipedia (en)",
-      "url": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute",
+      "titolo": "Home - Archivio di Stato di Venezia",
+      "url": "http://www.archiviodistatovenezia.it/",
       "letta_dal_ricercatore": true
     },
     {
@@ -176,49 +200,49 @@
     },
     {
       "n": 8,
-      "titolo": "Biblioteca del Museo Correr - Museo Correr",
-      "url": "http://correr.visitmuve.it/it/il-museo/servizi-agli-studiosi/biblioteca/",
+      "titolo": "Venezia - Enciclopedia - Treccani",
+      "url": "http://www.treccani.it/enciclopedia/venezia/#musica-1",
       "letta_dal_ricercatore": true
     },
     {
       "n": 9,
-      "titolo": "Venezia - Enciclopedia - Treccani",
-      "url": "http://www.treccani.it/enciclopedia/venezia/#musica-1",
+      "titolo": "home | Comune di Venezia.",
+      "url": "http://www.comune.venezia.it/",
       "letta_dal_ricercatore": true
     }
   ],
   "discussioni_reddit": [],
   "approfondimenti_da_wikipedia": [
+    "http://archiviostorico.gazzetta.it/1998/ottobre/18/Novellino_Castagner_perugini_non_per_ga_0_9810183736.shtml",
+    "http://archiviostorico.gazzetta.it/1999/gennaio/13/Recoba_Venezia_Finalmente_potro_giocare_ga_0_9901134557.shtml",
     "http://basilicasalutevenezia.it/",
     "http://caccia.provincia.venezia.it/v_pesca.asp?M=6",
-    "http://cardinals.fiu.edu/essay.htm",
     "http://correr.visitmuve.it/it/il-museo/servizi-agli-studiosi/biblioteca/",
+    "http://corrieredelveneto.corriere.it/veneto/notizie/cronaca/2010/20-febbraio-2010/golban-prestanome-manovrato-imprenditori-caccia-finanziamenti-1602506011504.shtml",
+    "http://corrieredelveneto.corriere.it/veneto/notizie/cronaca/2010/23-dicembre-2010/aeroterminal-venezia-condannati-bancarotta-due-fratelli-poletti-181137462709.shtml",
+    "http://corrieredelveneto.corriere.it/veneto/notizie/sport/2011/3-marzo-2011/parla-russo-yuri-korablin-zar-tutto-cominciato-un-acqua-alta-190145172405.shtml",
     "http://digilander.libero.it/pinkside/venezia_1989.htm",
     "http://en.structurae.de/structures/data/index.cfm?ID=20011777",
-    "http://en.structurae.de/structures/data/index.cfm?ID=20014752",
-    "http://ferrara.comune.fe.it/index.phtml?id=1146",
     "http://filipini.gostyn.pl/english/english.php",
     "http://id.loc.gov/authorities/names/n79018142",
     "http://id.loc.gov/authorities/names/n83048362",
-    "http://id.loc.gov/authorities/names/n88227199",
-    "http://id.loc.gov/authorities/subjects/sh85051049",
     "http://marciana.venezia.sbn.it/catalogazione.php?sottocat=3",
     "http://nuovavenezia.gelocal.it/",
+    "http://nuovavenezia.gelocal.it/calcio/2009/02/24/news/cuoghi-oggi-l-esonero-ritorna-michele-serena-1595427",
+    "http://nuovavenezia.gelocal.it/cronaca/2011/04/13/news/esonerato-cunico-luppi-nuovo-allenatore-del-venezia-3925952",
+    "http://nuovavenezia.gelocal.it/sport/2011/03/18/news/il-venezia-ha-perso-enrico-rigoni-3721339",
+    "http://nuovavenezia.gelocal.it/sport/2011/07/14/news/silurato-luppi-il-venezia-a-sassarini-4617948",
+    "http://nuovavenezia.gelocal.it/sport/2011/07/20/news/calcio-il-venezia-in-serie-d-luppi-delusione-e-tanti-rimpianti-scaricato-cosi-m-hanno-preso-in-giro-4651609",
+    "http://nuovavenezia.gelocal.it/sport/2012/01/17/news/calcio-venezia-esonerato-sassarini-la-panchina-a-favarin-1.3077109",
+    "http://nuovavenezia.gelocal.it/sport/2012/04/08/news/venezia-1-1-ma-e-una-squadra-allo-sbando-1.3792340",
+    "http://nuovavenezia.gelocal.it/sport/2012/04/30/news/collauto-mai-piu-in-d-scanta-promette-il-tuffo-1.4446701",
+    "http://nuovavenezia.gelocal.it/sport/2012/04/30/news/da-11-alla-paura-e-poi-il-trionfo-1.4446917",
+    "http://nuovavenezia.gelocal.it/sport/2012/05/28/news/emil-zubin-superbomber-con-29-reti-1.5172611",
     "http://pallant.org.uk/exhibitions/current-exhibitions/main-galleries/john-piper-the-fabric-of-modernism/john-piper-the-fabric-of-modernism",
     "http://polovea.sebina.it/SebinaOpac/library/biblioteca-iuav/VEAAC",
-    "http://rubens.anu.edu.au/htdocs/bycountry/italy/rome/popolo/pics/0037/P3737.JPG",
-    "http://wwk.kathimerini.gr/kath/7days/1998/01/25011998.pdf",
-    "http://www.accademiavenezia.it/",
-    "http://www.accademiavenezia.it/servizi-culturali/biblioteca-11.html",
-    "http://www.archeosub.it/articoli/laguna/lgnrmn.htm",
-    "http://www.archeosub.it/lgngreca.htm",
-    "http://www.archiviodistatovenezia.it/",
-    "http://www.bollettinodarte.beniculturali.it/opencms/multimedia/BollettinoArteIt/documents/1344436828145_2_-_G._Biasotti_p.74.pdf",
-    "http://www.bollettinodarte.beniculturali.it/opencms/multimedia/BollettinoArteIt/documents/1344509187619_03_-_Giovanni_Biasiotti_p._76.pdf",
-    "http://www.cini.it/biblioteche",
-    "http://www.cittadinanzadigitale.it/",
-    "http://www.comune.venezia.it/",
-    "http://www.conservatoriovenezia.net/portale/index.php/it/aree-tematiche/conservatorio/biblioteca.html"
+    "http://ricerca.gelocal.it/nuovavenezia/archivio/nuovavenezia/2008/11/11/VK1PO_VK101.html",
+    "http://ricerca.gelocal.it/nuovavenezia/archivio/nuovavenezia/2011/07/15/VK1PO_VK101.html",
+    "http://venicexplorer.net/tradizione/storiaveac.htm#E"
   ],
   "pagine_lette": [
     {
@@ -226,36 +250,36 @@
       "url": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_della_Salute"
     },
     {
-      "titolo": "Wikipedia (it): Fondazione (edilizia)",
-      "url": "https://it.wikipedia.org/wiki/Fondazione_(edilizia)"
+      "titolo": "Wikipedia (en): Santa Maria della Salute",
+      "url": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute"
+    },
+    {
+      "titolo": "Wikipedia (it): Palo di fondazione",
+      "url": "https://it.wikipedia.org/wiki/Palo_di_fondazione"
     },
     {
       "titolo": "Wikipedia (it): Venezia",
       "url": "https://it.wikipedia.org/wiki/Venezia"
     },
     {
-      "titolo": "Wikipedia (it): Ferrovia Ferrara-Rimini",
-      "url": "https://it.wikipedia.org/wiki/Ferrovia_Ferrara-Rimini"
+      "titolo": "Wikipedia (it): Venezia Football Club",
+      "url": "https://it.wikipedia.org/wiki/Venezia_Football_Club"
     },
     {
-      "titolo": "Wikipedia (it): Basilica di Santa Maria Maggiore",
-      "url": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Maggiore"
-    },
-    {
-      "titolo": "Wikipedia (en): Santa Maria della Salute",
-      "url": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute"
+      "titolo": "Fonte originale: Home - Archivio di Stato di Venezia",
+      "url": "http://www.archiviodistatovenezia.it/"
     },
     {
       "titolo": "Fonte originale: Moscatelli - Enciclopedia - Treccani",
       "url": "http://www.treccani.it/enciclopedia/moscatelli_(Dizionario-Biografico)"
     },
     {
-      "titolo": "Fonte originale: Biblioteca del Museo Correr - Museo Correr",
-      "url": "http://correr.visitmuve.it/it/il-museo/servizi-agli-studiosi/biblioteca/"
-    },
-    {
       "titolo": "Fonte originale: Venezia - Enciclopedia - Treccani",
       "url": "http://www.treccani.it/enciclopedia/venezia/#musica-1"
+    },
+    {
+      "titolo": "Fonte originale: home | Comune di Venezia.",
+      "url": "http://www.comune.venezia.it/"
     }
   ]
 }
