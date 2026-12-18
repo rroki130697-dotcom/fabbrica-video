@@ -23,7 +23,6 @@ on:
 
 permissions:
   contents: write
-  models: read      # GitHub Models: AI gratuita, nessuna chiave
 
 concurrency:
   group: media
@@ -44,7 +43,7 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          GITHUB_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CERCA: ${{ inputs.cerca }}
           COMPITO: ${{ inputs.compito }}
           VIDEO: ${{ inputs.video }}

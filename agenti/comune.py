@@ -1,7 +1,7 @@
 """YtB.Vid. -AI — funzioni comuni agli agenti di testo.
 
 - chiedi_ai(): sceglie il fornitore con la variabile AI_FORNITORE
-    github     (predefinito, gratis) GitHub Models con il GITHUB_TOKEN delle Actions, nessuna chiave da creare
+    gemini     (predefinito, gratis) Gemini API, piano gratuito di Google AI Studio, chiave GEMINI_API_KEY
     anthropic  Claude con ANTHROPIC_API_KEY, con ricerca web opzionale
 - chiedi_claude(): chiama l'Anthropic API (chiave ANTHROPIC_API_KEY nei Secrets), con ricerca web opzionale
 - estrai_json(): prende il JSON dalla risposta, anche se Claude aggiunge testo intorno
@@ -65,46 +65,51 @@ def chiedi_claude(istruzioni, richiesta, ricerca_web=False, max_ricerche=8, max_
     return testo, fonti
 
 
-FORNITORE = os.environ.get("AI_FORNITORE", "github")
-GITHUB_API = "https://models.github.ai/inference/chat/completions"
-GITHUB_MODELLO = os.environ.get("GITHUB_MODELLO", "openai/gpt-4o")
+FORNITORE = os.environ.get("AI_FORNITORE", "gemini")
+GEMINI_API = "https://generativelanguage.googleapis.com/v1beta/models/{modello}:generateContent"
+# provati in ordine: se il primo e' al limite gratuito del giorno o non esiste, si passa al successivo
+GEMINI_MODELLI = [m.strip() for m in os.environ.get(
+    "GEMINI_MODELLI", "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").split(",") if m.strip()]
 
 
-def chiedi_github(istruzioni, richiesta, max_token=4000):
-    """GitHub Models: gratis con limiti, solo dentro GitHub Actions (permesso models: read)."""
-    token = os.environ.get("GITHUB_TOKEN")
-    if not token:
-        sys.exit("Manca GITHUB_TOKEN: GitHub Models funziona dentro GitHub Actions con 'permissions: models: read'")
-    corpo = {"model": GITHUB_MODELLO, "max_tokens": max_token, "temperature": 0.7,
-             "messages": [{"role": "system", "content": istruzioni}, {"role": "user", "content": richiesta}]}
-    intestazioni = {"Authorization": f"Bearer {token}", "Content-Type": "application/json",
-                    "Accept": "application/json", "X-GitHub-Api-Version": "2022-11-28"}
-    for tentativo in range(5):
-        r = requests.post(GITHUB_API, headers=intestazioni, json=corpo, timeout=300)
-        if r.status_code == 200:
-            break
-        if r.status_code in (429, 500, 502, 503):
-            attesa = int(r.headers.get("retry-after", 0) or 20 * (tentativo + 1))
-            print(f"  GitHub Models occupato ({r.status_code}), riprovo tra {attesa}s")
-            time.sleep(min(attesa, 120))
-            continue
-        sys.exit(f"ERRORE GitHub Models {r.status_code}: {r.text[:400]}")
-    else:
-        sys.exit("ERRORE: GitHub Models non risponde (probabile limite gratuito raggiunto per oggi)")
-    try:
-        dati = r.json()
-    except ValueError:
-        sys.exit(f"ERRORE GitHub Models: risposta non JSON (HTTP {r.status_code}, {r.headers.get('content-type')}): {r.text[:500]!r}")
-    uso = dati.get("usage") or {}
-    print(f"  {GITHUB_MODELLO}: {uso.get('prompt_tokens', 0)} token in, {uso.get('completion_tokens', 0)} token out (gratis)")
-    return dati["choices"][0]["message"]["content"]
+def chiedi_gemini(istruzioni, richiesta, max_token=8000):
+    """Gemini API, piano gratuito di Google AI Studio (chiave GEMINI_API_KEY nei Secrets, nessuna carta)."""
+    chiave = os.environ.get("GEMINI_API_KEY")
+    if not chiave:
+        sys.exit("Manca GEMINI_API_KEY: creala gratis su aistudio.google.com e mettila nei Secrets di GitHub")
+    corpo = {"system_instruction": {"parts": [{"text": istruzioni}]},
+             "contents": [{"role": "user", "parts": [{"text": richiesta}]}],
+             "generationConfig": {"maxOutputTokens": max_token, "temperature": 0.7}}
+    ultimo = ""
+    for modello in GEMINI_MODELLI:
+        for tentativo in range(3):
+            r = requests.post(GEMINI_API.format(modello=modello), params={"key": chiave}, json=corpo, timeout=300)
+            if r.status_code == 200:
+                dati = r.json()
+                candidati = dati.get("candidates") or []
+                parti = (candidati[0].get("content") or {}).get("parts", []) if candidati else []
+                testo = "".join(x.get("text", "") for x in parti if not x.get("thought"))
+                if not testo:
+                    ultimo = f"{modello}: risposta vuota ({candidati[0].get('finishReason') if candidati else dati.get('promptFeedback')})"
+                    break
+                uso = dati.get("usageMetadata") or {}
+                print(f"  {modello}: {uso.get('promptTokenCount', 0)} token in, {uso.get('candidatesTokenCount', 0)} token out (piano gratuito)")
+                return testo
+            ultimo = f"{modello} HTTP {r.status_code}: {r.text[:300]}"
+            if r.status_code in (500, 502, 503, 504) or (r.status_code == 429 and "PerMinute" in r.text):
+                print(f"  {modello} occupato ({r.status_code}), riprovo tra {30 * (tentativo + 1)}s")
+                time.sleep(30 * (tentativo + 1))
+                continue
+            break  # 404 modello inesistente, 429 limite giornaliero, ecc.: prova il modello successivo
+        print(f"  {ultimo[:200]} -> provo il modello successivo")
+    sys.exit(f"ERRORE Gemini: nessun modello disponibile. Ultimo errore: {ultimo}")
 
 
-def chiedi_ai(istruzioni, richiesta, ricerca_web=False, max_token=4000):
-    """Restituisce (testo, pagine_lette). Con GitHub Models non c'e' ricerca web: le fonti le porta l'agente."""
+def chiedi_ai(istruzioni, richiesta, ricerca_web=False, max_token=8000):
+    """Restituisce (testo, pagine_lette). Con Gemini gratuito niente ricerca web: le fonti le porta l'agente."""
     if FORNITORE == "anthropic":
         return chiedi_claude(istruzioni, richiesta, ricerca_web=ricerca_web, max_token=max(max_token, 8000))
-    return chiedi_github(istruzioni, richiesta, max_token=max_token), []
+    return chiedi_gemini(istruzioni, richiesta, max_token=max_token), []
 
 
 def estrai_json(testo):

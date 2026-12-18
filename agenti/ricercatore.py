@@ -11,8 +11,8 @@ Due compiti:
           contraddizioni tra fonti e cose da verificare.
           -> output/<video>/ricerca.json
 
-Chiavi: YOUTUBE_API_KEY (Secrets). L'AI e' GitHub Models (gratis, nessuna chiave); con AI_FORNITORE=anthropic
-usa Claude con ricerca web (ANTHROPIC_API_KEY). Con GitHub Models le fonti vengono da Wikipedia (it + en).
+Chiavi: YOUTUBE_API_KEY (Secrets). L'AI e' Gemini, piano gratuito (GEMINI_API_KEY); con AI_FORNITORE=anthropic
+usa Claude con ricerca web (ANTHROPIC_API_KEY). Con Gemini le fonti vengono da Wikipedia (it + en).
 
 Uso:
   python agenti/ricercatore.py trend
@@ -136,7 +136,7 @@ Formato:
 {{"schemi":[{{"nome":"","spiegazione":"","esempi":["id video"]}}],
  "idee":[{{"titolo_lavoro":"","serie":"","domanda_gancio":"","perche_funziona":"","schema":"","ispirato_da":["id video"],"legame_italia":"","rischio":"","punteggio":1}}]}}
 "punteggio" da 1 a 10 = potenziale secondo i dati."""
-    testo, _ = chiedi_ai(istruzioni, richiesta, max_token=3500)
+    testo, _ = chiedi_ai(istruzioni, richiesta, max_token=8000)
     analisi = estrai_json(testo)
     oggi = dt.date.today().isoformat()
     scrivi_json(f"output/_ricerca/trend_{oggi}.json", {
@@ -218,7 +218,7 @@ Nell'elenco "fonti" metti esattamente queste pagine con lo stesso numero. Se un 
 mettilo in "da_verificare".
 
 {testi}"""
-        testo, _ = chiedi_ai(istruzioni, richiesta, max_token=3500)
+        testo, _ = chiedi_ai(istruzioni, richiesta, max_token=8000)
         pagine = [{"titolo": m["titolo"], "url": m["url"]} for m in materiale]
     ricerca = estrai_json(testo)
     if FORNITORE != "anthropic":
