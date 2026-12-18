@@ -48,7 +48,7 @@ jobs:
           D=output/$VIDEO/video
           gh release delete "video-$VIDEO" -y --cleanup-tag 2>/dev/null || true
           gh release create "video-$VIDEO" --title "Video $VIDEO" --notes-file "$D/crediti.txt" \
-            "$D/video.mp4" "$D/provino.jpg" "$D/sottotitoli.srt" "$D/crediti.txt"
+            "$D/video.mp4" "$D/sottotitoli.srt" "$D/crediti.txt" $( [ -f "$D/provino.jpg" ] && echo "$D/provino.jpg" )
           rm "$D/video.mp4"
       - name: Salva nell'archivio
         if: steps.monta.outputs.montato == 'si'

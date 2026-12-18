@@ -295,7 +295,11 @@ def main():
         ensure_ascii=False, indent=1))
     # provino: 6 fotogrammi per controllare a colpo d'occhio
     d = durata(finale)
-    ff("-i", str(finale), "-vf", f"fps=6/{d:.2f},scale=640:-1,tile=3x2", "-frames:v", "1", str(base / "video" / "provino.jpg"))
+    try:
+        ff("-i", str(finale), "-vf", f"fps=6/{d:.2f},scale=640:360,tile=3x2,format=yuvj420p", "-frames:v", "1",
+           "-q:v", "3", "-update", "1", str(base / "video" / "provino.jpg"))
+    except subprocess.CalledProcessError:
+        print("  provino non creato (il video e' comunque pronto)")
     shutil.rmtree(lavoro)
     conta = {t: sum(x["tipo"] == t for x in montaggio) for t in ("video", "foto", "grafica")}
     mm, ss = divmod(int(d), 60)
