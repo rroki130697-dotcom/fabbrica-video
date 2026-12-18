@@ -1,0 +1,47 @@
+name: YtB.Vid. -AI Regista
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Nome del video (es. venezia_tronchi). Serve il copione approvato"
+        required: true
+      catena:
+        description: "A fine lavoro passa a Voce e Archivista (in parallelo)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: media
+
+jobs:
+  regista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Recupera l'archivio
+        run: bash agenti/archivio.sh scarica
+      - name: Decidi le riprese
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          VIDEO: ${{ inputs.video }}
+        run: python agenti/regista.py --video "$VIDEO"
+      - name: Salva nell'archivio
+        run: bash agenti/archivio.sh salva "Regista - ${{ inputs.video }}"
+      - name: Passa a Voce e Archivista
+        if: inputs.catena
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash agenti/passa.sh archivista.yml "video=${{ inputs.video }}"
+          bash agenti/passa.sh voce.yml "video=${{ inputs.video }}"

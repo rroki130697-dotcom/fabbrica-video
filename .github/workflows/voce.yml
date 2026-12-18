@@ -19,8 +19,6 @@ on:
 permissions:
   contents: write   # serve per salvare l'audio nel ramo "media"
 
-concurrency:
-  group: media      # due agenti non scrivono mai insieme nell'archivio
 
 jobs:
   voce:
@@ -45,14 +43,16 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
-          ARGS=("voce/${{ inputs.video }}.json")
+          FILE="output/${{ inputs.video }}/copione.json"
+          [ -f "$FILE" ] || FILE="voce/${{ inputs.video }}.json"
+          ARGS=("$FILE")
           if [ -n "${{ inputs.scena }}" ]; then ARGS+=(--scene "${{ inputs.scena }}"); fi
           if [ "${{ inputs.forza }}" = "true" ]; then ARGS+=(--forza); fi
           python agenti/voce.py "${ARGS[@]}"
 
       - name: Salva nell'archivio audio
         run: |
-          bash agenti/archivio.sh salva "Voce - ${{ inputs.video }} ${{ inputs.scena }}"
+          bash agenti/archivio.sh salva "Voce - ${{ inputs.video }} ${{ inputs.scena }}" "${{ inputs.video }}/voce"
 
       - name: Audio da scaricare
         uses: actions/upload-artifact@v4

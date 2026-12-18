@@ -53,6 +53,8 @@ jobs:
         run: |
           echo "::error::Copione bocciato 3 volte: la catena si ferma. Vedi output/${{ inputs.video }}/controllo_copione.json"
           exit 1
-      - name: Approvato
+      - name: Approvato, passa al Regista
         if: steps.cq.outputs.esito == 'approvato'
-        run: echo "Copione approvato - prossimo agente Regista"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash agenti/passa.sh regista.yml "video=${{ inputs.video }}"

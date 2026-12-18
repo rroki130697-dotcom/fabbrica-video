@@ -19,8 +19,6 @@ on:
 permissions:
   contents: write   # salva il materiale nel ramo "media"
 
-concurrency:
-  group: media
 
 jobs:
   archivista:
@@ -45,14 +43,16 @@ jobs:
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
-          ARGS=("regia/${{ inputs.video }}.json")
+          FILE="output/${{ inputs.video }}/regia.json"
+          [ -f "$FILE" ] || FILE="regia/${{ inputs.video }}.json"
+          ARGS=("$FILE")
           if [ -n "${{ inputs.solo }}" ]; then ARGS+=(--solo "${{ inputs.solo }}"); fi
           if [ "${{ inputs.forza }}" = "true" ]; then ARGS+=(--forza); fi
           python agenti/archivista.py "${ARGS[@]}"
 
       - name: Salva nell'archivio
         run: |
-          bash agenti/archivio.sh salva "Archivista - ${{ inputs.video }} ${{ inputs.solo }}"
+          bash agenti/archivio.sh salva "Archivista - ${{ inputs.video }} ${{ inputs.solo }}" "${{ inputs.video }}/archivio"
 
       - name: Provino da scaricare
         uses: actions/upload-artifact@v4
