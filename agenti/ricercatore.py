@@ -27,7 +27,7 @@ import time
 
 import requests
 
-from comune import FORNITORE, chiedi_ai, estrai_json, leggi_json, scrivi_json
+from comune import FORNITORE, chiedi_ai, chiedi_gemini, estrai_json, leggi_json, scrivi_json
 
 YT = "https://www.googleapis.com/youtube/v3"
 
@@ -209,6 +209,32 @@ def reddit(cerca, quanti=8, periodo="year", commenti=0):
     return post
 
 
+def pubblico_da_google(argomento):
+    """Reddit blocca l'accesso automatico: le discussioni pubbliche (Reddit e forum) si trovano con la ricerca Google di Gemini."""
+    if FORNITORE == "anthropic":
+        return None
+    trovate = []
+    try:
+        testo = chiedi_gemini(
+            "Sei il Ricercatore di YtB.Vid. -AI. Cerchi su Google discussioni pubbliche reali (Reddit prima di tutto, poi forum e Quora) "
+            "e riporti solo cio' che trovi. Rispondi solo con JSON valido.",
+            f"""Argomento: {argomento}
+Cerca discussioni su Reddit (site:reddit.com) e forum, in italiano e in inglese, su questo argomento.
+Riporta cosa chiede la gente, cosa crede di sbagliato, cosa la sorprende. Niente fatti inventati.
+Formato: {{"discussioni":[{{"titolo":"","dove":"r/... o sito","url":""}}],
+"domande":[""],"convinzioni_sbagliate":[""],"curiosita":[""]}}""",
+            max_token=4000, cerca_google=True, fonti_trovate=trovate)
+        risultato = estrai_json(testo)
+    except SystemExit as e:
+        print(f"  ricerca Google non disponibile: {e}")
+        return None
+    risultato["pagine_trovate_da_google"] = [t for t in trovate if "url" in t]
+    risultato["ricerche_fatte"] = [t["ricerca"] for t in trovate if "ricerca" in t]
+    print(f"  pubblico: {len(risultato['pagine_trovate_da_google'])} pagine trovate con Google, "
+          f"{len(risultato.get('domande', []))} domande, {len(risultato.get('convinzioni_sbagliate', []))} convinzioni sbagliate")
+    return risultato
+
+
 WIKI_UA = {"User-Agent": "YtBVid-AI/1.0 (https://github.com/rroki130697-dotcom/fabbrica-video)"}
 
 
@@ -224,7 +250,7 @@ def wikipedia(cerca, lingua, quante=2, caratteri=5500):
                          headers=WIKI_UA, timeout=60).json()
         pg = next(iter(d.get("query", {}).get("pages", {}).values()), {})
         testo = (pg.get("extract") or "").strip()
-        if len(testo) < 300:
+        if len(testo) < 300 or cerca.lower() not in (titolo + " " + testo[:3000]).lower():
             continue
         link_esterni = [x.get("*") or x.get("url") for x in pg.get("extlinks", []) if (x.get("*") or x.get("url", "")).startswith("http")]
         pagine.append({"titolo": f"Wikipedia ({lingua}): {titolo}", "url": pg.get("fullurl", f"https://{lingua}.wikipedia.org/wiki/{titolo}"),
@@ -281,7 +307,7 @@ mettilo in "da_verificare".
 
 {testi}"""
         discussioni = reddit(termine, quanti=8, periodo="all", commenti=3)
-        print(f"  {len(discussioni)} discussioni Reddit lette")
+        print(f"  {len(discussioni)} discussioni Reddit lette dall'API")
         if discussioni:
             richiesta += f"""
 
@@ -293,6 +319,10 @@ quali domande fa e quali convinzioni sbagliate ha. Aggiungi al JSON il campo
         testo, _ = chiedi_ai(istruzioni, richiesta, max_token=8000)
         pagine = [{"titolo": m["titolo"], "url": m["url"]} for m in materiale]
     ricerca = estrai_json(testo)
+    if FORNITORE != "anthropic" and not discussioni:
+        pubblico = pubblico_da_google(idea)
+        if pubblico:
+            ricerca["pubblico"] = pubblico
     if FORNITORE != "anthropic":
         ricerca["discussioni_reddit"] = [{k: d[k] for k in ("titolo", "subreddit", "voti", "commenti", "url")} for d in discussioni]
         ricerca["approfondimenti_da_wikipedia"] = sorted({u for m in materiale for u in m["fonti_citate_da_wikipedia"]})[:30]

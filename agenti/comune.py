@@ -72,7 +72,7 @@ GEMINI_MODELLI = [m.strip() for m in os.environ.get(
     "GEMINI_MODELLI", "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").split(",") if m.strip()]
 
 
-def chiedi_gemini(istruzioni, richiesta, max_token=8000):
+def chiedi_gemini(istruzioni, richiesta, max_token=8000, cerca_google=False, fonti_trovate=None):
     """Gemini API, piano gratuito di Google AI Studio (chiave GEMINI_API_KEY nei Secrets, nessuna carta)."""
     chiave = os.environ.get("GEMINI_API_KEY")
     if not chiave:
@@ -80,6 +80,8 @@ def chiedi_gemini(istruzioni, richiesta, max_token=8000):
     corpo = {"system_instruction": {"parts": [{"text": istruzioni}]},
              "contents": [{"role": "user", "parts": [{"text": richiesta}]}],
              "generationConfig": {"maxOutputTokens": max_token, "temperature": 0.7}}
+    if cerca_google:
+        corpo["tools"] = [{"google_search": {}}]
     ultimo = ""
     for modello in GEMINI_MODELLI:
         for tentativo in range(3):
@@ -92,6 +94,13 @@ def chiedi_gemini(istruzioni, richiesta, max_token=8000):
                 if not testo:
                     ultimo = f"{modello}: risposta vuota ({candidati[0].get('finishReason') if candidati else dati.get('promptFeedback')})"
                     break
+                if fonti_trovate is not None:
+                    meta = candidati[0].get("groundingMetadata") or {}
+                    for pezzo in meta.get("groundingChunks", []):
+                        web = pezzo.get("web") or {}
+                        if web.get("uri"):
+                            fonti_trovate.append({"titolo": web.get("title", ""), "url": web["uri"]})
+                    fonti_trovate.extend({"ricerca": q} for q in meta.get("webSearchQueries", []))
                 uso = dati.get("usageMetadata") or {}
                 print(f"  {modello}: {uso.get('promptTokenCount', 0)} token in, {uso.get('candidatesTokenCount', 0)} token out (piano gratuito)")
                 return testo
