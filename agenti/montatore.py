@@ -126,10 +126,15 @@ def disegna_grafica(spec, destinazione):
     righe = [x.strip() for x in re.split(r"\s*\|\s*|\n", testo) if x.strip()]
     blocchi = []
     if len(righe) > 1:  # elenco / linea del tempo / confronto
+        dim = 70 if len(righe) <= 3 else 56
+        while dim > 40 and max(d.textbbox((0, 0), "• " + r, font=ImageFont.truetype(FONT_BOLD, dim))[2] for r in righe[:5]) > L * 0.76:
+            dim -= 4
+        f = ImageFont.truetype(FONT_BOLD, dim)
         for riga in righe[:5]:
-            f = ImageFont.truetype(FONT_BOLD, 70 if len(righe) <= 3 else 56)
             num = re.match(r"^([\d.,]+\s*\w{0,6}:?)\s*(.*)$", riga)
-            blocchi.append(("• " + riga, f, colore if num else (240, 244, 255)))
+            pezzi = textwrap.wrap(riga, width=max(16, int(L * 0.76 / (dim * 0.62))))
+            for k, pz in enumerate(pezzi):
+                blocchi.append((("• " if k == 0 else "   ") + pz, f, colore if num else (240, 244, 255)))
     else:
         t = righe[0] if righe else " "
         etichetta, corpo = (t.split(":", 1) + [""])[:2] if ":" in t else ("", t)
@@ -151,7 +156,7 @@ def disegna_grafica(spec, destinazione):
     y = (A - sum(altezze) - 36 * (len(blocchi) - 1)) / 2
     for (t, f, c), h in zip(blocchi, altezze):
         w = d.textbbox((0, 0), t, font=f)[2]
-        x = (L - w) / 2 if not t.startswith("• ") else L * 0.14
+        x = (L - w) / 2 if not t.startswith(("• ", "   ")) else L * 0.12
         d.text((x + 4, y - d.textbbox((0, 0), t, font=f)[1] + 4), t, font=f, fill=(0, 0, 0))  # ombra
         d.text((x, y - d.textbbox((0, 0), t, font=f)[1]), t, font=f, fill=c)
         y += h + 36
