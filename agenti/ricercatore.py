@@ -235,6 +235,63 @@ Formato: {{"discussioni":[{{"titolo":"","dove":"r/... o sito","url":""}}],
     return risultato
 
 
+# Fonti originali: i siti e i documenti che Wikipedia cita, letti direttamente
+SALTA_DOMINI = ("viaf.org", "hathitrust.org", "geohack", "semanticscholar.org", "books.google", "jstor.org", "doi.org",
+                "edcs.hist", "webcitation.org", "wikidata.org", "wikimedia.org", "wikipedia.org", "worldcat.org",
+                "id.loc.gov", "d-nb.info", "openlibrary.org", "facebook.com", "twitter.com", "x.com", "youtube.com",
+                "instagram.com", "isni.org", "sbn.it/opacsbn", "catalog.", "toolforge.org")
+AUTOREVOLI = (".gov", ".gov.it", ".edu", ".ac.uk", "uni-", "unesco", "treccani", "britannica", "beniculturali", "cultura.gov",
+              "sovraintendenza", "soprintendenza", "comune.", "regione.", "cnr.it", "istat.it", "museo", "museum", "archivio",
+              "uchicago.edu", "acea", "senato.it", "camera.it", "europa.eu", "ingv.it", "ispra", "mit.gov")
+
+
+def punteggio_fonte(url):
+    u = url.lower()
+    if any(d in u for d in SALTA_DOMINI):
+        return -1
+    return 3 * any(a in u for a in AUTOREVOLI) + (1 if u.endswith(".pdf") else 0) + (1 if "web.archive.org" not in u else 0)
+
+
+def leggi_pagina(url, caratteri=5000):
+    r = requests.get(url, headers=WIKI_UA, timeout=45)
+    r.raise_for_status()
+    if url.lower().endswith(".pdf") or "pdf" in r.headers.get("content-type", ""):
+        import io
+        from pypdf import PdfReader
+        pdf = PdfReader(io.BytesIO(r.content))
+        testo = "\n".join((pg.extract_text() or "") for pg in pdf.pages[:8])
+        titolo = url.rsplit("/", 1)[-1]
+    else:
+        from bs4 import BeautifulSoup
+        r.encoding = r.apparent_encoding or r.encoding
+        zuppa = BeautifulSoup(r.text, "html.parser")
+        for tag in zuppa(["script", "style", "nav", "header", "footer", "aside", "form"]):
+            tag.decompose()
+        titolo = (zuppa.title.string or url).strip() if zuppa.title else url
+        testo = " ".join(zuppa.get_text(" ").split())
+    return titolo[:120], testo[:caratteri]
+
+
+def fonti_originali(link, termine, massimo=5):
+    parole = [w for w in termine.lower().replace("-", " ").split() if len(w) > 3] or [termine.lower()]
+    candidati = sorted({l for l in link if punteggio_fonte(l) >= 0}, key=punteggio_fonte, reverse=True)
+    lette = []
+    for url in candidati[:massimo * 3]:
+        if len(lette) >= massimo:
+            break
+        try:
+            titolo, testo = leggi_pagina(url)
+        except Exception as e:
+            print(f"  non letta: {url[:80]} ({type(e).__name__})")
+            continue
+        if len(testo) < 500 or not any(w in testo.lower() for w in parole):
+            print(f"  scartata (fuori tema o vuota): {url[:80]}")
+            continue
+        lette.append({"titolo": f"Fonte originale: {titolo}", "url": url, "testo": testo})
+        print(f"  letta fonte originale: {url[:90]}")
+    return lette
+
+
 WIKI_UA = {"User-Agent": "YtBVid-AI/1.0 (https://github.com/rroki130697-dotcom/fabbrica-video)"}
 
 
@@ -246,7 +303,7 @@ def wikipedia(cerca, lingua, quante=2, caratteri=5500):
     for risultato in r.get("query", {}).get("search", []):
         titolo = risultato["title"]
         d = requests.get(api, params={"action": "query", "prop": "extracts|extlinks|info|pageprops", "explaintext": 1,
-                                      "exlimit": 1, "ellimit": 30, "inprop": "url", "titles": titolo, "format": "json"},
+                                      "exlimit": 1, "ellimit": 60, "inprop": "url", "titles": titolo, "format": "json"},
                          headers=WIKI_UA, timeout=60).json()
         pg = next(iter(d.get("query", {}).get("pages", {}).values()), {})
         testo = (pg.get("extract") or "").strip()
@@ -256,7 +313,7 @@ def wikipedia(cerca, lingua, quante=2, caratteri=5500):
             continue
         link_esterni = [x.get("*") or x.get("url") for x in pg.get("extlinks", []) if (x.get("*") or x.get("url", "")).startswith("http")]
         pagine.append({"titolo": f"Wikipedia ({lingua}): {titolo}", "url": pg.get("fullurl", f"https://{lingua}.wikipedia.org/wiki/{titolo}"),
-                       "testo": testo[:caratteri], "fonti_citate_da_wikipedia": link_esterni[:15]})
+                       "testo": testo[:caratteri], "fonti_citate_da_wikipedia": link_esterni[:40]})
     return pagine
 
 
@@ -264,7 +321,7 @@ def fonti(canale, video, idea, cerca=None):
     print(f"Ricercatore · fonti · {video}")
     istruzioni = (
         "Sei il Ricercatore di YtB.Vid. -AI. Raccogli fatti verificabili per un documentario. "
-        "Usi la ricerca web e preferisci fonti primarie o autorevoli (enti pubblici, aziende che gestiscono l'opera, "
+        "Preferisci fonti primarie o autorevoli (enti pubblici, aziende che gestiscono l'opera, "
         "università, musei, enciclopedie, giornali seri). Ogni fatto ha il numero della sua fonte. "
         "Se due fonti non sono d'accordo, lo dici. Non inventi nulla. Rispondi solo con JSON valido."
     )
@@ -300,10 +357,16 @@ Formato:
         if not materiale:
             sys.exit(f"Nessuna pagina Wikipedia trovata per \"{termine}\": prova con --cerca e un termine piu' semplice")
         print(f"  lette {len(materiale)} pagine Wikipedia: " + ", ".join(m["titolo"] for m in materiale))
+        citati = [u for m in materiale for u in m["fonti_citate_da_wikipedia"]]
+        originali = fonti_originali(citati, termine)
+        print(f"  {len(originali)} fonti originali lette (siti e documenti citati da Wikipedia)")
+        materiale += originali
         testi = "\n\n".join(f"[FONTE {i}] {m['titolo']} - {m['url']}\n{m['testo']}" for i, m in enumerate(materiale, 1))
         richiesta += f"""
 
 Usa SOLO i testi qui sotto. Ogni fatto deve citare il numero [FONTE n] da cui viene.
+Le "Fonti originali" (enti, studiosi, documenti) valgono piu' di Wikipedia: per i numeri preferiscile e, se un numero
+di Wikipedia e' confermato da una fonte originale, cita entrambe. Se non sono d'accordo, mettilo in "contraddizioni".
 Nell'elenco "fonti" metti esattamente queste pagine con lo stesso numero. Se un dato non c'e' nei testi, non inventarlo:
 mettilo in "da_verificare".
 
@@ -327,7 +390,7 @@ quali domande fa e quali convinzioni sbagliate ha. Aggiungi al JSON il campo
             ricerca["pubblico"] = pubblico
     if FORNITORE != "anthropic":
         ricerca["discussioni_reddit"] = [{k: d[k] for k in ("titolo", "subreddit", "voti", "commenti", "url")} for d in discussioni]
-        ricerca["approfondimenti_da_wikipedia"] = sorted({u for m in materiale for u in m["fonti_citate_da_wikipedia"]})[:30]
+        ricerca["approfondimenti_da_wikipedia"] = sorted({u for m in materiale for u in m.get("fonti_citate_da_wikipedia", [])})[:30]
     # controllo: ogni fonte citata deve essere una pagina davvero letta
     lette = {p["url"] for p in pagine}
     for f in ricerca.get("fonti", []):
