@@ -1,0 +1,240 @@
+{
+ "video": "venezia_4min",
+ "impronta": "c418162e3c50",
+ "velocita_voce": 1.12,
+ "durata": 305.46569,
+ "segmenti": [
+  {
+   "ripresa": "r001",
+   "scena": "01-gancio",
+   "da": 0.0,
+   "a": 9.146,
+   "tipo": "video",
+   "file": "r003.mp4"
+  },
+  {
+   "ripresa": "r002",
+   "scena": "01-gancio",
+   "da": 9.146,
+   "a": 18.084,
+   "tipo": "grafica",
+   "file": null
+  },
+  {
+   "ripresa": "r003",
+   "scena": "01-gancio",
+   "da": 18.084,
+   "a": 30.019,
+   "tipo": "video",
+   "file": "r003.mp4"
+  },
+  {
+   "ripresa": "r004",
+   "scena": "01-gancio",
+   "da": 30.019,
+   "a": 47.153,
+   "tipo": "grafica",
+   "file": null
+  },
+  {
+   "ripresa": "r005",
+   "scena": "02-luogo-comune",
+   "da": 47.153,
+   "a": 52.321,
+   "tipo": "video",
+   "file": "r005.mp4"
+  },
+  {
+   "ripresa": "r006",
+   "scena": "02-luogo-comune",
+   "da": 52.321,
+   "a": 63.982,
+   "tipo": "foto",
+   "file": "r006.jpg"
+  },
+  {
+   "ripresa": "r007",
+   "scena": "02-luogo-comune",
+   "da": 63.982,
+   "a": 80.787,
+   "tipo": "grafica",
+   "file": null
+  },
+  {
+   "ripresa": "r008",
+   "scena": "02-luogo-comune",
+   "da": 80.787,
+   "a": 89.394,
+   "tipo": "video",
+   "file": "r005.mp4"
+  },
+  {
+   "ripresa": "r009",
+   "scena": "03-come-funziona",
+   "da": 89.394,
+   "a": 98.663,
+   "tipo": "video",
+   "file": "r009.mp4"
+  },
+  {
+   "ripresa": "r010",
+   "scena": "03-come-funziona",
+   "da": 98.663,
+   "a": 101.038,
+   "tipo": "grafica",
+   "file": null
+  },
+  {
+   "ripresa": "r011",
+   "scena": "03-come-funziona",
+   "da": 101.038,
+   "a": 112.274,
+   "tipo": "foto",
+   "file": "r011.jpg"
+  },
+  {
+   "ripresa": "r012",
+   "scena": "03-come-funziona",
+   "da": 112.274,
+   "a": 116.117,
+   "tipo": "foto",
+   "file": "r012.jpg"
+  },
+  {
+   "ripresa": "r013",
+   "scena": "03-come-funziona",
+   "da": 116.117,
+   "a": 131.694,
+   "tipo": "grafica",
+   "file": null
+  },
+  {
+   "ripresa": "r014",
+   "scena": "03-come-funziona",
+   "da": 131.694,
+   "a": 144.921,
+   "tipo": "grafica",
+   "file": null
+  },
+  {
+   "ripresa": "r015",
+   "scena": "04-colpo-di-scena",
+   "da": 144.921,
+   "a": 153.593,
+   "tipo": "foto",
+   "file": "r016.jpg"
+  },
+  {
+   "ripresa": "r016",
+   "scena": "04-colpo-di-scena",
+   "da": 153.593,
+   "a": 161.57,
+   "tipo": "foto",
+   "file": "r016.jpg"
+  },
+  {
+   "ripresa": "r017",
+   "scena": "04-colpo-di-scena",
+   "da": 161.57,
+   "a": 169.628,
+   "tipo": "grafica",
+   "file": null
+  },
+  {
+   "ripresa": "r018",
+   "scena": "04-colpo-di-scena",
+   "da": 169.628,
+   "a": 176.787,
+   "tipo": "foto",
+   "file": "r018.jpg"
+  },
+  {
+   "ripresa": "r019",
+   "scena": "04-colpo-di-scena",
+   "da": 176.787,
+   "a": 190.708,
+   "tipo": "foto",
+   "file": "r018.jpg"
+  },
+  {
+   "ripresa": "r020",
+   "scena": "04-colpo-di-scena",
+   "da": 190.708,
+   "a": 205.876,
+   "tipo": "grafica",
+   "file": null
+  },
+  {
+   "ripresa": "r021",
+   "scena": "05-italia",
+   "da": 205.876,
+   "a": 210.099,
+   "tipo": "video",
+   "file": "r021.mp4"
+  },
+  {
+   "ripresa": "r022",
+   "scena": "05-italia",
+   "da": 210.099,
+   "a": 224.725,
+   "tipo": "video",
+   "file": "r021.mp4"
+  },
+  {
+   "ripresa": "r023",
+   "scena": "05-italia",
+   "da": 224.725,
+   "a": 234.571,
+   "tipo": "foto",
+   "file": "r006.jpg"
+  },
+  {
+   "ripresa": "r024",
+   "scena": "05-italia",
+   "da": 234.571,
+   "a": 243.623,
+   "tipo": "grafica",
+   "file": null
+  },
+  {
+   "ripresa": "r025",
+   "scena": "05-italia",
+   "da": 243.623,
+   "a": 259.385,
+   "tipo": "grafica",
+   "file": null
+  },
+  {
+   "ripresa": "r026",
+   "scena": "06-finale",
+   "da": 259.385,
+   "a": 279.132,
+   "tipo": "video",
+   "file": "r027.mp4"
+  },
+  {
+   "ripresa": "r027",
+   "scena": "06-finale",
+   "da": 279.132,
+   "a": 287.926,
+   "tipo": "video",
+   "file": "r027.mp4"
+  },
+  {
+   "ripresa": "r028",
+   "scena": "06-finale",
+   "da": 287.926,
+   "a": 296.316,
+   "tipo": "grafica",
+   "file": null
+  },
+  {
+   "ripresa": "r029",
+   "scena": "06-finale",
+   "da": 296.316,
+   "a": 305.483,
+   "tipo": "grafica",
+   "file": null
+  }
+ ]
+}

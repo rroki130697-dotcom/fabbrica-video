@@ -1,0 +1,440 @@
+1
+00:00:00,000 --> 00:00:03,074
+Immagina una basilica imponente con una
+
+2
+00:00:02,999 --> 00:00:06,447
+cupola di oltre ventuno metri di diametro,
+
+3
+00:00:06,372 --> 00:00:09,221
+pesante migliaia di tonnellate.
+
+4
+00:00:09,146 --> 00:00:12,371
+Ora immagina che l'intera struttura poggi
+
+5
+00:00:12,296 --> 00:00:15,745
+su oltre centomila tronchi d'albero piantati
+
+6
+00:00:15,670 --> 00:00:17,994
+nel fango di una laguna.
+
+7
+00:00:18,084 --> 00:00:21,382
+Sotto le circa centoventi isole di Venezia
+
+8
+00:00:21,307 --> 00:00:25,131
+si nasconde una foresta sotterranea invisibile,
+
+9
+00:00:25,056 --> 00:00:28,204
+spinta a forza nel terreno per sostenere
+
+10
+00:00:28,129 --> 00:00:29,929
+palazzi e canali.
+
+11
+00:00:30,019 --> 00:00:33,993
+Ma come fa una città intera a non sprofondare?
+
+12
+00:00:33,918 --> 00:00:37,367
+E soprattutto, com'è possibile che tronchi
+
+13
+00:00:37,292 --> 00:00:40,365
+di legno immersi costantemente in acqua
+
+14
+00:00:40,290 --> 00:00:43,739
+per secoli non siano marciti, trasformando
+
+15
+00:00:43,664 --> 00:00:46,588
+Venezia in una trappola mortale?
+
+16
+00:00:47,153 --> 00:00:49,976
+La risposta che quasi tutti danno a questa
+
+17
+00:00:49,889 --> 00:00:52,268
+domanda è del tutto sbagliata.
+
+18
+00:00:52,321 --> 00:00:55,081
+Si crede comunemente che il legno immerso
+
+19
+00:00:54,995 --> 00:00:57,818
+nell'acqua debba marcire nel giro di pochi
+
+20
+00:00:57,732 --> 00:01:00,428
+anni a causa dell'umidità costante.
+
+21
+00:01:00,341 --> 00:01:03,929
+Ma in ingegneria la realtà funziona al contrario.
+
+22
+00:01:03,982 --> 00:01:07,633
+Il legno non marcisce perché è immerso nell'acqua.
+
+23
+00:01:07,547 --> 00:01:10,497
+Il vero deterioramento rapido avviene quando
+
+24
+00:01:10,412 --> 00:01:13,744
+c'è un'alternanza continua tra secco e umido.
+
+25
+00:01:13,657 --> 00:01:16,862
+Sopra il pelo dell'acqua, dove c'è ossigeno,
+
+26
+00:01:16,777 --> 00:01:19,663
+si sviluppano funghi e insetti che divorano
+
+27
+00:01:19,577 --> 00:01:20,873
+la struttura.
+
+28
+00:01:20,787 --> 00:01:23,737
+Ma nel fondale della laguna, costantemente
+
+29
+00:01:23,651 --> 00:01:26,856
+sottratti all'aria, quei tronchi si conservano
+
+30
+00:01:26,770 --> 00:01:28,829
+quasi intatti per secoli.
+
+31
+00:01:29,394 --> 00:01:31,331
+Ma qui c'è un problema.
+
+32
+00:01:31,246 --> 00:01:33,885
+Il terreno della laguna è morbido.
+
+33
+00:01:33,799 --> 00:01:36,886
+Come fa un semplice palo di legno a sorreggere
+
+34
+00:01:36,799 --> 00:01:38,609
+tonnellate di pietra?
+
+35
+00:01:38,663 --> 00:01:40,984
+Guarda questo schema animato.
+
+36
+00:01:41,038 --> 00:01:43,742
+I costruttori utilizzavano pali ricavati
+
+37
+00:01:43,655 --> 00:01:47,189
+da tronchi d'albero come larice, pino, quercia,
+
+38
+00:01:47,103 --> 00:01:50,062
+olmo o castagno, con un diametro tra dieci
+
+39
+00:01:49,976 --> 00:01:52,360
+e venti centimetri alla punta.
+
+40
+00:01:52,274 --> 00:01:54,913
+Questa tecnica ha origine fin dai tempi
+
+41
+00:01:54,828 --> 00:01:56,062
+preistorici.
+
+42
+00:01:56,117 --> 00:01:58,756
+Quando il palo viene piantato nel suolo
+
+43
+00:01:58,671 --> 00:02:01,438
+lagunare, trasmette il carico verticale
+
+44
+00:02:01,352 --> 00:02:04,119
+dell'edificio in due modi combinati.
+
+45
+00:02:04,033 --> 00:02:07,055
+Il primo è la resistenza di punta: la parte
+
+46
+00:02:06,970 --> 00:02:09,864
+inferiore del palo spinge contro gli strati
+
+47
+00:02:09,779 --> 00:02:11,779
+di terreno più compatti.
+
+48
+00:02:11,694 --> 00:02:14,908
+Il secondo è l'attrito laterale: la superficie
+
+49
+00:02:14,821 --> 00:02:17,462
+del tronco sfrega contro il fango denso
+
+50
+00:02:17,375 --> 00:02:20,206
+circondante, creando una presa meccanica
+
+51
+00:02:20,121 --> 00:02:22,760
+formidabile che impedisce al palazzo di
+
+52
+00:02:22,674 --> 00:02:24,356
+scivolare in basso.
+
+53
+00:02:24,921 --> 00:02:28,002
+Eppure, dietro una delle più grandi opere
+
+54
+00:02:27,921 --> 00:02:30,865
+su pali di Venezia si nasconde una storia
+
+55
+00:02:30,784 --> 00:02:33,524
+tragica che nessuno racconta mai.
+
+56
+00:02:33,593 --> 00:02:36,947
+Tra il 1630 e il 1631, un'epidemia devastante
+
+57
+00:02:36,865 --> 00:02:39,742
+di peste uccise tra quarantacinquemila e
+
+58
+00:02:39,661 --> 00:02:41,651
+ottantamila veneziani.
+
+59
+00:02:41,570 --> 00:02:44,514
+Per chiedere la fine della tragedia, il
+
+60
+00:02:44,433 --> 00:02:47,242
+Senato fece voto di erigere la Basilica
+
+61
+00:02:47,160 --> 00:02:49,560
+di Santa Maria della Salute.
+
+62
+00:02:49,628 --> 00:02:52,846
+Nel 1631 venne scelto il progetto del giovane
+
+63
+00:02:52,764 --> 00:02:55,846
+architetto Baldassare Longhena, all'epoca
+
+64
+00:02:55,763 --> 00:02:56,868
+under 30.
+
+65
+00:02:56,787 --> 00:02:59,800
+Il doge Nicolò Contarini pose solennemente
+
+66
+00:02:59,718 --> 00:03:02,663
+la prima pietra dell'opera, destinata a
+
+67
+00:03:02,581 --> 00:03:05,936
+poggiare su oltre centomila pali di legno.
+
+68
+00:03:06,004 --> 00:03:08,949
+Ma il giorno dopo la cerimonia, il doge
+
+69
+00:03:08,867 --> 00:03:10,790
+morì improvvisamente.
+
+70
+00:03:10,708 --> 00:03:13,654
+E il dramma non finì lì: il cantiere fu
+
+71
+00:03:13,571 --> 00:03:16,721
+così lungo che lo stesso architetto Longhena
+
+72
+00:03:16,639 --> 00:03:19,585
+morì nel 1682, dopo oltre cinquant'anni
+
+73
+00:03:19,503 --> 00:03:22,721
+di lavori, senza mai vedere la sua basilica
+
+74
+00:03:22,639 --> 00:03:25,312
+completata e benedetta nel 1687.
+
+75
+00:03:25,876 --> 00:03:26,769
+E oggi?
+
+76
+00:03:26,681 --> 00:03:30,051
+Come sta tenendo questo gigante ingegneristico?
+
+77
+00:03:30,099 --> 00:03:32,787
+Venezia poggia ancora su circa centoventi
+
+78
+00:03:32,700 --> 00:03:35,512
+isole consolidate da palificate e coperture
+
+79
+00:03:35,424 --> 00:03:38,113
+in pietra, solcata da centocinquantotto
+
+80
+00:03:38,025 --> 00:03:39,352
+canali minori.
+
+81
+00:03:39,263 --> 00:03:41,829
+Ma le fondamenta storiche devono fare i
+
+82
+00:03:41,740 --> 00:03:44,677
+conti con minacce sempre più aggressive.
+
+83
+00:03:44,725 --> 00:03:47,537
+La combinazione di subsidenza ed eustatismo
+
+84
+00:03:47,449 --> 00:03:49,767
+fa salire il livello del mare.
+
+85
+00:03:49,679 --> 00:03:52,305
+La soglia di attenzione per l'acqua alta
+
+86
+00:03:52,218 --> 00:03:54,659
+scatta a più ottanta centimetri.
+
+87
+00:03:54,571 --> 00:03:57,569
+Ma quando la marea raggiunge più centoquaranta
+
+88
+00:03:57,481 --> 00:04:00,355
+centimetri, ben il cinquantanove per cento
+
+89
+00:04:00,267 --> 00:04:03,575
+del suolo pubblico della città viene sommerso.
+
+90
+00:04:03,623 --> 00:04:06,808
+Gli incredibili costi di manutenzione strutturale
+
+91
+00:04:06,720 --> 00:04:09,408
+e i disagi quotidiani hanno provocato una
+
+92
+00:04:09,321 --> 00:04:12,071
+fuga di massa: la popolazione del centro
+
+93
+00:04:11,983 --> 00:04:14,920
+storico è crollata da centosettantacinquemila
+
+94
+00:04:14,831 --> 00:04:17,892
+abitanti nel 1951 a meno di cinquantacinquemila
+
+95
+00:04:17,804 --> 00:04:18,821
+nel 2016.
+
+96
+00:04:19,385 --> 00:04:23,885
+Da centosettantacinquemila a meno di cinquantacinquemila
+
+97
+00:04:23,812 --> 00:04:25,129
+residenti.
+
+98
+00:04:25,056 --> 00:04:28,391
+La popolazione diminuisce, ma gli oltre
+
+99
+00:04:28,319 --> 00:04:31,654
+centomila tronchi piantati nel 1631 sotto
+
+100
+00:04:31,581 --> 00:04:35,460
+la Basilica della Salute sono ancora esattamente
+
+101
+00:04:35,387 --> 00:04:39,034
+lì, a sorreggere tonnellate di storia.
+
+102
+00:04:39,132 --> 00:04:42,623
+Nel 1897 il calcestruzzo armato ha iniziato
+
+103
+00:04:42,551 --> 00:04:45,886
+a sostituire i pali di legno nelle grandi
+
+104
+00:04:45,813 --> 00:04:47,828
+fondazioni moderne.
+
+105
+00:04:47,926 --> 00:04:51,339
+Ma il cemento di oggi riuscirà a resistere
+
+106
+00:04:51,267 --> 00:04:54,602
+per oltre quattro secoli come ha fatto il
+
+107
+00:04:54,529 --> 00:04:56,388
+legno di Venezia?
+
+108
+00:04:56,316 --> 00:04:59,806
+Scrivilo nei commenti e iscriviti al canale
+
+109
+00:04:59,734 --> 00:05:03,070
+per non perdere la sfida tra l'ingegneria
+
+110
+00:05:02,997 --> 00:05:05,633
+antica e i giganti moderni.
+
