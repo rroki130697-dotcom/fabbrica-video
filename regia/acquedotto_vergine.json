@@ -73,14 +73,13 @@
         {
           "id": "i5",
           "fonte": "pixabay_video",
-          "cerca": "water channel",
+          "cerca": "stream water",
           "descrizione": "Acqua che scorre in un canale"
         },
         {
           "id": "i6",
-          "fonte": "pixabay_video",
-          "cerca": "swimming pool",
-          "descrizione": "Piscina, per il paragone delle 40 piscine"
+          "fonte": "grafica",
+          "descrizione": "40 piscine olimpioniche che si riempiono una dopo l'altra (animazione)"
         },
         {
           "id": "i7",
@@ -173,9 +172,8 @@
         },
         {
           "id": "f2",
-          "fonte": "pixabay_video",
-          "cerca": "coin fountain",
-          "descrizione": "Moneta lanciata in una fontana"
+          "fonte": "grafica",
+          "descrizione": "Ralenti della clip g2 (Fontana di Trevi) con il testo finale"
         }
       ]
     }

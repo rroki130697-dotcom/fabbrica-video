@@ -62,6 +62,8 @@ def pulisci_html(t):
 
 
 # ---------- Pixabay ----------
+SCARTA = ("animation", "animated", "abstract", "background", "transition", "3d", "cgi", "render", "loop",
+          "motion graphic", "intro", "logo", "particles", "ai generated", "generated")
 PAROLE_VUOTE = {"di", "del", "della", "dei", "e", "a", "the", "of", "in", "da", "with", "and"}
 
 
@@ -77,6 +79,11 @@ def filtra(candidati, testo):
     """Tieni solo i risultati con tutte le parole chiave nei tag; prima i piu' pertinenti, poi i piu' scaricati."""
     buoni = []
     for c in candidati:
+        tag = (c.get("tag") or "").lower()
+        if any(w in tag for w in SCARTA):
+            continue  # animazioni, sfondi astratti, 3D: non sono riprese vere
+        if c["tipo"] == "video" and (c.get("durata") or 0) < 8:
+            continue  # troppo corta per tagliarne 12 secondi puliti
         trovate, servono = pertinenza(testo, c.get("tag"))
         if trovate >= servono:
             buoni.append(c)
