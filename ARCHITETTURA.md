@@ -24,7 +24,7 @@ YtB.Vid. -AI Production Studio è una fabbrica di video gestita da agenti AI. Og
 | --- | --- | --- | --- | --- |
 | 0 | Cervello | Coda dei compiti | Avvia l'agente successivo | da fare |
 | 1 | Ricercatore | Nicchia del canale | Video anomali, schemi virali, idee; poi fatti con fonti | in costruzione |
-| 2 | Sceneggiatore | Idea + ricerca | Copione in 6 parti, diviso in scene | da fare |
+| 2 | Sceneggiatore | Idea + ricerca | Copione in 6 parti, titoli, miniatura, controllo fatti | operativo |
 | 3 | Regista | Copione | Riprese per scena, titolo, miniatura | da fare |
 | 4 | Voce | Copione | MP3 per scena + tempi parola per parola | **operativo** |
 | 5 | Archivista | Regia | Foto e clip con licenze, crediti, provino | **operativo** |
@@ -60,3 +60,21 @@ Dopo il Controllo qualità, i rami YouTube, TikTok e Instagram lavorano **in par
 8. Dashboard
 9. Automazione giornaliera
 10. Test e ottimizzazione, con quattro revisioni: codice, architettura, funzionalità, affidabilità e sicurezza
+
+## Catena automatica (obiettivo finale)
+
+Rroki riceve solo il video finito. Tutto il resto gira da solo:
+
+1. **Ricercatore · trend** (ogni giorno): video virali reali, sceglie l'idea con il punteggio più alto
+2. **Ricercatore · fonti**: voci Wikipedia esatte e fonti originali citate (enti, studiosi, PDF)
+3. **Sceneggiatore**: copione con gancio, domande aperte sempre chiuse, ogni fatto con fonte
+4. **Controllo qualità · copione**: un secondo controllo dei fatti contro la ricerca; se fallisce, il copione torna al Sceneggiatore
+5. **Regista**: lista delle riprese per scena
+6. **Voce** e **Archivista** in parallelo
+7. **Montatore**: video lungo 16:9
+8. **Squadra Shorts**: 3 Shorts 9:16 per ogni video (i 3 momenti più forti), ognuno con copertina, titolo, descrizione e hashtag, da cui scegliere il migliore
+9. **Copywriter YouTube / TikTok / Instagram**: titoli, descrizioni, tag, hashtag e capitoli
+10. **Controllo qualità · finale**: verifica audio, durata, sottotitoli, licenze e crediti
+11. **Tocca a te**: un solo controllo, il video finito e i 3 Shorts
+
+Ogni agente passa il lavoro al successivo con `agenti/passa.sh` (workflow_dispatch). Già collegato: Ricercatore → Sceneggiatore.
