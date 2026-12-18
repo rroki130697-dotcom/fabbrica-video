@@ -78,7 +78,7 @@ def chiedi_github(istruzioni, richiesta, max_token=4000):
     corpo = {"model": GITHUB_MODELLO, "max_tokens": max_token, "temperature": 0.7,
              "messages": [{"role": "system", "content": istruzioni}, {"role": "user", "content": richiesta}]}
     intestazioni = {"Authorization": f"Bearer {token}", "Content-Type": "application/json",
-                    "Accept": "application/vnd.github+json"}
+                    "Accept": "application/json", "X-GitHub-Api-Version": "2022-11-28"}
     for tentativo in range(5):
         r = requests.post(GITHUB_API, headers=intestazioni, json=corpo, timeout=300)
         if r.status_code == 200:
@@ -91,8 +91,11 @@ def chiedi_github(istruzioni, richiesta, max_token=4000):
         sys.exit(f"ERRORE GitHub Models {r.status_code}: {r.text[:400]}")
     else:
         sys.exit("ERRORE: GitHub Models non risponde (probabile limite gratuito raggiunto per oggi)")
-    dati = r.json()
-    uso = dati.get("usage", {})
+    try:
+        dati = r.json()
+    except ValueError:
+        sys.exit(f"ERRORE GitHub Models: risposta non JSON (HTTP {r.status_code}, {r.headers.get('content-type')}): {r.text[:500]!r}")
+    uso = dati.get("usage") or {}
     print(f"  {GITHUB_MODELLO}: {uso.get('prompt_tokens', 0)} token in, {uso.get('completion_tokens', 0)} token out (gratis)")
     return dati["choices"][0]["message"]["content"]
 
