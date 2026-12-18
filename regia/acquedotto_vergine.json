@@ -13,7 +13,7 @@
         {
           "id": "g2",
           "fonte": "pixabay_video",
-          "cerca": "trevi fountain rome",
+          "cerca": "trevi fountain",
           "descrizione": "Fontana di Trevi con turisti, acqua che cade"
         },
         {
@@ -35,7 +35,7 @@
         {
           "id": "a2",
           "fonte": "pixabay_video",
-          "cerca": "roman aqueduct",
+          "cerca": "aqueduct rome",
           "descrizione": "Acquedotto romano, ripresa ampia"
         },
         {
@@ -73,13 +73,13 @@
         {
           "id": "i5",
           "fonte": "pixabay_video",
-          "cerca": "water flowing channel",
+          "cerca": "water channel",
           "descrizione": "Acqua che scorre in un canale"
         },
         {
           "id": "i6",
           "fonte": "pixabay_video",
-          "cerca": "swimming pool water",
+          "cerca": "swimming pool",
           "descrizione": "Piscina, per il paragone delle 40 piscine"
         },
         {
@@ -141,13 +141,13 @@
         {
           "id": "o2",
           "fonte": "pixabay_video",
-          "cerca": "trevi fountain",
+          "cerca": "trevi fountain rome",
           "descrizione": "La fontana oggi"
         },
         {
           "id": "o3",
           "fonte": "pixabay_video",
-          "cerca": "Navona fountain Rome",
+          "cerca": "piazza navona",
           "descrizione": "Piazza Navona"
         },
         {

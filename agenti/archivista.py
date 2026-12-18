@@ -62,8 +62,28 @@ def pulisci_html(t):
 
 
 # ---------- Pixabay ----------
+PAROLE_VUOTE = {"di", "del", "della", "dei", "e", "a", "the", "of", "in", "da", "with", "and"}
+
+
+def pertinenza(testo, tag):
+    """Quante parole della ricerca compaiono nei tag. Servono tutte (max 3 considerate)."""
+    parole = [w.lower() for w in testo.split() if w.lower() not in PAROLE_VUOTE][:3]
+    tag = (tag or "").lower()
+    trovate = sum(1 for w in parole if w.rstrip("s") in tag)
+    return trovate, len(parole)
+
+
+def filtra(candidati, testo):
+    """Tieni solo i risultati con tutte le parole chiave nei tag; prima i piu' pertinenti, poi i piu' scaricati."""
+    buoni = []
+    for c in candidati:
+        trovate, servono = pertinenza(testo, c.get("tag"))
+        if trovate >= servono:
+            buoni.append(c)
+    buoni.sort(key=lambda c: (c["larghezza"] >= c["altezza"], c["punteggio"]), reverse=True)
+    return buoni
 def cerca_pixabay_video(chiave, testo):
-    dati = get(PIXABAY_VIDEO, {"key": chiave, "q": testo, "per_page": 20, "safesearch": "true", "order": "popular"})
+    dati = get(PIXABAY_VIDEO, {"key": chiave, "q": testo, "per_page": 50, "safesearch": "true"})
     candidati = []
     for h in dati.get("hits", []):
         v = h["videos"].get("large") or {}
@@ -75,20 +95,19 @@ def cerca_pixabay_video(chiave, testo):
             "tipo": "video", "url": v["url"], "larghezza": v["width"], "altezza": v["height"],
             "durata": h.get("duration"), "autore": h.get("user"), "pagina": h.get("pageURL"),
             "licenza": "Pixabay Content License", "fonte": "Pixabay", "punteggio": h.get("downloads", 0),
+            "tag": h.get("tags", ""),
         })
-    # preferisci orizzontale e piu' scaricato
-    candidati.sort(key=lambda c: (c["larghezza"] >= c["altezza"], c["punteggio"]), reverse=True)
-    return candidati
+    return filtra(candidati, testo)
 
 
 def cerca_pixabay_foto(chiave, testo):
-    dati = get(PIXABAY_FOTO, {"key": chiave, "q": testo, "per_page": 20, "image_type": "photo",
-                              "orientation": "horizontal", "safesearch": "true", "order": "popular"})
-    return [{
+    dati = get(PIXABAY_FOTO, {"key": chiave, "q": testo, "per_page": 50, "image_type": "photo",
+                              "orientation": "horizontal", "safesearch": "true"})
+    return filtra([{
         "tipo": "foto", "url": h["largeImageURL"], "larghezza": h.get("imageWidth"), "altezza": h.get("imageHeight"),
         "autore": h.get("user"), "pagina": h.get("pageURL"), "licenza": "Pixabay Content License",
-        "fonte": "Pixabay", "punteggio": h.get("downloads", 0),
-    } for h in dati.get("hits", [])]
+        "fonte": "Pixabay", "punteggio": h.get("downloads", 0), "tag": h.get("tags", ""),
+    } for h in dati.get("hits", [])], testo)
 
 
 # ---------- Wikimedia Commons ----------
@@ -132,7 +151,7 @@ def varianti(testo):
 
 
 def cerca(fonte, chiave, testo, gia_usate):
-    for q in varianti(testo):
+    for q in (varianti(testo) if fonte == "wikimedia" else [testo]):
         if fonte == "pixabay_video":
             candidati = cerca_pixabay_video(chiave, q)
         elif fonte == "pixabay_foto":
@@ -272,7 +291,7 @@ def main():
             finally:
                 grezzo.unlink(missing_ok=True)
             alternative = [{k: c.get(k) for k in ("pagina", "autore", "licenza")} for c in candidati[1:4]]
-            materiale.append({**base, **{k: v for k, v in scelto.items() if k != "punteggio"},
+            materiale.append({**base, **{k: v for k, v in scelto.items() if k not in ("punteggio", "tag")},
                               "file": dest.name, "alternative": alternative})
             print(f"  scelto: {scelto['pagina']} ({scelto['licenza']})")
             time.sleep(1)  # gentile con le API
