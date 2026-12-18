@@ -10,7 +10,7 @@ YtB.Vid. -AI Production Studio è una fabbrica di video gestita da agenti AI. Og
 | Memoria persistente e coda | **Supabase (PostgreSQL)** | Produzioni, compiti, risultati degli agenti, idee; la coda è una tabella |
 | File (audio, clip, immagini) | Ramo `media` del repository | Gratis; da spostare su Supabase Storage o R2 oltre ~1 GB |
 | Cervello | Funzione di orchestrazione + `pg_cron` su Supabase | Legge la coda, avvia l'agente giusto, gestisce errori e ripetizioni |
-| AI testo | **Anthropic API** (Claude), con ricerca web per le fonti | Un solo fornitore da pagare e controllare; OpenAI solo se serve |
+| AI testo | **GitHub Models** (gratis, nessuna chiave); Anthropic come opzione a pagamento | Costo zero; fonti da Wikipedia it+en. Con Anthropic si aggiunge la ricerca web |
 | Voce | ElevenLabs | Già operativo |
 | Immagini | Pixabay + Wikimedia Commons | Già operativo, licenze registrate |
 | Montaggio | ffmpeg (poi Remotion per le grafiche) | Gira su GitHub Actions |

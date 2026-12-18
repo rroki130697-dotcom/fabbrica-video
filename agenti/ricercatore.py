@@ -11,7 +11,8 @@ Due compiti:
           contraddizioni tra fonti e cose da verificare.
           -> output/<video>/ricerca.json
 
-Chiavi (Secrets di GitHub): YOUTUBE_API_KEY, ANTHROPIC_API_KEY
+Chiavi: YOUTUBE_API_KEY (Secrets). L'AI e' GitHub Models (gratis, nessuna chiave); con AI_FORNITORE=anthropic
+usa Claude con ricerca web (ANTHROPIC_API_KEY). Con GitHub Models le fonti vengono da Wikipedia (it + en).
 
 Uso:
   python agenti/ricercatore.py trend
@@ -26,7 +27,7 @@ import time
 
 import requests
 
-from comune import chiedi_claude, estrai_json, leggi_json, scrivi_json
+from comune import FORNITORE, chiedi_ai, estrai_json, leggi_json, scrivi_json
 
 YT = "https://www.googleapis.com/youtube/v3"
 
@@ -135,7 +136,7 @@ Formato:
 {{"schemi":[{{"nome":"","spiegazione":"","esempi":["id video"]}}],
  "idee":[{{"titolo_lavoro":"","serie":"","domanda_gancio":"","perche_funziona":"","schema":"","ispirato_da":["id video"],"legame_italia":"","rischio":"","punteggio":1}}]}}
 "punteggio" da 1 a 10 = potenziale secondo i dati."""
-    testo, _ = chiedi_claude(istruzioni, richiesta)
+    testo, _ = chiedi_ai(istruzioni, richiesta, max_token=3500)
     analisi = estrai_json(testo)
     oggi = dt.date.today().isoformat()
     scrivi_json(f"output/_ricerca/trend_{oggi}.json", {
@@ -146,7 +147,30 @@ Formato:
         print(f"  {i}. [{idea.get('punteggio')}] {idea.get('titolo_lavoro')}")
 
 
-def fonti(canale, video, idea):
+WIKI_UA = {"User-Agent": "YtBVid-AI/1.0 (https://github.com/rroki130697-dotcom/fabbrica-video)"}
+
+
+def wikipedia(cerca, lingua, quante=2, caratteri=5500):
+    api = f"https://{lingua}.wikipedia.org/w/api.php"
+    r = requests.get(api, params={"action": "query", "list": "search", "srsearch": cerca, "srlimit": quante,
+                                  "format": "json"}, headers=WIKI_UA, timeout=60).json()
+    pagine = []
+    for risultato in r.get("query", {}).get("search", []):
+        titolo = risultato["title"]
+        d = requests.get(api, params={"action": "query", "prop": "extracts|extlinks|info", "explaintext": 1,
+                                      "exlimit": 1, "ellimit": 30, "inprop": "url", "titles": titolo, "format": "json"},
+                         headers=WIKI_UA, timeout=60).json()
+        pg = next(iter(d.get("query", {}).get("pages", {}).values()), {})
+        testo = (pg.get("extract") or "").strip()
+        if len(testo) < 300:
+            continue
+        link_esterni = [x.get("*") or x.get("url") for x in pg.get("extlinks", []) if (x.get("*") or x.get("url", "")).startswith("http")]
+        pagine.append({"titolo": f"Wikipedia ({lingua}): {titolo}", "url": pg.get("fullurl", f"https://{lingua}.wikipedia.org/wiki/{titolo}"),
+                       "testo": testo[:caratteri], "fonti_citate_da_wikipedia": link_esterni[:15]})
+    return pagine
+
+
+def fonti(canale, video, idea, cerca=None):
     print(f"Ricercatore · fonti · {video}")
     istruzioni = (
         "Sei il Ricercatore di YtB.Vid. -AI. Raccogli fatti verificabili per un documentario. "
@@ -178,8 +202,27 @@ Formato:
  "da_verificare":[""],
  "immagini_archivio":[""],
  "fonti":[{{"n":1,"titolo":"","url":""}}]}}"""
-    testo, pagine = chiedi_claude(istruzioni, richiesta, ricerca_web=True, max_ricerche=12, max_token=12000)
+    if FORNITORE == "anthropic":
+        testo, pagine = chiedi_ai(istruzioni, richiesta, ricerca_web=True, max_token=12000)
+    else:
+        termine = cerca or idea
+        materiale = wikipedia(termine, "it") + wikipedia(termine, "en", quante=1)
+        if not materiale:
+            sys.exit(f"Nessuna pagina Wikipedia trovata per \"{termine}\": prova con --cerca e un termine piu' semplice")
+        print(f"  lette {len(materiale)} pagine Wikipedia: " + ", ".join(m["titolo"] for m in materiale))
+        testi = "\n\n".join(f"[FONTE {i}] {m['titolo']} - {m['url']}\n{m['testo']}" for i, m in enumerate(materiale, 1))
+        richiesta += f"""
+
+Usa SOLO i testi qui sotto. Ogni fatto deve citare il numero [FONTE n] da cui viene.
+Nell'elenco "fonti" metti esattamente queste pagine con lo stesso numero. Se un dato non c'e' nei testi, non inventarlo:
+mettilo in "da_verificare".
+
+{testi}"""
+        testo, _ = chiedi_ai(istruzioni, richiesta, max_token=3500)
+        pagine = [{"titolo": m["titolo"], "url": m["url"]} for m in materiale]
     ricerca = estrai_json(testo)
+    if FORNITORE != "anthropic":
+        ricerca["approfondimenti_da_wikipedia"] = sorted({u for m in materiale for u in m["fonti_citate_da_wikipedia"]})[:30]
     # controllo: ogni fonte citata deve essere una pagina davvero letta
     lette = {p["url"] for p in pagine}
     for f in ricerca.get("fonti", []):
@@ -204,6 +247,7 @@ def main():
     p.add_argument("compito", choices=["trend", "fonti"])
     p.add_argument("--video", help="nome del video (per 'fonti')")
     p.add_argument("--idea", help="argomento del video (per 'fonti')")
+    p.add_argument("--cerca", help="termine da cercare su Wikipedia (per 'fonti'), es. 'Acquedotto Vergine'")
     p.add_argument("--canale", default="config/canale.json")
     p.add_argument("--senza-ai", action="store_true", help="solo i dati di YouTube, senza Claude")
     a = p.parse_args()
@@ -213,7 +257,7 @@ def main():
     else:
         if not a.video or not a.idea:
             sys.exit("Per 'fonti' servono --video e --idea")
-        fonti(canale, a.video, a.idea)
+        fonti(canale, a.video, a.idea, a.cerca)
 
 
 if __name__ == "__main__":

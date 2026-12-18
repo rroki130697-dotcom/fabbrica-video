@@ -16,9 +16,14 @@ on:
         description: "Solo per 'fonti': l'argomento del video"
         required: false
         default: ""
+      cerca:
+        description: "Solo per 'fonti': termine semplice da cercare su Wikipedia (es. Acquedotto Vergine)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
+  models: read      # GitHub Models: AI gratuita, nessuna chiave
 
 concurrency:
   group: media
@@ -39,6 +44,8 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          CERCA: ${{ inputs.cerca }}
           COMPITO: ${{ inputs.compito }}
           VIDEO: ${{ inputs.video }}
           IDEA: ${{ inputs.idea }}
@@ -48,7 +55,11 @@ jobs:
           elif [ "$COMPITO" = "solo-dati-youtube" ]; then
             python agenti/ricercatore.py trend --senza-ai
           else
-            python agenti/ricercatore.py fonti --video "$VIDEO" --idea "$IDEA"
+            if [ -n "$CERCA" ]; then
+              python agenti/ricercatore.py fonti --video "$VIDEO" --idea "$IDEA" --cerca "$CERCA"
+            else
+              python agenti/ricercatore.py fonti --video "$VIDEO" --idea "$IDEA"
+            fi
           fi
       - name: Salva nell'archivio
         run: |
