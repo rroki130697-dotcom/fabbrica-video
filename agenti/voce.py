@@ -263,7 +263,7 @@ def genera_paragrafo(fornitore, dati, testo, prima, dopo, chiave_el):
     tmp = MEMORIA / "_tmp.mp3"
     if fornitore == "gemini":
         salva_mp3(gemini_tts(testo, dati.get("voce_gemini", GEMINI_VOCE)), tmp)
-        al = tempi_stimati(testo, durata_mp3(tmp))
+        al = tempi_ascoltati(tmp, testo) or tempi_stimati(testo, durata_mp3(tmp))
     else:
         r = genera_scena(chiave_el, dati["voice_id"], testo, prima, dopo, dati.get("impostazioni_voce"))
         tmp.write_bytes(base64.b64decode(r["audio_base64"]))
@@ -271,6 +271,72 @@ def genera_paragrafo(fornitore, dati, testo, prima, dopo, chiave_el):
     audio = tmp.read_bytes()
     tmp.unlink()
     return audio, al
+
+
+# ---- Tempi veri: Whisper ascolta la voce e misura quando viene detta ogni parola ----
+_whisper = None
+
+
+def _norm(w):
+    return re.sub(r"[^\w]", "", w.lower())
+
+
+def tempi_ascoltati(mp3, testo):
+    """Allineamento reale parola per parola (gratis, gira su GitHub). Restituisce il formato a caratteri
+    di ElevenLabs, cosi' il resto della catena non cambia. Le parole del copione restano scritte giuste:
+    da Whisper si prendono solo i tempi."""
+    global _whisper
+    from difflib import SequenceMatcher
+    if _whisper is None:
+        from faster_whisper import WhisperModel
+        _whisper = WhisperModel(os.environ.get("WHISPER_MODELLO", "small"), device="cpu", compute_type="int8")
+    segmenti, _ = _whisper.transcribe(str(mp3), language="it", word_timestamps=True, beam_size=1,
+                                      initial_prompt=testo[:200], vad_filter=False)
+    sentite = [(w.word.strip(), w.start, w.end) for sg in segmenti for w in (sg.words or []) if w.word.strip()]
+    return allinea_parole(testo, sentite, durata_mp3(mp3))
+
+
+def allinea_parole(testo, sentite, durata):
+    from difflib import SequenceMatcher
+    copione = testo.split()
+    a, b = [_norm(w) for w in copione], [_norm(w) for w, _, _ in sentite]
+    tempi = [None] * len(copione)
+    for op, i1, i2, j1, j2 in SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if op == "equal":
+            for k in range(i2 - i1):
+                tempi[i1 + k] = (sentite[j1 + k][1], sentite[j1 + k][2])
+        elif op == "replace":
+            # stesse parole scritte diversamente ("centomila" / "100.000"): il tratto sentito si divide tra loro
+            t0, t1 = sentite[j1][1], sentite[j2 - 1][2]
+            passo = (t1 - t0) / (i2 - i1)
+            for k in range(i2 - i1):
+                tempi[i1 + k] = (t0 + passo * k, t0 + passo * (k + 1))
+    # parole non riconosciute: tempi ricavati dalle vicine
+    noti = [i for i, t in enumerate(tempi) if t]
+    if not noti:
+        return None
+    for i in range(len(copione)):
+        if tempi[i]:
+            continue
+        prima = max([j for j in noti if j < i], default=None)
+        dopo = min([j for j in noti if j > i], default=None)
+        t0 = tempi[prima][1] if prima is not None else 0.0
+        t1 = tempi[dopo][0] if dopo is not None else durata
+        n = (dopo if dopo is not None else len(copione)) - (prima if prima is not None else -1)
+        k = i - (prima if prima is not None else -1)
+        passo = (t1 - t0) / n
+        tempi[i] = (t0 + passo * (k - 1), t0 + passo * k)
+    car, ini, fin = [], [], []
+    for i, w in enumerate(copione):
+        t0, t1 = tempi[i]
+        if i:
+            car.append(" "); ini.append(round(tempi[i - 1][1], 3)); fin.append(round(t0, 3))
+        passo = max(t1 - t0, 0.01) / len(w)
+        for j, c in enumerate(w):
+            car.append(c); ini.append(round(t0 + passo * j, 3)); fin.append(round(t0 + passo * (j + 1), 3))
+    riconosciute = sum(1 for blocco in SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks() for _ in range(blocco.size))
+    return {"characters": car, "character_start_times_seconds": ini, "character_end_times_seconds": fin,
+            "stimati": False, "ascoltati": True, "parole_riconosciute": round(riconosciute / len(copione), 3)}
 
 
 def main():
@@ -300,7 +366,7 @@ def main():
         imp_scena = impronta(fornitore, dati, s["testo"])
         info = uscita / f"{s['id']}.json"
         if not a.forza and (uscita / f"{s['id']}.mp3").exists() and info.exists() and \
-                json.loads(info.read_text()).get("impronta") == imp_scena:
+                json.loads(info.read_text()).get("impronta") == imp_scena and not json.loads(info.read_text()).get("stimati"):
             riusati += len(s["testo"])
             continue
         par = paragrafi(s["testo"])
@@ -334,7 +400,14 @@ def main():
                 audio, al = genera_paragrafo(fornitore, dati, testo, prima, dopo, chiave)
                 mp3.write_bytes(audio)
                 al_f.write_text(json.dumps(al, ensure_ascii=False), encoding="utf-8")
-            pezzi.append((json.loads(al_f.read_text()), durata_mp3(mp3)))
+            al = json.loads(al_f.read_text())
+            if al.get("stimati"):  # paragrafo vecchio con tempi stimati: si riascolta (gratis, senza rigenerare)
+                nuovo = tempi_ascoltati(mp3, testo)
+                if nuovo:
+                    al = nuovo
+                    al_f.write_text(json.dumps(al, ensure_ascii=False), encoding="utf-8")
+                    print(f"  {s['id']} §{k + 1}: tempi riascoltati ({int(al['parole_riconosciute'] * 100)}% parole riconosciute)")
+            pezzi.append((al, durata_mp3(mp3)))
             file_par.append(mp3)
         unisci(file_par, PAUSA_PARAGRAFI, uscita / f"{s['id']}.mp3")
         al_scena = unisci_allineamenti(pezzi)
