@@ -2,46 +2,57 @@
  {
   "id": "r001",
   "scena": "01-gancio",
-  "descrizione": "Veduta dal Canal Grande della maestosa cupola barocca della Basilica di Santa Maria della Salute.",
-  "fonte_richiesta": "wikimedia",
-  "fonte": "da trovare"
- },
- {
-  "id": "r002",
-  "scena": "01-gancio",
-  "descrizione": "Numero dinamico a schermo intero con silhouette di tronchi d'albero stilizzati conficcati nel fondale.",
-  "fonte_richiesta": "grafica",
-  "fonte": "grafica"
- },
- {
-  "id": "r003",
-  "scena": "01-gancio",
-  "descrizione": "Ripresa aerea panoramica su Venezia che mostra il dedalo di canali e isole affioranti.",
+  "descrizione": "Veduta aerea cinematografica a volo d'uccello della Basilica di Santa Maria della Salute al sorgere del sole.",
   "fonte_richiesta": "pixabay_video",
-  "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2022/10/18/135427-761676539_large.mp4",
-  "larghezza": 1920,
-  "altezza": 1080,
-  "durata": 10,
-  "autore": "Kmeel_com",
-  "pagina": "https://pixabay.com/videos/id-135427/",
-  "licenza": "Pixabay Content License",
-  "fonte": "Pixabay",
-  "file": "r003.mp4",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Basilica_Santa_Maria_della_Salute_Dorsoduro_Venezia.jpg/1920px-Basilica_Santa_Maria_della_Salute_Dorsoduro_Venezia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 10405,
+  "altezza": 11267,
+  "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+  "titolo": "Basilica Santa Maria della Salute Dorsoduro Venezia.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Basilica_Santa_Maria_della_Salute_Dorsoduro_Venezia.jpg",
+  "licenza": "CC BY 3.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r001.jpg",
   "alternative": [
    {
-    "pagina": "https://pixabay.com/videos/id-68518/",
-    "autore": "Kmeel_com",
-    "licenza": "Pixabay Content License"
+    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_from_Hotel_Monaco_nightview.jpg",
+    "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_from_Hotel_Monaco.jpg",
+    "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_(Venice)_-_Main_altar.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "CC BY-SA 4.0"
    }
   ]
  },
  {
-  "id": "r004",
+  "id": "r002",
   "scena": "01-gancio",
-  "descrizione": "Schema a sezione della stratigrafia lagunare con fondazioni sommerse e punto interrogativo sulla durabilità.",
+  "descrizione": "Primo piano subacqueo del fango della laguna che avvolge la base di un grande tronco di pino scuro.",
+  "fonte_richiesta": "pixabay_foto",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r003",
+  "scena": "01-gancio",
+  "descrizione": "Mappa grafica stilizzata dell'arcipelago veneziano con evidenziate le 120 isole.",
   "fonte_richiesta": "grafica",
   "fonte": "grafica"
+ },
+ {
+  "id": "r004",
+  "scena": "01-gancio",
+  "descrizione": "Spettacolare spaccato 3D del sottosuolo veneziano che rivela la fitta foresta di tronchi conficcati nel fango.",
+  "fonte_richiesta": "ricostruzione",
+  "fonte": "da trovare",
+  "prompt": "Cinematic side cross-section cutaway photography of Venice soil, showing dense underground forest of oak and larch timber piles hammered into muddy seabed under historic stone buildings, hyperrealistic, dramatic underground side lighting, 16:9, no text"
  },
  {
   "id": "r005",
@@ -111,16 +122,16 @@
  {
   "id": "r007",
   "scena": "02-luogo-comune",
-  "descrizione": "Confronto visivo diviso in due: a sinistra legno esposto ad aria/funghi, a destra ambiente anaerobico privo di ossigeno.",
-  "fonte_richiesta": "grafica",
-  "fonte": "grafica"
+  "descrizione": "Macro spinta sulle crepe e sulla superficie sgretolata di un pezzo di legno marcio esposto al sole.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
  },
  {
   "id": "r008",
   "scena": "02-luogo-comune",
-  "descrizione": "Visuale subacquea nel fango scuro e denso, a evocare la totale assenza di ossigeno e luce.",
-  "fonte_richiesta": "pixabay_video",
-  "fonte": "da trovare"
+  "descrizione": "Grafica di confronto tra degradazione all'aria e preservazione anaerobica in ambiente subacqueo.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "r009",
@@ -157,10 +168,36 @@
  },
  {
   "id": "r010",
-  "scena": "03-come-funziona",
-  "descrizione": "Sezione tecnica animata che mostra la palificata, lo zatterone in tavole di rovere e la muratura sovrastante.",
-  "fonte_richiesta": "grafica",
-  "fonte": "grafica"
+  "scena": "02-luogo-comune",
+  "descrizione": "Dipinto del Canaletto che mostra le palificate a fior d'acqua lungo il Canal Grande.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/View_of_the_Grand_Canal_by_Canaletto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 1200,
+  "altezza": 714,
+  "autore": "Giovanni Antonio Canal",
+  "titolo": "View of the Grand Canal by Canaletto.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:View_of_the_Grand_Canal_by_Canaletto.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r010.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:P1110631_Wallraf_museum_Canaletto_Grand_canal_de_Venise_WRM2549_rwk.JPG",
+    "autore": "Bernardo Bellotto",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Canal,_il_Canaletto_-_View_of_the_Grand_Canal_-_WGA03911.jpg",
+    "autore": "Bernardo Bellotto",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Canaletto_-_Veduta_del_Canal_Grande_-_Google_Art_Project.jpg",
+    "autore": "Giovanni Antonio Canal",
+    "licenza": "Public domain"
+   }
+  ]
  },
  {
   "id": "r011",
@@ -229,64 +266,99 @@
  },
  {
   "id": "r013",
-  "scena": "03-come-funziona",
-  "descrizione": "Schema vettoriale con freccia verso il basso del peso e frecce blu verso l'alto sulla punta del palo piantato nel caranto.",
-  "fonte_richiesta": "grafica",
-  "fonte": "grafica"
- },
- {
-  "id": "r014",
-  "scena": "03-come-funziona",
-  "descrizione": "Schema con frecce laterali contrapposte lungo tutto il tronco che mostrano la presa per attrito nel limo.",
-  "fonte_richiesta": "grafica",
-  "fonte": "grafica"
- },
- {
-  "id": "r015",
-  "scena": "04-colpo-di-scena",
-  "descrizione": "Gondola che scivola lenta nella nebbia lagunare con atmosfera misteriosa e drammatica.",
+  "scena": "02-luogo-comune",
+  "descrizione": "Inquadratura a pelo d'acqua dei muri in pietra d'Istria sommersi dai flutti della marea.",
   "fonte_richiesta": "pixabay_video",
   "fonte": "da trovare"
  },
  {
-  "id": "r016",
-  "scena": "04-colpo-di-scena",
-  "descrizione": "Dipinto d'epoca seicentesca raffigurante la tragica peste a Venezia nel 1630.",
-  "fonte_richiesta": "wikimedia",
+  "id": "r014",
+  "scena": "03-come-funziona",
+  "descrizione": "Panoramica lenta sulle barene e sui fondali melmosi affioranti durante la bassa marea.",
+  "fonte_richiesta": "pixabay_video",
   "tipo": "foto",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Pietro_Negri_-_The_Madonna_Saves_Venice_from_the_Plague_of_1630_-_WGA16506.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "larghezza": 1237,
-  "altezza": 1009,
-  "autore": "Pietro Negri",
-  "titolo": "Pietro Negri - The Madonna Saves Venice from the Plague of 1630 - WGA16506.jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Pietro_Negri_-_The_Madonna_Saves_Venice_from_the_Plague_of_1630_-_WGA16506.jpg",
-  "licenza": "Public domain",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Vine-covered_brick_wall_with_doorway_and_balustrade_on_Poveglia_%282024%29.jpg/1920px-Vine-covered_brick_wall_with_doorway_and_balustrade_on_Poveglia_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 5304,
+  "altezza": 7952,
+  "autore": "Paul Colin Hennig firstdorsal.eu",
+  "titolo": "Vine-covered brick wall with doorway and balustrade on Poveglia (2024).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vine-covered_brick_wall_with_doorway_and_balustrade_on_Poveglia_(2024).jpg",
+  "licenza": "CC BY-SA 4.0",
   "fonte": "Wikimedia Commons",
-  "file": "r016.jpg",
+  "file": "r014.jpg",
+  "alternative": []
+ },
+ {
+  "id": "r015",
+  "scena": "03-come-funziona",
+  "descrizione": "Inquadratura ravvicinata e tattile della consistenza molle del fango superficiale lagunare.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/gc64221d418042885d0a0a30ece0884c266645306562f130537b01f10a0c1a7b9814bc22ce0b49073b2316a096a4aacf66037ceb8eff6e040a0c103b7efd36cac_1280.jpg",
+  "larghezza": 4288,
+  "altezza": 3216,
+  "autore": "Lirinya",
+  "pagina": "https://pixabay.com/photos/watt-mud-dirty-foot-feet-1012402/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r015.jpg",
   "alternative": [
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Peste_del_1630_a_Venezia,_Bozzetto_-_Zanchi.jpg",
-    "autore": "Antonio Zanchi",
-    "licenza": "Public domain"
+    "pagina": "https://pixabay.com/photos/drought-aridity-dry-earth-soil-780088/",
+    "autore": "daeron",
+    "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:La_Peste_del_1630_(dettaglio_tela_sinistra)_-_Zanchi.jpg",
-    "autore": "Antonio Zanchi",
-    "licenza": "Public domain"
+    "pagina": "https://pixabay.com/photos/art-pottery-clay-craft-hands-man-1837073/",
+    "autore": "Pexels",
+    "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_-_Marco_Gussoni_nel_Lazzaretto_di_Ferrara_(Inv.069)_-_Pietro_Vecchia.jpg",
-    "autore": "Didier Descouens",
-    "licenza": "Public domain"
+    "pagina": "https://pixabay.com/photos/crack-land-drought-the-soil-dry-995370/",
+    "autore": "klimkin",
+    "licenza": "Pixabay Content License"
    }
   ]
  },
  {
-  "id": "r017",
-  "scena": "04-colpo-di-scena",
-  "descrizione": "Statistica drammatica con numero grande che compare su sfondo nero con pergamena.",
+  "id": "r016",
+  "scena": "03-come-funziona",
+  "descrizione": "Schema ingegneristico dinamico che illustra il carico verticale, la resistenza di punta e l'attrito laterale.",
   "fonte_richiesta": "grafica",
   "fonte": "grafica"
+ },
+ {
+  "id": "r017",
+  "scena": "03-come-funziona",
+  "descrizione": "Incisione storica che raffigura gli antichi maestri marangoni intenti a preparare i tronchi di quercia.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vittore_Carpaccio_-_Young_Knight_in_a_Landscape_-_Google_Art_ProjectFXD.jpg/1920px-Vittore_Carpaccio_-_Young_Knight_in_a_Landscape_-_Google_Art_ProjectFXD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 33283,
+  "altezza": 47823,
+  "autore": "Vittore Carpaccio",
+  "titolo": "Vittore Carpaccio - Young Knight in a Landscape - Google Art ProjectFXD.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vittore_Carpaccio_-_Young_Knight_in_a_Landscape_-_Google_Art_ProjectFXD.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r017.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Accademia_-_Miracle_of_the_Holy_Cross_at_Rialto_by_Vittore_Carpaccio.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:(Venice)_Ritratto_d%27uomo_col_berretto_rosso_by_Vittore_Carpaccio_-_Correr_Museum.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Accademia_-_Presentation_of_Jesus_in_the_Temple_by_Vittore_Carpaccio_Cat.44.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "Public domain"
+   }
+  ]
  },
  {
   "id": "r018",
@@ -323,17 +395,18 @@
  },
  {
   "id": "r019",
-  "scena": "04-colpo-di-scena",
-  "descrizione": "Dipinto del Doge Nicolò Contarini in abiti cerimoniali.",
-  "fonte_richiesta": "wikimedia",
-  "fonte": "da trovare"
+  "scena": "03-come-funziona",
+  "descrizione": "Schema stratigrafico con i diversi strati di terreno: fango molle, sabbia e lo strato duro di caranto.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "r020",
-  "scena": "04-colpo-di-scena",
-  "descrizione": "Linea del tempo che evidenzia i 56 anni tra la prima pietra e il completamento della basilica.",
-  "fonte_richiesta": "grafica",
-  "fonte": "grafica"
+  "scena": "03-come-funziona",
+  "descrizione": "Ricostruzione iperrealistica della punta del palo di legno conficcata nello strato di argilla hard-packed chiamato caranto.",
+  "fonte_richiesta": "ricostruzione",
+  "fonte": "da trovare",
+  "prompt": "Underwater close-up photo of a sharp wooden pile tip embedded deep inside dense light gray clay soil called Caranto, high contrast underwater light, photorealistic, 8k, 16:9, no text"
  },
  {
   "id": "r021",
@@ -370,38 +443,132 @@
  },
  {
   "id": "r022",
-  "scena": "05-italia",
-  "descrizione": "Dettaglio della celebre veduta a volo d'uccello di Venezia incisa da Jacopo de' Barbari con le isole e i canali.",
-  "fonte_richiesta": "wikimedia",
-  "fonte": "da trovare"
+  "scena": "03-come-funziona",
+  "descrizione": "Dettaglio ravvicinato del punto di contatto tra la palificata di legno e l'acqua salmastra del canale.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2024/05/22/213080_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 10,
+  "autore": "Stek59",
+  "pagina": "https://pixabay.com/videos/id-213080/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r022.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-177474/",
+    "autore": "NickyPe",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-171269/",
+    "autore": "Engin_Akyurt",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-58813/",
+    "autore": "Engin_Akyurt",
+    "licenza": "Pixabay Content License"
+   }
+  ]
  },
  {
   "id": "r023",
-  "scena": "05-italia",
-  "descrizione": "Piazza San Marco allagata durante una marea di acqua alta con passerelle pedonali.",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Inquadratura panoramica suggestiva e nebbiosa della silhouette della Basilica della Salute.",
   "fonte_richiesta": "pixabay_video",
-  "fonte": "da trovare"
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Santa_Maria_della_Salute_from_Hotel_Monaco_nightview.jpg/1920px-Santa_Maria_della_Salute_from_Hotel_Monaco_nightview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 7360,
+  "altezza": 4912,
+  "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+  "titolo": "Santa Maria della Salute from Hotel Monaco nightview.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_from_Hotel_Monaco_nightview.jpg",
+  "licenza": "CC BY-SA 3.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r023.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_from_Hotel_Monaco.jpg",
+    "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mestre_Chiesa_di_Santa_Maria_della_Salute.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_(Venice)_-_Main_altar.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
  },
  {
   "id": "r024",
-  "scena": "05-italia",
-  "descrizione": "Mappa coropletica di Venezia con la superficie calpestabile che si colora di blu all'aumentare della marea.",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Grafica di impatto visivo con la cifra drammatica delle vittime della peste a Venezia nel 1630.",
   "fonte_richiesta": "grafica",
   "fonte": "grafica"
  },
  {
   "id": "r025",
-  "scena": "05-italia",
-  "descrizione": "Grafico a barre animate a confronto con il drastico crollo degli abitanti nel centro storico veneziano.",
-  "fonte_richiesta": "grafica",
-  "fonte": "grafica"
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Dipinto d'epoca seicentesco che ritrae la tragedia della peste e il dolore della cittadinanza veneziana.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Peste_del_1630_a_Venezia%2C_Bozzetto_-_Zanchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 1676,
+  "altezza": 1258,
+  "autore": "Antonio Zanchi",
+  "titolo": "Peste del 1630 a Venezia, Bozzetto - Zanchi.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Peste_del_1630_a_Venezia,_Bozzetto_-_Zanchi.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r025.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:La_Peste_del_1630_(dettaglio_tela_sinistra)_-_Zanchi.jpg",
+    "autore": "Antonio Zanchi",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Francesco_guardi,_il_doge_di_venezia_si_reca_alla_salute_nell%27anniversario_della_fine_della_peste_del_21_nov_1630,_1775-80_ca..JPG",
+    "autore": "Sailko",
+    "licenza": "CC BY 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Antonio_zanchi,_la_peste,_1666.jpg",
+    "autore": "Sailko",
+    "licenza": "CC BY 3.0"
+   }
+  ]
  },
  {
   "id": "r026",
-  "scena": "06-finale",
-  "descrizione": "Suggestiva inquadratura della Basilica della Salute illuminata dalla luce dorata del tramonto sulla laguna.",
-  "fonte_richiesta": "pixabay_video",
-  "fonte": "da trovare"
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Primo piano di un compasso d'epoca posato sulle planimetrie originali a inchiostro della chiesa.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Muttoni_56.jpg/1920px-Muttoni_56.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 2663,
+  "altezza": 4013,
+  "autore": "Francesco Muttoni",
+  "titolo": "Muttoni 56.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Muttoni_56.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r026.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Muttoni_56b.jpg",
+    "autore": "Francesco Muttoni",
+    "licenza": "Public domain"
+   }
+  ]
  },
  {
   "id": "r027",
@@ -438,15 +605,305 @@
  },
  {
   "id": "r028",
-  "scena": "06-finale",
-  "descrizione": "Confronto iconico tra il palo in legno millenario e il blocco di calcestruzzo armato con punto di domanda.",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Grafica con conteggio animato a rilievo fino al numero di pali impiegati per la Basilica.",
   "fonte_richiesta": "grafica",
   "fonte": "grafica"
  },
  {
   "id": "r029",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Primo piano drammatico di una candela che si spegne improvvisamente lasciando una scia di fumo nell'oscurità.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r030",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Ricostruzione del titanico cantiere seicentesco della chiesa tra argani in legno e chiatte cariche di pali.",
+  "fonte_richiesta": "ricostruzione",
+  "fonte": "da trovare",
+  "prompt": "A massive 17th-century construction site of Santa Maria della Salute basilica in Venice, huge wooden pile drivers, scaffolding, stone transport barges on water, overcast sky, photorealistic atmospheric painting style, 16:9, no text"
+ },
+ {
+  "id": "r031",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Incisione d'epoca raffigurante il ritratto del celebre architetto veneziano Baldassare Longhena in tarda età.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Santa_Maria_della_Salute_from_Hotel_Monaco.jpg/1920px-Santa_Maria_della_Salute_from_Hotel_Monaco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 3973,
+  "altezza": 5965,
+  "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+  "titolo": "Santa Maria della Salute from Hotel Monaco.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_from_Hotel_Monaco.jpg",
+  "licenza": "CC BY-SA 3.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r031.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mestre_Chiesa_di_Santa_Maria_della_Salute.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_(Venice)_-_Main_altar.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:(Albi)_L%27%C3%A9glise_Santa_Maria_della_Salute_%C3%A0_Venise_-_Francesco_Guardi_-_Coll_cardinal_de_Bernis._MTL.inv.AA.P25.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "Public domain"
+   }
+  ]
+ },
+ {
+  "id": "r032",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Panoramica maestosa a pieno campo della Basilica completata che si riflette sulle acque del Canal Grande.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g3360e1d3a19f3381525d650f4568a60fa9146cde6492c9cbcb60e9083dcbc89509e078f4b8942cb35b30085f175e3fa30d771973d6e654607dcbaec1d2a7b453_1280.jpg",
+  "larghezza": 6016,
+  "altezza": 4016,
+  "autore": "bogitw",
+  "pagina": "https://pixabay.com/photos/channel-venice-gondolas-italy-3547224/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r032.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/venice-architecture-historic-center-4817571/",
+    "autore": "Peggychoucair",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/architecture-building-cathedral-1835749/",
+    "autore": "Pexels",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/venice-santa-maria-della-salute-2085860/",
+    "autore": "LunarSeaArt",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r033",
+  "scena": "05-italia",
+  "descrizione": "Ripresa aerea spettacolare ad alta quota dei tetti Rossi e dei canali intrecciati della città moderna.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/gf525f7c26d3b855b408cdf0a67a92bfdd253333179c854d09375a7a9bdb044f9c3750ec879fe066bb9f808e73cdeb01a5bacd582687101e266e203c2a089068c_1280.jpg",
+  "larghezza": 6000,
+  "altezza": 4000,
+  "autore": "anncapictures",
+  "pagina": "https://pixabay.com/photos/venice-houses-birds-eye-view-2928217/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r033.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/st-marks-square-venice-roof-view-841635/",
+    "autore": "Peggychoucair",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/venice-panorama-curved-909159/",
+    "autore": "mdm1979mdm",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r034",
+  "scena": "05-italia",
+  "descrizione": "Dettaglio ravvicinato dei blocchi di pietra d'Istria intaccati dai molluschi marini lungo il livello della marea.",
+  "fonte_richiesta": "pixabay_foto",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r035",
+  "scena": "05-italia",
+  "descrizione": "Panoramica drammatica di Piazza San Marco completamente allagata dall'acqua alta.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r036",
+  "scena": "05-italia",
+  "descrizione": "Grafica di confronto che mostra la percentuale di suolo allagato al salire della marea.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r037",
+  "scena": "05-italia",
+  "descrizione": "Primo piano dell'acqua della laguna che guzza ed entra oltre le paratie dei portoni dei palazzi.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r038",
+  "scena": "05-italia",
+  "descrizione": "Fotografia storica in bianco e nero degli anni '50 raffigurante le callette veneziane gremite di residenti.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ca%27_Rezzonico_%28Venice%29_-_Portego.jpg/1920px-Ca%27_Rezzonico_%28Venice%29_-_Portego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 4231,
+  "altezza": 4301,
+  "autore": "Didier Descouens",
+  "titolo": "Ca' Rezzonico (Venice) - Portego.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_(Venice)_-_Portego.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r038.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_(Venice)_-_Longhi_Room.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:(Venice)_Cavaliere_turco_in_battaglia_-_Francesco_Simonini.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:(Venice)_View_of_Venice_by_Jacopo_de%27_Barbari_-_Museo_Correr.jpg",
+    "autore": "Jacopo de' Barbari",
+    "licenza": "Public domain"
+   }
+  ]
+ },
+ {
+  "id": "r039",
+  "scena": "05-italia",
+  "descrizione": "Linea del tempo animata che illustra il crollo della popolazione dal 1951 al 2016.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r040",
+  "scena": "05-italia",
+  "descrizione": "Slow pan lungo una calle veneziana completamente deserta e silenziosa nel tardo pomeriggio.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%28Venice%29_Adolfo_Wildt_-_Uomo_che_tace_-_Museo_d%27arte_moderna.jpg/1920px-%28Venice%29_Adolfo_Wildt_-_Uomo_che_tace_-_Museo_d%27arte_moderna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 7174,
+  "altezza": 5204,
+  "autore": "Didier Descouens",
+  "titolo": "(Venice) Adolfo Wildt - Uomo che tace - Museo d'arte moderna.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:(Venice)_Adolfo_Wildt_-_Uomo_che_tace_-_Museo_d%27arte_moderna.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r040.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Martin_Wuttke_at_82nd_Venice_International_Film_Festival-1.jpg",
+    "autore": "LucaFazPhoto",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Silent_Nobles_of_Venice.jpg",
+    "autore": "黃景淵",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Enzo_Brumm_at_82nd_Venice_International_Film_Festival-1.jpg",
+    "autore": "LucaFazPhoto",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "r041",
   "scena": "06-finale",
-  "descrizione": "Schermata call-to-action con bottoni animati per iscrizione al canale e commento della sfida ingegneristica.",
+  "descrizione": "Grafica con numero d'impatto sul totale dei secoli di durata della palificata storica.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r042",
+  "scena": "06-finale",
+  "descrizione": "Macro nitida del legno di larice di quasi quattro secoli fa, perfettamente rigido e solido sott'acqua.",
+  "fonte_richiesta": "pixabay_foto",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r043",
+  "scena": "06-finale",
+  "descrizione": "Foto d'epoca di fine Ottocento con i primi cantieri che utilizzavano le gettate in calcestruzzo armato.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/47C_Reinforced_concrete_bridge_rail_-_USACE-p15141coll5-860.jpeg/1920px-47C_Reinforced_concrete_bridge_rail_-_USACE-p15141coll5-860.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 2804,
+  "altezza": 3381,
+  "autore": "Sconosciuto",
+  "titolo": "47C Reinforced concrete bridge rail - USACE-p15141coll5-860.jpeg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:47C_Reinforced_concrete_bridge_rail_-_USACE-p15141coll5-860.jpeg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r043.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:First_Street_Reinforced_Concrete_Bridge,_Spanning_Moxahala_Creek_at_First_Street_(CR_7),_Roseville,_Muskingum_County,_OH_HAER_OHIO,60-ROSE,1-_(sheet_1_of_1).png",
+    "autore": "Related names:\n\nGerwick, Benjamin C\nWarner, Charles A\nWithgott, F E",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Smith-Ransome_Japanese_Bridge_20220820_162801292.jpg",
+    "autore": "CaptJayRuffins",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "r044",
+  "scena": "06-finale",
+  "descrizione": "Inquadratura dettagliata di armature in acciaio e colate di cemento armato in un cantiere navale o di ingegneria moderna.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2020/06/01/40812-426920956_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 16,
+  "autore": "AlexKopeykin",
+  "pagina": "https://pixabay.com/videos/id-40812/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r044.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-52888/",
+    "autore": "LadislavBur",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-73468/",
+    "autore": "zbswdzh",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-73469/",
+    "autore": "zbswdzh",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r045",
+  "scena": "06-finale",
+  "descrizione": "Spettacolare panoramica aerea al tramonto con la Basilica della Salute in primo piano e l'intera laguna sullo sfondo.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r046",
+  "scena": "06-finale",
+  "descrizione": "Grafica finale con la chiamata all'azione per commentare e iscriversi al canale YouTube.",
   "fonte_richiesta": "grafica",
   "fonte": "grafica"
  }
