@@ -130,6 +130,7 @@ main>section{display:none}main>section.on{display:block}
 #attivita li.risolto{opacity:.45}
 .f-errore{background:#2a0f1a;border:1px solid #5a1a2c;border-radius:12px;padding:4px 14px 12px;margin-top:10px}
 .f-errore h4{color:#ff8fa3!important}
+#tornaSala{position:absolute;left:16px;top:16px;z-index:3;display:flex;gap:12px;align-items:center;flex-wrap:wrap}#tornaSala .btn{text-decoration:none}
 </style>
 <section id="produzioni"><div class="pagina">
   <h2>Produzioni</h2><p class="sotto">Ogni video finito con i suoi Shorts, copertine, sottotitoli e crediti.</p>
@@ -194,7 +195,7 @@ function mostra(v) {
   if (v === "agenti") disegnaAgenti();
   if (v === "sala") ridimensiona();
 }
-document.getElementById("nav").addEventListener("click", e => { const b = e.target.closest("button"); if (b) location.hash = b.dataset.v; });
+document.getElementById("nav").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; if (GALLERIA && b.dataset.v === "sala") { location.href = "./"; return; } location.hash = b.dataset.v; });
 addEventListener("hashchange", () => mostra(location.hash.slice(1)));
 
 // ---------- dati: registro agenti + lavori reali su GitHub Actions ----------
@@ -303,6 +304,9 @@ function avvia3D() {
     camera.position.set(0, 1.6, -10.5); camera.lookAt(0, 1.1, 0); vista.galleria = true;
     const faro = new THREE.PointLight(0xffffff, 3, 40); faro.position.set(0, 4, -6); const faro2 = new THREE.DirectionalLight(0xffffff, 2.2); faro2.position.set(0, 3, -8); scena.add(faro2); scena.add(faro); scena.add(new THREE.AmbientLight(0xffffff, 0.6));
     document.getElementById("pannello").style.display = "none"; document.getElementById("legenda").style.display = "none";
+    const torna = document.createElement("div"); torna.id = "tornaSala";
+    torna.innerHTML = '<a class="btn" href="./">← Torna alla sala</a><span class="meta">Per scegliere: clicca un agente nella sala oppure apri la scheda Agenti.</span>';
+    box.appendChild(torna);
     ridimensiona(); addEventListener("resize", ridimensiona); rend.setAnimationLoop(anima); return;
   }
 
@@ -878,7 +882,7 @@ function disegnaAgenti() {
       <div class="meta" style="margin-top:8px">Avatar</div><div class="f-avatar">${sceltaHtml(a.id)}</div><p class="meta"></p></div>`;
   }).join("") + `<div class="card" style="border-top:3px solid #ffb547"><h3>Supervisore</h3><div class="meta">Controlla tutti i reparti dal centro</div>
       <div class="meta" style="margin-top:8px">Avatar</div><div class="f-avatar">${sceltaHtml("supervisore")}</div><p class="meta"></p>
-      <p><a href="?avatar" target="_blank" rel="noopener">Guarda tutti gli avatar in 3D</a></p></div>`;
+      <p><a href="?avatar">Guarda tutti gli avatar in 3D</a></p></div>`;
 }
 
 // ---------- Produzioni ----------
