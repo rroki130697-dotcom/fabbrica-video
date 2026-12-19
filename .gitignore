@@ -2,3 +2,6 @@ output/
 __pycache__/
 *.mp3
 .env
+
+# la musica del canale va salvata nel progetto
+!musica/**/*.mp3
