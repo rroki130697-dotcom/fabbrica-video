@@ -122,6 +122,40 @@ def chiedi_gemini(istruzioni, richiesta, max_token=8000, cerca_google=False, fon
     sys.exit(f"ERRORE Gemini: nessun modello disponibile. Ultimo errore: {ultimo}")
 
 
+GEMINI_MODELLI_VISIONE = [m.strip() for m in os.environ.get(
+    "GEMINI_MODELLI_VISIONE", "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.6-flash").split(",") if m.strip()]
+
+
+def guarda_immagini(istruzioni, richiesta, immagini, max_token=3000):
+    """Gemini guarda le immagini (JPEG in bytes) e risponde in testo. Usa i modelli 'lite' (piu' richieste gratuite)."""
+    import base64
+    chiave = os.environ.get("GEMINI_API_KEY")
+    if not chiave:
+        raise RuntimeError("manca GEMINI_API_KEY")
+    parti = [{"text": richiesta}]
+    for i, img in enumerate(immagini, 1):
+        parti += [{"text": f"Immagine {i}:"}, {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(img).decode()}}]
+    corpo = {"system_instruction": {"parts": [{"text": istruzioni}]}, "contents": [{"role": "user", "parts": parti}],
+             "generationConfig": {"maxOutputTokens": max_token, "temperature": 0.2}}
+    ultimo = ""
+    for modello in GEMINI_MODELLI_VISIONE:
+        for tentativo in range(4):
+            r = requests.post(GEMINI_API.format(modello=modello), params={"key": chiave}, json=corpo, timeout=180)
+            if r.status_code == 200:
+                c = (r.json().get("candidates") or [{}])[0]
+                testo = "".join(x.get("text", "") for x in (c.get("content") or {}).get("parts", []) if not x.get("thought"))
+                if testo:
+                    return testo
+                ultimo = f"{modello}: risposta vuota"
+                break
+            ultimo = f"{modello} HTTP {r.status_code}"
+            if r.status_code in (500, 502, 503, 504) or (r.status_code == 429 and "PerMinute" in r.text):
+                time.sleep(15 * (tentativo + 1))
+                continue
+            break
+    raise RuntimeError(f"visione non disponibile: {ultimo}")
+
+
 def chiedi_ai(istruzioni, richiesta, ricerca_web=False, max_token=8000):
     """Restituisce (testo, pagine_lette). Con Gemini gratuito niente ricerca web: le fonti le porta l'agente."""
     if FORNITORE == "anthropic":

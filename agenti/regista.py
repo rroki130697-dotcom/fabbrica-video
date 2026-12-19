@@ -20,22 +20,31 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from comune import chiedi_ai, estrai_json, leggi_json, scrivi_json  # noqa: E402
 
-FONTI = ("pixabay_video", "pixabay_foto", "wikimedia", "grafica")
-PAROLE_PER_RIPRESA = 22  # circa 9 secondi di voce: ritmo da documentario YouTube
+FONTI = ("pixabay_video", "pixabay_foto", "wikimedia", "ricostruzione", "grafica")
+UMORI = ("mistero", "tensione", "meraviglia", "epico", "calmo")
+PAROLE_PER_RIPRESA = 14  # circa 5-6 secondi di voce: ritmo dei documentari YouTube che trattengono il pubblico
 
-ISTRUZIONI = """Sei il Regista di YtB.Vid. -AI, documentari YouTube su grandi opere e ingegneria.
-Decidi cosa si vede in ogni momento perche' lo spettatore non si annoi mai: cambia immagine ogni 6-12 secondi,
-alterna riprese reali, archivio storico e grafiche. Ogni immagine deve mostrare ESATTAMENTE cio' di cui parla la voce
-in quel momento; se non esiste un filmato vero di quella cosa, usa una grafica.
+ISTRUZIONI = """Sei un regista da Oscar che firma documentari YouTube da milioni di visualizzazioni su grandi opere
+e ingegneria. Pensi per inquadrature, come al cinema, e lo spettatore non deve mai annoiarsi.
+Regole:
+- Uno stacco ogni 4-7 secondi. Alterna i tipi di inquadratura: PANORAMICA (aerea, città, paesaggio),
+  DETTAGLIO (mani, materiali, acqua, legno), ARCHIVIO (dipinti, mappe, incisioni, foto d'epoca),
+  RICOSTRUZIONE (com'era o come si costruiva: immagine generata), GRAFICA (numeri, schemi, confronti).
+  Mai due inquadrature dello stesso tipo e soggetto una dopo l'altra. Mai la stessa ricerca due volte nel video.
+- Ogni immagine mostra ESATTAMENTE cio' che dice la voce in quel momento. Se e' storia senza foto, usa
+  "ricostruzione" o "wikimedia" (dipinti e incisioni d'epoca), non un filmato moderno qualunque.
+- Il gancio (prima scena) deve avere le immagini piu' forti del video.
 Fonti:
-- pixabay_video: filmati stock reali (luoghi, acqua, cantieri, natura). "cerca" in INGLESE, 2-3 parole concrete
-  (es. "venice canal", "pile driving", "lagoon aerial"). Mai concetti astratti.
-- pixabay_foto: foto stock, stesse regole.
-- wikimedia: foto storiche, dipinti, incisioni, mappe, foto di monumenti precisi. "cerca" breve (2-4 parole) con
-  nomi propri come su Wikimedia Commons (es. "Santa Maria della Salute", "Jacopo de Barbari map").
-- grafica: numeri grandi, schemi, sezioni, mappe animate, confronti. Le disegna il Montatore: descrivile con
-  {"tipo":"numero|schema|mappa|confronto|titolo|linea_tempo","testo":"testo esatto sullo schermo, breve"}.
-Niente volti generati di persone reali. Rispondi solo con JSON valido."""
+- pixabay_video / pixabay_foto: riprese reali moderne. "cerca" in INGLESE, 2-3 parole concrete e visive
+  ("venice canal aerial", "wooden piles water", "lagoon sunset"). Mai concetti astratti.
+- wikimedia: dipinti, incisioni, mappe, foto storiche, monumenti precisi. "cerca" 2-4 parole con nomi propri
+  come su Wikimedia Commons ("Canaletto Grand Canal", "Jacopo de Barbari map", "Santa Maria della Salute").
+- ricostruzione: scena storica che nessuna foto puo' mostrare. "prompt" in inglese, descrizione visiva precisa e
+  fedele alla storia, stile fotografico cinematografico realistico, luce naturale, 16:9, niente testo.
+- grafica: numeri grandi, confronti, schemi, mappe, linee del tempo. La disegna il Montatore:
+  {"tipo":"numero|schema|mappa|confronto|linea_tempo","testo":"testo breve sullo schermo"}.
+Per pixabay e wikimedia dai sempre 2 "alternative" (altre ricerche, anche con fonte diversa) nel caso la prima
+non dia immagini all'altezza. Niente volti generati di persone reali. Rispondi solo con JSON valido."""
 
 
 def quante_riprese(testo):
@@ -51,11 +60,13 @@ Scene del copione (testo letto dalla voce):
 
 Per ogni scena crea esattamente "riprese_da_fare" riprese, nell'ordine in cui la voce parla.
 "da_frase" = le prime 4-6 parole ESATTE della frase del copione su cui la ripresa compare (copiate dal testo).
-La prima ripresa di ogni scena ha da_frase = inizio della scena. Usa almeno un terzo di grafiche dove ci sono numeri
-o spiegazioni tecniche; il resto riprese reali o d'archivio.
+La prima ripresa di ogni scena ha da_frase = inizio della scena.
+Per ogni scena indica anche "capitolo" (titolo breve, 2-4 parole, mostrato a schermo) e "musica"
+(uno fra: mistero, tensione, meraviglia, epico, calmo).
 Formato:
-{{"scene":[{{"id":"01-gancio","riprese":[{{"id":"s1r1","fonte":"pixabay_video","cerca":"","descrizione":"",
-"da_frase":"","grafica":null}}]}}]}}
+{{"scene":[{{"id":"01-gancio","capitolo":"","musica":"mistero","riprese":[{{"id":"s1r1","inquadratura":"PANORAMICA",
+"fonte":"pixabay_video","cerca":"","alternative":[{{"fonte":"wikimedia","cerca":""}},{{"fonte":"pixabay_foto","cerca":""}}],
+"prompt":null,"descrizione":"","da_frase":"","grafica":null}}]}}]}}
 Per le grafiche: "cerca" vuoto e "grafica" valorizzato."""
     testo, _ = chiedi_ai(ISTRUZIONI, richiesta, max_token=16000)
     return estrai_json(testo)
@@ -66,6 +77,7 @@ def normalizza(regia, copione, video):
     testi = {s["id"]: re.sub(r"\s+", " ", s["testo"]).lower() for s in copione["scene"]}
     problemi = []
     uscita = []
+    viste = set()
     n = 0
     for scena in regia.get("scene", []):
         if scena.get("id") not in testi:
@@ -77,8 +89,18 @@ def normalizza(regia, copione, video):
             r["id"] = f"r{n:03d}"
             if r.get("fonte") not in FONTI:
                 r["fonte"] = "grafica"
-            if r["fonte"] != "grafica" and not (r.get("cerca") or "").strip():
+            if r["fonte"] == "ricostruzione" and not (r.get("prompt") or "").strip():
                 r["fonte"] = "grafica"
+            if r["fonte"] not in ("grafica", "ricostruzione") and not (r.get("cerca") or "").strip():
+                r["fonte"] = "grafica"
+            chiave = (r.get("cerca") or "").lower().strip()
+            if chiave and chiave in viste:
+                problemi.append(f"{r['id']}: ricerca ripetuta \"{chiave}\" -> uso l'alternativa")
+                alt = next((x for x in r.get("alternative", []) if (x.get("cerca") or "").lower() not in viste), None)
+                if alt:
+                    r["fonte"], r["cerca"] = alt.get("fonte", r["fonte"]), alt["cerca"]
+                    chiave = r["cerca"].lower()
+            viste.add(chiave)
             if r["fonte"] == "grafica" and not r.get("grafica"):
                 r["grafica"] = {"tipo": "titolo", "testo": r.get("descrizione", "")[:60]}
             frase = re.sub(r"\s+", " ", (r.get("da_frase") or "")).lower().strip(" .,;:")
@@ -88,12 +110,14 @@ def normalizza(regia, copione, video):
             else:
                 r["da_frase_trovata"] = True
             riprese.append(r)
-        uscita.append({"id": scena["id"], "riprese": riprese})
+        uscita.append({"id": scena["id"], "capitolo": scena.get("capitolo", ""),
+                       "musica": scena.get("musica") if scena.get("musica") in UMORI else "meraviglia",
+                       "riprese": riprese})
     mancanti = [s for s in testi if s not in [x["id"] for x in uscita]]
     problemi += [f"scena senza regia: {s}" for s in mancanti]
     return {"video": video, "nota": "Generata dal Regista. fonte: pixabay_video | pixabay_foto | wikimedia | grafica "
                                     "(le grafiche le disegna il Montatore, l'Archivista le salta).",
-            "scene": uscita}, problemi
+            "titolo": copione.get("titolo_lavoro", ""), "scene": uscita}, problemi
 
 
 def main():
@@ -115,7 +139,7 @@ def main():
     conta = {f: sum(r["fonte"] == f for r in tutte) for f in FONTI}
     print(f"  {len(tutte)} riprese: {conta}")
     for s in regia["scene"]:
-        print(f"  {s['id']}: " + " | ".join(f"{r['fonte'][:4]}:{(r.get('cerca') or r['grafica']['testo'])[:28]}" for r in s["riprese"]))
+        print(f"  {s['id']}: " + " | ".join(f"{r['fonte'][:4]}:{(r.get('cerca') or (r.get('grafica') or {}).get('testo') or r.get('prompt') or '')[:28]}" for r in s["riprese"]))
     for x in problemi:
         print(f"  nota: {x}")
 

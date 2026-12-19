@@ -165,21 +165,79 @@ def disegna_grafica(spec, destinazione):
 
 
 # ---------- segmenti video ----------
-def segmento_immagine(img, secondi, uscita, zoom_in=True):
+def segmento_immagine(img, secondi, uscita, zoom_in=True, sovrimpressione=None, entrata=False):
     """Foto o grafica con movimento lento (Ken Burns), riempie 16:9 senza bande nere."""
     frame = max(1, round(secondi * FPS))
-    z = f"min(1+0.10*on/{frame},1.10)" if zoom_in else f"max(1.10-0.10*on/{frame},1.0)"
-    ff("-loop", "1", "-i", str(img), "-t", f"{secondi:.3f}",
-       "-vf", f"scale={L * 2}:{A * 2}:force_original_aspect_ratio=increase,crop={L * 2}:{A * 2},"
-              f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frame}:s={L}x{A}:fps={FPS},format=yuv420p",
-       "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-an", str(uscita))
+    z = f"min(1+0.08*on/{frame},1.08)" if zoom_in else f"max(1.08-0.08*on/{frame},1.0)"
+    filtro = (f"scale={L * 2}:{A * 2}:force_original_aspect_ratio=increase,crop={L * 2}:{A * 2},"
+              f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frame}:s={L}x{A}:fps={FPS}"
+              + (",fade=in:st=0:d=0.35" if entrata else "") + ",format=yuv420p")
+    ingressi = ["-loop", "1", "-i", str(img)]
+    if sovrimpressione:
+        ingressi += ["-loop", "1", "-i", str(sovrimpressione)]
+        filtro = f"[0:v]{filtro}[b];[1:v]format=rgba,fade=in:st=0.3:d=0.5:alpha=1,fade=out:st=2.8:d=0.5:alpha=1[t];[b][t]overlay=0:0:shortest=1,format=yuv420p"
+    ff(*ingressi, "-t", f"{secondi:.3f}", "-filter_complex" if sovrimpressione else "-vf", filtro,
+       "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-an", str(uscita))
 
 
-def segmento_video(clip, secondi, uscita):
-    """Filmato: riempie 16:9, se e' piu' corto del necessario riparte (in loop)."""
-    ff("-stream_loop", "-1", "-i", str(clip), "-t", f"{secondi:.3f}",
-       "-vf", f"scale={L}:{A}:force_original_aspect_ratio=increase,crop={L}:{A},fps={FPS},format=yuv420p",
-       "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-an", str(uscita))
+def segmento_conteggio(spec, secondi, uscita, cartella):
+    """Grafica numerica: il numero conta da zero al valore in 1,2 secondi, poi resta con uno zoom lento."""
+    testo = (spec or {}).get("testo", "")
+    inizio = testo.index(":") + 1 if ":" in testo else 0  # si conta il numero principale, non quello nell'etichetta
+    corpo = testo[inizio:]
+    if re.search(r"\d\s*[-–]\s*\d", corpo) or "\n" in testo or "|" in testo:
+        return False  # intervalli ed elenchi restano statici
+    m = re.search(r"\d[\d.,]*", corpo)
+    if not m or re.fullmatch(r"1[0-9]{3}|20[0-9]{2}", m.group(0)):
+        return False  # gli anni non si "contano"
+    m_start, m_end = inizio + m.start(), inizio + m.end()
+    cifre = m.group(0)
+    valore = float(cifre.replace(".", "").replace(",", ".")) if re.fullmatch(r"\d{1,3}(\.\d{3})+", cifre) else \
+        float(cifre.replace(",", ".")) if cifre.replace(",", ".").replace(".", "", 1).isdigit() else None
+    if valore is None or valore < 2:
+        return False
+    decimali = 0 if valore >= 10 or float(valore).is_integer() else 1
+    passi = int(FPS * 1.2)
+    cartella.mkdir(exist_ok=True)
+    for k in range(passi + 1):
+        t = 1 - (1 - k / passi) ** 3  # rallenta alla fine, come i contatori dei canali grandi
+        v = valore * t
+        mostra = f"{v:,.{decimali}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+        disegna_grafica({**spec, "testo": testo[:m_start] + mostra + testo[m_end:]}, cartella / f"{k:03d}.jpg")
+    resto = max(0.1, secondi - (passi + 1) / FPS)
+    ff("-framerate", str(FPS), "-i", str(cartella / "%03d.jpg"), "-vf",
+       f"tpad=stop_mode=clone:stop_duration={resto:.2f},scale={L}:{A},format=yuv420p", "-t", f"{secondi:.3f}",
+       "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-an", str(uscita))
+    shutil.rmtree(cartella)
+    return True
+
+
+def titolo_capitolo(testo, numero, destinazione):
+    """Sovrimpressione in basso a sinistra: numero del capitolo + titolo, stile documentario."""
+    img = Image.new("RGBA", (L, A), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    f1, f2 = ImageFont.truetype(FONT_BOLD, 34), ImageFont.truetype(FONT_BOLD, 64)
+    d.rectangle([110, A - 250, 118, A - 120], fill=(255, 181, 71, 255))
+    d.text((140, A - 250), f"CAPITOLO {numero}", font=f1, fill=(255, 181, 71, 255))
+    d.text((143, A - 200), testo.upper(), font=f2, fill=(0, 0, 0, 160))
+    d.text((140, A - 203), testo.upper(), font=f2, fill=(255, 255, 255, 255))
+    img.save(destinazione)
+
+
+def segmento_video(clip, secondi, uscita, sovrimpressione=None):
+    """Filmato a tutto schermo. Mai in loop: se e' corto lo rallenta (max 1.35x) e poi tiene l'ultimo fotogramma."""
+    d = durata(clip)
+    lento = min(1.35, max(1.0, secondi / max(d, 0.1)))
+    resto = max(0.0, secondi - d * lento)
+    filtro = (f"setpts={lento:.3f}*PTS,scale={L}:{A}:force_original_aspect_ratio=increase,crop={L}:{A},fps={FPS}"
+              + (f",tpad=stop_mode=clone:stop_duration={resto + 0.1:.2f}" if resto > 0 else "") + ",format=yuv420p")
+    ingressi = ["-i", str(clip)]
+    if sovrimpressione:
+        ingressi += ["-loop", "1", "-i", str(sovrimpressione)]
+        filtro = f"[0:v]{filtro}[b];[1:v]format=rgba,fade=in:st=0.3:d=0.5:alpha=1,fade=out:st=2.8:d=0.5:alpha=1[t];[b][t]overlay=0:0:shortest=1,format=yuv420p"
+    ff(*ingressi, "-t", f"{secondi:.3f}", "-filter_complex" if sovrimpressione else "-vf", filtro,
+       "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-an", str(uscita))
+    return lento, resto
 
 
 def srt_tempo(t):
@@ -208,6 +266,66 @@ def sottotitoli(tempi, velocita, destinazione):
     return len(righe)
 
 
+MUSICA = Path("musica")  # musica/<umore>/*.mp3  (mistero, tensione, meraviglia, epico, calmo)
+
+
+def effetto(nome, cartella):
+    """Effetti sonori sintetizzati: whoosh per i capitoli, tic leggero per le grafiche."""
+    f = cartella / f"sfx_{nome}.wav"
+    if not f.exists():
+        if nome == "whoosh":
+            ff("-f", "lavfi", "-i", "anoisesrc=color=pink:duration=1.1:amplitude=0.6", "-af",
+               "highpass=f=300,lowpass=f=4500,afade=t=in:d=0.55:curve=exp,afade=t=out:st=0.6:d=0.5,volume=0.55", str(f))
+        else:
+            ff("-f", "lavfi", "-i", "sine=frequency=1800:duration=0.07", "-af", "afade=t=out:d=0.07,volume=0.18", str(f))
+    return f
+
+
+def mixa_audio(voce, totale, segmenti, info_scene, sfx, cartella):
+    """Voce in primo piano, musica per umore di scena che si abbassa quando si parla, effetti sonori, mastering."""
+    ingressi, filtri, etichette = ["-i", str(voce)], [], ["[v]"]
+    filtri.append("[0:a]aformat=channel_layouts=stereo:sample_rates=48000,highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=120,asplit=2[v][vsc]")
+    n = 1
+    # musica: un brano per scena secondo l'umore scelto dal Regista
+    pezzi_musica = []
+    inizio_scene = {}
+    for sgm in segmenti:
+        inizio_scene.setdefault(sgm["scena"], sgm["da"])
+    scene = list(inizio_scene.items())
+    for k, (sid, da) in enumerate(scene):
+        a = scene[k + 1][1] if k + 1 < len(scene) else totale
+        umore = info_scene.get(sid, {}).get("musica", "meraviglia")
+        brani = sorted((MUSICA / umore).glob("*.mp3")) or sorted(MUSICA.glob("*/*.mp3"))
+        if brani:
+            pezzi_musica.append((brani[k % len(brani)], da, a - da))
+    if pezzi_musica:
+        parti = []
+        for brano, da, dur in pezzi_musica:
+            ingressi += ["-i", str(brano)]
+            filtri.append(f"[{n}:a]atrim=0:{dur + 1.5:.2f},asetpts=PTS-STARTPTS,afade=t=in:d=1.2,"
+                          f"afade=t=out:st={max(0, dur - 0.3):.2f}:d=1.8,adelay={int(da * 1000)}|{int(da * 1000)},"
+                          f"aformat=channel_layouts=stereo:sample_rates=48000[m{n}]")
+            parti.append(f"[m{n}]")
+            n += 1
+        filtri.append(f"{''.join(parti)}amix=inputs={len(parti)}:normalize=0,volume=0.22[mus]")
+        filtri.append("[mus][vsc]sidechaincompress=threshold=0.03:ratio=8:attack=40:release=400[musd]")
+        etichette.append("[musd]")
+    else:
+        filtri.append("[vsc]anullsink")
+        print("  musica: nessun brano nella cartella musica/ (il video esce con voce ed effetti)")
+    for tipo, t in sfx:
+        ingressi += ["-i", str(effetto(tipo, cartella))]
+        ritardo = max(0, int((t - (0.45 if tipo == "whoosh" else 0)) * 1000))
+        filtri.append(f"[{n}:a]adelay={ritardo}|{ritardo},aformat=channel_layouts=stereo:sample_rates=48000[s{n}]")
+        etichette.append(f"[s{n}]")
+        n += 1
+    filtri.append(f"{''.join(etichette)}amix=inputs={len(etichette)}:normalize=0:duration=first,"
+                  "loudnorm=I=-14:TP=-1.5:LRA=11[out]")
+    uscita = cartella / "audio.wav"
+    ff(*ingressi, "-filter_complex", ";".join(filtri), "-map", "[out]", "-ar", "48000", "-t", f"{totale:.3f}", str(uscita))
+    return uscita
+
+
 def provino(video, d, destinazione, n=6):
     """6 fotogrammi presi a intervalli regolari, in una griglia 3x2."""
     foglio = Image.new("RGB", (640 * 3, 360 * 2))
@@ -222,8 +340,8 @@ def provino(video, d, destinazione, n=6):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--video", required=True)
-    p.add_argument("--velocita", type=float, default=float(os.environ.get("VELOCITA_VOCE", "1.12")),
-                   help="accelera la voce senza cambiare il tono (Gemini legge lento)")
+    p.add_argument("--velocita", type=float, default=float(os.environ.get("VELOCITA_VOCE") or 0),
+                   help="accelera la voce senza cambiare il tono (0 = automatico: 1.12 per Gemini, 1.0 per ElevenLabs)")
     a = p.parse_args()
     base = Path("output") / a.video
     regia = json.loads((base / "regia.json").read_text())
@@ -247,67 +365,104 @@ def main():
         print(f"Video gia' montato con questi ingressi ({impronta}): niente da fare")
         Path(os.environ.get("GITHUB_OUTPUT", os.devnull)).open("a").write("montato=no\n")
         return
+    if not a.velocita:
+        stimati = any(json.loads(f.read_text()).get("stimati") for f in (base / "voce").glob("0*.json"))
+        a.velocita = 1.12 if stimati else 1.0
     lavoro = base / "video" / "_pezzi"
     shutil.rmtree(lavoro, ignore_errors=True)
     lavoro.mkdir(parents=True)
     print(f"Montatore · {a.video} · voce {tempi['durata_totale']:.0f}s, velocita' {a.velocita}")
 
     segmenti = tempi_riprese(regia, tempi, a.velocita)
-    # file disponibili per scena (per coprire le riprese senza materiale)
-    per_scena = {}
-    for s in segmenti:
-        m = materiale.get(s["ripresa"]["id"], {})
-        if m.get("file") and (base / "archivio" / m["file"]).exists():
-            per_scena.setdefault(s["scena"], []).append(m)
+    copione = json.loads((base / "copione.json").read_text()) if (base / "copione.json").exists() else {}
+    testi_scene = {sc["id"]: sc["testo"] for sc in copione.get("scene", [])}
+    info_scene = {sc["id"]: sc for sc in regia["scene"]}
+    ordine_scene = [sc["id"] for sc in regia["scene"]]
 
-    pezzi, montaggio, usati_riserva = [], [], {}
+    pezzi, montaggio, impronte, sfx = [], [], {}, []
     for i, s in enumerate(segmenti):
         r = s["ripresa"]
         secondi = max(0.5, s["a"] - s["da"])
         m = materiale.get(r["id"], {})
         uscita = lavoro / f"{i:03d}.mp4"
         file = base / "archivio" / m["file"] if m.get("file") else None
-        tipo = "grafica"
-        if file and file.exists():
-            tipo = m.get("tipo", "foto")
-        elif r["fonte"] != "grafica":
-            # niente materiale: si riusa un altro file della stessa scena (con movimento diverso) o una grafica
-            tutti = [x for sc in per_scena.values() for x in sc]
-            riserva = ([x for x in per_scena.get(s["scena"], []) if usati_riserva.get(x["id"], 0) < 1]
-                       or [x for x in tutti if usati_riserva.get(x["id"], 0) < 1])
-            if riserva:
-                m = riserva[0]
-                usati_riserva[m["id"]] = usati_riserva.get(m["id"], 0) + 1
-                file, tipo = base / "archivio" / m["file"], m.get("tipo", "foto")
+        tipo = m.get("tipo", "foto") if file and file.exists() else "grafica"
+        # titolo del capitolo sulla prima ripresa di ogni scena (tranne il gancio)
+        sovra = None
+        prima = i == 0 or segmenti[i - 1]["scena"] != s["scena"]
+        n_scena = ordine_scene.index(s["scena"]) if s["scena"] in ordine_scene else 0
+        if prima and n_scena > 0 and info_scene.get(s["scena"], {}).get("capitolo"):
+            sovra = lavoro / f"cap{i:03d}.png"
+            titolo_capitolo(info_scene[s["scena"]]["capitolo"], n_scena, sovra)
+            sfx.append(("whoosh", s["da"]))
+        nota = ""
         if tipo == "video":
-            segmento_video(file, secondi, uscita)
+            lento, resto = segmento_video(file, secondi, uscita, sovra)
+            nota = f"rallentato {lento:.2f}x" + (f", fermo {resto:.1f}s" if resto else "") if lento > 1.01 else ""
         elif tipo == "foto":
-            segmento_immagine(file, secondi, uscita, zoom_in=i % 2 == 0)
+            segmento_immagine(file, secondi, uscita, zoom_in=i % 2 == 0, sovrimpressione=sovra)
         else:
-            spec = r.get("grafica") or {"tipo": "titolo", "testo": regia.get("titolo") or a.video.replace("_", " ").upper()}
+            spec = r.get("grafica")
+            if not spec:
+                # nessuna immagine all'altezza: tipografia animata con la frase della voce, mai un riuso
+                frase = r.get("da_frase") or ""
+                testo = testi_scene.get(s["scena"], "")
+                k = testo.lower().find(frase.lower()) if frase else -1
+                pezzo = testo[k:] if k >= 0 else frase
+                frase_intera = re.split(r"(?<=[.!?])\s", pezzo)[0]
+                spec = {"tipo": "titolo", "testo": " ".join(frase_intera.split()[:9]).strip(" ,;:") or regia.get("titolo", "")}
             png = lavoro / f"{i:03d}.jpg"
-            disegna_grafica(spec, png)
-            segmento_immagine(png, secondi, uscita, zoom_in=True)
+            if not (spec.get("tipo") == "numero" and not sovra and segmento_conteggio(spec, secondi, uscita, lavoro / f"c{i:03d}")):
+                disegna_grafica(spec, png)
+                segmento_immagine(png, secondi, uscita, zoom_in=True, sovrimpressione=sovra, entrata=True)
+            if not prima:
+                sfx.append(("tic", s["da"]))
+        # controllo ripetizioni: impronta visiva del fotogramma centrale
+        try:
+            fot = lavoro / "_f.jpg"
+            ff("-ss", f"{secondi / 2:.2f}", "-i", str(uscita), "-frames:v", "1", "-vf", "scale=16:9,format=gray", str(fot))
+            px = list(Image.open(fot).convert("L").tobytes())
+            media = sum(px) / len(px)
+            impronte[i] = [p > media for p in px]
+        except Exception:
+            pass
         pezzi.append(uscita)
         montaggio.append({"ripresa": r["id"], "scena": s["scena"], "da": s["da"], "a": s["a"], "tipo": tipo,
                           "file": m.get("file") if tipo != "grafica" else None})
-        print(f"  {s['da']:7.1f}s  {tipo:7s}  {r['id']}  {(r.get('cerca') or (r.get('grafica') or {}).get('testo') or '')[:40]}")
+        print(f"  {s['da']:7.1f}s  {tipo:7s}  {r['id']}  {(r.get('cerca') or (r.get('grafica') or {}).get('testo') or r.get('prompt') or '')[:40]}  {nota}")
+
+    # immagini quasi identiche (escluse le grafiche, che hanno lo stesso stile)
+    simili = []
+    reali = [k for k in impronte if montaggio[k]["tipo"] != "grafica"]
+    for x in range(len(reali)):
+        for y in range(x + 1, len(reali)):
+            a1, b1 = impronte[reali[x]], impronte[reali[y]]
+            if sum(p != q for p, q in zip(a1, b1)) <= 12:
+                simili.append((montaggio[reali[x]]["ripresa"], montaggio[reali[y]]["ripresa"]))
+    for x, y in simili:
+        print(f"  ATTENZIONE: {x} e {y} sembrano quasi uguali")
 
     elenco = lavoro / "elenco.txt"
     elenco.write_text("".join(f"file '{x.resolve()}'\n" for x in pezzi))
     muto = lavoro / "muto.mp4"
     ff("-f", "concat", "-safe", "0", "-i", str(elenco), "-c", "copy", str(muto))
-    voce = lavoro / "voce.m4a"
-    ff("-i", str(base / "voce" / "voce_completa.mp3"), "-af", f"atempo={a.velocita},loudnorm=I=-14:TP=-1.5:LRA=11",
-       "-c:a", "aac", "-b:a", "192k", str(voce))
+    # colore da film: contrasto e saturazione leggeri, vignettatura, grana fine
+    gradato = lavoro / "gradato.mp4"
+    ff("-i", str(muto), "-vf", "eq=contrast=1.06:saturation=1.10:gamma=0.98,vignette=angle=PI/6,noise=alls=3:allf=t,format=yuv420p",
+       "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", str(gradato))
+    totale = durata(gradato)
+    voce = lavoro / "voce.wav"
+    ff("-i", str(base / "voce" / "voce_completa.mp3"), "-af", f"atempo={a.velocita}", "-ar", "48000", str(voce))
+    audio = mixa_audio(voce, totale, segmenti, info_scene, sfx, lavoro)
     finale = base / "video" / "video.mp4"
-    ff("-i", str(muto), "-i", str(voce), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "copy",
+    ff("-i", str(gradato), "-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
        "-shortest", "-movflags", "+faststart", str(finale))
 
     n = sottotitoli(tempi, a.velocita, base / "video" / "sottotitoli.srt")
     shutil.copy(base / "archivio" / "crediti.txt", base / "video" / "crediti.txt")
     (base / "video" / "montaggio.json").write_text(json.dumps(
-        {"video": a.video, "impronta": impronta, "velocita_voce": a.velocita, "durata": durata(finale), "segmenti": montaggio},
+        {"video": a.video, "impronta": impronta, "velocita_voce": a.velocita, "durata": durata(finale),
+         "immagini_simili": simili, "segmenti": montaggio},
         ensure_ascii=False, indent=1))
     # provino: 6 fotogrammi per controllare a colpo d'occhio
     d = durata(finale)

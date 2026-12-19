@@ -43,6 +43,8 @@ jobs:
       - name: Cerca e scarica il materiale
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MODELLI_IMMAGINI: ${{ vars.MODELLI_IMMAGINI }}
         run: |
           FILE="output/${{ inputs.video }}/regia.json"
           [ -f "$FILE" ] || FILE="regia/${{ inputs.video }}.json"

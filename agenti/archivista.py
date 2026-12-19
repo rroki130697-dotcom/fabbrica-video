@@ -28,6 +28,9 @@ from pathlib import Path
 
 import requests
 
+sys.path.insert(0, os.path.dirname(__file__))
+from comune import estrai_json, guarda_immagini  # noqa: E402
+
 UA = {"User-Agent": "YtBVid-AI/1.0 (https://github.com/rroki130697-dotcom/fabbrica-video)"}
 PIXABAY_VIDEO = "https://pixabay.com/api/videos/"
 PIXABAY_FOTO = "https://pixabay.com/api/"
@@ -103,6 +106,8 @@ def cerca_pixabay_video(chiave, testo):
             "durata": h.get("duration"), "autore": h.get("user"), "pagina": h.get("pageURL"),
             "licenza": "Pixabay Content License", "fonte": "Pixabay", "punteggio": h.get("downloads", 0),
             "tag": h.get("tags", ""),
+            "anteprima": (h["videos"].get("small") or {}).get("thumbnail") or (h["videos"].get("tiny") or {}).get("thumbnail")
+                         or (f"https://i.vimeocdn.com/video/{h['picture_id']}_640x360.jpg" if h.get("picture_id") else None),
         })
     return filtra(candidati, testo)
 
@@ -114,6 +119,7 @@ def cerca_pixabay_foto(chiave, testo):
         "tipo": "foto", "url": h["largeImageURL"], "larghezza": h.get("imageWidth"), "altezza": h.get("imageHeight"),
         "autore": h.get("user"), "pagina": h.get("pageURL"), "licenza": "Pixabay Content License",
         "fonte": "Pixabay", "punteggio": h.get("downloads", 0), "tag": h.get("tags", ""),
+        "anteprima": h.get("webformatURL"),
     } for h in dati.get("hits", [])], testo)
 
 
@@ -140,6 +146,7 @@ def cerca_wikimedia(testo):
             "autore": pulisci_html(meta.get("Artist", {}).get("value")) or "Sconosciuto",
             "titolo": p.get("title", "").replace("File:", ""),
             "pagina": ii.get("descriptionurl"), "licenza": licenza, "fonte": "Wikimedia Commons",
+            "anteprima": re.sub(r"/\d+px-", "/640px-", ii.get("thumburl") or "") or None,
             "_testo": " ".join([p.get("title", ""), pulisci_html(meta.get("ImageDescription", {}).get("value")) or "",
                                 pulisci_html(meta.get("Categories", {}).get("value")) or ""]).lower(),
         })
@@ -191,6 +198,84 @@ def cerca(fonte, chiave, testo, gia_usate):
             return candidati
         time.sleep(0.5)
     return []
+
+
+# ---------- ricostruzioni generate (Gemini, piano a pagamento) ----------
+MODELLI_IMMAGINI = [m.strip() for m in os.environ.get("MODELLI_IMMAGINI", "").split(",") if m.strip()]
+STILE_RICOSTRUZIONE = (" Cinematic documentary still, photorealistic, historically accurate, natural light, "
+                       "shallow depth of field, 16:9 widescreen, no text, no watermark, no modern objects.")
+
+
+def genera_ricostruzione(prompt, dest):
+    """Immagine generata per le scene storiche senza foto. Se il modello non e' disponibile ritorna False."""
+    import base64
+    chiave = os.environ.get("GEMINI_API_KEY")
+    if not chiave or not MODELLI_IMMAGINI:
+        return False, "generazione immagini non attiva (serve la fatturazione su Gemini)"
+    ultimo = ""
+    for modello in MODELLI_IMMAGINI:
+        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{modello}:generateContent",
+                          params={"key": chiave}, timeout=180, json={
+                              "contents": [{"parts": [{"text": prompt + STILE_RICOSTRUZIONE}]}],
+                              "generationConfig": {"responseModalities": ["IMAGE"],
+                                                   "imageConfig": {"aspectRatio": "16:9", "imageSize": "2K"}}})
+        if r.status_code == 200:
+            for parte in ((r.json().get("candidates") or [{}])[0].get("content") or {}).get("parts", []):
+                dati = (parte.get("inlineData") or parte.get("inline_data") or {}).get("data")
+                if dati:
+                    grezzo = dest.with_suffix(".raw")
+                    grezzo.write_bytes(base64.b64decode(dati))
+                    prepara_foto(grezzo, dest)
+                    grezzo.unlink()
+                    return True, modello
+            ultimo = f"{modello}: risposta senza immagine"
+        else:
+            ultimo = f"{modello} HTTP {r.status_code}: {r.text[:150]}"
+    return False, ultimo
+
+
+# ---------- gli occhi del regista ----------
+OCCHI = """Sei il direttore della fotografia di un documentario YouTube di altissimo livello.
+Per una ripresa ti mostro alcune immagini candidate (per i video, un fotogramma). Scegli quella che mostra
+ESATTAMENTE il soggetto richiesto ed e' bella da vedere a tutto schermo.
+Scarta senza pieta': soggetto diverso o generico, luogo sbagliato, oggetti moderni in una scena storica,
+scritte o loghi o filigrane sopra, aspetto finto/3D/AI, immagini sfocate, verticali, rovinate o banali.
+Rispondi solo con JSON valido."""
+
+
+def scegli_con_gli_occhi(r, candidati, contesto):
+    """Gemini guarda fino a 6 candidati e sceglie il migliore; None se nessuno e' all'altezza."""
+    validi, immagini = [], []
+    for c in candidati[:8]:
+        if not c.get("anteprima"):
+            continue
+        try:
+            img = requests.get(c["anteprima"], headers=UA, timeout=30)
+            if img.status_code == 200 and len(img.content) > 2000:
+                validi.append(c)
+                immagini.append(img.content)
+        except requests.RequestException:
+            continue
+        if len(validi) == 6:
+            break
+    if not validi:
+        return candidati[0] if candidati else None, "nessuna anteprima: scelta per parole chiave"
+    richiesta = f"""Ripresa: {r.get('descrizione')}
+Cosa dice la voce in quel momento: "{contesto}"
+Ricerca usata: "{r.get('cerca')}"
+Dai un voto 0-10 a ogni immagine (pertinenza + bellezza). Formato:
+{{"voti":[{{"immagine":1,"voto":0,"motivo":"breve"}}],"migliore":1}}
+Se nessuna merita almeno 6, metti "migliore": 0."""
+    try:
+        esito = estrai_json(guarda_immagini(OCCHI, richiesta, immagini))
+    except (Exception, SystemExit) as e:
+        return validi[0], f"occhi non disponibili ({e}): scelta per parole chiave"
+    n = int(esito.get("migliore") or 0)
+    voti = {int(v.get("immagine", 0)): v for v in esito.get("voti", [])}
+    if n < 1 or n > len(validi) or voti.get(n, {}).get("voto", 10) < 6:
+        motivi = "; ".join(f"{k}:{v.get('voto')} {v.get('motivo', '')}" for k, v in sorted(voti.items()))[:300]
+        return None, f"scartate tutte ({motivi})"
+    return validi[n - 1], f"voto {voti.get(n, {}).get('voto')}: {voti.get(n, {}).get('motivo', '')}"
 
 
 # ---------- preparazione file ----------
@@ -251,6 +336,8 @@ def crediti(materiale):
     for m in materiale:
         if not m.get("file"):
             continue
+        if m["fonte"] == "Ricostruzione generata":
+            continue
         if m["fonte"] == "Wikimedia Commons":
             righe.append(f"- {m.get('titolo', '')} - {m['autore']}, {m['licenza']}, via Wikimedia Commons: {m['pagina']}")
         else:
@@ -287,23 +374,46 @@ def main():
             if vecchio and vecchio.get("file") and (cartella / vecchio["file"]).exists() and not a.forza:
                 materiale.append(vecchio)
                 continue
+            if r["fonte"] == "ricostruzione":
+                dest = cartella / f"{r['id']}.jpg"
+                print(f"- {r['id']} (ricostruzione): {r.get('prompt', '')[:90]}")
+                ok, info = genera_ricostruzione(r.get("prompt", ""), dest)
+                print(f"  {'generata con ' + info if ok else info}")
+                if ok:
+                    materiale.append({**base, "fonte": "Ricostruzione generata", "tipo": "foto", "file": dest.name,
+                                      "autore": "YtB.Vid. -AI", "licenza": "generata con AI", "pagina": None})
+                else:
+                    mancanti.append(r["id"])
+                    materiale.append({**base, "fonte": "da trovare", "prompt": r.get("prompt")})
+                continue
             print(f"- {r['id']} ({r['fonte']}): cerco \"{r['cerca']}\"")
             if r["fonte"].startswith("pixabay") and not chiave:
                 sys.exit("Manca PIXABAY_API_KEY nei Secrets")
             # niente doppioni: escludi cio' che e' gia' usato in altre riprese di questo video
             gia_usate = {m.get("pagina") for m in materiale if m.get("file")}
             gia_usate |= {m.get("pagina") for k, m in precedente.items() if k != r["id"] and m.get("file")}
-            try:
-                candidati = cerca(r["fonte"], chiave, r["cerca"], gia_usate)
-            except Exception as e:
-                print(f"  errore nella ricerca: {e}")
-                candidati = []
-            if not candidati:
-                print("  niente di utilizzabile trovato")
+            scelto, candidati = None, []
+            ricerche = [(r["fonte"], r["cerca"])] + [(alt.get("fonte", r["fonte"]), alt.get("cerca"))
+                                                     for alt in r.get("alternative", []) if alt.get("cerca")]
+            for fonte, q in ricerche[:3]:
+                try:
+                    candidati = cerca(fonte, chiave, q, gia_usate)
+                except Exception as e:
+                    print(f"  errore nella ricerca \"{q}\": {e}")
+                    candidati = []
+                if not candidati:
+                    print(f"  \"{q}\": niente")
+                    continue
+                scelto, giudizio = scegli_con_gli_occhi(r, candidati, r.get("da_frase", ""))
+                print(f"  \"{q}\": {giudizio}")
+                if scelto:
+                    break
+                time.sleep(2)
+            if not scelto:
+                print("  niente all'altezza: la ripresa diventa una ricostruzione o una grafica")
                 mancanti.append(r["id"])
                 materiale.append({**base, "fonte": "da trovare"})
                 continue
-            scelto = candidati[0]
             grezzo = cartella / f"_grezzo_{r['id']}"
             dest = cartella / (f"{r['id']}.mp4" if scelto["tipo"] == "video" else f"{r['id']}.jpg")
             try:
@@ -317,7 +427,7 @@ def main():
             finally:
                 grezzo.unlink(missing_ok=True)
             alternative = [{k: c.get(k) for k in ("pagina", "autore", "licenza")} for c in candidati[1:4]]
-            materiale.append({**base, **{k: v for k, v in scelto.items() if k not in ("punteggio", "tag")},
+            materiale.append({**base, **{k: v for k, v in scelto.items() if k not in ("punteggio", "tag", "anteprima")},
                               "file": dest.name, "alternative": alternative})
             print(f"  scelto: {scelto['pagina']} ({scelto['licenza']})")
             time.sleep(1)  # gentile con le API
