@@ -18,6 +18,7 @@ Uso:
 """
 
 import argparse
+import hashlib
 import re
 import base64
 import json
@@ -121,9 +122,9 @@ def unisci(file_scene, pausa, destinazione):
     lista = cartella / "_lista.txt"
     righe = []
     for i, f in enumerate(file_scene):
-        righe.append(f"file '{f.name}'")
+        righe.append(f"file '{Path(f).resolve()}'")
         if i < len(file_scene) - 1:
-            righe.append(f"file '{silenzio.name}'")
+            righe.append(f"file '{silenzio.resolve()}'")
     lista.write_text("\n".join(righe), encoding="utf-8")
     subprocess.run(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lista),
@@ -225,6 +226,53 @@ def tempi_stimati(testo, durata):
             "character_end_times_seconds": fin, "stimati": True}
 
 
+# ---- Memoria della voce: ogni paragrafo gia' generato non si paga mai due volte ----
+MEMORIA = Path("output") / "_memoria_voce"
+PAUSA_PARAGRAFI = 0.35
+
+
+def impronta(fornitore, dati, testo):
+    """Stessa voce + stesse impostazioni + stesso testo = stessa impronta (vale anche tra video diversi)."""
+    chiave = json.dumps([fornitore, dati.get("voice_id") if fornitore == "elevenlabs" else dati.get("voce_gemini", GEMINI_VOCE),
+                         MODELLO if fornitore == "elevenlabs" else GEMINI_TTS_MODELLI[0],
+                         dati.get("impostazioni_voce") if fornitore == "elevenlabs" else STILE_GEMINI,
+                         " ".join(testo.split())], ensure_ascii=False, sort_keys=True)
+    return hashlib.sha1(chiave.encode()).hexdigest()[:16]
+
+
+def paragrafi(testo):
+    return [x.strip() for x in re.split(r"\n\s*\n", testo) if x.strip()]
+
+
+def unisci_allineamenti(pezzi):
+    """pezzi = [(allineamento, durata)] -> un solo allineamento con i tempi spostati."""
+    car, ini, fin, t = [], [], [], 0.0
+    for k, (al, d) in enumerate(pezzi):
+        if k:
+            car.append(" "); ini.append(round(t - PAUSA_PARAGRAFI, 3)); fin.append(round(t, 3))
+        car += al["characters"]
+        ini += [round(x + t, 3) for x in al["character_start_times_seconds"]]
+        fin += [round(x + t, 3) for x in al["character_end_times_seconds"]]
+        t += d + PAUSA_PARAGRAFI
+    return {"characters": car, "character_start_times_seconds": ini, "character_end_times_seconds": fin,
+            "stimati": any(al.get("stimati") for al, _ in pezzi)}
+
+
+def genera_paragrafo(fornitore, dati, testo, prima, dopo, chiave_el):
+    """Restituisce (mp3 in bytes, allineamento) generando davvero: costa crediti solo con ElevenLabs."""
+    tmp = MEMORIA / "_tmp.mp3"
+    if fornitore == "gemini":
+        salva_mp3(gemini_tts(testo, dati.get("voce_gemini", GEMINI_VOCE)), tmp)
+        al = tempi_stimati(testo, durata_mp3(tmp))
+    else:
+        r = genera_scena(chiave_el, dati["voice_id"], testo, prima, dopo, dati.get("impostazioni_voce"))
+        tmp.write_bytes(base64.b64decode(r["audio_base64"]))
+        al = r.get("alignment") or r.get("normalized_alignment")
+    audio = tmp.read_bytes()
+    tmp.unlink()
+    return audio, al
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("file_scene")
@@ -242,43 +290,56 @@ def main():
     da_fare = [s for s in scene if not scelte or s["id"] in scelte]
 
     uscita = Path("output") / dati["video"] / "voce"
-    if not a.forza:
-        gia_fatte = [s["id"] for s in da_fare if (uscita / f"{s['id']}.mp3").exists()]
-        if gia_fatte:
-            print(f"Già generate, le salto (usa --forza per rifarle): {', '.join(gia_fatte)}")
-        da_fare = [s for s in da_fare if s["id"] not in gia_fatte]
+    fornitore = os.environ.get("VOCE_FORNITORE", "gemini")
+    MEMORIA.mkdir(parents=True, exist_ok=True)
+    uscita.mkdir(parents=True, exist_ok=True)
 
-    caratteri = sum(len(s["testo"]) for s in da_fare)
-    print(f"Video: {dati['video']} · scene: {len(da_fare)} · caratteri (circa crediti): {caratteri}")
+    # cosa serve davvero: una scena si rifa' solo se il suo testo (o la voce) e' cambiato
+    piano, nuovi, riusati = [], 0, 0
+    for s in da_fare:
+        imp_scena = impronta(fornitore, dati, s["testo"])
+        info = uscita / f"{s['id']}.json"
+        if not a.forza and (uscita / f"{s['id']}.mp3").exists() and info.exists() and \
+                json.loads(info.read_text()).get("impronta") == imp_scena:
+            riusati += len(s["testo"])
+            continue
+        par = paragrafi(s["testo"])
+        for k, testo in enumerate(par):
+            if (MEMORIA / f"{impronta(fornitore, dati, testo)}.mp3").exists() and not a.forza:
+                riusati += len(testo)
+            else:
+                nuovi += len(testo)
+        piano.append((s, imp_scena, par))
+    print(f"Video: {dati['video']} · voce: {fornitore} · scene da fare: {len(piano)}")
+    print(f"Caratteri da generare: {nuovi} · riusati dalla memoria: {riusati}"
+          + (f" (crediti risparmiati: {riusati})" if fornitore == "elevenlabs" else ""))
     if a.prova:
         return
-
-    fornitore = os.environ.get("VOCE_FORNITORE", "gemini")
-    print(f"Voce: {fornitore}")
-    uscita.mkdir(parents=True, exist_ok=True)
-    if fornitore == "gemini":
-        for s in da_fare:
-            print(f"- {s['id']}: genero {len(s['testo'])} caratteri (gratis)")
-            mp3 = uscita / f"{s['id']}.mp3"
-            salva_mp3(gemini_tts(s["testo"], dati.get("voce_gemini", GEMINI_VOCE)), mp3)
-            (uscita / f"{s['id']}.json").write_text(
-                json.dumps(tempi_stimati(s["testo"], durata_mp3(mp3)), ensure_ascii=False), encoding="utf-8")
-        da_fare = []
-
     chiave = os.environ.get("ELEVENLABS_API_KEY")
-    if da_fare and not chiave:
+    if fornitore == "elevenlabs" and nuovi and not chiave:
         sys.exit("Manca ELEVENLABS_API_KEY: va messa nei Secrets di GitHub, non nel codice")
 
-    for s in da_fare:
-        i = scene.index(s)
-        prima = scene[i - 1]["testo"] if i > 0 else ""
-        dopo = scene[i + 1]["testo"] if i < len(scene) - 1 else ""
-        print(f"- {s['id']}: genero {len(s['testo'])} caratteri")
-        r = genera_scena(chiave, dati["voice_id"], s["testo"], prima, dopo, dati.get("impostazioni_voce"))
-        (uscita / f"{s['id']}.mp3").write_bytes(base64.b64decode(r["audio_base64"]))
-        (uscita / f"{s['id']}.json").write_text(
-            json.dumps(r.get("alignment") or r.get("normalized_alignment"), ensure_ascii=False), encoding="utf-8"
-        )
+    for s, imp_scena, par in piano:
+        pezzi, file_par = [], []
+        for k, testo in enumerate(par):
+            imp = impronta(fornitore, dati, testo)
+            mp3, al_f = MEMORIA / f"{imp}.mp3", MEMORIA / f"{imp}.json"
+            if mp3.exists() and al_f.exists() and not a.forza:
+                print(f"- {s['id']} §{k + 1}: dalla memoria ({len(testo)} caratteri, gratis)")
+            else:
+                i = scene.index(s)
+                prima = par[k - 1] if k else (scene[i - 1]["testo"] if i > 0 else "")
+                dopo = par[k + 1] if k + 1 < len(par) else (scene[i + 1]["testo"] if i < len(scene) - 1 else "")
+                print(f"- {s['id']} §{k + 1}: genero {len(testo)} caratteri")
+                audio, al = genera_paragrafo(fornitore, dati, testo, prima, dopo, chiave)
+                mp3.write_bytes(audio)
+                al_f.write_text(json.dumps(al, ensure_ascii=False), encoding="utf-8")
+            pezzi.append((json.loads(al_f.read_text()), durata_mp3(mp3)))
+            file_par.append(mp3)
+        unisci(file_par, PAUSA_PARAGRAFI, uscita / f"{s['id']}.mp3")
+        al_scena = unisci_allineamenti(pezzi)
+        al_scena["impronta"] = imp_scena
+        (uscita / f"{s['id']}.json").write_text(json.dumps(al_scena, ensure_ascii=False), encoding="utf-8")
 
     # Traccia completa e tempi: solo quando esistono tutte le scene
     file_scene = [uscita / f"{s['id']}.mp3" for s in scene]

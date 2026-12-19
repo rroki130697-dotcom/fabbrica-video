@@ -62,6 +62,7 @@ jobs:
         if: always()
         run: |
           bash agenti/archivio.sh salva "Voce - ${{ inputs.video }} ${{ inputs.scena }}" "${{ inputs.video }}/voce"
+          bash agenti/archivio.sh salva "Memoria voce" "_memoria_voce"
 
       - name: Audio da scaricare
         uses: actions/upload-artifact@v4
