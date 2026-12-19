@@ -51,6 +51,20 @@ def quante_riprese(testo):
     return max(3, round(len(testo.split()) / PAROLE_PER_RIPRESA))
 
 
+def istruzioni_attive():
+    """Senza ricostruzioni AI (scelta a costo zero) il Regista non le usa: per la storia punta su dipinti,
+    incisioni, mappe e foto d'epoca di Wikimedia, che sono gratis e spesso spettacolari."""
+    if leggi_json("config/canale.json").get("ricostruzioni_ai"):
+        return ISTRUZIONI
+    testo = ISTRUZIONI.replace("RICOSTRUZIONE (com'era o come si costruiva: immagine generata),", "")
+    testo = testo.replace('"ricostruzione" o "wikimedia" (dipinti e incisioni d\'epoca)',
+                          '"wikimedia" (dipinti di Canaletto, Guardi, Bellotto, incisioni, mappe e foto d\'epoca)')
+    return testo + (
+        "\nIMPORTANTE: le ricostruzioni generate NON sono disponibili. Non usare mai la fonte \"ricostruzione\".\n"
+        "Per le scene storiche usa wikimedia con nomi di artisti, opere, mappe o luoghi precisi, e dai sempre\n"
+        "alternative wikimedia diverse (altro artista, altra opera, mappa d'epoca).")
+
+
 def dirigi(copione):
     scene = [{"id": s["id"], "testo": s["testo"], "riprese_da_fare": quante_riprese(s["testo"]),
               "idee_sceneggiatore": s.get("immagini", [])} for s in copione["scene"]]
@@ -68,7 +82,7 @@ Formato:
 "fonte":"pixabay_video","cerca":"","alternative":[{{"fonte":"wikimedia","cerca":""}},{{"fonte":"pixabay_foto","cerca":""}}],
 "prompt":null,"descrizione":"","da_frase":"","grafica":null}}]}}]}}
 Per le grafiche: "cerca" vuoto e "grafica" valorizzato."""
-    testo, _ = chiedi_ai(ISTRUZIONI, richiesta, max_token=16000)
+    testo, _ = chiedi_ai(istruzioni_attive(), richiesta, max_token=16000)
     return estrai_json(testo)
 
 
@@ -89,6 +103,9 @@ def normalizza(regia, copione, video):
             r["id"] = f"r{n:03d}"
             if r.get("fonte") not in FONTI:
                 r["fonte"] = "grafica"
+            if r["fonte"] == "ricostruzione" and not leggi_json("config/canale.json").get("ricostruzioni_ai"):
+                alt = next((x for x in r.get("alternative", []) if x.get("cerca")), None)
+                r["fonte"], r["cerca"] = (alt.get("fonte", "wikimedia"), alt["cerca"]) if alt else ("grafica", "")
             if r["fonte"] == "ricostruzione" and not (r.get("prompt") or "").strip():
                 r["fonte"] = "grafica"
             if r["fonte"] not in ("grafica", "ricostruzione") and not (r.get("cerca") or "").strip():
