@@ -41,7 +41,7 @@ main>section{display:none}main>section.on{display:block}
 <main>
 
 <style>
-#sala{position:relative;height:calc(100vh - 66px);min-height:520px}
+#sala{position:relative;height:calc(100vh - 66px);height:calc(100dvh - 66px);min-height:420px}
 #scena{position:absolute;inset:0;overflow:hidden}
 .etichetta{position:absolute;left:0;top:0;color:var(--ink);font-size:12px;text-align:center;pointer-events:none;text-shadow:0 0 6px #000,0 0 2px #000;white-space:nowrap}
 .etichetta.reparto{font-weight:700;letter-spacing:1px;font-size:13px;opacity:.85}
@@ -86,6 +86,21 @@ main>section{display:none}main>section.on{display:block}
 .badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;border:1px solid var(--line);color:var(--dim)}
 .badge.ok{color:var(--ok);border-color:#1d5a44}.badge.lav{color:var(--warn);border-color:#6b4d1a}.badge.err{color:var(--err);border-color:#6b1d2c}
 .voto{font-weight:700;color:var(--warn)}
+@media (max-width:700px){
+  header{padding:8px 12px;gap:8px;flex-wrap:nowrap}
+  header h1,header .logo{font-size:16px;white-space:nowrap}
+  nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;flex:1}
+  nav::-webkit-scrollbar{display:none}
+  nav button{padding:6px 10px;min-height:36px;white-space:nowrap;font-size:13px;flex:0 0 auto}
+  header .logo{flex:0 0 auto}
+  .stato{display:none}
+  #sala{height:calc(100dvh - 54px)}
+  #legenda{display:none}
+  #pannello{left:8px;right:8px;bottom:8px;width:auto;padding:10px 12px}
+  #pannello h3{font-size:13px}
+  #attivita{max-height:84px;font-size:12px}
+  .etichetta{font-size:10px}
+}
 </style>
 <section id="produzioni"><div class="pagina">
   <h2>Produzioni</h2><p class="sotto">Ogni video finito con i suoi Shorts, copertine, sottotitoli e crediti.</p>
@@ -202,7 +217,9 @@ if (new URLSearchParams(location.search).has("vicino")) Object.assign(vista, { a
 else vista.z = 0.55;
 if (new URLSearchParams(location.search).has("alto")) Object.assign(vista, { z: 1 });
 const R = 11, D = 17, RI = 5, RP = 4.4, ARCO = 3.6;   // D: distanza delle isole dal centro, RI: raggio isola, RP: parete
-const isole = [], bolle = [], ponti = [];
+const isole = [], bolle = [], ponti = [], bolleReparto = [];
+const puntatore = { x: 0, y: 0, dentro: false }, cercatore = new THREE.Raycaster();
+let attiva = null, scelta = null;   // attiva: bolla sotto il cursore; scelta: bolla toccata dal telefono
 const dirDi = ang => new THREE.Vector3(Math.sin(ang), 0, Math.cos(ang));
 function texture(w, h, disegna) { const c = document.createElement("canvas"); c.width = w; c.height = h; disegna(c.getContext("2d"), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; }
 // sfondo dei monitor: tramonto synthwave con griglia, come nella foto
@@ -263,7 +280,7 @@ function avvia3D() {
     // isola che fluttua: il gruppo si muove su e giu', +z punta verso l'esterno
     const g = new THREE.Group(); g.position.copy(centro); g.rotation.y = ang; scena.add(g);
     isola(g, RI, colore);
-    const b = bolla(6.3, colore); b.position.y = 1.4; g.add(b);
+    const b = bolla(6.3, colore); b.position.y = 1.4; g.add(b); bolleReparto.push(b);
     // parete curva del reparto, con LED a terra e in alto
     const parete = new THREE.Mesh(new THREE.CylinderGeometry(RP, RP, 3.4, 64, 1, true, -ARCO / 2, ARCO), m(0x241d4a, { side: THREE.DoubleSide, roughness: 0.75 }));
     parete.position.y = 1.7; parete.receiveShadow = true; g.add(parete);
@@ -282,7 +299,7 @@ function avvia3D() {
     arreda(rp, g, colore);
     ponte(ang, colore);
     const etRep = etichetta(rp.nome.toUpperCase(), "", centro.clone().addScaledVector(dirDi(ang), RP).setY(4.0), "reparto");
-    const isl = { g, fase: i * 1.7, centro, et: [{ e: etRep, y: 4.0 }], membri: [] };
+    const isl = { g, b, s: 1, fase: i * 1.7, centro, et: [{ e: etRep, off: etRep.pos.clone().sub(centro) }], membri: [] }; b.userData.isl = isl;
     isole.push(isl);
     stanze[rp.id] = { porta: dirDi(ang).multiplyScalar(2.6).setY(0.18), spia, ang, centro, isl };
     // postazioni disposte a raggiera, rivolte verso la parete come nella foto
@@ -291,13 +308,24 @@ function avvia3D() {
     membri.forEach((a, k) => {
       const supporto = new THREE.Group(); supporto.rotation.y = (k - (membri.length - 1) / 2) * 1.15; g.add(supporto); supporto.updateMatrixWorld(true);
       const f = creaAgente(a, colore, supporto, new THREE.Vector3(0, 0, 1.9), k, ang, sfondo);
-      figure[a.id] = f; isl.membri.push(f); isl.et.push({ e: f.et, y: f.et.pos.y, vec: f.base });
+      figure[a.id] = f; f.off = f.base.clone().sub(centro); f.et.isola = isl; isl.membri.push(f); isl.et.push({ e: f.et, off: f.et.pos.clone().sub(centro) });
     });
   });
   salaSupervisore();
   supervisore = creaSupervisore();
   const el = rend.domElement; let trascina = null, pinza = null;
   el.style.touchAction = "none";
+  const ndc = e => { const r = el.getBoundingClientRect(); puntatore.x = (e.clientX - r.left) / r.width * 2 - 1; puntatore.y = -((e.clientY - r.top) / r.height) * 2 + 1; };
+  const sotto = () => { cercatore.setFromCamera(puntatore, camera); const h = cercatore.intersectObjects(bolleReparto, false)[0]; return h ? h.object.userData.isl : null; };
+  let inizio = null;
+  el.addEventListener("pointerleave", () => { puntatore.dentro = false; });
+  el.addEventListener("pointermove", e => { if (e.pointerType === "mouse") { ndc(e); puntatore.dentro = true; } });
+  el.addEventListener("pointerup", e => {
+    if (inizio && Math.hypot(e.clientX - inizio.x, e.clientY - inizio.y) < 8) { ndc(e); const isl = sotto(); scelta = isl && isl !== scelta ? isl : null; }
+    inizio = null;
+  });
+  el.addEventListener("pointerdown", e => { inizio = { x: e.clientX, y: e.clientY }; });
+  vista.sotto = sotto;
   el.addEventListener("pointerdown", e => { trascina = { x: e.clientX, y: e.clientY }; vista.tocco = true; vista.ultimo = Date.now(); el.setPointerCapture(e.pointerId); });
   el.addEventListener("pointermove", e => { if (!trascina) return; vista.ang += (e.clientX - trascina.x) * 0.006; vista.z = Math.min(1, Math.max(0, vista.z - (e.clientY - trascina.y) * 0.003)); trascina = { x: e.clientX, y: e.clientY }; vista.ultimo = Date.now(); });
   el.addEventListener("pointerup", () => { trascina = null; });
@@ -713,12 +741,16 @@ function prossimaMeta() {
   const f = figure[id]; s.meta = dirDi(f.ang).multiplyScalar(2.7).setY(0.18); s.nota = p.nota; s.bersaglio = f;
 }
 function anima() {
-  const t = orologio.getElapsedTime(), dt = Math.min(orologio.getDelta(), 0.05);
+  const dt = Math.min(orologio.getDelta(), 0.05), t = orologio.elapsedTime;
   const olo = scena.getObjectByName("ologramma"); if (olo) { olo.rotation.y = t * 0.8; olo.rotation.x = t * 0.3; }
+  attiva = puntatore.dentro && vista.sotto ? vista.sotto() : null;
+  if (rend) rend.domElement.style.cursor = attiva ? "pointer" : "grab";
   for (const isl of isole) {
     const y = Math.sin(t * 0.55 + isl.fase) * 0.35; isl.g.position.y = y; isl.g.rotation.z = Math.sin(t * 0.4 + isl.fase) * 0.012;
-    for (const e of isl.et) e.e.pos.y = e.y + y;
-    for (const f of isl.membri) f.base.y = y;
+    isl.s += ((isl === attiva || isl === scelta ? 1.4 : 1) - isl.s) * Math.min(1, dt * 7);
+    isl.g.scale.setScalar(isl.s);
+    for (const e of isl.et) e.e.pos.copy(isl.centro).addScaledVector(e.off, isl.s).setY(e.off.y * isl.s + y);
+    for (const f of isl.membri) f.base.copy(isl.centro).addScaledVector(f.off, isl.s).setY(y);
   }
   for (const b of bolle) b.uniforms.t.value = t;
   for (const pt of ponti) pt.luci.forEach((l, i) => l.position.copy(pt.curva.getPoint(((t * 0.18 + i / pt.luci.length) % 1))));
@@ -763,8 +795,8 @@ function anima() {
     // se nessuno tocca la vista da 20 secondi, la camera gira piano da sola da un reparto all'altro
     if (!vista.tocco || Date.now() - vista.ultimo > 20000) { vista.tocco = false; vista.ang += dt * 0.05; }
     const d = dirDi(vista.ang), zz = vista.z * vista.z * (3 - 2 * vista.z);
-    const vicino = d.clone().multiplyScalar(D - 9.5).setY(5.2), guardaVicino = d.clone().multiplyScalar(D + 0.6).setY(0.8);
-    const lontano = d.clone().multiplyScalar(-46).setY(26), guardaLontano = new THREE.Vector3(0, -1, 0);
+    const vicino = d.clone().multiplyScalar(camera.aspect < 1 ? D - 12 : D - 9.5).setY(camera.aspect < 1 ? 7 : 5.2), guardaVicino = d.clone().multiplyScalar(D + 0.6).setY(0.8);
+    const lontano = d.clone().multiplyScalar(camera.aspect < 1 ? -62 : -46).setY(camera.aspect < 1 ? 40 : 26), guardaLontano = new THREE.Vector3(0, -1, 0);
     camera.position.lerpVectors(vicino, lontano, zz); camera.lookAt(guardaVicino.lerp(guardaLontano, zz));
   }
   rend.render(scena, camera);
@@ -772,7 +804,7 @@ function anima() {
   for (const e of etichette) {
     const v = e.pos.clone().project(camera);
     e.d.style.transform = `translate(-50%,-100%) translate(${(v.x + 1) / 2 * box.width}px,${(1 - v.y) / 2 * box.height}px)`;
-    e.d.style.display = v.z < 1 && !(vista.z > 0.8 && !vista.galleria && !e.d.classList.contains("reparto")) ? "block" : "none";
+    e.d.style.display = v.z < 1 && !(vista.z > 0.8 && !vista.galleria && !e.d.classList.contains("reparto") && !(e.isola && (e.isola === attiva || e.isola === scelta))) ? "block" : "none";
   }
 }
 function ridimensiona() {
