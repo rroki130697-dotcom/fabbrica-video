@@ -1,375 +1,375 @@
 {
  "video": "venezia_4min",
- "impronta": "797d0987b4aa",
- "velocita_voce": 1.12,
- "durata": 305.499,
+ "impronta": "37f463a4eba1",
+ "velocita_voce": 1.0,
+ "durata": 554.801,
  "immagini_simili": [],
  "segmenti": [
   {
    "ripresa": "r001",
    "scena": "01-gancio",
    "da": 0.0,
-   "a": 6.372,
+   "a": 18.42,
    "tipo": "foto",
    "file": "r001.jpg"
   },
   {
    "ripresa": "r002",
    "scena": "01-gancio",
-   "da": 6.372,
-   "a": 18.084,
+   "da": 18.42,
+   "a": 40.23,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r003",
    "scena": "01-gancio",
-   "da": 18.084,
-   "a": 21.307,
+   "da": 40.23,
+   "a": 43.2,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r004",
    "scena": "01-gancio",
-   "da": 21.307,
-   "a": 30.019,
+   "da": 43.2,
+   "a": 64.37,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r005",
    "scena": "01-gancio",
-   "da": 30.019,
-   "a": 33.918,
+   "da": 64.37,
+   "a": 67.82,
    "tipo": "video",
    "file": "r005.mp4"
   },
   {
    "ripresa": "r006",
    "scena": "01-gancio",
-   "da": 33.918,
-   "a": 47.153,
+   "da": 67.82,
+   "a": 77.6,
    "tipo": "foto",
    "file": "r006.jpg"
   },
   {
    "ripresa": "r007",
    "scena": "02-luogo-comune",
-   "da": 47.153,
-   "a": 52.321,
+   "da": 77.6,
+   "a": 109.44,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r008",
    "scena": "02-luogo-comune",
-   "da": 52.321,
-   "a": 60.341,
+   "da": 109.44,
+   "a": 117.33,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r009",
    "scena": "02-luogo-comune",
-   "da": 60.341,
-   "a": 63.982,
+   "da": 117.33,
+   "a": 122.332,
    "tipo": "video",
    "file": "r009.mp4"
   },
   {
    "ripresa": "r010",
    "scena": "02-luogo-comune",
-   "da": 63.982,
-   "a": 67.547,
+   "da": 122.332,
+   "a": 136.97,
    "tipo": "foto",
    "file": "r010.jpg"
   },
   {
    "ripresa": "r011",
    "scena": "02-luogo-comune",
-   "da": 67.547,
-   "a": 73.657,
+   "da": 136.97,
+   "a": 142.58,
    "tipo": "foto",
    "file": "r011.jpg"
   },
   {
    "ripresa": "r012",
    "scena": "02-luogo-comune",
-   "da": 73.657,
-   "a": 80.787,
+   "da": 142.58,
+   "a": 148.85,
    "tipo": "foto",
    "file": "r012.jpg"
   },
   {
    "ripresa": "r013",
    "scena": "02-luogo-comune",
-   "da": 80.787,
-   "a": 89.394,
+   "da": 148.85,
+   "a": 156.83,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r014",
    "scena": "03-come-funziona",
-   "da": 89.394,
-   "a": 91.246,
+   "da": 156.83,
+   "a": 171.59,
    "tipo": "foto",
    "file": "r014.jpg"
   },
   {
    "ripresa": "r015",
    "scena": "03-come-funziona",
-   "da": 91.246,
-   "a": 93.799,
+   "da": 171.59,
+   "a": 174.44,
    "tipo": "foto",
    "file": "r015.jpg"
   },
   {
    "ripresa": "r016",
    "scena": "03-come-funziona",
-   "da": 93.799,
-   "a": 98.663,
+   "da": 174.44,
+   "a": 190.97,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r017",
    "scena": "03-come-funziona",
-   "da": 98.663,
-   "a": 101.038,
+   "da": 190.97,
+   "a": 205.96,
    "tipo": "foto",
    "file": "r017.jpg"
   },
   {
    "ripresa": "r018",
    "scena": "03-come-funziona",
-   "da": 101.038,
-   "a": 112.274,
+   "da": 205.96,
+   "a": 218.05,
    "tipo": "foto",
    "file": "r018.jpg"
   },
   {
    "ripresa": "r019",
    "scena": "03-come-funziona",
-   "da": 112.274,
-   "a": 116.117,
+   "da": 218.05,
+   "a": 236.19,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r020",
    "scena": "03-come-funziona",
-   "da": 116.117,
-   "a": 124.033,
+   "da": 236.19,
+   "a": 243.96,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r021",
    "scena": "03-come-funziona",
-   "da": 124.033,
-   "a": 131.694,
+   "da": 243.96,
+   "a": 251.49,
    "tipo": "video",
    "file": "r021.mp4"
   },
   {
    "ripresa": "r022",
    "scena": "03-come-funziona",
-   "da": 131.694,
-   "a": 144.921,
+   "da": 251.49,
+   "a": 263.21,
    "tipo": "video",
    "file": "r022.mp4"
   },
   {
    "ripresa": "r023",
    "scena": "04-colpo-di-scena",
-   "da": 144.921,
-   "a": 153.593,
+   "da": 263.21,
+   "a": 296.95,
    "tipo": "foto",
    "file": "r023.jpg"
   },
   {
    "ripresa": "r024",
    "scena": "04-colpo-di-scena",
-   "da": 153.593,
-   "a": 161.57,
+   "da": 296.95,
+   "a": 306.58,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r025",
    "scena": "04-colpo-di-scena",
-   "da": 161.57,
-   "a": 169.628,
+   "da": 306.58,
+   "a": 325.14,
    "tipo": "foto",
    "file": "r025.jpg"
   },
   {
    "ripresa": "r026",
    "scena": "04-colpo-di-scena",
-   "da": 169.628,
-   "a": 176.787,
+   "da": 325.14,
+   "a": 332.73,
    "tipo": "foto",
    "file": "r026.jpg"
   },
   {
    "ripresa": "r027",
    "scena": "04-colpo-di-scena",
-   "da": 176.787,
-   "a": 181.763,
+   "da": 332.73,
+   "a": 337.35,
    "tipo": "video",
    "file": "r027.mp4"
   },
   {
    "ripresa": "r028",
    "scena": "04-colpo-di-scena",
-   "da": 181.763,
-   "a": 186.004,
+   "da": 337.35,
+   "a": 353.81,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r029",
    "scena": "04-colpo-di-scena",
-   "da": 186.004,
-   "a": 190.708,
+   "da": 353.81,
+   "a": 358.4,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r030",
    "scena": "04-colpo-di-scena",
-   "da": 190.708,
-   "a": 194.594,
+   "da": 358.4,
+   "a": 361.91,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r031",
    "scena": "04-colpo-di-scena",
-   "da": 194.594,
-   "a": 200.389,
+   "da": 361.91,
+   "a": 367.7,
    "tipo": "foto",
    "file": "r031.jpg"
   },
   {
    "ripresa": "r032",
    "scena": "04-colpo-di-scena",
-   "da": 200.389,
-   "a": 205.876,
+   "da": 367.7,
+   "a": 373.49,
    "tipo": "foto",
    "file": "r032.jpg"
   },
   {
    "ripresa": "r033",
    "scena": "05-italia",
-   "da": 205.876,
-   "a": 210.099,
+   "da": 373.49,
+   "a": 402.26,
    "tipo": "foto",
    "file": "r033.jpg"
   },
   {
    "ripresa": "r034",
    "scena": "05-italia",
-   "da": 210.099,
-   "a": 219.263,
+   "da": 402.26,
+   "a": 411.2,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r035",
    "scena": "05-italia",
-   "da": 219.263,
-   "a": 224.725,
+   "da": 411.2,
+   "a": 429.09,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r036",
    "scena": "05-italia",
-   "da": 224.725,
-   "a": 234.571,
+   "da": 429.09,
+   "a": 437.61,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r037",
    "scena": "05-italia",
-   "da": 234.571,
-   "a": 243.623,
+   "da": 437.61,
+   "a": 459.01,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r038",
    "scena": "05-italia",
-   "da": 243.623,
-   "a": 248.082,
+   "da": 459.01,
+   "a": 462.97,
    "tipo": "foto",
    "file": "r038.jpg"
   },
   {
    "ripresa": "r039",
    "scena": "05-italia",
-   "da": 248.082,
-   "a": 250.373,
+   "da": 462.97,
+   "a": 465.25,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r040",
    "scena": "05-italia",
-   "da": 250.373,
-   "a": 259.385,
+   "da": 465.25,
+   "a": 475.89,
    "tipo": "foto",
    "file": "r040.jpg"
   },
   {
    "ripresa": "r041",
    "scena": "06-finale",
-   "da": 259.385,
-   "a": 265.056,
+   "da": 475.89,
+   "a": 494.64,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r042",
    "scena": "06-finale",
-   "da": 265.056,
-   "a": 279.132,
+   "da": 494.64,
+   "a": 520.38,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r043",
    "scena": "06-finale",
-   "da": 279.132,
-   "a": 287.926,
+   "da": 520.38,
+   "a": 541.74,
    "tipo": "foto",
    "file": "r043.jpg"
   },
   {
    "ripresa": "r044",
    "scena": "06-finale",
-   "da": 287.926,
-   "a": 290.49,
+   "da": 541.74,
+   "a": 544.02,
    "tipo": "video",
    "file": "r044.mp4"
   },
   {
    "ripresa": "r045",
    "scena": "06-finale",
-   "da": 290.49,
-   "a": 296.316,
+   "da": 544.02,
+   "a": 548.58,
    "tipo": "grafica",
    "file": null
   },
   {
    "ripresa": "r046",
    "scena": "06-finale",
-   "da": 296.316,
-   "a": 305.483,
+   "da": 548.58,
+   "a": 554.81,
    "tipo": "grafica",
    "file": null
   }
