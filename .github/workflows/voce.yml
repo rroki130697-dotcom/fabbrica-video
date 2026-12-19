@@ -40,13 +40,20 @@ jobs:
       - name: Installa strumenti
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install requests faster-whisper
+          pip install requests vosk
 
-      - name: Modello Whisper (in memoria tra un'esecuzione e l'altra)
+      - name: Modello Vosk italiano (in memoria tra un'esecuzione e l'altra)
+        id: vosk
         uses: actions/cache@v4
         with:
-          path: ~/.cache/huggingface
-          key: whisper-small-v1
+          path: modelli/vosk-it
+          key: vosk-small-it-0.22
+      - name: Scarica il modello Vosk
+        if: steps.vosk.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p modelli && cd modelli
+          curl -sSLf --retry 5 -o vosk.zip https://alphacephei.com/vosk/models/vosk-model-small-it-0.22.zip
+          unzip -q vosk.zip && mv vosk-model-small-it-0.22 vosk-it && rm vosk.zip
       - name: Recupera l'archivio audio (ramo media)
         run: bash agenti/archivio.sh scarica
 

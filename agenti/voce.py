@@ -282,18 +282,34 @@ def _norm(w):
 
 
 def tempi_ascoltati(mp3, testo):
-    """Allineamento reale parola per parola (gratis, gira su GitHub). Restituisce il formato a caratteri
-    di ElevenLabs, cosi' il resto della catena non cambia. Le parole del copione restano scritte giuste:
-    da Whisper si prendono solo i tempi."""
+    """Allineamento reale parola per parola con Vosk (riconoscimento vocale gratuito, modello italiano).
+    Restituisce il formato a caratteri di ElevenLabs, cosi' il resto della catena non cambia.
+    Le parole del copione restano scritte giuste: dal riconoscimento si prendono solo i tempi."""
     global _whisper
-    from difflib import SequenceMatcher
+    cartella = os.environ.get("VOSK_MODELLO", "modelli/vosk-it")
+    if not Path(cartella).exists():
+        print(f"  (modello Vosk assente in {cartella}: tempi stimati)")
+        return None
+    from vosk import KaldiRecognizer, Model, SetLogLevel
+    SetLogLevel(-1)
     if _whisper is None:
-        from faster_whisper import WhisperModel
-        _whisper = WhisperModel(os.environ.get("WHISPER_MODELLO", "small"), device="cpu", compute_type="int8")
-    segmenti, _ = _whisper.transcribe(str(mp3), language="it", word_timestamps=True, beam_size=1,
-                                      initial_prompt=testo[:200], vad_filter=False)
-    sentite = [(w.word.strip(), w.start, w.end) for sg in segmenti for w in (sg.words or []) if w.word.strip()]
-    return allinea_parole(testo, sentite, durata_mp3(mp3))
+        _whisper = Model(cartella)
+    wav = Path(str(mp3) + ".16k.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-ar", "16000", "-ac", "1", "-f", "wav", str(wav)], check=True)
+    rec = KaldiRecognizer(_whisper, 16000)
+    rec.SetWords(True)
+    sentite = []
+    with open(wav, "rb") as f:
+        f.read(44)
+        while True:
+            blocco = f.read(8000)
+            if not blocco:
+                break
+            if rec.AcceptWaveform(blocco):
+                sentite += [(w["word"], w["start"], w["end"]) for w in json.loads(rec.Result()).get("result", [])]
+    sentite += [(w["word"], w["start"], w["end"]) for w in json.loads(rec.FinalResult()).get("result", [])]
+    wav.unlink()
+    return allinea_parole(testo, sentite, durata_mp3(mp3)) if sentite else None
 
 
 def allinea_parole(testo, sentite, durata):
