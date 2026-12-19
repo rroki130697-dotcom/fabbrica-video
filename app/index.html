@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YtB.Vid. -AI · Sala di controllo</title>
+<meta name="description" content="Sala di controllo della fabbrica di video YtB.Vid. -AI: agenti AI in 3D divisi per reparti, produzioni, idee e impostazioni.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05070d;--panel:#0c1120;--line:#1b2440;--ink:#e8edf8;--dim:#8a96b5;--acc:#3ba4ff;--ok:#3ddc97;--warn:#ffb547;--err:#ff5c7a}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1.5 "Space Grotesk",system-ui,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:var(--acc)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;align-items:center;gap:16px;padding:12px 20px;border-bottom:1px solid var(--line);background:#070a14;position:sticky;top:0;z-index:5;flex-wrap:wrap}
+.logo{font-weight:700;font-size:20px;letter-spacing:.5px}.logo b{color:var(--acc)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:none;border:1px solid transparent;border-radius:10px;padding:8px 14px;cursor:pointer;color:var(--dim);min-height:40px}
+nav button.on{color:var(--ink);border-color:var(--line);background:var(--panel)}
+.stato{margin-left:auto;font-size:13px;color:var(--dim);display:flex;align-items:center;gap:8px}
+.punto{width:9px;height:9px;border-radius:50%;background:var(--dim)}.punto.vivo{background:var(--ok);box-shadow:0 0 10px var(--ok)}
+main>section{display:none}main>section.on{display:block}
+</style>
+<header>
+  <div class="logo">YtB.Vid. <b>-AI</b></div>
+  <nav id="nav">
+    <button data-v="sala" class="on">Sala di controllo</button>
+    <button data-v="produzioni">Produzioni</button>
+    <button data-v="idee">Idee</button>
+    <button data-v="agenti">Agenti</button>
+    <button data-v="impostazioni">Impostazioni</button>
+  </nav>
+  <div class="stato"><span class="punto" id="punto"></span><span id="statoTesto">collegamento a GitHub…</span></div>
+</header>
+<main>
+
+<style>
+#sala{position:relative;height:calc(100vh - 66px);min-height:520px}
+#scena{position:absolute;inset:0}
+.etichetta{position:absolute;left:0;top:0;color:var(--ink);font-size:12px;text-align:center;pointer-events:none;text-shadow:0 0 6px #000,0 0 2px #000;white-space:nowrap}
+.etichetta.reparto{font-weight:700;letter-spacing:1px;font-size:13px;opacity:.85}
+.etichetta small{display:block;color:var(--dim);font-size:10.5px}
+.etichetta.lavora small{color:var(--warn)}
+#pannello{position:absolute;left:16px;bottom:16px;width:min(380px,calc(100% - 32px));background:rgba(12,17,32,.88);border:1px solid var(--line);border-radius:14px;padding:14px 16px;backdrop-filter:blur(6px)}
+#pannello h3{margin:0 0 6px;font-size:15px}
+#attivita{list-style:none;margin:0;padding:0;max-height:200px;overflow:auto;font-size:13px}
+#attivita li{display:flex;gap:8px;padding:4px 0;border-bottom:1px solid #141b30}
+#attivita time{color:var(--dim);flex:none;width:44px}
+.legenda{position:absolute;right:16px;top:16px;display:flex;flex-direction:column;gap:6px;font-size:12px;background:rgba(12,17,32,.8);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.legenda span{display:flex;align-items:center;gap:8px}.legenda i{width:10px;height:10px;border-radius:3px;display:inline-block}
+#vistaSemplice{display:none;padding:20px}
+</style>
+<section id="sala" class="on">
+  <div id="scena"></div>
+  <div class="legenda" id="legenda"></div>
+  <div id="pannello">
+    <h3>Cosa succede adesso</h3>
+    <ul id="attivita"><li>In attesa dei dati…</li></ul>
+  </div>
+  <div id="vistaSemplice"></div>
+</section>
+
+<style>
+.pagina{max-width:1240px;margin:0 auto;padding:24px 20px 60px}
+.pagina h2{font-size:28px;margin:0 0 4px}.pagina .sotto{color:var(--dim);margin:0 0 20px}
+.griglia{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 6px;font-size:17px}
+.meta{color:var(--dim);font-size:13px}
+.file{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.file a{background:#121a30;border:1px solid var(--line);border-radius:8px;padding:6px 10px;text-decoration:none;font-size:13px;color:var(--ink)}
+.copertine{display:flex;gap:8px;margin-top:10px;overflow-x:auto}
+.copertine img{height:150px;border-radius:8px;border:1px solid var(--line)}
+.btn{background:var(--acc);color:#04101f;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.btn.sec{background:#121a30;color:var(--ink);border:1px solid var(--line)}
+.campo{display:flex;flex-direction:column;gap:6px;margin:12px 0}
+.campo input,.campo textarea,.campo select{background:#070b16;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:16px}
+.badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;border:1px solid var(--line);color:var(--dim)}
+.badge.ok{color:var(--ok);border-color:#1d5a44}.badge.lav{color:var(--warn);border-color:#6b4d1a}.badge.err{color:var(--err);border-color:#6b1d2c}
+.voto{font-weight:700;color:var(--warn)}
+</style>
+<section id="produzioni"><div class="pagina">
+  <h2>Produzioni</h2><p class="sotto">Ogni video finito con i suoi Shorts, copertine, sottotitoli e crediti.</p>
+  <div class="card" style="margin-bottom:16px">
+    <h3>Nuova produzione</h3>
+    <p class="meta">Scrivi l'idea: il Ricercatore parte e la catena arriva da sola fino al video e agli Shorts. Serve il codice di accesso nelle Impostazioni.</p>
+    <div class="campo"><label for="nuovaIdea">Idea del video</label><input id="nuovaIdea" placeholder="Come fa Venezia a non sprofondare su milioni di tronchi?"></div>
+    <div class="campo"><label for="nuovoNome">Nome breve (solo lettere, numeri e _)</label><input id="nuovoNome" placeholder="venezia_tronchi"></div>
+    <button class="btn" id="avvia">Avvia la catena</button> <span class="meta" id="esitoAvvio"></span>
+  </div>
+  <div class="griglia" id="listaProduzioni"><p class="meta">Caricamento…</p></div>
+</div></section>
+
+<section id="idee"><div class="pagina">
+  <h2>Idee</h2><p class="sotto">Proposte del Ricercatore dall'ultima analisi dei video virali.</p>
+  <div class="griglia" id="listaIdee"><p class="meta">Caricamento…</p></div>
+</div></section>
+
+<section id="agenti"><div class="pagina">
+  <h2>Agenti</h2><p class="sotto">La squadra divisa per reparti, con l'ultimo lavoro di ciascuno.</p>
+  <div class="griglia" id="listaAgenti"><p class="meta">Caricamento…</p></div>
+</div></section>
+
+<section id="impostazioni"><div class="pagina">
+  <h2>Impostazioni</h2><p class="sotto">Per leggere i dati non serve niente. Per avviare produzioni dalla Sala serve un codice di accesso di GitHub.</p>
+  <div class="card">
+    <h3>Codice di accesso GitHub</h3>
+    <p class="meta">Resta solo in questo browser, non viene mai inviato altrove che a GitHub. Crealo su GitHub con accesso al solo repository fabbrica-video e permesso "Actions: lettura e scrittura".</p>
+    <div class="campo"><label for="token">Codice (inizia con github_pat_)</label><input id="token" type="password" autocomplete="off" placeholder="github_pat_…"></div>
+    <button class="btn" id="salvaToken">Salva</button> <button class="btn sec" id="togliToken">Togli</button> <span class="meta" id="esitoToken"></span>
+  </div>
+</div></section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script>
+{
+const REPO = "rroki130697-dotcom/fabbrica-video";
+const API = "https://api.github.com/repos/" + REPO;
+const RAW = "https://raw.githubusercontent.com/" + REPO;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tok = () => { try { return localStorage.getItem("ytbvid_token") || ""; } catch { return ""; } };
+async function gh(percorso, opz = {}) {
+  const h = { Accept: "application/vnd.github+json" };
+  if (tok()) h.Authorization = "Bearer " + tok();
+  const r = await fetch(percorso.startsWith("http") ? percorso : API + percorso, { ...opz, headers: { ...h, ...(opz.headers || {}) } });
+  if (!r.ok && r.status !== 204) throw new Error(r.status + " " + (await r.text()).slice(0, 120));
+  return r.status === 204 ? null : r.json();
+}
+
+// ---------- navigazione ----------
+const viste = ["sala","produzioni","idee","agenti","impostazioni"];
+function mostra(v) {
+  if (!viste.includes(v)) v = "sala";
+  document.querySelectorAll("main>section").forEach(s => s.classList.toggle("on", s.id === v));
+  document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
+  if (v === "produzioni") caricaProduzioni();
+  if (v === "idee") caricaIdee();
+  if (v === "agenti") disegnaAgenti();
+  if (v === "sala") ridimensiona();
+}
+document.getElementById("nav").addEventListener("click", e => { const b = e.target.closest("button"); if (b) location.hash = b.dataset.v; });
+addEventListener("hashchange", () => mostra(location.hash.slice(1)));
+
+// ---------- dati: registro agenti + lavori reali su GitHub Actions ----------
+let registro = null, runs = [];
+const statoAgente = {};           // id -> {stato, run}
+async function caricaRegistro() {
+  registro = await (await fetch(RAW + "/main/config/agenti.json?" + Date.now())).json();
+}
+async function aggiornaLavori() {
+  try {
+    const d = await gh("/actions/runs?per_page=60");
+    runs = d.workflow_runs || [];
+    document.getElementById("punto").classList.add("vivo");
+    const lav = runs.filter(r => r.status !== "completed").length;
+    document.getElementById("statoTesto").textContent = lav ? `${lav} agent${lav > 1 ? "i" : "e"} al lavoro` : "fabbrica in attesa";
+  } catch (e) {
+    document.getElementById("punto").classList.remove("vivo");
+    document.getElementById("statoTesto").textContent = /403|429/.test(e.message) ? "limite di GitHub: riprovo tra poco" : "GitHub non raggiungibile";
+    return;
+  }
+  for (const a of registro.agenti) {
+    const suoi = runs.filter(r => (r.path || "").endsWith("/" + a.workflow));
+    const ultimo = suoi[0];
+    statoAgente[a.id] = {
+      run: ultimo,
+      stato: !ultimo ? "fermo" : ultimo.status !== "completed" ? "lavora" : ultimo.conclusion === "success" ? "fatto" : ultimo.conclusion === "failure" ? "errore" : "fermo"
+    };
+  }
+  attivita();
+  if (document.getElementById("agenti").classList.contains("on")) disegnaAgenti();
+  aggiornaScena();
+}
+const nomeDi = id => registro.agenti.find(a => a.id === id)?.nome || id;
+function quando(t) { const m = Math.round((Date.now() - new Date(t)) / 60000); return m < 1 ? "ora" : m < 60 ? m + " min" : m < 1440 ? Math.round(m / 60) + " h" : Math.round(m / 1440) + " g"; }
+function attivita() {
+  const righe = runs.slice(0, 14).map(r => {
+    const a = registro.agenti.find(x => (r.path || "").endsWith("/" + x.workflow));
+    const verbo = r.status !== "completed" ? "sta lavorando" : r.conclusion === "success" ? "ha finito" : r.conclusion === "failure" ? "si è fermato per un errore" : "è stato annullato";
+    return `<li><time>${quando(r.created_at)}</time><span><b>${esc(a ? a.nome : r.name.replace("YtB.Vid. -AI ", ""))}</b> ${verbo}</span></li>`;
+  });
+  document.getElementById("attivita").innerHTML = righe.join("") || "<li>Nessun lavoro recente</li>";
+}
+
+// ---------- scena 3D: reparti, agenti, Cervello e pacchi di lavoro ----------
+let scena, camera, rend, orologio, figure = {}, pacchi = [], etichette = [], ok3d = true;
+function avvia3D() {
+  const box = document.getElementById("scena");
+  try {
+    rend = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  } catch { ok3d = false; vistaSemplice(); return; }
+  rend.setPixelRatio(Math.min(devicePixelRatio, 2));
+  box.appendChild(rend.domElement);
+  scena = new THREE.Scene();
+  scena.fog = new THREE.Fog(0x05070d, 30, 70);
+  camera = new THREE.PerspectiveCamera(45, 1, 0.1, 200);
+  orologio = new THREE.Clock();
+  scena.add(new THREE.AmbientLight(0x6b7cff, 0.35));
+  const sole = new THREE.DirectionalLight(0xffffff, 0.8); sole.position.set(8, 20, 10); scena.add(sole);
+
+  // pavimento a griglia
+  const griglia = new THREE.GridHelper(80, 80, 0x1b2a55, 0x0f1630); scena.add(griglia);
+
+  // Cervello al centro
+  const cervello = new THREE.Mesh(new THREE.IcosahedronGeometry(1.6, 1), new THREE.MeshStandardMaterial({ color: 0x3ba4ff, emissive: 0x1a4aa0, wireframe: true }));
+  cervello.position.set(0, 2.4, 0); cervello.name = "cervello"; scena.add(cervello);
+  const nucleo = new THREE.Mesh(new THREE.SphereGeometry(0.8, 32, 16), new THREE.MeshStandardMaterial({ color: 0x9fd2ff, emissive: 0x3ba4ff, emissiveIntensity: 1.2 }));
+  nucleo.position.copy(cervello.position); scena.add(nucleo);
+  etichetta("Cervello", "", new THREE.Vector3(0, 4.6, 0));
+
+  // reparti in arco attorno al Cervello
+  const reparti = registro.reparti;
+  const R = 19;
+  reparti.forEach((rp, i) => {
+    const ang = Math.PI * (0.97 - 0.94 * i / Math.max(1, reparti.length - 1));
+    const cx = Math.cos(ang) * R, cz = -Math.sin(ang) * R * 0.62 + 5;
+    const colore = new THREE.Color(rp.colore);
+    const n = registro.agenti.filter(a => a.reparto === rp.id).length;
+    const rag = Math.max(2.6, n * 1.65);
+    const pedana = new THREE.Mesh(new THREE.CylinderGeometry(rag, rag + 0.2, 0.3, 40), new THREE.MeshStandardMaterial({ color: 0x0c1120, emissive: colore, emissiveIntensity: 0.12 }));
+    pedana.position.set(cx, 0.15, cz); scena.add(pedana);
+    const anello = new THREE.Mesh(new THREE.TorusGeometry(rag + 0.1, 0.05, 8, 64), new THREE.MeshBasicMaterial({ color: colore }));
+    anello.rotation.x = Math.PI / 2; anello.position.set(cx, 0.32, cz); scena.add(anello);
+    etichetta(rp.nome.toUpperCase(), "", new THREE.Vector3(cx, 0.4, cz + rag + 0.8), "reparto");
+    const membri = registro.agenti.filter(a => a.reparto === rp.id);
+    membri.forEach((a, k) => {
+      const off = (k - (membri.length - 1) / 2) * 3.1;
+      const pos = new THREE.Vector3(cx + off, 0.3, cz);
+      figure[a.id] = creaAgente(a, colore, pos, k % 2 ? 3.9 : 2.9);
+    });
+  });
+  // linee dei passaggi di lavoro
+  registro.agenti.forEach(a => (a.passa_a || []).forEach(b => {
+    if (!figure[a.id] || !figure[b]) return;
+    const curva = arco(figure[a.id].base, figure[b].base);
+    const linea = new THREE.Line(new THREE.BufferGeometry().setFromPoints(curva.getPoints(40)), new THREE.LineBasicMaterial({ color: 0x23305a, transparent: true, opacity: 0.7 }));
+    scena.add(linea);
+  }));
+  ridimensiona(); addEventListener("resize", ridimensiona);
+  rend.setAnimationLoop(anima);
+}
+function arco(a, b) {
+  const meta = a.clone().add(b).multiplyScalar(0.5); meta.y = 4 + a.distanceTo(b) * 0.15;
+  return new THREE.QuadraticBezierCurve3(a.clone().setY(2.2), meta, b.clone().setY(2.2));
+}
+function creaAgente(a, colore, pos, altezza = 2.9) {
+  const g = new THREE.Group(); g.position.copy(pos);
+  const mat = new THREE.MeshStandardMaterial({ color: 0xdfe6f5, emissive: colore, emissiveIntensity: 0.15, roughness: 0.4 });
+  const corpo = new THREE.Mesh(new THREE.CapsuleGeometry(0.45, 0.9, 6, 16), mat); corpo.position.y = 1.0; g.add(corpo);
+  const testa = new THREE.Mesh(new THREE.SphereGeometry(0.38, 24, 16), mat); testa.position.y = 2.05; g.add(testa);
+  const visore = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.14, 0.1), new THREE.MeshBasicMaterial({ color: colore })); visore.position.set(0, 2.08, 0.34); g.add(visore);
+  const scrivania = new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.08, 0.8), new THREE.MeshStandardMaterial({ color: 0x1b2440 })); scrivania.position.set(0, 0.95, 0.9); g.add(scrivania);
+  const schermo = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 0.6), new THREE.MeshBasicMaterial({ color: 0x0b1530, side: THREE.DoubleSide })); schermo.position.set(0, 1.45, 1.25); schermo.rotation.y = Math.PI; g.add(schermo);
+  const alone = new THREE.Mesh(new THREE.RingGeometry(0.7, 0.85, 40), new THREE.MeshBasicMaterial({ color: 0xffb547, transparent: true, opacity: 0, side: THREE.DoubleSide })); alone.rotation.x = -Math.PI / 2; alone.position.y = 0.05; g.add(alone);
+  g.lookAt(0, pos.y, 0);
+  scena.add(g);
+  const et = etichetta(a.nome, "fermo", pos.clone().setY(altezza));
+  return { gruppo: g, corpo, testa, schermo, alone, mat, colore, base: pos.clone(), et, stato: "fermo" };
+}
+function etichetta(nome, stato, pos, classe = "") {
+  const d = document.createElement("div"); d.className = "etichetta " + classe;
+  d.innerHTML = esc(nome) + (stato !== "" ? `<small>${esc(stato)}</small>` : "");
+  document.getElementById("scena").appendChild(d); d.style.position = "absolute";
+  const e = { d, pos }; etichette.push(e); return e;
+}
+function aggiornaScena() {
+  if (!ok3d || !scena) { vistaSemplice(); return; }
+  const testi = { lavora: "al lavoro", fatto: "ha finito", errore: "errore", fermo: "in attesa" };
+  for (const a of registro.agenti) {
+    const f = figure[a.id]; if (!f) continue;
+    const s = statoAgente[a.id]?.stato || "fermo";
+    f.stato = s;
+    f.et.d.className = "etichetta" + (s === "lavora" ? " lavora" : "");
+    f.et.d.querySelector("small").textContent = testi[s] + (statoAgente[a.id]?.run ? " · " + quando(statoAgente[a.id].run.updated_at) : "");
+    f.schermo.material.color.set(s === "lavora" ? f.colore : s === "errore" ? 0x5a1020 : 0x0b1530);
+  }
+  // pacchi di lavoro: dall'agente che ha appena finito a quello che lavora adesso (passaggi reali)
+  pacchi.forEach(p => scena.remove(p.mesh)); pacchi = [];
+  for (const a of registro.agenti) for (const b of a.passa_a || []) {
+    const sa = statoAgente[a.id], sb = statoAgente[b];
+    const recente = sa?.run && sa.stato === "fatto" && Date.now() - new Date(sa.run.updated_at) < 15 * 60000;
+    if (recente && sb?.stato === "lavora" && figure[a.id] && figure[b]) {
+      const mesh = new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.45, 0.45), new THREE.MeshStandardMaterial({ color: 0xffb547, emissive: 0xff8a00, emissiveIntensity: 1 }));
+      scena.add(mesh); pacchi.push({ mesh, curva: arco(figure[a.id].base, figure[b].base), t: Math.random() });
+    }
+  }
+}
+function anima() {
+  const t = orologio.getElapsedTime();
+  const c = scena.getObjectByName("cervello"); if (c) { c.rotation.y = t * 0.3; c.rotation.x = Math.sin(t * 0.4) * 0.2; }
+  const lavoro = Object.values(figure).some(f => f.stato === "lavora");
+  for (const f of Object.values(figure)) {
+    if (f.stato === "lavora") {
+      f.corpo.position.y = 1.0 + Math.sin(t * 6) * 0.05;
+      f.testa.rotation.y = Math.sin(t * 2) * 0.5;
+      f.alone.material.opacity = 0.5 + Math.sin(t * 4) * 0.3; f.alone.scale.setScalar(1 + (t % 1) * 0.3);
+      f.mat.emissiveIntensity = 0.5 + Math.sin(t * 5) * 0.2;
+    } else {
+      f.corpo.position.y = 1.0; f.testa.rotation.y *= 0.95; f.alone.material.opacity = 0;
+      f.mat.emissiveIntensity = f.stato === "errore" ? 0.6 : f.stato === "fatto" ? 0.25 : 0.12;
+      if (f.stato === "errore") f.mat.emissive.set(0xff3355); else f.mat.emissive.copy(f.colore);
+    }
+  }
+  pacchi.forEach(p => { p.t = (p.t + 0.006) % 1; p.mesh.position.copy(p.curva.getPoint(p.t)); p.mesh.rotation.x += 0.03; p.mesh.rotation.y += 0.04; });
+  // camera che gira lentamente
+  const a = Math.sin(t * 0.05) * 0.25;
+  camera.position.set(Math.sin(a) * 10, 24, 28);
+  camera.lookAt(0, 0.5, -1);
+  rend.render(scena, camera);
+  const box = rend.domElement.getBoundingClientRect();
+  for (const e of etichette) {
+    const v = e.pos.clone().project(camera);
+    e.d.style.transform = `translate(-50%,-100%) translate(${(v.x + 1) / 2 * box.width}px,${(1 - v.y) / 2 * box.height}px)`;
+    e.d.style.display = v.z < 1 ? "block" : "none";
+  }
+}
+function ridimensiona() {
+  if (!rend) return;
+  const box = document.getElementById("scena"); const w = box.clientWidth, h = box.clientHeight;
+  if (!w || !h) return;
+  rend.setSize(w, h); camera.aspect = w / h; camera.fov = w < 700 ? 62 : 45; camera.updateProjectionMatrix();
+}
+function vistaSemplice() {
+  const v = document.getElementById("vistaSemplice"); v.style.display = "block";
+  document.getElementById("pannello").style.position = "static";
+  v.innerHTML = registro.reparti.map(rp => `<div class="card" style="margin-bottom:10px;border-color:${esc(rp.colore)}"><h3>${esc(rp.nome)}</h3>` +
+    registro.agenti.filter(a => a.reparto === rp.id).map(a => `<div>${esc(a.nome)} <span class="badge">${esc(statoAgente[a.id]?.stato || "fermo")}</span></div>`).join("") + "</div>").join("");
+}
+function legenda() {
+  document.getElementById("legenda").innerHTML = registro.reparti.map(r => `<span><i style="background:${esc(r.colore)}"></i>${esc(r.nome)}</span>`).join("") +
+    `<span><i style="background:#ffb547"></i>Pacco di lavoro in viaggio</span>`;
+}
+
+// ---------- Agenti ----------
+function disegnaAgenti() {
+  if (!registro) return;
+  document.getElementById("listaAgenti").innerHTML = registro.agenti.map(a => {
+    const s = statoAgente[a.id] || {}; const rp = registro.reparti.find(r => r.id === a.reparto);
+    const cls = { lavora: "lav", fatto: "ok", errore: "err" }[s.stato] || "";
+    const testo = { lavora: "al lavoro", fatto: "ultimo lavoro riuscito", errore: "ultimo lavoro con errore", fermo: "in attesa" }[s.stato || "fermo"];
+    return `<div class="card" style="border-top:3px solid ${esc(rp?.colore)}"><h3>${esc(a.nome)}</h3>
+      <div class="meta">Reparto ${esc(rp?.nome)} · ${a.stato === "operativo" ? "operativo" : "in costruzione"}</div>
+      <p><span class="badge ${cls}">${esc(testo)}</span> ${s.run ? `<span class="meta">${quando(s.run.updated_at)} fa</span> · <a href="${esc(s.run.html_url)}" target="_blank" rel="noopener">dettagli</a>` : ""}</p>
+      <div class="meta">Passa il lavoro a: ${(a.passa_a || []).map(nomeDi).map(esc).join(", ") || "—"}</div></div>`;
+  }).join("");
+}
+
+// ---------- Produzioni ----------
+async function caricaProduzioni() {
+  const box = document.getElementById("listaProduzioni");
+  try {
+    const rel = await gh("/releases?per_page=30");
+    if (!rel.length) { box.innerHTML = '<p class="meta">Nessun video finito ancora.</p>'; return; }
+    box.innerHTML = rel.map(r => {
+      const nome = r.tag_name.replace(/^video-/, "");
+      const as = r.assets || [];
+      const link = (n, t) => { const x = as.find(a => a.name === n); return x ? `<a href="${esc(x.browser_download_url)}" target="_blank" rel="noopener">${esc(t)}</a>` : ""; };
+      const shorts = as.filter(a => /^short_\d+\.mp4$/.test(a.name)).map(a => `<a href="${esc(a.browser_download_url)}" target="_blank" rel="noopener">${esc(a.name.replace("short_", "Short ").replace(".mp4", ""))}</a>`).join("");
+      const cop = as.filter(a => /^copertina_\d+\.jpg$/.test(a.name)).map(a => `<img loading="lazy" alt="copertina" src="${esc(a.browser_download_url)}">`).join("");
+      return `<div class="card"><h3>${esc(nome.replace(/_/g, " "))}</h3>
+        <div class="meta">Aggiornato ${quando(r.published_at || r.created_at)} fa</div>
+        <div class="file">${link("video.mp4", "▶ Video completo")}${link("provino.jpg", "Provino")}${link("sottotitoli.srt", "Sottotitoli")}${link("crediti.txt", "Crediti")}${link("shorts.md", "Titoli e hashtag Shorts")}</div>
+        ${shorts ? `<div class="file">${shorts}</div>` : ""}${cop ? `<div class="copertine">${cop}</div>` : ""}</div>`;
+    }).join("");
+  } catch (e) { box.innerHTML = `<p class="meta">Non riesco a leggere le produzioni (${esc(e.message)}).</p>`; }
+}
+document.getElementById("avvia").addEventListener("click", async () => {
+  const idea = document.getElementById("nuovaIdea").value.trim();
+  const nome = document.getElementById("nuovoNome").value.trim().toLowerCase().replace(/[^a-z0-9_]/g, "_");
+  const out = document.getElementById("esitoAvvio");
+  if (!tok()) { out.textContent = "Prima inserisci il codice di accesso nelle Impostazioni."; return; }
+  if (!idea || !nome) { out.textContent = "Scrivi idea e nome breve."; return; }
+  out.textContent = "Avvio…";
+  try {
+    await gh("/actions/workflows/ricercatore.yml/dispatches", { method: "POST", body: JSON.stringify({ ref: "main", inputs: { compito: "fonti", video: nome, idea } }) });
+    out.textContent = "Catena avviata: guarda la Sala di controllo.";
+    setTimeout(aggiornaLavori, 4000);
+  } catch (e) { out.textContent = "Non avviata: " + e.message; }
+});
+
+// ---------- Idee ----------
+async function caricaIdee() {
+  const box = document.getElementById("listaIdee");
+  try {
+    const files = await gh("/contents/output/_ricerca?ref=media");
+    const ultimo = files.filter(f => /^trend_.*\.json$/.test(f.name)).sort((a, b) => b.name.localeCompare(a.name))[0];
+    if (!ultimo) { box.innerHTML = '<p class="meta">Nessuna analisi dei trend con idee ancora.</p>'; return; }
+    const d = await (await fetch(ultimo.download_url)).json();
+    box.innerHTML = (d.idee || []).map(i => `<div class="card"><h3>${esc(i.titolo_lavoro || i.titolo || i.idea)}</h3>
+      <div class="meta">Punteggio <span class="voto">${esc(i.punteggio)}</span>/10 · ${esc(i.serie || i.schema || "")}</div>
+      ${i.domanda_gancio ? `<p><b>${esc(i.domanda_gancio)}</b></p>` : ""}<p>${esc(i.perche_funziona || i.perche || "")}</p>${i.legame_italia ? `<p class="meta">Italia: ${esc(i.legame_italia)}</p>` : ""}
+      <button class="btn sec usa" data-idea="${esc(i.domanda_gancio || i.titolo_lavoro || i.titolo || i.idea)}">Usa questa idea</button></div>`).join("") || '<p class="meta">Nessuna idea nel file.</p>';
+  } catch (e) { box.innerHTML = `<p class="meta">Non riesco a leggere le idee (${esc(e.message)}).</p>`; }
+}
+document.getElementById("listaIdee").addEventListener("click", e => {
+  const b = e.target.closest(".usa"); if (!b) return;
+  document.getElementById("nuovaIdea").value = b.dataset.idea;
+  document.getElementById("nuovoNome").value = b.dataset.idea.toLowerCase().normalize("NFD").replace(/[^a-z0-9 ]/g, "").split(" ").filter(w => w.length > 3).slice(0, 3).join("_");
+  location.hash = "produzioni";
+});
+
+// ---------- Impostazioni ----------
+document.getElementById("salvaToken").addEventListener("click", () => {
+  const v = document.getElementById("token").value.trim();
+  try { localStorage.setItem("ytbvid_token", v); document.getElementById("esitoToken").textContent = "Salvato in questo browser."; document.getElementById("token").value = ""; } catch { document.getElementById("esitoToken").textContent = "Il browser non permette di salvarlo."; }
+});
+document.getElementById("togliToken").addEventListener("click", () => { try { localStorage.removeItem("ytbvid_token"); } catch {} document.getElementById("esitoToken").textContent = "Tolto."; });
+
+// ---------- avvio ----------
+(async () => {
+  try { await caricaRegistro(); } catch { document.getElementById("statoTesto").textContent = "registro agenti non leggibile"; return; }
+  legenda();
+  if (window.THREE) avvia3D(); else { ok3d = false; }
+  await aggiornaLavori();
+  mostra(location.hash.slice(1));
+  // senza codice GitHub concede 60 letture l'ora: ogni 75 s; con codice ogni 15 s
+  setInterval(aggiornaLavori, tok() ? 15000 : 75000);
+})();
+}
+</script>
+</body>
+</html>
