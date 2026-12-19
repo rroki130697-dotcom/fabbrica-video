@@ -59,7 +59,7 @@ Per ognuno scrivi anche:
 - "voto": 1-10 quanto pensi possa diventare virale, e "perche'".
 Formato: {{"shorts":[{{"inizio":"","fine":"","titolo":"","testo_copertina":"","gancio_schermo":"","descrizione":"",
 "hashtag":[""],"voto":0,"perche":""}}]}}"""
-    risposta, _ = chiedi_ai(ISTRUZIONI, richiesta, max_token=6000)
+    risposta, _ = chiedi_ai(ISTRUZIONI, richiesta, max_token=12000)
     return estrai_json(risposta).get("shorts", [])
 
 

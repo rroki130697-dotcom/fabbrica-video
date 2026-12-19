@@ -84,8 +84,11 @@ def chiedi_gemini(istruzioni, richiesta, max_token=8000, cerca_google=False, fon
         sys.exit("Manca GEMINI_API_KEY: creala gratis su aistudio.google.com e mettila nei Secrets di GitHub")
     corpo = {"system_instruction": {"parts": [{"text": istruzioni}]},
              "contents": [{"role": "user", "parts": [{"text": richiesta}]}],
-             "generationConfig": {"maxOutputTokens": max_token, "temperature": 0.7}}
+             "generationConfig": {"maxOutputTokens": max_token, "temperature": 0.7,
+                                  # tutti gli agenti rispondono in JSON: la modalita' JSON lo garantisce valido
+                                  "responseMimeType": "application/json"}}
     if cerca_google:
+        corpo["generationConfig"].pop("responseMimeType")  # non compatibile con la ricerca Google
         corpo["tools"] = [{"google_search": {}}]
     ultimo = ""
     for modello in (GEMINI_MODELLI_RICERCA if cerca_google else GEMINI_MODELLI):
