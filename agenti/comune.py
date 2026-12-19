@@ -17,6 +17,8 @@ from pathlib import Path
 
 import requests
 
+import annota  # noqa: F401  (motivo degli stop visibile nell'app)
+
 API = "https://api.anthropic.com/v1/messages"
 MODELLO = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-5-5")
 STRUMENTO_WEB = os.environ.get("ANTHROPIC_WEB_SEARCH_TOOL", "web_search_20250305")

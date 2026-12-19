@@ -17,6 +17,7 @@ Uso:
   python agenti/voce.py voce/acquedotto_vergine.json --prova            # nessuna chiamata, solo conteggi
 """
 
+import annota  # noqa: F401  (motivo degli stop visibile nell'app)
 import argparse
 import hashlib
 import re

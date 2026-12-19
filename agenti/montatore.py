@@ -12,6 +12,7 @@ Uscite (output/<video>/video/):
 Uso:
   python agenti/montatore.py --video venezia_4min [--velocita 1.12]
 """
+import annota  # noqa: F401  (motivo degli stop visibile nell'app)
 import argparse
 import hashlib
 import json

@@ -62,6 +62,8 @@ main>section{display:none}main>section.on{display:block}
   <button class="f-chiudi" aria-label="Chiudi">✕</button>
   <div class="f-testa"><div><div class="f-titolo"></div><div class="f-reparto meta"></div></div><span class="f-stato"></span></div>
   <p class="f-cosa"></p><p class="f-passa meta"></p>
+  <div class="f-errore" hidden><h4>Perché si è fermato</h4><p class="f-motivo"></p><button class="btn f-riprova">Riprova il lavoro</button> <span class="meta f-esitoRip"></span></div>
+  <h4>Avatar</h4><div class="f-avatar"></div><p class="f-esitoAv meta"></p>
   <h4>Ultimo lavoro, passo per passo</h4><ul class="f-passi"></ul>
   <h4>Lavori recenti</h4><ul class="f-storia"></ul>
 </div></div>
@@ -121,6 +123,13 @@ main>section{display:none}main>section.on{display:block}
 .f-passi li.success b{color:#3ddc97}.f-passi li.failure b{color:#ff5c7a}.f-passi li.corso b{color:#ffb547}
 .pallino{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;background:#34405f}.pallino.fatto{background:#3ddc97}.pallino.errore{background:#ff5c7a}.pallino.lavora{background:#ffb547}
 .f-box a{color:var(--acc)}
+.f-avatar{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:6px}
+.av{background:#121a2e;border:1px solid #232c48;border-radius:10px;color:var(--ink);padding:6px 4px;cursor:pointer;display:flex;flex-direction:column;align-items:center;font-size:12px;min-height:56px}
+.av b{font-size:15px;color:var(--acc)}.av small{color:var(--dim);font-size:10px}
+.av.on{border-color:var(--col,#3ba4ff);background:#1b2544;box-shadow:0 0 0 1px var(--col,#3ba4ff)}
+#attivita li.risolto{opacity:.45}
+.f-errore{background:#2a0f1a;border:1px solid #5a1a2c;border-radius:12px;padding:4px 14px 12px;margin-top:10px}
+.f-errore h4{color:#ff8fa3!important}
 </style>
 <section id="produzioni"><div class="pagina">
   <h2>Produzioni</h2><p class="sotto">Ogni video finito con i suoi Shorts, copertine, sottotitoli e crediti.</p>
@@ -224,8 +233,9 @@ function quando(t) { const m = Math.round((Date.now() - new Date(t)) / 60000); r
 function attivita() {
   const righe = runs.slice(0, 14).map(r => {
     const a = registro.agenti.find(x => (r.path || "").endsWith("/" + x.workflow));
-    const verbo = r.status !== "completed" ? "sta lavorando" : r.conclusion === "success" ? "ha finito" : r.conclusion === "failure" ? "si è fermato per un errore" : "è stato annullato";
-    return `<li><time>${quando(r.created_at)}</time><span><b>${esc(a ? a.nome : r.name.replace("YtB.Vid. -AI ", ""))}</b> ${verbo}</span></li>`;
+    const risolto = r.conclusion === "failure" && runs.some(x => x.workflow_id === r.workflow_id && x.conclusion === "success" && new Date(x.created_at) > new Date(r.created_at));
+    const verbo = r.status !== "completed" ? "sta lavorando" : r.conclusion === "success" ? "ha finito" : r.conclusion === "failure" ? (risolto ? "aveva un errore, già risolto" : "si è fermato per un errore") : "è stato annullato";
+    return `<li${risolto ? ' class="risolto"' : ""}><time>${quando(r.created_at)}</time><span><b>${esc(a ? a.nome : r.name.replace("YtB.Vid. -AI ", ""))}</b> ${verbo}</span></li>`;
   });
   document.getElementById("attivita").innerHTML = righe.join("") || "<li>Nessun lavoro recente</li>";
 }
@@ -603,7 +613,7 @@ function creaAgente(a, colore, parent, pos, k, ang, sfondo) {
   oggettiLavoro(a.id, g, colore);
   const barre = [];
   for (let i = 0; i < 4; i++) { const b = new THREE.Mesh(new THREE.PlaneGeometry(0.16, 0.3), new THREE.MeshBasicMaterial({ color: colore, transparent: true, opacity: 0 })); b.position.set(-0.51 + i * 0.24, 1.36, -1.11); g.add(b); barre.push(b); }
-  const p = nuovaPersona(a.avatar || AVATAR_PREDEFINITI[a.id] || "A", colore.clone().multiplyScalar(0.8).getHex(), true);
+  const p = nuovaPersona(avatarDi(a.id), colore.clone().multiplyScalar(0.8).getHex(), true);
   const colpo = new THREE.Mesh(new THREE.BoxGeometry(1.6, 1.9, 2.2), new THREE.MeshBasicMaterial({ visible: false })); colpo.position.set(0, 0.95, -0.5); colpo.userData.agente = a.id; g.add(colpo); colpi.push(colpo);
   p.g.rotation.y = Math.PI; p.g.position.set(-0.15, -0.32, 0.05); g.add(p.g);
   parent.add(g); parent.updateMatrixWorld(true);
@@ -639,7 +649,7 @@ function salaSupervisore() {
   etichetta("SALA DEL SUPERVISORE", "", new THREE.Vector3(0, 4.3, 0), "reparto");
 }
 function creaSupervisore() {
-  const p = nuovaPersona(AVATAR_PREDEFINITI.supervisore, 0x23293a, false);
+  const p = nuovaPersona(avatarDi("supervisore"), 0x23293a, false);
   const mondo = mappamondo(0.26); mondo.position.set(0, 1.5, -0.62); p.g.add(mondo);
   p.bs.spalla.rotation.x = 0.7; p.bs.gomito.rotation.x = 0.9;
   p.vest.emissive = new THREE.Color(0xffb547); p.vest.emissiveIntensity = 0.1;
@@ -864,8 +874,11 @@ function disegnaAgenti() {
     return `<div class="card" style="border-top:3px solid ${esc(rp?.colore)}"><h3>${esc(a.nome)}</h3>
       <div class="meta">Reparto ${esc(rp?.nome)} · ${a.stato === "operativo" ? "operativo" : "in costruzione"}</div>
       <p><span class="badge ${cls}">${esc(testo)}</span> ${s.run ? `<span class="meta">${quando(s.run.updated_at)} fa</span> · <a href="${esc(s.run.html_url)}" target="_blank" rel="noopener">dettagli</a>` : ""}</p>
-      <div class="meta">Passa il lavoro a: ${(a.passa_a || []).map(nomeDi).map(esc).join(", ") || "—"}</div></div>`;
-  }).join("");
+      <div class="meta">Passa il lavoro a: ${(a.passa_a || []).map(nomeDi).map(esc).join(", ") || "—"}</div>
+      <div class="meta" style="margin-top:8px">Avatar</div><div class="f-avatar">${sceltaHtml(a.id)}</div><p class="meta"></p></div>`;
+  }).join("") + `<div class="card" style="border-top:3px solid #ffb547"><h3>Supervisore</h3><div class="meta">Controlla tutti i reparti dal centro</div>
+      <div class="meta" style="margin-top:8px">Avatar</div><div class="f-avatar">${sceltaHtml("supervisore")}</div><p class="meta"></p>
+      <p><a href="?avatar" target="_blank" rel="noopener">Guarda tutti gli avatar in 3D</a></p></div>`;
 }
 
 // ---------- Produzioni ----------
@@ -1042,14 +1055,18 @@ function apriFinestra(id) {
   const f = document.getElementById("finestra");
   f.style.setProperty("--col", rp.colore || "#3ba4ff");
   f.querySelector(".f-titolo").textContent = a.nome;
-  f.querySelector(".f-reparto").textContent = (rp.nome || "") + " · avatar " + (AVATAR[a.avatar || AVATAR_PREDEFINITI[a.id]]?.nome || "");
+  f.querySelector(".f-reparto").textContent = (rp.nome || "") + " · avatar " + (AVATAR[avatarDi(a.id)]?.nome || "");
   f.querySelector(".f-stato").textContent = testi[st.stato || "fermo"] + (st.run ? " · " + quando(st.run.updated_at) + " fa" : "");
   f.querySelector(".f-stato").className = "f-stato " + (st.stato || "fermo");
   f.querySelector(".f-cosa").textContent = COSA_FA[id] || "";
   f.querySelector(".f-passa").textContent = (a.passa_a || []).length ? "Passa il lavoro a: " + a.passa_a.map(nomeDi).join(", ") : "È l'ultimo della catena.";
+  disegnaScelta(f.querySelector(".f-avatar"), id);
+  f.querySelector(".f-esitoAv").textContent = "";
   const passi = f.querySelector(".f-passi"), storia = f.querySelector(".f-storia");
   passi.innerHTML = "<li class='meta'>carico…</li>"; storia.innerHTML = "";
   f.hidden = false;
+  const fe = f.querySelector(".f-errore"); fe.hidden = st.stato !== "errore"; f.querySelector(".f-esitoRip").textContent = "";
+  if (st.stato === "errore" && st.run) { f.querySelector(".f-motivo").textContent = "Leggo il motivo…"; spiegaErrore(st.run).then(t => f.querySelector(".f-motivo").textContent = t); fe.dataset.run = st.run.id; }
   if (st.run?.id) gh("/actions/runs/" + st.run.id + "/jobs").then(d => {
     const ic = { success: "✓", failure: "✗", skipped: "–", cancelled: "–" };
     const ls = (d.jobs || []).flatMap(j => j.steps || []).filter(s => !/^(Set up job|Complete job|Post |Run actions\/checkout)/.test(s.name));
@@ -1063,6 +1080,78 @@ function apriFinestra(id) {
 document.addEventListener("click", e => { if (e.target.closest(".f-chiudi") || e.target.id === "finestra") document.getElementById("finestra").hidden = true; });
 document.addEventListener("keydown", e => { if (e.key === "Escape") document.getElementById("finestra").hidden = true; });
 
+// ---------- errori: spiegazione in italiano e "riprova" ----------
+async function spiegaErrore(run) {
+  try {
+    const d = await gh("/actions/runs/" + run.id + "/jobs");
+    const job = (d.jobs || []).find(j => j.conclusion === "failure") || d.jobs?.[0];
+    const passo = job?.steps?.find(x => x.conclusion === "failure")?.name || "";
+    let messaggi = [];
+    try { messaggi = (await gh("/check-runs/" + job.id + "/annotations")).map(a => a.message).filter(m => !/Node\.js 20|deprecat/i.test(m)); } catch {}
+    const tutto = (passo + " " + messaggi.join(" ")).toLowerCase();
+    let causa = "";
+    if (/429|quota|resource_exhausted|rate limit/.test(tutto)) causa = "Ha finito la quota gratuita di oggi (Gemini). Riparte da solo domani: puoi anche premere Riprova domani.";
+    else if (/401|403|api key|permission|unauthori/.test(tutto)) causa = "Una chiave o un permesso non va (es. chiave Gemini scaduta o permessi di GitHub). Va sistemata la chiave nei Secrets.";
+    else if (/timeout|timed out|cancel/.test(tutto)) causa = "Ci ha messo troppo ed è stato fermato. Di solito basta riprovare.";
+    else if (/json|parse|expecting/.test(tutto)) causa = "L'intelligenza artificiale ha risposto in modo incompleto. Di solito basta riprovare.";
+    else if (/deployment failed|pages/.test(tutto)) causa = "La pubblicazione dell'app su GitHub Pages non è riuscita (succedeva prima che Pages fosse attivato). Basta riprovare.";
+    else if (/not found|404|no such file/.test(tutto)) causa = "Mancava un file che gli serviva: probabilmente l'agente prima di lui non l'aveva ancora salvato.";
+    else causa = "Errore non riconosciuto: apri il lavoro su GitHub per i dettagli, o chiedi a Claude di guardarlo.";
+    return causa + (passo ? " (Passaggio: " + passo + ")" : "") + (messaggi[0] ? " — " + messaggi[0].slice(0, 160) : "");
+  } catch { return "Non riesco a leggere il motivo adesso (limite di GitHub senza codice). Apri il lavoro su GitHub."; }
+}
+document.addEventListener("click", async e => {
+  if (!e.target.closest(".f-riprova")) return;
+  const box = e.target.closest(".f-errore"), esito = box.querySelector(".f-esitoRip");
+  if (!tok()) { esito.textContent = "Serve il codice GitHub in Impostazioni per riprovare da qui."; return; }
+  esito.textContent = "Riavvio…";
+  try { await gh("/actions/runs/" + box.dataset.run + "/rerun-failed-jobs", { method: "POST" }); esito.textContent = "Riavviato: tra poco lo vedi al lavoro."; setTimeout(aggiornaLavori, 4000); }
+  catch (err) { esito.textContent = "GitHub non ha accettato: " + err.message.slice(0, 80); }
+});
+// ---------- scelta degli avatar ----------
+const RAZZA = { Elf_Male: "elfo", Elf_Female: "elfa", Orc_Male: "orco", Orc_Female: "orchessa" };
+function avatarSalvati() { try { return JSON.parse(localStorage.getItem("ytbvid_avatar") || "{}"); } catch { return {}; } }
+function avatarDi(id) {
+  const loc = avatarSalvati()[id]; if (loc && AVATAR[loc]) return loc;
+  if (id === "supervisore") return registro?.avatar_supervisore || AVATAR_PREDEFINITI.supervisore;
+  return registro?.agenti.find(a => a.id === id)?.avatar || AVATAR_PREDEFINITI[id] || "A";
+}
+function sceltaHtml(id) { const ora = avatarDi(id); return Object.entries(AVATAR).map(([k, v]) => `<button class="av ${k === ora ? "on" : ""}" data-av="${k}" data-ag="${id}"><b>${k}</b>${esc(v.nome)}<small>${RAZZA[AVATAR_GLB[k]?.[0]] || ""}</small></button>`).join(""); }
+function disegnaScelta(box, id) {
+  const ora = avatarDi(id);
+  box.innerHTML = Object.entries(AVATAR).map(([k, v]) => `<button class="av ${k === ora ? "on" : ""}" data-av="${k}" data-ag="${id}"><b>${k}</b>${esc(v.nome)}<small>${RAZZA[AVATAR_GLB[k]?.[0]] || ""}</small></button>`).join("");
+}
+async function cambiaAvatar(id, k, esito) {
+  const sv = avatarSalvati(); sv[id] = k; try { localStorage.setItem("ytbvid_avatar", JSON.stringify(sv)); } catch {}
+  if (id === "supervisore") { if (esito) esito.textContent = "Salvato: ricarico la sala…"; await salvaAvatarConfig(id, k, esito); setTimeout(() => location.reload(), 900); return; }
+  const f = figure[id];
+  if (f) {
+    const vecchio = f.p, padre = vecchio.g.parent;
+    padre.remove(vecchio.g); const i = personeGLB.indexOf(vecchio); if (i >= 0) personeGLB.splice(i, 1);
+    const p = nuovaPersona(k, f.colore.clone().multiplyScalar(0.8).getHex(), true);
+    p.g.rotation.copy(vecchio.g.rotation); p.g.position.copy(vecchio.g.position); padre.add(p.g);
+    f.p = p; f.mat = p.vest;
+  }
+  await salvaAvatarConfig(id, k, esito);
+  disegnaAgenti();
+}
+async function salvaAvatarConfig(id, k, esito) {
+  if (!tok()) { if (esito) esito.textContent = "Salvato in questo browser. Con il codice GitHub in Impostazioni lo salvo per tutti i dispositivi."; return; }
+  try {
+    const d = await gh("/contents/config/agenti.json?ref=main");
+    const cfg = JSON.parse(decodeURIComponent(escape(atob(d.content.replace(/\n/g, "")))));
+    if (id === "supervisore") cfg.avatar_supervisore = k; else { const a = cfg.agenti.find(x => x.id === id); if (a) a.avatar = k; }
+    const testo = JSON.stringify(cfg, null, 2) + "\n";
+    await gh("/contents/config/agenti.json", { method: "PUT", body: JSON.stringify({ message: "Avatar di " + id + ": " + k, content: btoa(unescape(encodeURIComponent(testo))), sha: d.sha, branch: "main" }) });
+    if (id === "supervisore") registro.avatar_supervisore = k; else { const a = registro.agenti.find(x => x.id === id); if (a) a.avatar = k; }
+    if (esito) esito.textContent = "Salvato per tutti i dispositivi.";
+  } catch (e) { if (esito) esito.textContent = "Salvato in questo browser (GitHub non ha accettato: " + e.message.slice(0, 60) + ")."; }
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest(".av"); if (!b) return;
+  const box = b.parentElement; box.querySelectorAll(".av").forEach(x => x.classList.toggle("on", x === b));
+  cambiaAvatar(b.dataset.ag, b.dataset.av, box.nextElementSibling);
+});
 const nuovaPersona = (c, col, sed) => MODELLI.Elf_Male ? personaGLB(c, col, sed) : persona(c, col, sed);
 const colpi = [];
 // ---------- avvio ----------
