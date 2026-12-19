@@ -1,0 +1,63 @@
+{
+ "video": "venezia_4min",
+ "consigliato": 1,
+ "shorts": [
+  {
+   "numero": 1,
+   "file": "short_1.mp4",
+   "copertina": "copertina_1.jpg",
+   "durata": 46.7,
+   "titolo": "Il segreto invisibile sotto Venezia",
+   "descrizione": "Come fa un'intera città a galleggiare sul fango senza mai sprofondare?\nGuarda il video completo per scoprire i segreti dell'ingegneria veneziana!",
+   "hashtag": [
+    "#venezia",
+    "#ingegneria",
+    "#storia",
+    "#curiosita",
+    "#architettura",
+    "#shorts"
+   ],
+   "voto": 9,
+   "perche": "Il gancio stimola l'immaginazione visiva con numeri imponenti e introduce un paradosso immediato trattenendo l'utente fino alla domanda finale.",
+   "da_secondo": 0.0
+  },
+  {
+   "numero": 2,
+   "file": "short_2.mp4",
+   "copertina": "copertina_2.jpg",
+   "durata": 41.8,
+   "titolo": "Perché il legno a Venezia non marcisce?",
+   "descrizione": "Pensavi che il legno immerso nell'acqua marcisse sempre? La realtà è l'opposto.\nScopri la spiegazione scientifica completa nel video sul canale!",
+   "hashtag": [
+    "#venezia",
+    "#scienza",
+    "#curiosita",
+    "#ingegneriacivile",
+    "#divulgazione",
+    "#shorts"
+   ],
+   "voto": 9,
+   "perche": "Smonta un luogo comune diffusissimo fin dai primi 3 secondi, fornendo una rivelazione scientifica controintuitiva che spinge alla condivisione.",
+   "da_secondo": 47.2
+  },
+  {
+   "numero": 3,
+   "file": "short_3.mp4",
+   "copertina": "copertina_3.jpg",
+   "durata": 60.5,
+   "titolo": "La basilica maledetta di Venezia",
+   "descrizione": "Centomila tronchi nel fango e una scia di tragedie dietro la Basilica della Salute.\nApprofondisci la vicenda storica nel documentario integrale sul canale!",
+   "hashtag": [
+    "#venezia",
+    "#storia",
+    "#mistero",
+    "#architettura",
+    "#curiositastoriche",
+    "#shorts"
+   ],
+   "voto": 8,
+   "perche": "Lo storytelling drammatico e il ritmo incalzante delle morti legate al cantiere catturano l'interesse degli amanti della storia e del mistero.",
+   "da_secondo": 144.9
+  }
+ ]
+}
