@@ -42,7 +42,7 @@ main>section{display:none}main>section.on{display:block}
 
 <style>
 #sala{position:relative;height:calc(100vh - 66px);min-height:520px}
-#scena{position:absolute;inset:0}
+#scena{position:absolute;inset:0;overflow:hidden}
 .etichetta{position:absolute;left:0;top:0;color:var(--ink);font-size:12px;text-align:center;pointer-events:none;text-shadow:0 0 6px #000,0 0 2px #000;white-space:nowrap}
 .etichetta.reparto{font-weight:700;letter-spacing:1px;font-size:13px;opacity:.85}
 .etichetta small{display:block;color:var(--dim);font-size:10.5px}
@@ -195,6 +195,9 @@ function attivita() {
 // ---------- ufficio virtuale 3D: stanze per reparto, agenti alle scrivanie, Supervisore ----------
 let scena, camera, rend, orologio, figure = {}, pacchi = [], etichette = [], stanze = {}, ok3d = true, supervisore = null;
 const DEMO = new URLSearchParams(location.search).has("demo");
+// vista: trascina per girare, rotella o due dita per avvicinare
+const vista = { ang: 0, dist: 34, alt: 0.85, cx: 0, cz: 0, tocco: false, ultimo: 0 };
+if (new URLSearchParams(location.search).has("vicino")) Object.assign(vista, { dist: 13, alt: 0.62, cx: -12, cz: 6, ang: 0.35 });
 function avvia3D() {
   const box = document.getElementById("scena");
   try { rend = new THREE.WebGLRenderer({ antialias: true, alpha: true }); } catch { ok3d = false; vistaSemplice(); return; }
@@ -223,25 +226,22 @@ function avvia3D() {
     const cz = fila ? P / 2 + varco : -(P / 2 + varco);
     const colore = new THREE.Color(rp.colore);
     const g = new THREE.Group(); g.position.set(cx, 0, cz); scena.add(g);
-    // moquette colorata e pareti di vetro basse, porta verso il corridoio
-    const moq = new THREE.Mesh(new THREE.PlaneGeometry(L, P), new THREE.MeshStandardMaterial({ color: colore, transparent: true, opacity: 0.16 }));
-    moq.rotation.x = -Math.PI / 2; moq.position.y = 0.02; moq.receiveShadow = true; g.add(moq);
-    const vetro = new THREE.MeshStandardMaterial({ color: 0x9fc4ff, transparent: true, opacity: 0.12, roughness: 0.1 });
-    const bordo = new THREE.MeshBasicMaterial({ color: colore });
-    const muro = (w, x, z, rot) => {
-      const m = new THREE.Mesh(new THREE.BoxGeometry(w, 1.6, 0.06), vetro); m.position.set(x, 0.8, z); m.rotation.y = rot; g.add(m);
-      const t = new THREE.Mesh(new THREE.BoxGeometry(w, 0.05, 0.08), bordo); t.position.set(x, 1.62, z); t.rotation.y = rot; g.add(t);
-    };
+    // zona ovale aperta, senza pareti: tappeto colorato con bordo sfumato e una leggera luce del reparto
+    const ovale = new THREE.Mesh(new THREE.CircleGeometry(1, 64), new THREE.MeshStandardMaterial({ color: colore, transparent: true, opacity: 0.2 }));
+    ovale.rotation.x = -Math.PI / 2; ovale.scale.set(L / 2, P / 2, 1); ovale.position.y = 0.02; ovale.receiveShadow = true; g.add(ovale);
+    for (let k = 1; k <= 3; k++) {
+      const alone = new THREE.Mesh(new THREE.RingGeometry(1, 1 + k * 0.06, 64), new THREE.MeshBasicMaterial({ color: colore, transparent: true, opacity: 0.18 / k }));
+      alone.rotation.x = -Math.PI / 2; alone.scale.set(L / 2, P / 2, 1); alone.position.y = 0.025; g.add(alone);
+    }
+    const luceZona = new THREE.PointLight(colore, 0.6, 9); luceZona.position.set(0, 3.2, 0); g.add(luceZona);
     const lato = fila ? -1 : 1;                       // il lato che guarda il corridoio
-    muro(L, 0, -lato * P / 2, 0);                      // parete di fondo
-    muro(P, -L / 2, 0, Math.PI / 2); muro(P, L / 2, 0, Math.PI / 2);
-    muro(L / 2 - 1.2, -L / 4 - 0.6, lato * P / 2, 0); muro(L / 2 - 1.2, L / 4 + 0.6, lato * P / 2, 0); // porta al centro
     // insegna del reparto sulla parete di fondo
-    etichetta(rp.nome.toUpperCase(), "", new THREE.Vector3(cx, 2.3, cz - lato * P / 2), "reparto");
+    etichetta(rp.nome.toUpperCase(), "", new THREE.Vector3(cx, 0.1, cz + lato * (P / 2 - 0.2)), "reparto");
     // spia di stato della stanza (verde, arancio al lavoro, rosso errore)
-    const spia = new THREE.Mesh(new THREE.SphereGeometry(0.22, 16, 12), new THREE.MeshBasicMaterial({ color: 0x3ddc97 }));
-    spia.position.set(L / 2 - 0.5, 2.0, -lato * P / 2); g.add(spia);
-    stanze[rp.id] = { centro: new THREE.Vector3(cx, 0, cz), porta: new THREE.Vector3(cx, 0, cz + lato * (P / 2 + 0.9)), spia, lato };
+    const spia = new THREE.Mesh(new THREE.SphereGeometry(0.11, 16, 12), new THREE.MeshBasicMaterial({ color: 0x3ddc97 }));
+    spia.position.set(0, 3.6, -lato * (P / 2 - 1.2)); g.add(spia);
+    arreda(rp, g, L, P, lato, colore);
+    stanze[rp.id] = { centro: new THREE.Vector3(cx, 0, cz), porta: new THREE.Vector3(cx, 0, cz + lato * (P / 2 - 0.3)), spia, lato };
     // scrivanie degli agenti
     const membri = registro.agenti.filter(a => a.reparto === rp.id);
     membri.forEach((a, k) => {
@@ -250,38 +250,159 @@ function avvia3D() {
     });
   });
   supervisore = creaSupervisore();
+  const el = rend.domElement; let trascina = null, pinza = null;
+  el.style.touchAction = "none";
+  el.addEventListener("pointerdown", e => { trascina = { x: e.clientX, y: e.clientY }; vista.tocco = true; vista.ultimo = Date.now(); el.setPointerCapture(e.pointerId); });
+  el.addEventListener("pointermove", e => { if (!trascina) return; vista.ang -= (e.clientX - trascina.x) * 0.006; vista.alt = Math.min(1.35, Math.max(0.35, vista.alt + (e.clientY - trascina.y) * 0.004)); trascina = { x: e.clientX, y: e.clientY }; vista.ultimo = Date.now(); });
+  el.addEventListener("pointerup", () => { trascina = null; });
+  el.addEventListener("wheel", e => { e.preventDefault(); vista.dist = Math.min(55, Math.max(9, vista.dist * (1 + Math.sign(e.deltaY) * 0.08))); vista.tocco = true; vista.ultimo = Date.now(); }, { passive: false });
+  el.addEventListener("touchmove", e => { if (e.touches.length !== 2) return; const d = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY); if (pinza) vista.dist = Math.min(55, Math.max(9, vista.dist * pinza / d)); pinza = d; trascina = null; }, { passive: true });
+  el.addEventListener("touchend", () => { pinza = null; });
   ridimensiona(); addEventListener("resize", ridimensiona);
   rend.setAnimationLoop(anima);
 }
+const PELLI = [0xf1c7a5, 0xd9a07a, 0xa86b45, 0x6e4329, 0xf5d6c0, 0xc68b62];
+const CAPELLI = [0x2b1a10, 0x6b3d1d, 0xd8b26a, 0x111111, 0x8a4b2a, 0xb7b7b7];
+const m = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.65, ...o });
+function persona(seme, colVestito, seduta) {
+  // persona stilizzata: testa, capelli, busto, braccia e gambe articolate
+  const g = new THREE.Group(), pelle = m(PELLI[seme % PELLI.length]), vest = m(colVestito), pant = m(0x1f2a44), scarpe = m(0x111522);
+  const cap = m(CAPELLI[(seme * 7 + 3) % CAPELLI.length]);
+  const anca = new THREE.Group(); anca.position.y = seduta ? 0.92 : 1.0; g.add(anca);
+  const busto = new THREE.Mesh(new THREE.CapsuleGeometry(0.24, 0.42, 6, 14), vest); busto.position.y = 0.42; busto.castShadow = true; anca.add(busto);
+  const collo = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.08, 0.12, 10), pelle); collo.position.y = 0.78; anca.add(collo);
+  const testa = new THREE.Group(); testa.position.y = 1.0; anca.add(testa);
+  const viso = new THREE.Mesh(new THREE.SphereGeometry(0.19, 20, 16), pelle); viso.scale.set(1, 1.12, 1); viso.castShadow = true; testa.add(viso);
+  const lunghi = seme % 3 === 1;
+  const capelli = new THREE.Mesh(new THREE.SphereGeometry(0.205, 20, 16, 0, Math.PI * 2, 0, lunghi ? Math.PI * 0.62 : Math.PI * 0.5), cap);
+  capelli.position.set(0, 0.03, 0.01); capelli.rotation.x = -0.25; testa.add(capelli);
+  if (lunghi) { const coda = new THREE.Mesh(new THREE.CapsuleGeometry(0.11, 0.25, 4, 10), cap); coda.position.set(0, -0.12, 0.13); testa.add(coda); }
+  for (const x of [-0.07, 0.07]) { const o = new THREE.Mesh(new THREE.SphereGeometry(0.022, 8, 6), m(0x15171f)); o.position.set(x, 0.02, -0.18); testa.add(o); }
+  const braccio = lato => {
+    const spalla = new THREE.Group(); spalla.position.set(lato * 0.3, 0.66, 0); anca.add(spalla);
+    const su = new THREE.Mesh(new THREE.CapsuleGeometry(0.075, 0.26, 4, 10), vest); su.position.y = -0.17; su.castShadow = true; spalla.add(su);
+    const gomito = new THREE.Group(); gomito.position.y = -0.34; spalla.add(gomito);
+    const giu = new THREE.Mesh(new THREE.CapsuleGeometry(0.065, 0.24, 4, 10), pelle); giu.position.y = -0.15; gomito.add(giu);
+    return { spalla, gomito };
+  };
+  const gamba = lato => {
+    const anc = new THREE.Group(); anc.position.set(lato * 0.12, 0, 0); anca.add(anc);
+    const coscia = new THREE.Mesh(new THREE.CapsuleGeometry(0.095, 0.36, 4, 10), pant); coscia.position.y = -0.22; coscia.castShadow = true; anc.add(coscia);
+    const ginocchio = new THREE.Group(); ginocchio.position.y = -0.44; anc.add(ginocchio);
+    const stinco = new THREE.Mesh(new THREE.CapsuleGeometry(0.08, 0.34, 4, 10), pant); stinco.position.y = -0.2; stinco.castShadow = true; ginocchio.add(stinco);
+    const piede = new THREE.Mesh(new THREE.BoxGeometry(0.13, 0.08, 0.26), scarpe); piede.position.set(0, -0.44, -0.06); ginocchio.add(piede);
+    return { anc, ginocchio };
+  };
+  const bs = braccio(-1), bd = braccio(1), gs = gamba(-1), gd = gamba(1);
+  if (seduta) {
+    for (const gg of [gs, gd]) { gg.anc.rotation.x = Math.PI / 2; gg.ginocchio.rotation.x = -Math.PI / 2; }
+    for (const bb of [bs, bd]) { bb.spalla.rotation.x = 0.9; bb.gomito.rotation.x = 0.9; }
+  }
+  return { g, anca, testa, bs, bd, gs, gd, vest };
+}
 function creaAgente(a, colore, pos, lato, k) {
   const g = new THREE.Group(); g.position.copy(pos); g.rotation.y = lato > 0 ? Math.PI : 0; // guarda lo schermo, verso il fondo
-  const mat = new THREE.MeshStandardMaterial({ color: 0xe3e9f7, emissive: colore, emissiveIntensity: 0.12, roughness: 0.45 });
-  const sedia = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.5, 0.7), new THREE.MeshStandardMaterial({ color: 0x1a2340 })); sedia.position.y = 0.45; g.add(sedia);
-  const corpo = new THREE.Mesh(new THREE.CapsuleGeometry(0.36, 0.6, 6, 16), mat); corpo.position.y = 1.15; corpo.castShadow = true; g.add(corpo);
-  const testa = new THREE.Mesh(new THREE.SphereGeometry(0.3, 24, 16), mat); testa.position.y = 1.9; testa.castShadow = true; g.add(testa);
-  const visore = new THREE.Mesh(new THREE.BoxGeometry(0.4, 0.1, 0.08), new THREE.MeshBasicMaterial({ color: colore })); visore.position.set(0, 1.92, -0.27); g.add(visore);
-  const piano = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.08, 0.9), new THREE.MeshStandardMaterial({ color: 0x2a3558 })); piano.position.set(0, 0.95, -0.95); piano.castShadow = true; g.add(piano);
-  for (const sx of [-0.8, 0.8]) { const gamba = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.95, 0.8), new THREE.MeshStandardMaterial({ color: 0x1a2340 })); gamba.position.set(sx, 0.47, -0.95); g.add(gamba); }
-  const schermo = new THREE.Mesh(new THREE.BoxGeometry(1.2, 0.7, 0.05), new THREE.MeshBasicMaterial({ color: 0x0b1530 })); schermo.position.set(0, 1.45, -1.25); g.add(schermo);
-  const barre = []; // "lavoro" sullo schermo: barre che si muovono quando l'agente lavora
-  for (let i = 0; i < 4; i++) { const b = new THREE.Mesh(new THREE.PlaneGeometry(0.18, 0.4), new THREE.MeshBasicMaterial({ color: colore, transparent: true, opacity: 0 })); b.position.set(-0.36 + i * 0.24, 1.42, -1.22); b.rotation.y = Math.PI; g.add(b); barre.push(b); }
+  // sedia
+  const sedile = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.08, 0.6), m(0x1a2340)); sedile.position.y = 0.55; g.add(sedile);
+  const schienale = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.7, 0.08), m(0x1a2340)); schienale.position.set(0, 0.95, 0.3); g.add(schienale);
+  const asta = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 0.5, 8), m(0x3a4568)); asta.position.y = 0.28; g.add(asta);
+  // scrivania, monitor, tastiera, tazza
+  const piano = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.07, 0.9), m(0x6b4f3a, { roughness: 0.5 })); piano.position.set(0, 0.95, -0.85); piano.castShadow = true; piano.receiveShadow = true; g.add(piano);
+  for (const sx of [-0.82, 0.82]) { const gamba = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.95, 0.8), m(0x2a2f3d)); gamba.position.set(sx, 0.47, -0.85); g.add(gamba); }
+  const schermo = new THREE.Mesh(new THREE.BoxGeometry(1.15, 0.66, 0.04), new THREE.MeshBasicMaterial({ color: 0x0b1530 })); schermo.position.set(0, 1.5, -1.18); g.add(schermo);
+  const piede = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.25, 0.08), m(0x2a2f3d)); piede.position.set(0, 1.08, -1.2); g.add(piede);
+  const tastiera = new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.03, 0.2), m(0x222838)); tastiera.position.set(0, 1.0, -0.62); g.add(tastiera);
+  const tazza = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.05, 0.12, 12), m([0xffffff, 0xff5c7a, 0x3ba4ff][k % 3])); tazza.position.set(0.6, 1.05, -0.7); g.add(tazza);
+  const barre = [];
+  for (let i = 0; i < 4; i++) { const b = new THREE.Mesh(new THREE.PlaneGeometry(0.18, 0.4), new THREE.MeshBasicMaterial({ color: colore, transparent: true, opacity: 0 })); b.position.set(-0.36 + i * 0.24, 1.48, -1.155); b.rotation.y = Math.PI; g.add(b); barre.push(b); }
+  // la persona seduta
+  const semi = a.id.split("").reduce((x, c) => x + c.charCodeAt(0), 0);
+  const p = persona(semi, colore.clone().multiplyScalar(0.85).getHex(), true);
+  p.g.rotation.y = Math.PI; p.g.position.set(0, -0.32, 0.05); g.add(p.g);
   scena.add(g);
-  const sopra = pos.clone().setY(k % 2 ? 3.35 : 2.75);
-  const et = etichetta(a.nome, "in attesa", sopra);
-  return { gruppo: g, corpo, testa, mat, barre, schermo, colore, base: pos.clone(), et, stato: "fermo", reparto: a.reparto };
+  const et = etichetta(a.nome, "in attesa", pos.clone().setY(k % 2 ? 3.2 : 2.65));
+  return { gruppo: g, p, barre, schermo, colore, base: pos.clone(), et, stato: "fermo", reparto: a.reparto, mat: p.vest };
 }
 function creaSupervisore() {
-  const g = new THREE.Group();
-  const oro = new THREE.MeshStandardMaterial({ color: 0x1a2340, emissive: 0xffb547, emissiveIntensity: 0.35, metalness: 0.6, roughness: 0.3 });
-  const corpo = new THREE.Mesh(new THREE.CapsuleGeometry(0.42, 0.95, 6, 16), oro); corpo.position.y = 1.15; corpo.castShadow = true; g.add(corpo);
-  const testa = new THREE.Mesh(new THREE.SphereGeometry(0.34, 24, 16), oro); testa.position.y = 2.15; g.add(testa);
-  const visore = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.12, 0.08), new THREE.MeshBasicMaterial({ color: 0xffd27a })); visore.position.set(0, 2.17, 0.3); g.add(visore);
-  const tablet = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.36, 0.03), new THREE.MeshBasicMaterial({ color: 0x3ba4ff })); tablet.position.set(0.35, 1.35, 0.42); tablet.rotation.x = -0.6; g.add(tablet);
-  const cono = new THREE.Mesh(new THREE.ConeGeometry(1.6, 3.2, 32, 1, true), new THREE.MeshBasicMaterial({ color: 0xffb547, transparent: true, opacity: 0.08, side: THREE.DoubleSide }));
-  cono.rotation.x = Math.PI / 2; cono.position.set(0, 1.6, 1.8); g.add(cono);
-  g.position.set(0, 0, 0); scena.add(g);
+  const p = persona(4, 0x2b2f3a, false);
+  const giacca = p.vest; giacca.color.set(0x23293a); giacca.emissive = new THREE.Color(0xffb547); giacca.emissiveIntensity = 0.12;
+  const tablet = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.22, 0.02), new THREE.MeshBasicMaterial({ color: 0x3ba4ff }));
+  tablet.position.set(0, -0.2, -0.12); tablet.rotation.x = -1.1; p.bd.gomito.add(tablet);
+  p.bd.spalla.rotation.x = 0.5; p.bd.gomito.rotation.x = 1.3;
+  const cono = new THREE.Mesh(new THREE.ConeGeometry(1.5, 3, 32, 1, true), new THREE.MeshBasicMaterial({ color: 0xffb547, transparent: true, opacity: 0.06, side: THREE.DoubleSide }));
+  cono.rotation.x = -Math.PI / 2; cono.position.set(0, 1.5, 1.7); p.g.add(cono);
+  scena.add(p.g);
   const et = etichetta("Supervisore", "giro di controllo", new THREE.Vector3(), "capo");
-  return { gruppo: g, cono, et, meta: new THREE.Vector3(0, 0, 0), sosta: 0, giro: 0, nota: "giro di controllo" };
+  return { gruppo: p.g, p, cono, et, meta: new THREE.Vector3(0, 0, 0), sosta: 0, giro: 0, nota: "giro di controllo" };
+}
+// ---------- arredi ----------
+function pianta(gr, x, z, fiori) {
+  const v = new THREE.Group(); v.position.set(x, 0, z); gr.add(v);
+  const vaso = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.2, 0.45, 14), m(0xd9d2c5)); vaso.position.y = 0.22; vaso.castShadow = true; v.add(vaso);
+  const terra = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.26, 0.03, 14), m(0x3b2a1d)); terra.position.y = 0.44; v.add(terra);
+  const verde = m(0x2f8f4e);
+  for (let i = 0; i < 7; i++) {
+    const f = new THREE.Mesh(new THREE.SphereGeometry(0.16, 8, 6), verde); const an = i / 7 * Math.PI * 2;
+    f.scale.set(0.6, 1.6, 0.3); f.position.set(Math.cos(an) * 0.15, 0.75 + (i % 2) * 0.12, Math.sin(an) * 0.15); f.rotation.set(Math.sin(an) * 0.5, an, Math.cos(an) * 0.5); f.castShadow = true; v.add(f);
+  }
+  if (fiori) for (let i = 0; i < 5; i++) {
+    const an = i / 5 * Math.PI * 2;
+    const stelo = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 0.01, 0.5, 4), verde); stelo.position.set(Math.cos(an) * 0.09, 0.85, Math.sin(an) * 0.09); v.add(stelo);
+    const fiore = new THREE.Mesh(new THREE.SphereGeometry(0.075, 10, 8), m(fiori[i % fiori.length], { emissive: fiori[i % fiori.length], emissiveIntensity: 0.15 }));
+    fiore.position.set(Math.cos(an) * 0.11, 1.12 + (i % 2) * 0.06, Math.sin(an) * 0.11); v.add(fiore);
+    const centro = new THREE.Mesh(new THREE.SphereGeometry(0.03, 6, 4), m(0xffd23f)); centro.position.copy(fiore.position).add(new THREE.Vector3(0, 0.05, 0)); v.add(centro);
+  }
+}
+function libreria(gr, x, z, rotY) {
+  const l = new THREE.Group(); l.position.set(x, 0, z); l.rotation.y = rotY; gr.add(l);
+  const legno = m(0x5a3e2b); const tel = new THREE.Mesh(new THREE.BoxGeometry(1.6, 1.9, 0.4), legno); tel.position.y = 0.95; tel.castShadow = true; l.add(tel);
+  const colori = [0xc0392b, 0x2e86de, 0xf1c40f, 0x27ae60, 0x8e44ad, 0xe67e22, 0xecf0f1];
+  for (let r = 0; r < 4; r++) for (let i = 0; i < 9; i++) {
+    const h = 0.3 + ((i * 7 + r * 3) % 4) * 0.03;
+    const lib = new THREE.Mesh(new THREE.BoxGeometry(0.12, h, 0.28), m(colori[(i + r * 2) % colori.length])); lib.position.set(-0.66 + i * 0.165, 0.18 + r * 0.45 + h / 2, 0.05); l.add(lib);
+  }
+}
+function lavagna(gr, x, z, rotY, colore, righe) {
+  const b = new THREE.Group(); b.position.set(x, 0, z); b.rotation.y = rotY; gr.add(b);
+  const t = new THREE.Mesh(new THREE.BoxGeometry(2.2, 1.2, 0.05), m(0xf4f6fb)); t.position.y = 1.6; b.add(t);
+  for (let i = 0; i < righe; i++) { const r = new THREE.Mesh(new THREE.BoxGeometry(1.2 + (i % 3) * 0.2, 0.06, 0.01), m(i % 2 ? colore : 0x2a3558)); r.position.set(-0.3 + (i % 2) * 0.1, 1.95 - i * 0.17, 0.03); b.add(r); }
+  for (const sx of [-1, 1]) { const g = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 1.1, 6), m(0x8a93a8)); g.position.set(sx * 1.0, 0.55, 0); b.add(g); }
+}
+function arreda(rp, gr, L, P, lato, colore) {
+  const fondo = -lato * (P / 2 - 0.5), fiori = { ricerca: [0x7ec8ff, 0xffffff], scrittura: [0xc9a2ff, 0xffe066], qualita: [0xff6b81, 0xffffff],
+    produzione: [0xffb347, 0xff6b6b], montaggio: [0x7bed9f, 0xffeaa7], social: [0xff9ff3, 0xfeca57] }[rp.id] || [0xffffff];
+  pianta(gr, -L / 2 + 1.3, fondo * 0.55, fiori); pianta(gr, L / 2 - 1.3, -fondo * 0.5, fiori); pianta(gr, -L / 2 + 1.0, -fondo * 0.35, null); pianta(gr, L / 2 - 0.9, fondo * 0.3, fiori);
+  if (rp.id === "ricerca") {
+    libreria(gr, L / 2 - 1.2, fondo, lato > 0 ? 0 : Math.PI);
+    const globo = new THREE.Mesh(new THREE.SphereGeometry(0.32, 20, 16), m(0x2e86de, { emissive: 0x0a3d7a, emissiveIntensity: 0.4 })); globo.position.set(-L / 2 + 1.8, 1.25, fondo); gr.add(globo);
+    const base = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.25, 0.9, 10), m(0x5a3e2b)); base.position.set(-L / 2 + 1.8, 0.45, fondo); gr.add(base);
+  } else if (rp.id === "scrittura") {
+    libreria(gr, L / 2 - 1.2, fondo, lato > 0 ? 0 : Math.PI); libreria(gr, -L / 2 + 2.2, fondo, lato > 0 ? 0 : Math.PI);
+    for (let i = 0; i < 6; i++) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.005, 0.4), m(0xffffff)); f.position.set(-1 + i * 0.35, 0.03, -fondo * 0.4); f.rotation.y = i; gr.add(f); }
+  } else if (rp.id === "qualita") {
+    lavagna(gr, 0, fondo, lato > 0 ? 0 : Math.PI, 0x3ddc97, 6);
+    const lente = new THREE.Mesh(new THREE.TorusGeometry(0.3, 0.05, 10, 30), m(0xc9d6ff, { metalness: 0.7 })); lente.position.set(L / 2 - 1.5, 1.6, fondo); gr.add(lente);
+    const manico = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.5, 8), m(0x2a2f3d)); manico.position.set(L / 2 - 1.2, 1.25, fondo); manico.rotation.z = 0.7; gr.add(manico);
+  } else if (rp.id === "produzione") {
+    const tripode = new THREE.Group(); tripode.position.set(L / 2 - 1.4, 0, -fondo * 0.6); gr.add(tripode);
+    for (let i = 0; i < 3; i++) { const z = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 1.4, 6), m(0x1e2433)); z.position.set(Math.cos(i * 2.1) * 0.22, 0.65, Math.sin(i * 2.1) * 0.22); z.rotation.set(Math.sin(i * 2.1) * 0.3, 0, -Math.cos(i * 2.1) * 0.3); tripode.add(z); }
+    const cam = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.32, 0.3), m(0x111522)); cam.position.y = 1.45; tripode.add(cam);
+    const obb = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.12, 0.25, 14), m(0x2a2f3d)); obb.rotation.x = Math.PI / 2; obb.position.set(0, 1.45, -0.25); tripode.add(obb);
+    const softbox = new THREE.Mesh(new THREE.BoxGeometry(0.8, 0.6, 0.15), new THREE.MeshBasicMaterial({ color: 0xfff3d6 })); softbox.position.set(-L / 2 + 1.4, 1.8, fondo); gr.add(softbox);
+    const asta = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 1.6, 6), m(0x1e2433)); asta.position.set(-L / 2 + 1.4, 0.8, fondo); gr.add(asta);
+    const microfono = new THREE.Mesh(new THREE.CapsuleGeometry(0.06, 0.14, 4, 8), m(0x2a2f3d)); microfono.position.set(L / 2 - 2.6, 1.6, fondo); gr.add(microfono);
+    const asta2 = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 1.5, 6), m(0x1e2433)); asta2.position.set(L / 2 - 2.6, 0.75, fondo); gr.add(asta2);
+  } else if (rp.id === "montaggio") {
+    const parete = new THREE.Mesh(new THREE.BoxGeometry(3.6, 1.2, 0.06), new THREE.MeshBasicMaterial({ color: 0x0b1530 })); parete.position.set(0, 1.9, fondo); gr.add(parete);
+    const tinte = [0x3ba4ff, 0x3ddc97, 0xffb547, 0xff5c7a];
+    for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) { const c = new THREE.Mesh(new THREE.BoxGeometry(0.4 + ((i + j) % 3) * 0.25, 0.18, 0.02), new THREE.MeshBasicMaterial({ color: tinte[(i + j) % 4] })); c.position.set(-1.4 + i * 0.8, 2.25 - j * 0.3, fondo + lato * -0.05); gr.add(c); }
+  } else if (rp.id === "social") {
+    const divano = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.45, 0.8), m(0xff9ff3)); divano.position.set(L / 2 - 1.8, 0.3, -fondo * 0.5); divano.castShadow = true; gr.add(divano);
+    const schien = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.55, 0.2), m(0xe77fd8)); schien.position.set(L / 2 - 1.8, 0.75, -fondo * 0.5 - lato * 0.3); gr.add(schien);
+    const anello = new THREE.Mesh(new THREE.TorusGeometry(0.35, 0.05, 10, 30), new THREE.MeshBasicMaterial({ color: 0xfff6e0 })); anello.position.set(-L / 2 + 1.8, 1.6, fondo); gr.add(anello);
+    const tel = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.3, 0.02), m(0x111522)); tel.position.set(-L / 2 + 1.8, 1.6, fondo); gr.add(tel);
+    const asta = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 1.3, 6), m(0x1e2433)); asta.position.set(-L / 2 + 1.8, 0.7, fondo); gr.add(asta);
+  }
 }
 function etichetta(nome, stato, pos, classe = "") {
   const d = document.createElement("div"); d.className = "etichetta " + classe;
@@ -339,14 +460,18 @@ function prossimaMeta() {
 function anima() {
   const t = orologio.getElapsedTime(), dt = Math.min(orologio.getDelta(), 0.05);
   for (const f of Object.values(figure)) {
+    const p = f.p;
     if (f.stato === "lavora") {
-      f.corpo.position.y = 1.15 + Math.sin(t * 7) * 0.03; f.testa.rotation.y = Math.sin(t * 1.7) * 0.35;
+      // batte sulla tastiera e guarda lo schermo
+      p.bs.gomito.rotation.x = 0.9 + Math.sin(t * 14) * 0.12; p.bd.gomito.rotation.x = 0.9 + Math.sin(t * 14 + 1.5) * 0.12;
+      p.testa.rotation.y = Math.sin(t * 1.3) * 0.15; p.testa.rotation.x = 0.05;
       f.barre.forEach((b, i) => { b.material.opacity = 0.9; b.scale.y = 0.4 + Math.abs(Math.sin(t * 3 + i)) * 0.9; });
-      f.mat.emissiveIntensity = 0.45 + Math.sin(t * 5) * 0.15; f.mat.emissive.copy(f.colore);
+      f.mat.emissive.copy(f.colore); f.mat.emissiveIntensity = 0.12;
     } else {
-      f.corpo.position.y = 1.15; f.testa.rotation.y *= 0.95; f.barre.forEach(b => b.material.opacity = 0);
-      if (f.stato === "errore") { f.mat.emissive.set(0xff3355); f.mat.emissiveIntensity = 0.5 + Math.sin(t * 6) * 0.3; }
-      else { f.mat.emissive.copy(f.colore); f.mat.emissiveIntensity = f.stato === "fatto" ? 0.22 : 0.08; }
+      p.bs.gomito.rotation.x = 0.9; p.bd.gomito.rotation.x = 0.9; f.barre.forEach(b => b.material.opacity = 0);
+      if (f.stato === "errore") { p.testa.rotation.x = 0.35 + Math.sin(t * 2) * 0.05; f.mat.emissive.set(0xff3355); f.mat.emissiveIntensity = 0.35 + Math.sin(t * 6) * 0.25; }
+      else if (f.stato === "fatto") { p.testa.rotation.x = -0.15; p.testa.rotation.y = Math.sin(t * 0.6) * 0.4; f.mat.emissiveIntensity = 0; }
+      else { p.testa.rotation.x = 0; p.testa.rotation.y = Math.sin(t * 0.4 + f.base.x) * 0.25; f.mat.emissiveIntensity = 0; }
     }
   }
   // Supervisore: cammina lungo il corridoio, entra dalla porta, si ferma a controllare
@@ -354,23 +479,26 @@ function anima() {
   if (s) {
     const g = s.gruppo, dist = g.position.distanceTo(s.meta);
     if (dist < 0.15) {
-      s.sosta -= dt; s.cono.material.opacity = 0.1 + Math.sin(t * 6) * 0.05;
+      s.sosta -= dt; s.cono.material.opacity = 0.09 + Math.sin(t * 6) * 0.04;
+      s.p.gs.anc.rotation.x *= 0.8; s.p.gd.anc.rotation.x *= 0.8; s.p.gs.ginocchio.rotation.x *= 0.8; s.p.gd.ginocchio.rotation.x *= 0.8; s.p.bs.spalla.rotation.x *= 0.8; s.p.testa.rotation.x = 0.25;
       if (s.sosta <= 0) { prossimaMeta(); s.sosta = 3.5; }
     } else {
       // percorso a L: prima lungo il corridoio (x), poi verso la stanza (z)
       const tgt = Math.abs(g.position.x - s.meta.x) > 0.2 && Math.abs(g.position.z) > 0.3 ? new THREE.Vector3(g.position.x, 0, 0) :
                   Math.abs(g.position.x - s.meta.x) > 0.2 ? new THREE.Vector3(s.meta.x, 0, 0) : s.meta;
       const dir = tgt.clone().sub(g.position); const passo = Math.min(dir.length(), dt * 3.2);
-      if (dir.length() > 0.001) { dir.normalize(); g.position.addScaledVector(dir, passo); g.rotation.y = Math.atan2(dir.x, dir.z); }
-      g.position.y = Math.abs(Math.sin(t * 9)) * 0.06; s.cono.material.opacity = 0.04;
+      if (dir.length() > 0.001) { dir.normalize(); g.position.addScaledVector(dir, passo); g.rotation.y = Math.atan2(dir.x, dir.z) + Math.PI; s.p.testa.rotation.x = 0; }
+      g.position.y = Math.abs(Math.sin(t * 9)) * 0.03; s.cono.material.opacity = 0.03;
+      const sw = Math.sin(t * 9) * 0.5; s.p.gs.anc.rotation.x = sw; s.p.gd.anc.rotation.x = -sw; s.p.gs.ginocchio.rotation.x = Math.max(0, -sw) * 0.6; s.p.gd.ginocchio.rotation.x = Math.max(0, sw) * 0.6; s.p.bs.spalla.rotation.x = -sw * 0.6;
     }
-    s.et.pos.copy(g.position).setY(3.1);
+    s.et.pos.copy(g.position).setY(2.75);
     s.et.d.querySelector("small").textContent = s.nota;
   }
   pacchi.forEach(p => { p.t = (p.t + 0.003) % 1; p.mesh.position.copy(p.curva.getPoint(p.t)); p.mesh.rotation.x += 0.03; p.mesh.rotation.y += 0.04; });
-  const a = Math.sin(t * 0.04) * 0.18;
-  camera.position.set(Math.sin(a) * 26, 27, Math.cos(a) * 26);
-  camera.lookAt(0, 0, 0);
+  // se nessuno tocca la vista da 20 secondi, la camera torna a girare piano da sola
+  if (!vista.tocco || Date.now() - vista.ultimo > 20000) { vista.tocco = false; vista.ang += dt * 0.02 * Math.cos(t * 0.05); }
+  camera.position.set(vista.cx + Math.sin(vista.ang) * vista.dist * Math.cos(vista.alt), vista.dist * Math.sin(vista.alt), vista.cz + Math.cos(vista.ang) * vista.dist * Math.cos(vista.alt));
+  camera.lookAt(vista.cx, 0.6, vista.cz);
   rend.render(scena, camera);
   const box = rend.domElement.getBoundingClientRect();
   for (const e of etichette) {
