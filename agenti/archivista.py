@@ -146,7 +146,8 @@ def cerca_wikimedia(testo):
             "autore": pulisci_html(meta.get("Artist", {}).get("value")) or "Sconosciuto",
             "titolo": p.get("title", "").replace("File:", ""),
             "pagina": ii.get("descriptionurl"), "licenza": licenza, "fonte": "Wikimedia Commons",
-            "anteprima": re.sub(r"/\d+px-", "/640px-", ii.get("thumburl") or "") or None,
+            "anteprima": (re.sub(r"/\d+px-", "/500px-", ii.get("thumburl") or "") if "px-" in (ii.get("thumburl") or "")
+                          else (ii.get("thumburl") or ii.get("url"))),
             "_testo": " ".join([p.get("title", ""), pulisci_html(meta.get("ImageDescription", {}).get("value")) or "",
                                 pulisci_html(meta.get("Categories", {}).get("value")) or ""]).lower(),
         })
