@@ -166,11 +166,13 @@ def copertina(fotogramma, testo, destinazione):
     d = ImageDraw.Draw(img)
     parole = testo.upper().split()
     righe = [" ".join(parole[i:i + 2]) for i in range(0, len(parole), 2)]
-    dim = 150 if max(len(r) for r in righe) <= 10 else 118
+    dim = 150
+    while dim > 70 and max(d.textbbox((0, 0), r, font=ImageFont.truetype(FONT_BOLD, dim), stroke_width=10)[2] for r in righe) > W * 0.88:
+        dim -= 6
     f = ImageFont.truetype(FONT_BOLD, dim)
     y = int(H * 0.60)
     for k, r in enumerate(righe):
-        w = d.textbbox((0, 0), r, font=f)[2]
+        w = d.textbbox((0, 0), r, font=f, stroke_width=10)[2]
         d.text(((W - w) / 2, y), r, font=f, fill=GIALLO if k == len(righe) - 1 else (255, 255, 255),
                stroke_width=10, stroke_fill=(0, 0, 0))
         y += int(dim * 1.15)
