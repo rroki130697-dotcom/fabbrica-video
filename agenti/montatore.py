@@ -301,7 +301,7 @@ def mixa_audio(voce, totale, segmenti, info_scene, sfx, cartella):
     if pezzi_musica:
         parti = []
         for brano, da, dur in pezzi_musica:
-            ingressi += ["-i", str(brano)]
+            ingressi += ["-stream_loop", "-1", "-i", str(brano)]  # se il brano e' piu' corto della scena riparte
             filtri.append(f"[{n}:a]atrim=0:{dur + 1.5:.2f},asetpts=PTS-STARTPTS,afade=t=in:d=1.2,"
                           f"afade=t=out:st={max(0, dur - 0.3):.2f}:d=1.8,adelay={int(da * 1000)}|{int(da * 1000)},"
                           f"aformat=channel_layouts=stereo:sample_rates=48000[m{n}]")
