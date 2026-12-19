@@ -141,8 +141,7 @@ GEMINI_TTS_MODELLI = [m.strip() for m in os.environ.get(
 # un solo modello per tutti i video: la voce del canale non cambia mai timbro. Se la quota gratuita del giorno
 # finisce, la Voce si ferma e riprende il giorno dopo da dove era rimasta (la memoria tiene le scene fatte).
 GEMINI_VOCE = os.environ.get("GEMINI_VOCE", "Charon")
-STILE_GEMINI = ("Leggi in italiano come il narratore di un documentario YouTube di successo: voce calda e sicura, "
-                "ritmo coinvolgente, pause brevi dopo le frasi a effetto, enfasi sui numeri. Testo da leggere:\n\n")
+STILE_GEMINI = ""  # niente istruzioni nel testo: Gemini le leggeva ad alta voce (12-13 s per scena)
 
 
 def _trova_audio(dati):
@@ -172,10 +171,10 @@ def gemini_tts(testo, voce):
     for modello in GEMINI_TTS_MODELLI:
         richieste = [
             ("https://generativelanguage.googleapis.com/v1beta/interactions",
-             {"model": modello, "input": [{"type": "user_input", "content": [{"type": "text", "text": STILE_GEMINI + testo}]}],
+             {"model": modello, "input": [{"type": "user_input", "content": [{"type": "text", "text": testo}]}],
               "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": voce}]}}),
             (f"https://generativelanguage.googleapis.com/v1beta/models/{modello}:generateContent",
-             {"contents": [{"parts": [{"text": STILE_GEMINI + testo}]}],
+             {"contents": [{"parts": [{"text": testo}]}],
               "generationConfig": {"responseModalities": ["AUDIO"],
                                    "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voce}}}}}),
         ]
@@ -267,12 +266,34 @@ def unisci_allineamenti(pezzi):
             "stimati": any(al.get("stimati") for al, _ in pezzi)}
 
 
+def taglia_extra(mp3, al):
+    """Se prima della prima parola del copione (o dopo l'ultima) c'e' altro parlato o silenzio lungo, lo taglia
+    e sposta i tempi. Protegge da voci che leggono istruzioni o aggiungono frasi."""
+    if not al or not al.get("ascoltati"):
+        return al
+    ini, fin = al["character_start_times_seconds"], al["character_end_times_seconds"]
+    d = durata_mp3(mp3)
+    da = max(0.0, ini[0] - 0.15)
+    a = min(d, fin[-1] + 0.45)
+    if da < 0.6 and d - a < 1.0:
+        return al
+    print(f"    tagliati {da:.1f}s all'inizio e {d - a:.1f}s alla fine (parlato non nel copione)")
+    tmp = mp3.with_name("_taglio.mp3")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{da:.3f}", "-to", f"{a:.3f}", "-i", str(mp3),
+                    "-ar", "44100", "-b:a", "128k", str(tmp)], check=True)
+    tmp.replace(mp3)
+    al["character_start_times_seconds"] = [round(x - da, 3) for x in ini]
+    al["character_end_times_seconds"] = [round(x - da, 3) for x in fin]
+    al["tagliato"] = [round(da, 2), round(d - a, 2)]
+    return al
+
+
 def genera_paragrafo(fornitore, dati, testo, prima, dopo, chiave_el):
     """Restituisce (mp3 in bytes, allineamento) generando davvero: costa crediti solo con ElevenLabs."""
     tmp = MEMORIA / "_tmp.mp3"
     if fornitore == "gemini":
         salva_mp3(gemini_tts(testo, dati.get("voce_gemini", GEMINI_VOCE)), tmp)
-        al = tempi_ascoltati(tmp, testo) or tempi_stimati(testo, durata_mp3(tmp))
+        al = taglia_extra(tmp, tempi_ascoltati(tmp, testo)) or tempi_stimati(testo, durata_mp3(tmp))
     else:
         r = genera_scena(chiave_el, dati["voice_id"], testo, prima, dopo, dati.get("impostazioni_voce"))
         tmp.write_bytes(base64.b64decode(r["audio_base64"]))

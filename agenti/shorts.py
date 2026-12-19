@@ -236,6 +236,9 @@ def main():
                 grafica_verticale(spec, png, lavoro)
                 verticale_foto(png, sec, out)
             pezzi.append(out)
+        if not pezzi:
+            print(f"  proposta {n}: nessuna ripresa nel tratto {t0:.0f}-{t1:.0f}s, scartata")
+            continue
         elenco = lavoro / f"elenco{k}.txt"
         elenco.write_text("".join(f"file '{x.resolve()}'\n" for x in pezzi))
         muto = lavoro / f"muto{k}.mp4"
