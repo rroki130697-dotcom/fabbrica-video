@@ -58,6 +58,13 @@ main>section{display:none}main>section.on{display:block}
 .legenda span{display:flex;align-items:center;gap:8px}.legenda i{width:10px;height:10px;border-radius:3px;display:inline-block}
 #vistaSemplice{display:none;padding:20px}
 </style>
+<div id="finestra" hidden><div class="f-box" role="dialog" aria-label="Lavoro dell'agente">
+  <button class="f-chiudi" aria-label="Chiudi">✕</button>
+  <div class="f-testa"><div><div class="f-titolo"></div><div class="f-reparto meta"></div></div><span class="f-stato"></span></div>
+  <p class="f-cosa"></p><p class="f-passa meta"></p>
+  <h4>Ultimo lavoro, passo per passo</h4><ul class="f-passi"></ul>
+  <h4>Lavori recenti</h4><ul class="f-storia"></ul>
+</div></div>
 <section id="sala" class="on">
   <div id="scena"></div>
   <div class="legenda" id="legenda"></div>
@@ -101,6 +108,19 @@ main>section{display:none}main>section.on{display:block}
   #attivita{max-height:84px;font-size:12px}
   .etichetta{font-size:10px}
 }
+#finestra{position:fixed;inset:0;z-index:50;background:rgba(3,4,12,.55);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;padding:16px}
+#finestra[hidden]{display:none}
+.f-box{position:relative;width:min(520px,100%);max-height:85vh;overflow:auto;background:#0c1120;border:1px solid var(--col);border-radius:16px;padding:18px 20px;box-shadow:0 0 40px color-mix(in srgb,var(--col) 35%,transparent)}
+.f-chiudi{position:absolute;top:10px;right:10px;background:none;border:0;color:var(--dim);font-size:18px;cursor:pointer;min-width:40px;min-height:40px}
+.f-testa{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-right:36px}
+.f-titolo{font-size:20px;font-weight:700;color:var(--col)}
+.f-stato{font-size:12px;padding:4px 10px;border-radius:99px;background:#1a2036;white-space:nowrap}
+.f-stato.lavora{background:#4a3410;color:#ffcf70}.f-stato.fatto{background:#0f3a2a;color:#7ff0bf}.f-stato.errore{background:#4a1020;color:#ff8fa3}
+.f-box h4{margin:14px 0 6px;font-size:13px;color:var(--dim);text-transform:uppercase;letter-spacing:.5px}
+.f-box ul{list-style:none;margin:0;padding:0;font-size:13px}.f-box li{padding:5px 0;border-bottom:1px solid #161c30}
+.f-passi li.success b{color:#3ddc97}.f-passi li.failure b{color:#ff5c7a}.f-passi li.corso b{color:#ffb547}
+.pallino{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;background:#34405f}.pallino.fatto{background:#3ddc97}.pallino.errore{background:#ff5c7a}.pallino.lavora{background:#ffb547}
+.f-box a{color:var(--acc)}
 </style>
 <section id="produzioni"><div class="pagina">
   <h2>Produzioni</h2><p class="sotto">Ogni video finito con i suoi Shorts, copertine, sottotitoli e crediti.</p>
@@ -135,8 +155,11 @@ main>section{display:none}main>section.on{display:block}
 </div></section>
 </main>
 
-<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
-<script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import * as SkeletonUtils from "three/addons/utils/SkeletonUtils.js";
 {
 const REPO = "rroki130697-dotcom/fabbrica-video";
 const API = "https://api.github.com/repos/" + REPO;
@@ -263,12 +286,12 @@ function avvia3D() {
   if (GALLERIA) {
     Object.keys(AVATAR).forEach((k, i) => {
       const x = -(i - 4.5) * 1.5;
-      const p = persona(k, [0x3ba4ff, 0xb57cff, 0xff5c7a, 0xffb547, 0x3ddc97, 0xff7ac6, 0x9b5cff, 0x48dbfb, 0x2d3436, 0xfeca57][i], false);
+      const p = nuovaPersona(k, [0x3ba4ff, 0xb57cff, 0xff5c7a, 0xffb547, 0x3ddc97, 0xff7ac6, 0x9b5cff, 0x48dbfb, 0x2d3436, 0xfeca57][i], false);
       p.g.position.set(x, 0, 0); p.bs.spalla.rotation.z = 0.15; p.bd.spalla.rotation.z = -0.15; scena.add(p.g);
       etichetta(k, AVATAR[k].nome, new THREE.Vector3(x, 2.5, 0), "capo");
     });
     camera.position.set(0, 1.6, -10.5); camera.lookAt(0, 1.1, 0); vista.galleria = true;
-    const faro = new THREE.PointLight(0xffffff, 3, 40); faro.position.set(0, 4, -6); scena.add(faro); scena.add(new THREE.AmbientLight(0xffffff, 0.6));
+    const faro = new THREE.PointLight(0xffffff, 3, 40); faro.position.set(0, 4, -6); const faro2 = new THREE.DirectionalLight(0xffffff, 2.2); faro2.position.set(0, 3, -8); scena.add(faro2); scena.add(faro); scena.add(new THREE.AmbientLight(0xffffff, 0.6));
     document.getElementById("pannello").style.display = "none"; document.getElementById("legenda").style.display = "none";
     ridimensiona(); addEventListener("resize", ridimensiona); rend.setAnimationLoop(anima); return;
   }
@@ -317,11 +340,13 @@ function avvia3D() {
   el.style.touchAction = "none";
   const ndc = e => { const r = el.getBoundingClientRect(); puntatore.x = (e.clientX - r.left) / r.width * 2 - 1; puntatore.y = -((e.clientY - r.top) / r.height) * 2 + 1; };
   const sotto = () => { cercatore.setFromCamera(puntatore, camera); const h = cercatore.intersectObjects(bolleReparto, false)[0]; return h ? h.object.userData.isl : null; };
+  const agenteSotto = () => { cercatore.setFromCamera(puntatore, camera); const h = cercatore.intersectObjects(colpi, false)[0]; return h ? h.object.userData.agente : null; };
+  vista.agenteSotto = agenteSotto;
   let inizio = null;
   el.addEventListener("pointerleave", () => { puntatore.dentro = false; });
   el.addEventListener("pointermove", e => { if (e.pointerType === "mouse") { ndc(e); puntatore.dentro = true; } });
   el.addEventListener("pointerup", e => {
-    if (inizio && Math.hypot(e.clientX - inizio.x, e.clientY - inizio.y) < 8) { ndc(e); const isl = sotto(); scelta = isl && isl !== scelta ? isl : null; }
+    if (inizio && Math.hypot(e.clientX - inizio.x, e.clientY - inizio.y) < 8) { ndc(e); const ag = agenteSotto(); if (ag) { apriFinestra(ag); } else { const isl = sotto(); scelta = isl && isl !== scelta ? isl : null; } }
     inizio = null;
   });
   el.addEventListener("pointerdown", e => { inizio = { x: e.clientX, y: e.clientY }; });
@@ -578,7 +603,8 @@ function creaAgente(a, colore, parent, pos, k, ang, sfondo) {
   oggettiLavoro(a.id, g, colore);
   const barre = [];
   for (let i = 0; i < 4; i++) { const b = new THREE.Mesh(new THREE.PlaneGeometry(0.16, 0.3), new THREE.MeshBasicMaterial({ color: colore, transparent: true, opacity: 0 })); b.position.set(-0.51 + i * 0.24, 1.36, -1.11); g.add(b); barre.push(b); }
-  const p = persona(a.avatar || AVATAR_PREDEFINITI[a.id] || "A", colore.clone().multiplyScalar(0.8).getHex(), true);
+  const p = nuovaPersona(a.avatar || AVATAR_PREDEFINITI[a.id] || "A", colore.clone().multiplyScalar(0.8).getHex(), true);
+  const colpo = new THREE.Mesh(new THREE.BoxGeometry(1.6, 1.9, 2.2), new THREE.MeshBasicMaterial({ visible: false })); colpo.position.set(0, 0.95, -0.5); colpo.userData.agente = a.id; g.add(colpo); colpi.push(colpo);
   p.g.rotation.y = Math.PI; p.g.position.set(-0.15, -0.32, 0.05); g.add(p.g);
   parent.add(g); parent.updateMatrixWorld(true);
   const base = parent.localToWorld(pos.clone());
@@ -608,12 +634,14 @@ function salaSupervisore() {
     const asta = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 2.0, 8), m(0x2a2f3d)); asta.position.set(sch.position.x * 1.02, 1.0, sch.position.z * 1.02); g.add(asta);
     schermiCentro[rp.id] = sch;
   });
-  const ologramma = new THREE.Mesh(new THREE.IcosahedronGeometry(0.35, 1), new THREE.MeshBasicMaterial({ color: 0x3ba4ff, wireframe: true })); ologramma.position.set(0, 1.55, 0); ologramma.name = "ologramma"; g.add(ologramma);
+  const ologramma = mappamondo(0.5); ologramma.position.set(0, 1.75, 0); g.add(ologramma);
   pianta(g, 3.0, -1.6, [0xffd27a, 0xffffff]); pianta(g, -3.0, 1.6, [0xffd27a, 0xff9ff3]);
   etichetta("SALA DEL SUPERVISORE", "", new THREE.Vector3(0, 4.3, 0), "reparto");
 }
 function creaSupervisore() {
-  const p = persona(AVATAR_PREDEFINITI.supervisore, 0x23293a, false);
+  const p = nuovaPersona(AVATAR_PREDEFINITI.supervisore, 0x23293a, false);
+  const mondo = mappamondo(0.26); mondo.position.set(0, 1.5, -0.62); p.g.add(mondo);
+  p.bs.spalla.rotation.x = 0.7; p.bs.gomito.rotation.x = 0.9;
   p.vest.emissive = new THREE.Color(0xffb547); p.vest.emissiveIntensity = 0.1;
   const tablet = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.22, 0.02), new THREE.MeshBasicMaterial({ color: 0x3ba4ff }));
   tablet.position.set(0, -0.2, -0.12); tablet.rotation.x = -1.1; p.bd.gomito.add(tablet);
@@ -744,7 +772,7 @@ function anima() {
   const dt = Math.min(orologio.getDelta(), 0.05), t = orologio.elapsedTime;
   const olo = scena.getObjectByName("ologramma"); if (olo) { olo.rotation.y = t * 0.8; olo.rotation.x = t * 0.3; }
   attiva = puntatore.dentro && vista.sotto ? vista.sotto() : null;
-  if (rend) rend.domElement.style.cursor = attiva ? "pointer" : "grab";
+  if (rend) rend.domElement.style.cursor = (puntatore.dentro && vista.agenteSotto && vista.agenteSotto()) || attiva ? "pointer" : "grab";
   for (const isl of isole) {
     const y = Math.sin(t * 0.55 + isl.fase) * 0.35; isl.g.position.y = y; isl.g.rotation.z = Math.sin(t * 0.4 + isl.fase) * 0.012;
     isl.s += ((isl === attiva || isl === scelta ? 1.4 : 1) - isl.s) * Math.min(1, dt * 7);
@@ -799,6 +827,8 @@ function anima() {
     const lontano = d.clone().multiplyScalar(camera.aspect < 1 ? -62 : -46).setY(camera.aspect < 1 ? 40 : 26), guardaLontano = new THREE.Vector3(0, -1, 0);
     camera.position.lerpVectors(vicino, lontano, zz); camera.lookAt(guardaVicino.lerp(guardaLontano, zz));
   }
+  for (const p of personeGLB) posaGLB(p);
+  for (const w of mondi) { w.userData.terra.rotation.y += dt * 0.5; w.userData.orbita.rotation.z += dt * 0.9; }
   rend.render(scena, camera);
   const box = rend.domElement.getBoundingClientRect();
   for (const e of etichette) {
@@ -899,11 +929,148 @@ document.getElementById("salvaToken").addEventListener("click", () => {
 });
 document.getElementById("togliToken").addEventListener("click", () => { try { localStorage.removeItem("ytbvid_token"); } catch {} document.getElementById("esitoToken").textContent = "Tolto."; });
 
+// ---------- personaggi 3D veri (Quaternius), vestiti dipinti con uno shader ----------
+const MODELLI = {}, TEXVAR = {}, personeGLB = [];
+const AVATAR_GLB = {
+  A: ["Elf_Male", 1], B: ["Elf_Female", 1], C: ["Orc_Male", 2], D: ["Elf_Female", 2], E: ["Elf_Male", 3], F: ["Orc_Female", 1],
+  G: ["Elf_Male", 2], H: ["Orc_Female", 3], I: ["Orc_Male", 1], L: ["Elf_Female", 3]
+};
+async function caricaPersonaggi() {
+  const loader = new GLTFLoader(), tl = new THREE.TextureLoader();
+  await Promise.all(["Elf_Male", "Elf_Female", "Orc_Male", "Orc_Female"].map(n => new Promise((ok, ko) => loader.load("personaggi/" + n + ".glb", g => { MODELLI[n] = g.scene; ok(); }, undefined, ko))));
+  for (const n of ["Elf_Male", "Elf_Female", "Orc_Male", "Orc_Female", "Capelli"]) for (const v of [2, 3]) {
+    const t = tl.load("personaggi/" + n + "_" + v + ".webp"); t.flipY = false; t.colorSpace = THREE.SRGBColorSpace; TEXVAR[n + "_" + v] = t;
+  }
+}
+function vesti(mat, colVestito) {
+  mat = mat.clone(); mat.userData.vest = new THREE.Color(colVestito);
+  mat.onBeforeCompile = sh => {
+    sh.uniforms.cVest = { value: mat.userData.vest };
+    sh.vertexShader = "varying vec3 vBind;\n" + sh.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvBind = position;");
+    sh.fragmentShader = "varying vec3 vBind; uniform vec3 cVest;\n" + sh.fragmentShader.replace("#include <map_fragment>", `#include <map_fragment>
+      float yy = vBind.y; float ax = abs(vBind.x);
+      if (yy < 0.11) diffuseColor.rgb = yy < 0.035 ? vec3(0.08) : vec3(0.92);
+      else if (yy < 1.0) { diffuseColor.rgb = vec3(0.09, 0.11, 0.17); if (yy > 0.955) diffuseColor.rgb = vec3(0.04); }
+      else if (yy < 1.53 && ax < 0.69) { diffuseColor.rgb = cVest * (0.85 + 0.15 * step(0.5, fract(yy * 2.0))); if (ax > 0.64) diffuseColor.rgb = cVest * 0.55; }`);
+  };
+  return mat;
+}
+function personaGLB(codice, colVestito, seduta) {
+  const [nome, variante] = AVATAR_GLB[codice] || AVATAR_GLB.A;
+  const modello = SkeletonUtils.clone(MODELLI[nome]);
+  const g = new THREE.Group(), dentro = new THREE.Group(); dentro.rotation.y = Math.PI; dentro.position.y = seduta ? -0.04 : 0; g.add(dentro); dentro.add(modello);
+  let vest = null;
+  modello.traverse(o => {
+    if (!o.isMesh) return;
+    o.castShadow = true; o.frustumCulled = false;
+    if (o.name.includes("Horns")) { o.visible = false; return; }
+    if (o.name.includes("Body")) { o.material = vesti(o.material, colVestito); o.material.color.setScalar([1, 0.8, 0.62][variante - 1]); vest = o.material; vest.emissive = new THREE.Color(0); }
+    else if (o.name.includes("Hair") && variante > 1) { o.material = o.material.clone(); o.material.map = TEXVAR["Capelli_" + variante]; }
+  });
+  const ossa = {}; modello.updateMatrixWorld(true);
+  modello.traverse(o => { if (o.isBone) { ossa[o.name] = o; o.userData.riposo = o.quaternion.clone(); } });
+  const mq = new THREE.Quaternion(); modello.getWorldQuaternion(mq); mq.invert();
+  for (const b of Object.values(ossa)) { const wq = new THREE.Quaternion(); b.parent.getWorldQuaternion(wq); b.userData.qp = mq.clone().multiply(wq); }
+  const giunto = () => new THREE.Object3D();
+  const bs = { spalla: giunto(), gomito: giunto() }, bd = { spalla: giunto(), gomito: giunto() }, gs = { anc: giunto(), ginocchio: giunto() }, gd = { anc: giunto(), ginocchio: giunto() }, testa = giunto();
+  if (seduta) { for (const gg of [gs, gd]) { gg.anc.rotation.x = Math.PI / 2; gg.ginocchio.rotation.x = -Math.PI / 2; } for (const bb of [bs, bd]) { bb.spalla.rotation.x = 0.9; bb.gomito.rotation.x = 0.9; } }
+  const p = { g, testa, bs, bd, gs, gd, vest, ossa, seduta, mano: ossa.hand_r, glb: true };
+  personeGLB.push(p); return p;
+}
+const _X = new THREE.Vector3(1, 0, 0), _Y = new THREE.Vector3(0, 1, 0), _Z = new THREE.Vector3(0, 0, 1), _q = new THREE.Quaternion(), _qi = new THREE.Quaternion();
+function gira(b, asse, ang) { if (!b || !ang) return; const qp = b.userData.qp; _qi.copy(qp).invert(); _q.setFromAxisAngle(asse, ang); b.quaternion.premultiply(_qi.multiply(_q).multiply(qp)); }
+function posaGLB(p) {
+  const o = p.ossa;
+  for (const b of Object.values(o)) b.quaternion.copy(b.userData.riposo);
+  gira(o.upperarm_l, _Z, -1.25 - p.bs.spalla.rotation.z); gira(o.upperarm_r, _Z, 1.25 - p.bd.spalla.rotation.z);
+  gira(o.upperarm_l, _X, -p.bs.spalla.rotation.x * 0.65); gira(o.upperarm_r, _X, -p.bd.spalla.rotation.x * 0.65);
+  gira(o.lowerarm_l, _Y, -p.bs.gomito.rotation.x * 1.45); gira(o.lowerarm_r, _Y, p.bd.gomito.rotation.x * 1.45);
+  gira(o.thigh_l, _X, -p.gs.anc.rotation.x); gira(o.thigh_r, _X, -p.gd.anc.rotation.x);
+  gira(o.calf_l, _X, -p.gs.ginocchio.rotation.x); gira(o.calf_r, _X, -p.gd.ginocchio.rotation.x);
+  gira(o.Head, _Y, p.testa.rotation.y); gira(o.Head, _X, p.testa.rotation.x * 0.8); gira(o.neck_01, _X, p.testa.rotation.x * 0.3);
+  if (p.seduta) gira(o.spine_01, _X, 0.12);
+}
+// ---------- mappamondo olografico ----------
+function mappamondo(raggio) {
+  const tex = texture(1024, 512, (c, w, h) => {
+    c.fillStyle = "#04142e"; c.fillRect(0, 0, w, h);
+    const P = (lo, la) => [(lo + 180) / 360 * w, (90 - la) / 180 * h];
+    const terre = [
+      [[-168,66],[-140,70],[-95,72],[-80,63],[-62,58],[-55,48],[-70,43],[-76,35],[-81,25],[-97,26],[-97,19],[-88,15],[-83,9],[-80,8],[-92,15],[-105,20],[-115,30],[-124,40],[-124,48],[-135,58],[-150,60],[-165,62]],
+      [[-80,9],[-75,11],[-62,10],[-50,0],[-35,-6],[-39,-15],[-48,-26],[-58,-35],[-65,-42],[-68,-52],[-73,-50],[-75,-40],[-71,-30],[-70,-18],[-76,-14],[-81,-6],[-80,1]],
+      [[-10,36],[-9,43],[-2,48],[-5,58],[5,61],[10,64],[20,70],[30,70],[40,67],[45,55],[40,46],[28,41],[26,37],[15,38],[12,44],[5,43],[-2,37]],
+      [[-17,21],[-16,12],[-8,5],[5,5],[9,4],[10,-3],[13,-12],[12,-18],[18,-34],[25,-34],[33,-27],[40,-15],[40,-4],[51,11],[43,12],[33,28],[32,31],[20,32],[10,37],[-1,36],[-9,32]],
+      [[45,55],[60,70],[80,73],[100,77],[130,72],[160,70],[180,68],[178,62],[160,58],[142,52],[140,40],[128,35],[122,30],[120,22],[108,18],[105,10],[100,13],[98,8],[94,16],[90,22],[80,15],[77,8],[72,20],[66,25],[57,25],[50,30],[48,30],[44,38],[40,42],[48,45]],
+      [[113,-22],[114,-34],[122,-34],[131,-31],[138,-35],[146,-39],[150,-37],[153,-28],[146,-19],[142,-11],[136,-12],[131,-12],[125,-15]],
+      [[-180,-72],[-120,-74],[-60,-64],[0,-70],[60,-67],[120,-66],[180,-72],[180,-90],[-180,-90]],
+      [[-50,60],[-40,60],[-20,70],[-25,80],[-60,82],[-70,78],[-55,70]], [[45,-25],[50,-15],[49,-12],[44,-20]], [[130,32],[141,36],[142,44],[136,38]], [[-6,50],[2,51],[0,58],[-6,58]]
+    ];
+    c.fillStyle = "#22e0ff"; c.shadowColor = "#22e0ff"; c.shadowBlur = 14;
+    for (const t of terre) { c.beginPath(); t.forEach(([lo, la], i) => { const [x, y] = P(lo, la); i ? c.lineTo(x, y) : c.moveTo(x, y); }); c.closePath(); c.fill(); }
+    c.shadowBlur = 0; c.strokeStyle = "rgba(120,180,255,0.35)"; c.lineWidth = 1;
+    for (let lo = -180; lo <= 180; lo += 30) { const [x] = P(lo, 0); c.beginPath(); c.moveTo(x, 0); c.lineTo(x, h); c.stroke(); }
+    for (let la = -60; la <= 60; la += 30) { const [, y] = P(0, la); c.beginPath(); c.moveTo(0, y); c.lineTo(w, y); c.stroke(); }
+    c.fillStyle = "#ffd27a"; for (const [lo, la] of [[12, 42], [-74, 41], [139, 36], [-0.1, 51], [2, 49], [-46, -23], [77, 28], [151, -34], [31, 30], [-99, 19]]) { const [x, y] = P(lo, la); c.beginPath(); c.arc(x, y, 4, 0, 7); c.fill(); }
+  });
+  const g = new THREE.Group();
+  const terra = new THREE.Mesh(new THREE.SphereGeometry(raggio, 48, 32), new THREE.MeshBasicMaterial({ map: tex, transparent: true, opacity: 0.92 })); g.add(terra);
+  const alone = new THREE.Mesh(new THREE.SphereGeometry(raggio * 1.12, 32, 24), new THREE.MeshBasicMaterial({ color: 0x22e0ff, transparent: true, opacity: 0.12, side: THREE.BackSide, blending: THREE.AdditiveBlending, depthWrite: false })); g.add(alone);
+  const orbita = new THREE.Mesh(new THREE.TorusGeometry(raggio * 1.35, raggio * 0.015, 6, 64), neon(0xffb547)); orbita.rotation.x = 1.2; g.add(orbita);
+  const sat = new THREE.Mesh(new THREE.SphereGeometry(raggio * 0.07, 8, 6), neon(0xffffff)); orbita.add(sat); sat.position.x = raggio * 1.35;
+  g.userData = { terra, orbita }; mondi.push(g);
+  return g;
+}
+const mondi = [];
+
+// ---------- finestra di lavoro di un agente ----------
+const COSA_FA = {
+  ricercatore: "Trova le idee che stanno funzionando su YouTube e raccoglie le fonti vere (Wikipedia e i siti che cita).",
+  sceneggiatore: "Scrive il copione in 6 scene partendo dalle fonti, con titoli e testo per la miniatura.",
+  controllo_copione: "Controlla il copione: promesse mantenute, niente fatti senza fonte. Se non va, lo rimanda indietro.",
+  regista: "Trasforma il copione in una lista di inquadrature, con musica e capitoli per ogni scena.",
+  voce: "Legge il copione con la voce e misura dove cade ogni parola, per i sottotitoli a tempo.",
+  archivista: "Cerca foto e video liberi per ogni inquadratura e li sceglie guardandoli.",
+  montatore: "Monta il video: immagini, voce, musica, grafiche e sottotitoli. Lo pubblica nelle release.",
+  shorts: "Taglia 3 Shorts verticali dal video, con copertina, titolo, descrizione e hashtag.",
+  copywriter: "Scriverà titolo, descrizione e tag del video lungo (in costruzione).",
+  controllo_finale: "Controllerà il video finito e le regole di YouTube prima della pubblicazione (in costruzione)."
+};
+function apriFinestra(id) {
+  const a = registro.agenti.find(x => x.id === id); if (!a) return;
+  const rp = registro.reparti.find(r => r.id === a.reparto) || {};
+  const st = statoAgente[id] || {}, testi = { lavora: "Al lavoro", fatto: "Ha finito", errore: "Errore", fermo: "In attesa" };
+  const f = document.getElementById("finestra");
+  f.style.setProperty("--col", rp.colore || "#3ba4ff");
+  f.querySelector(".f-titolo").textContent = a.nome;
+  f.querySelector(".f-reparto").textContent = (rp.nome || "") + " · avatar " + (AVATAR[a.avatar || AVATAR_PREDEFINITI[a.id]]?.nome || "");
+  f.querySelector(".f-stato").textContent = testi[st.stato || "fermo"] + (st.run ? " · " + quando(st.run.updated_at) + " fa" : "");
+  f.querySelector(".f-stato").className = "f-stato " + (st.stato || "fermo");
+  f.querySelector(".f-cosa").textContent = COSA_FA[id] || "";
+  f.querySelector(".f-passa").textContent = (a.passa_a || []).length ? "Passa il lavoro a: " + a.passa_a.map(nomeDi).join(", ") : "È l'ultimo della catena.";
+  const passi = f.querySelector(".f-passi"), storia = f.querySelector(".f-storia");
+  passi.innerHTML = "<li class='meta'>carico…</li>"; storia.innerHTML = "";
+  f.hidden = false;
+  if (st.run?.id) gh("/actions/runs/" + st.run.id + "/jobs").then(d => {
+    const ic = { success: "✓", failure: "✗", skipped: "–", cancelled: "–" };
+    const ls = (d.jobs || []).flatMap(j => j.steps || []).filter(s => !/^(Set up job|Complete job|Post |Run actions\/checkout)/.test(s.name));
+    passi.innerHTML = ls.length ? ls.map(s => `<li class="${s.conclusion || "corso"}"><b>${s.conclusion ? (ic[s.conclusion] || "·") : "…"}</b> ${esc(s.name)}</li>`).join("") : "<li class='meta'>nessun passaggio</li>";
+  }).catch(() => { passi.innerHTML = "<li class='meta'>Passaggi non leggibili ora (limite di GitHub senza codice).</li>"; });
+  else passi.innerHTML = "<li class='meta'>Non ha ancora lavorato.</li>";
+  if (a.workflow) gh("/actions/workflows/" + a.workflow + "/runs?per_page=6").then(d => {
+    storia.innerHTML = (d.workflow_runs || []).map(r => `<li><span class="pallino ${r.status !== "completed" ? "lavora" : r.conclusion === "success" ? "fatto" : "errore"}"></span>${esc(r.display_title || r.name)} <span class="meta">· ${quando(r.created_at)} fa</span> <a href="${r.html_url}" target="_blank" rel="noopener">apri</a></li>`).join("") || "<li class='meta'>Nessun lavoro.</li>";
+  }).catch(() => {});
+}
+document.addEventListener("click", e => { if (e.target.closest(".f-chiudi") || e.target.id === "finestra") document.getElementById("finestra").hidden = true; });
+document.addEventListener("keydown", e => { if (e.key === "Escape") document.getElementById("finestra").hidden = true; });
+
+const nuovaPersona = (c, col, sed) => MODELLI.Elf_Male ? personaGLB(c, col, sed) : persona(c, col, sed);
+const colpi = [];
 // ---------- avvio ----------
 (async () => {
   try { await caricaRegistro(); } catch { document.getElementById("statoTesto").textContent = "registro agenti non leggibile"; return; }
   legenda();
-  if (window.THREE) avvia3D(); else { ok3d = false; }
+  try { await caricaPersonaggi(); } catch (e) { console.warn("personaggi 3D non caricati", e); }
+  avvia3D();
   await aggiornaLavori();
   mostra(location.hash.slice(1));
   // senza codice GitHub concede 60 letture l'ora: ogni 75 s; con codice ogni 15 s
