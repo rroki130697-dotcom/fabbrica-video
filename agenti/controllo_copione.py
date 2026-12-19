@@ -102,7 +102,7 @@ def main():
     testo_totale = " ".join(s["testo"] for s in copione["scene"])
     copione["parole"] = len(testo_totale.split())
     copione["caratteri"] = len(testo_totale)
-    copione["minuti"] = round(copione["parole"] / 150, 1)
+    copione["minuti"] = round(copione["parole"] / 125, 1)
     stato = "approvato" if not gravi else "da_riscrivere"
     copione["approvato"] = stato == "approvato"
     copione["controllo_qualita"] = {"esito": stato, "voti": voti, "correzioni_applicate": len(applicate)}

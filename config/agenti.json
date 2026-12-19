@@ -16,7 +16,7 @@
     {"id": "voce",              "nome": "Voce",               "reparto": "produzione", "workflow": "voce.yml",              "passa_a": ["montatore"],            "stato": "operativo"},
     {"id": "archivista",        "nome": "Archivista",         "reparto": "produzione", "workflow": "archivista.yml",        "passa_a": ["montatore"],            "stato": "operativo"},
     {"id": "montatore",         "nome": "Montatore",          "reparto": "montaggio",  "workflow": "montatore.yml",         "passa_a": ["shorts", "controllo_finale"], "stato": "operativo"},
-    {"id": "shorts",            "nome": "Editor Shorts",      "reparto": "montaggio",  "workflow": "shorts.yml",            "passa_a": ["copywriter"],           "stato": "da fare"},
+    {"id": "shorts",            "nome": "Editor Shorts",      "reparto": "montaggio",  "workflow": "shorts.yml",            "passa_a": ["copywriter"],           "stato": "operativo"},
     {"id": "copywriter",        "nome": "Copywriter",         "reparto": "social",     "workflow": "copywriter.yml",        "passa_a": ["controllo_finale"],     "stato": "da fare"},
     {"id": "controllo_finale",  "nome": "Controllo finale",   "reparto": "qualita",    "workflow": "controllo-finale.yml",  "passa_a": [],                       "stato": "da fare"}
   ]

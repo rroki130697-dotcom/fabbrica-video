@@ -1,0 +1,52 @@
+name: YtB.Vid. -AI Shorts
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Nome del video (serve il video lungo gia' montato)"
+        required: true
+      quanti:
+        description: "Quanti Shorts (almeno 2)"
+        required: false
+        default: "3"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: shorts-${{ inputs.video }}
+
+jobs:
+  shorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installa strumenti
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install pillow requests
+      - name: Recupera l'archivio
+        run: bash agenti/archivio.sh scarica
+      - name: Crea gli Shorts
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          VIDEO: ${{ inputs.video }}
+          QUANTI: ${{ inputs.quanti }}
+        run: python agenti/shorts.py --video "$VIDEO" --quanti "$QUANTI"
+      - name: Aggiungi gli Shorts alla Release del video
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VIDEO: ${{ inputs.video }}
+        run: |
+          D=output/$VIDEO/shorts
+          gh release upload "video-$VIDEO" $D/short_*.mp4 $D/copertina_*.jpg $D/shorts.md $D/info.json --clobber
+          rm -f $D/short_*.mp4
+      - name: Salva nell'archivio
+        run: bash agenti/archivio.sh salva "Shorts - ${{ inputs.video }}" "${{ inputs.video }}/shorts"

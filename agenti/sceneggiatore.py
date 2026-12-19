@@ -52,7 +52,7 @@ Struttura obbligatoria in 6 scene, in quest'ordine:
 Regole del canale: {' | '.join(canale['regole'])}
 
 Idea del video: {ricerca.get('idea')}
-Lunghezza: circa {parole} parole in totale (circa {round(parole / 150)} minuti letti).
+Lunghezza: circa {parole} parole in totale (circa {round(parole / 125)} minuti letti).
 
 RICERCA (unica fonte di fatti; i numeri tra [] sono le fonti):
 {json.dumps({k: ricerca.get(k) for k in ('sintesi', 'cronologia', 'numeri', 'luogo_comune', 'colpo_di_scena',
@@ -128,7 +128,7 @@ def in_markdown(copione, ricerca, problemi):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--video", required=True)
-    p.add_argument("--parole", type=int, default=1300, help="lunghezza del copione (circa 150 parole al minuto)")
+    p.add_argument("--parole", type=int, default=1000, help="lunghezza del copione (1000 parole = circa 8 minuti con la voce Gemini)")
     p.add_argument("--tentativo", type=int, default=1)
     a = p.parse_args()
     note = None
@@ -155,7 +155,7 @@ def main():
 
     testo_totale = " ".join(s.get("testo", "") for s in copione.get("scene", []))
     copione["parole"] = len(testo_totale.split())
-    copione["minuti"] = round(copione["parole"] / 150, 1)
+    copione["minuti"] = round(copione["parole"] / 125, 1)  # voce Gemini accelerata: circa 125 parole al minuto
     copione["caratteri"] = len(testo_totale)
     copione["video"] = a.video
     copione = {**VOCE_PREDEFINITA, "pausa_tra_scene_secondi": 0.8, **copione,

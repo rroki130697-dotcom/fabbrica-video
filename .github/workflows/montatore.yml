@@ -53,3 +53,8 @@ jobs:
       - name: Salva nell'archivio
         if: steps.monta.outputs.montato == 'si'
         run: bash agenti/archivio.sh salva "Montatore - ${{ inputs.video }}" "${{ inputs.video }}/video"
+      - name: Passa all'Editor Shorts
+        if: steps.monta.outputs.montato == 'si'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash agenti/passa.sh shorts.yml "video=${{ inputs.video }}"

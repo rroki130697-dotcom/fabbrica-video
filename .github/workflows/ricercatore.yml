@@ -21,9 +21,9 @@ on:
         required: false
         default: ""
       parole:
-        description: "Solo per 'fonti': lunghezza del copione in parole (600 = circa 4 minuti)"
+        description: "Solo per 'fonti': lunghezza del copione in parole (1000 = circa 8 minuti)"
         required: false
-        default: "1300"
+        default: "1000"
       catena:
         description: "Solo per 'fonti': a fine lavoro passa al Sceneggiatore"
         type: boolean
