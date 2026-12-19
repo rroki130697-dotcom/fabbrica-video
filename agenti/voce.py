@@ -137,7 +137,9 @@ def unisci(file_scene, pausa, destinazione):
 
 # ---- Voce gratuita: Gemini TTS (piano gratuito di Google AI Studio, chiave GEMINI_API_KEY) ----
 GEMINI_TTS_MODELLI = [m.strip() for m in os.environ.get(
-    "GEMINI_TTS_MODELLI", "gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts,gemini-3.1-flash-tts-preview").split(",") if m.strip()]
+    "GEMINI_TTS_MODELLI", "gemini-3.8-flash-tts").split(",") if m.strip()]
+# un solo modello per tutti i video: la voce del canale non cambia mai timbro. Se la quota gratuita del giorno
+# finisce, la Voce si ferma e riprende il giorno dopo da dove era rimasta (la memoria tiene le scene fatte).
 GEMINI_VOCE = os.environ.get("GEMINI_VOCE", "Charon")
 STILE_GEMINI = ("Leggi in italiano come il narratore di un documentario YouTube di successo: voce calda e sicura, "
                 "ritmo coinvolgente, pause brevi dopo le frasi a effetto, enfasi sui numeri. Testo da leggere:\n\n")
@@ -197,6 +199,9 @@ def gemini_tts(testo, voce):
                 except Exception:
                     ultimo = f"{modello} HTTP {r.status_code}: {r.text[:160]}"
             print(f"  {ultimo}")
+    if "429" in ultimo:
+        sys.exit("QUOTA GIORNALIERA della voce esaurita: le scene gia' fatte restano in memoria, "
+                 "la Voce riprende domani da dove si e' fermata (stesso modello, stessa voce).")
     sys.exit(f"ERRORE voce Gemini: {ultimo}")
 
 
@@ -240,7 +245,11 @@ def impronta(fornitore, dati, testo):
     return hashlib.sha1(chiave.encode()).hexdigest()[:16]
 
 
-def paragrafi(testo):
+def paragrafi(testo, fornitore="elevenlabs"):
+    """Unita' di generazione e di memoria. ElevenLabs si paga a caratteri: si lavora per paragrafi.
+    Gemini e' gratis ma ha poche richieste al giorno: una richiesta per scena, e il tono resta continuo."""
+    if fornitore == "gemini":
+        return [testo.strip()]
     return [x.strip() for x in re.split(r"\n\s*\n", testo) if x.strip()]
 
 
@@ -385,7 +394,7 @@ def main():
                 json.loads(info.read_text()).get("impronta") == imp_scena and not json.loads(info.read_text()).get("stimati"):
             riusati += len(s["testo"])
             continue
-        par = paragrafi(s["testo"])
+        par = paragrafi(s["testo"], fornitore)
         for k, testo in enumerate(par):
             if (MEMORIA / f"{impronta(fornitore, dati, testo)}.mp3").exists() and not a.forza:
                 riusati += len(testo)
