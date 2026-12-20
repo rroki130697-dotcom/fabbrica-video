@@ -1,33 +1,33 @@
 # Shorts di venezia_4min
 
-Consigliato dall'agente: **Short 1**
+Consigliato dall'agente: **Short 2**
 
-## Short 1 · 33.8 s · voto 9
-**Titolo:** Perché il legno di Venezia non marcisce?
-
-**Descrizione:** Pensi che il legno immerso nell'acqua marcisca subito? La realtà ti sorprenderà.
-Guarda il video completo sul canale per scoprire tutti i segreti di Venezia!
-
-**Hashtag:** #shorts #venezia #scienza #curiosità #ingegneria #divulgazione
-
-*Perche':* Smonta una convinzione comune fin dal primo secondo. La spiegazione scientifica è rapida, chiarissima e trattiene lo spettatore fino alla fine con un tasso di completamento altissimo.
-
-## Short 2 · 43.7 s · voto 8
+## Short 1 · 34.3 s · voto 9
 **Titolo:** Come fa Venezia a non sprofondare?
 
-**Descrizione:** Come fanno semplici tronchi nel fango a reggere palazzi pesanti migliaia di tonnellate?
-Scopri la fisica invisibile delle palificate veneziane nel video completo!
+**Descrizione:** Scopri l'incredibile segreto ingegneristico che tiene in piedi Venezia da secoli.
+Guarda il documentario completo sul canale per vedere come fu costruita!
 
-**Hashtag:** #shorts #venezia #ingegneriacivile #architettura #fisica #costruzioni
+**Hashtag:** #shorts #venezia #storia #ingegneria #curiosita #architettura
 
-*Perche':* Intercetta la classica domanda del 'come funziona', ideale per gli appassionati di ingegneria e grandi opere. La spiegazione di resistenza di punta e attrito laterale dà valore immediato.
+*Perche':* Crea una potente dissonanza cognitiva tra l'idea di una basilica in pietra pesante migliaia di tonnellate e il fango sostenuto da pali di legno, chiudendosi con un gancio ad alta tensione che spinge a voler sapere la risposta.
 
-## Short 3 · 54.1 s · voto 9
-**Titolo:** La basilica maledetta di Venezia
+## Short 2 · 33.8 s · voto 10
+**Titolo:** Perché il legno di Venezia non marcisce?
 
-**Descrizione:** Oltre 100.000 tronchi nel fango e un cantiere segnato da morti improvvise.
-Non perdere il documentario completo sulle fondamenta di Venezia sul nostro canale!
+**Descrizione:** Pensavi che il legno sott'acqua marcisse sempre? La scienza dimostra il contrario.
+Approfondisci tutti i segreti della laguna nel video completo sul canale!
 
-**Hashtag:** #shorts #venezia #storiaditalia #architettura #curiositàstoriche #misteri
+**Hashtag:** #shorts #curiosita #scienza #venezia #ingegneria #divulgazione
 
-*Perche':* Sfrutta un arco narrativo drammatico e poco conosciuto che incolla allo schermo: la peste, la morte lampo del Doge e l'architetto scomparso prima della fine dei lavori creano fortissima retention.
+*Perche':* Sfatare un falso mito comune nei primissimi secondi garantisce un tasso di ritenzione altissimo: chiunque sia convinto che l'acqua distrugga il legno si ferma ad ascoltare la spiegazione scientifica controintuitiva.
+
+## Short 3 · 54.1 s · voto 8
+**Titolo:** La maledizione della basilica di Venezia
+
+**Descrizione:** Una serie di morti drammatiche dietro le cento mila fondamenta di Santa Maria della Salute.
+Scopri la storia completa delle palificate di Venezia nel nostro video lungo!
+
+**Hashtag:** #shorts #venezia #storiaitaliana #mistero #architettura #curiositastoriche
+
+*Perche':* Sfrutta una narrazione biografica drammatica e misteriosa legata a morti improvvise e cantieri infiniti, intercettando il pubblico appassionato di storytelling storico e colpi di scena reali.

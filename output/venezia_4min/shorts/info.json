@@ -1,62 +1,62 @@
 {
  "video": "venezia_4min",
- "consigliato": 1,
+ "consigliato": 2,
  "shorts": [
   {
    "numero": 1,
    "file": "short_1.mp4",
    "copertina": "copertina_1.jpg",
-   "durata": 33.8,
-   "titolo": "Perché il legno di Venezia non marcisce?",
-   "descrizione": "Pensi che il legno immerso nell'acqua marcisca subito? La realtà ti sorprenderà.\nGuarda il video completo sul canale per scoprire tutti i segreti di Venezia!",
+   "durata": 34.3,
+   "titolo": "Come fa Venezia a non sprofondare?",
+   "descrizione": "Scopri l'incredibile segreto ingegneristico che tiene in piedi Venezia da secoli.\nGuarda il documentario completo sul canale per vedere come fu costruita!",
    "hashtag": [
     "#shorts",
     "#venezia",
-    "#scienza",
-    "#curiosità",
+    "#storia",
     "#ingegneria",
-    "#divulgazione"
+    "#curiosita",
+    "#architettura"
    ],
    "voto": 9,
-   "perche": "Smonta una convinzione comune fin dal primo secondo. La spiegazione scientifica è rapida, chiarissima e trattiene lo spettatore fino alla fine con un tasso di completamento altissimo.",
-   "da_secondo": 34.8
+   "perche": "Crea una potente dissonanza cognitiva tra l'idea di una basilica in pietra pesante migliaia di tonnellate e il fango sostenuto da pali di legno, chiudendosi con un gancio ad alta tensione che spinge a voler sapere la risposta.",
+   "da_secondo": 0.0
   },
   {
    "numero": 2,
    "file": "short_2.mp4",
    "copertina": "copertina_2.jpg",
-   "durata": 43.7,
-   "titolo": "Come fa Venezia a non sprofondare?",
-   "descrizione": "Come fanno semplici tronchi nel fango a reggere palazzi pesanti migliaia di tonnellate?\nScopri la fisica invisibile delle palificate veneziane nel video completo!",
+   "durata": 33.8,
+   "titolo": "Perché il legno di Venezia non marcisce?",
+   "descrizione": "Pensavi che il legno sott'acqua marcisse sempre? La scienza dimostra il contrario.\nApprofondisci tutti i segreti della laguna nel video completo sul canale!",
    "hashtag": [
     "#shorts",
+    "#curiosita",
+    "#scienza",
     "#venezia",
-    "#ingegneriacivile",
-    "#architettura",
-    "#fisica",
-    "#costruzioni"
+    "#ingegneria",
+    "#divulgazione"
    ],
-   "voto": 8,
-   "perche": "Intercetta la classica domanda del 'come funziona', ideale per gli appassionati di ingegneria e grandi opere. La spiegazione di resistenza di punta e attrito laterale dà valore immediato.",
-   "da_secondo": 73.2
+   "voto": 10,
+   "perche": "Sfatare un falso mito comune nei primissimi secondi garantisce un tasso di ritenzione altissimo: chiunque sia convinto che l'acqua distrugga il legno si ferma ad ascoltare la spiegazione scientifica controintuitiva.",
+   "da_secondo": 34.8
   },
   {
    "numero": 3,
    "file": "short_3.mp4",
    "copertina": "copertina_3.jpg",
    "durata": 54.1,
-   "titolo": "La basilica maledetta di Venezia",
-   "descrizione": "Oltre 100.000 tronchi nel fango e un cantiere segnato da morti improvvise.\nNon perdere il documentario completo sulle fondamenta di Venezia sul nostro canale!",
+   "titolo": "La maledizione della basilica di Venezia",
+   "descrizione": "Una serie di morti drammatiche dietro le cento mila fondamenta di Santa Maria della Salute.\nScopri la storia completa delle palificate di Venezia nel nostro video lungo!",
    "hashtag": [
     "#shorts",
     "#venezia",
-    "#storiaditalia",
+    "#storiaitaliana",
+    "#mistero",
     "#architettura",
-    "#curiositàstoriche",
-    "#misteri"
+    "#curiositastoriche"
    ],
-   "voto": 9,
-   "perche": "Sfrutta un arco narrativo drammatico e poco conosciuto che incolla allo schermo: la peste, la morte lampo del Doge e l'architetto scomparso prima della fine dei lavori creano fortissima retention.",
+   "voto": 8,
+   "perche": "Sfrutta una narrazione biografica drammatica e misteriosa legata a morti improvvise e cantieri infiniti, intercettando il pubblico appassionato di storytelling storico e colpi di scena reali.",
    "da_secondo": 117.6
   }
  ]
