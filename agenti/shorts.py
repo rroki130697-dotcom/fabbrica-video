@@ -36,6 +36,16 @@ cercare il video lungo. Scegli momenti AUTONOMI (si capiscono senza il resto del
 Rispondi solo con JSON valido."""
 
 
+def controlla_audio(file, attesa, nome):
+    """Ferma tutto se l'audio ha buchi: i secondi di suono davvero decodificati devono coprire la durata attesa."""
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(file), "-map", "0:a", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                       capture_output=True, check=True)
+    secondi = len(r.stdout) / 2 / 16000
+    if abs(secondi - attesa) > 0.25:
+        sys.exit(f"ERRORE: {nome} ha l'audio di {secondi:.1f}s invece di {attesa:.1f}s (buchi nella voce)")
+    print(f"  {nome}: audio continuo, {secondi:.1f}s su {attesa:.1f}s")
+
+
 def pulisci(t):
     return re.sub(r"[^\w']", "", t.lower())
 
@@ -247,13 +257,19 @@ def main():
         sottotitoli_ass(parole_short, t0, velocita, pr.get("gancio_schermo", ""), ass)
         whoosh = effetto("whoosh", lavoro)
         finale = uscita / f"short_{k}.mp4"
-        ff("-i", str(muto), "-ss", f"{t0:.3f}", "-t", f"{t1 - t0:.3f}", "-i", str(voce_acc), "-i", str(whoosh),
-           "-filter_complex",
-           f"[0:v]eq=contrast=1.06:saturation=1.12,ass={ass},format=yuv420p[v];"
-           f"[1:a]aformat=channel_layouts=stereo,highpass=f=70,acompressor=threshold=-20dB:ratio=3[voce];"
-           f"[2:a]volume=0.8[w];[voce][w]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5[a]",
-           "-map", "[v]", "-map", "[a]", "-t", f"{t1 - t0:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+        # 1) l'audio a parte, in WAV: voce + whoosh, compressore e limitatore (niente loudnorm, che bufferizza a blocchi)
+        audio = lavoro / f"audio{k}.wav"
+        ff("-ss", f"{t0:.3f}", "-t", f"{t1 - t0:.3f}", "-i", str(voce_acc), "-i", str(whoosh), "-filter_complex",
+           "[0:a]aformat=channel_layouts=stereo,highpass=f=70,acompressor=threshold=-20dB:ratio=3:makeup=3[voce];"
+           "[1:a]volume=0.8[w];[voce][w]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.8,asetpts=N/SR/TB[a]",
+           "-map", "[a]", "-ar", "48000", str(audio))
+        controlla_audio(audio, t1 - t0, f"audio dello Short {k}")
+        # 2) video verticale con sottotitoli + audio gia' pronto
+        ff("-i", str(muto), "-i", str(audio), "-filter_complex",
+           f"[0:v]eq=contrast=1.06:saturation=1.12,ass={ass},format=yuv420p,setpts=N/30/TB,fps=30[v]",
+           "-map", "[v]", "-map", "1:a", "-t", f"{t1 - t0:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
            "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(finale))
+        controlla_audio(finale, t1 - t0, f"Short {k}")
         # copertina dal fotogramma piu' forte: il primo filmato o foto vera dello Short
         foto = lavoro / f"f{k}.jpg"
         ff("-ss", "1.5", "-i", str(muto), "-frames:v", "1", str(foto))
