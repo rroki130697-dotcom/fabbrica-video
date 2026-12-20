@@ -46,6 +46,16 @@ def controlla_audio(file, attesa, nome):
     print(f"  {nome}: audio continuo, {secondi:.1f}s su {attesa:.1f}s")
 
 
+def controlla_video(file, attesa, nome):
+    """Ferma tutto se mancano fotogrammi: contati davvero, non letti dall'intestazione."""
+    n = subprocess.run(["ffprobe", "-v", "error", "-count_frames", "-select_streams", "v:0", "-show_entries",
+                        "stream=nb_read_frames", "-of", "csv=p=0", str(file)], capture_output=True, text=True).stdout.strip()
+    secondi = float(n or 0) / FPS
+    if abs(secondi - attesa) > 0.5:
+        sys.exit(f"ERRORE: {nome}: le immagini durano {secondi:.1f}s invece di {attesa:.1f}s")
+    print(f"  {nome}: immagini complete, {secondi:.1f}s su {attesa:.1f}s")
+
+
 def pulisci(t):
     return re.sub(r"[^\w']", "", t.lower())
 
@@ -262,12 +272,10 @@ def main():
         elenco = lavoro / f"elenco{k}.txt"
         elenco.write_text("".join(f"file '{x.resolve()}'\n" for x in pezzi))
         muto = lavoro / f"muto{k}.mp4"
-        ff("-f", "concat", "-safe", "0", "-i", str(elenco), "-c", "copy", str(muto))
-        sec_video = float(subprocess.run(["ffprobe", "-v", "error", "-count_frames", "-select_streams", "v:0", "-show_entries",
-                                          "stream=nb_read_frames", "-of", "csv=p=0", str(muto)], capture_output=True, text=True).stdout.strip() or 0) / FPS
-        if abs(sec_video - (t1 - t0)) > 0.5:
-            sys.exit(f"ERRORE: le immagini dello Short {k} durano {sec_video:.1f}s invece di {t1 - t0:.1f}s")
-        print(f"  immagini dello Short {k}: {sec_video:.1f}s su {t1 - t0:.1f}s")
+        # unione rifatta (non copiata): tempi puliti a 30 fotogrammi al secondo, nessun fotogramma perso dopo
+        ff("-f", "concat", "-safe", "0", "-i", str(elenco), "-vf", f"setpts=N/{FPS}/TB,fps={FPS},format=yuv420p",
+           "-fps_mode", "passthrough", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-an", str(muto))
+        controlla_video(muto, t1 - t0, f"immagini dello Short {k}")
         ass = lavoro / f"sub{k}.ass"
         sottotitoli_ass(parole_short, t0, velocita, pr.get("gancio_schermo", ""), ass)
         whoosh = effetto("whoosh", lavoro)
@@ -282,8 +290,9 @@ def main():
         # 2) video verticale con sottotitoli + audio gia' pronto
         ff("-i", str(muto), "-i", str(audio), "-filter_complex",
            f"[0:v]eq=contrast=1.06:saturation=1.12,ass={ass},format=yuv420p,setpts=N/30/TB,fps=30[v]",
-           "-map", "[v]", "-map", "1:a", "-t", f"{t1 - t0:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+           "-map", "[v]", "-map", "1:a", "-t", f"{t1 - t0:.3f}", "-fps_mode", "passthrough", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
            "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(finale))
+        controlla_video(finale, t1 - t0, f"Short {k}")
         controlla_audio(finale, t1 - t0, f"Short {k}")
         # copertina dal fotogramma piu' forte: il primo filmato o foto vera dello Short
         foto = lavoro / f"f{k}.jpg"
