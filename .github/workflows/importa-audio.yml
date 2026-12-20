@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   importa:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # ffmpeg 6.1: la stessa versione con cui proviamo in locale
     steps:
       - uses: actions/checkout@v4
 

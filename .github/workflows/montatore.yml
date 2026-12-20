@@ -20,7 +20,7 @@ concurrency:
 
 jobs:
   montatore:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # ffmpeg 6.1: la stessa versione con cui proviamo in locale
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4

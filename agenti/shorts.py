@@ -289,7 +289,7 @@ def main():
         controlla_audio(audio, t1 - t0, f"audio dello Short {k}")
         # 2) video verticale con sottotitoli + audio gia' pronto
         ff("-i", str(muto), "-i", str(audio), "-filter_complex",
-           f"[0:v]eq=contrast=1.06:saturation=1.12,ass={ass},format=yuv420p,setpts=N/30/TB,fps=30[v]",
+           f"[0:v]setpts=N/{FPS}/TB,eq=contrast=1.06:saturation=1.12,ass={ass},format=yuv420p[v]",
            "-map", "[v]", "-map", "1:a", "-t", f"{t1 - t0:.3f}", "-fps_mode", "passthrough", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
            "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(finale))
         controlla_video(finale, t1 - t0, f"Short {k}")
