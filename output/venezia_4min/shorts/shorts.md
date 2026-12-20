@@ -2,32 +2,32 @@
 
 Consigliato dall'agente: **Short 1**
 
-## Short 1 · 34.3 s · voto 9
-**Titolo:** Come fa Venezia a non sprofondare nel fango?
+## Short 1 · 33.8 s · voto 9
+**Titolo:** Perché il legno di Venezia non marcisce?
 
-**Descrizione:** Scopri l'incredibile segreto ingegneristico che tiene a galla Venezia da secoli.
-Guarda il video completo sul canale per tutti i dettagli tecnici!
+**Descrizione:** Pensi che il legno immerso nell'acqua marcisca subito? La realtà ti sorprenderà.
+Guarda il video completo sul canale per scoprire tutti i segreti di Venezia!
 
-**Hashtag:** #shorts #venezia #ingegneria #storiaitaliana #curiosita #architettura
+**Hashtag:** #shorts #venezia #scienza #curiosità #ingegneria #divulgazione
 
-*Perche':* L'immagine di una basilica pesantissima retta da tronchi nel fango crea una dissonanza cognitiva immediata che trattiene lo spettatore fino alla domanda finale ad altissima tensione.
+*Perche':* Smonta una convinzione comune fin dal primo secondo. La spiegazione scientifica è rapida, chiarissima e trattiene lo spettatore fino alla fine con un tasso di completamento altissimo.
 
-## Short 2 · 33.8 s · voto 9
-**Titolo:** Perché il legno a Venezia non marcisce mai?
+## Short 2 · 43.7 s · voto 8
+**Titolo:** Come fa Venezia a non sprofondare?
 
-**Descrizione:** Sveliamo il falso mito sul legno immerso in laguna e come la scienza lo preserva.
-Approfondisci l'intera storia nel video completo sul nostro canale!
+**Descrizione:** Come fanno semplici tronchi nel fango a reggere palazzi pesanti migliaia di tonnellate?
+Scopri la fisica invisibile delle palificate veneziane nel video completo!
 
-**Hashtag:** #shorts #scienza #curiosita #venezia #divulgazione #ingegneria
+**Hashtag:** #shorts #venezia #ingegneriacivile #architettura #fisica #costruzioni
 
-*Perche':* Inizia smentendo una credenza diffusa ('la risposta è del tutto sbagliata'), innescando l'effetto curiosità tipico dei video divulgativi virali che stimolano condivisioni e commenti.
+*Perche':* Intercetta la classica domanda del 'come funziona', ideale per gli appassionati di ingegneria e grandi opere. La spiegazione di resistenza di punta e attrito laterale dà valore immediato.
 
-## Short 3 · 54.1 s · voto 8
-**Titolo:** La maledizione della Basilica della Salute a Venezia
+## Short 3 · 54.1 s · voto 9
+**Titolo:** La basilica maledetta di Venezia
 
-**Descrizione:** Una storia drammatica tra peste, morti improvvise e 100.000 tronchi sotterranei.
-Non perderti il documentario completo con tutte le mappe e i rilievi sul canale!
+**Descrizione:** Oltre 100.000 tronchi nel fango e un cantiere segnato da morti improvvise.
+Non perdere il documentario completo sulle fondamenta di Venezia sul nostro canale!
 
-**Hashtag:** #shorts #storia #venezia #misteri #architettura #cultura
+**Hashtag:** #shorts #venezia #storiaditalia #architettura #curiositàstoriche #misteri
 
-*Perche':* La combinazione di peste, doge morto il giorno dopo e cantiere durato mezzo secolo offre uno storytelling drammatico e ritmato perfetto per mantenere il retention rate sopra il 90%.
+*Perche':* Sfrutta un arco narrativo drammatico e poco conosciuto che incolla allo schermo: la peste, la morte lampo del Doge e l'architetto scomparso prima della fine dei lavori creano fortissima retention.
