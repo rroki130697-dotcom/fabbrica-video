@@ -227,17 +227,27 @@ def main():
         # le stesse riprese del video lungo nello stesso momento, rifatte in verticale a tutto schermo
         nel_tratto = [sg for sg in montaggio["segmenti"] if min(sg["a"], t1) - max(sg["da"], t0) >= 0.2]
         vere = [sg for sg in nel_tratto if sg.get("file") and (base / "archivio" / sg["file"]).exists()]
-        for sg in nel_tratto:
-            da, a2 = max(sg["da"], t0), min(sg["a"], t1)
+        nel_tratto.sort(key=lambda x: x["da"])
+        inizio_pezzo = t0
+        for i, sg in enumerate(nel_tratto):
+            # pezzi contigui: ogni pezzo arriva fino all'inizio del successivo, l'ultimo fino alla fine dello Short
+            fine_pezzo = t1 if i == len(nel_tratto) - 1 else max(min(nel_tratto[i + 1]["da"], t1), inizio_pezzo + 0.2)
+            da, a2 = inizio_pezzo, fine_pezzo
+            inizio_pezzo = fine_pezzo
             if not pezzi and not sg.get("file") and vere:
                 # il primo secondo ferma il pollice: si apre sempre su un'immagine vera, mai su una scritta
-                sg = {**sg, "file": vere[0]["file"], "tipo": vere[0]["tipo"]}
+                sg = {**sg, "file": vere[0]["file"], "tipo": vere[0]["tipo"], "sostituito": True}
             sec = a2 - da
             out = lavoro / f"s{k}_{len(pezzi):03d}.mp4"
             r = riprese.get(sg["ripresa"], {})
             f = base / "archivio" / sg["file"] if sg.get("file") else None
             if f and f.exists() and sg["tipo"] == "video":
-                verticale_video(f, max(0.0, da - sg["da"]) if sg is not None else 0, sec, out)
+                # da dove partire nel filmato: mai oltre la sua fine (un filmato sostituito riparte da zero)
+                off = 0.0 if sg.get("sostituito") else max(0.0, da - sg["da"])
+                lungo = durata(f)
+                if off + 0.3 > lungo:
+                    off = max(0.0, lungo - sec)
+                verticale_video(f, off, sec, out)
             elif f and f.exists():
                 verticale_foto(f, sec, out, zoom_in=len(pezzi) % 2 == 0)
             else:
@@ -253,6 +263,11 @@ def main():
         elenco.write_text("".join(f"file '{x.resolve()}'\n" for x in pezzi))
         muto = lavoro / f"muto{k}.mp4"
         ff("-f", "concat", "-safe", "0", "-i", str(elenco), "-c", "copy", str(muto))
+        sec_video = float(subprocess.run(["ffprobe", "-v", "error", "-count_frames", "-select_streams", "v:0", "-show_entries",
+                                          "stream=nb_read_frames", "-of", "csv=p=0", str(muto)], capture_output=True, text=True).stdout.strip() or 0) / FPS
+        if abs(sec_video - (t1 - t0)) > 0.5:
+            sys.exit(f"ERRORE: le immagini dello Short {k} durano {sec_video:.1f}s invece di {t1 - t0:.1f}s")
+        print(f"  immagini dello Short {k}: {sec_video:.1f}s su {t1 - t0:.1f}s")
         ass = lavoro / f"sub{k}.ass"
         sottotitoli_ass(parole_short, t0, velocita, pr.get("gancio_schermo", ""), ass)
         whoosh = effetto("whoosh", lavoro)
