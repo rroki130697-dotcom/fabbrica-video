@@ -6,58 +6,58 @@
    "numero": 1,
    "file": "short_1.mp4",
    "copertina": "copertina_1.jpg",
-   "durata": 33.8,
-   "titolo": "Perché il legno a Venezia non marcisce?",
-   "descrizione": "Scopri il segreto chimico e ingegneristico che tiene in piedi Venezia da secoli.\nGuarda il documentario completo sul canale per l'analisi dettagliata!",
+   "durata": 34.3,
+   "titolo": "Come fa Venezia a non sprofondare nel fango?",
+   "descrizione": "Scopri l'incredibile segreto ingegneristico che tiene a galla Venezia da secoli.\nGuarda il video completo sul canale per tutti i dettagli tecnici!",
    "hashtag": [
     "#shorts",
     "#venezia",
-    "#curiosita",
     "#ingegneria",
-    "#storia",
-    "#scienza"
+    "#storiaitaliana",
+    "#curiosita",
+    "#architettura"
    ],
    "voto": 9,
-   "perche": "Smonta una convinzione comune fin dai primi tre secondi. Il contrasto tra l'aspettativa (il legno marcisce con l'acqua) e la realta scientifica genera fortissima ritenzione e discussione nei commenti.",
-   "da_secondo": 34.8
+   "perche": "L'immagine di una basilica pesantissima retta da tronchi nel fango crea una dissonanza cognitiva immediata che trattiene lo spettatore fino alla domanda finale ad altissima tensione.",
+   "da_secondo": 0.0
   },
   {
    "numero": 2,
    "file": "short_2.mp4",
    "copertina": "copertina_2.jpg",
-   "durata": 34.3,
-   "titolo": "Il segreto nascosto sotto Venezia",
-   "descrizione": "Una citta monumentale costruita interamente su tronchi conficcati nella melma.\nScopri tutti i retroscena costruttivi nel video completo sul nostro canale!",
+   "durata": 33.8,
+   "titolo": "Perché il legno a Venezia non marcisce mai?",
+   "descrizione": "Sveliamo il falso mito sul legno immerso in laguna e come la scienza lo preserva.\nApprofondisci l'intera storia nel video completo sul nostro canale!",
    "hashtag": [
     "#shorts",
+    "#scienza",
+    "#curiosita",
     "#venezia",
-    "#architettura",
-    "#misteri",
-    "#italia",
-    "#storiaditalia"
+    "#divulgazione",
+    "#ingegneria"
    ],
-   "voto": 8,
-   "perche": "L'apertura visiva e mentale e potentissima: il contrasto tra una cupola pesante migliaia di tonnellate e il fango sottostante blocca immediatamente lo scroll.",
-   "da_secondo": 0.0
+   "voto": 9,
+   "perche": "Inizia smentendo una credenza diffusa ('la risposta è del tutto sbagliata'), innescando l'effetto curiosità tipico dei video divulgativi virali che stimolano condivisioni e commenti.",
+   "da_secondo": 34.8
   },
   {
    "numero": 3,
    "file": "short_3.mp4",
    "copertina": "copertina_3.jpg",
-   "durata": 47.6,
-   "titolo": "Come fa Venezia a non sprofondare?",
-   "descrizione": "Ecco la fisica geniale dietro le palificate lagunari che sfidano la gravita.\nNon perderti la spiegazione completa delle fondazioni storiche nel video lungo!",
+   "durata": 54.1,
+   "titolo": "La maledizione della Basilica della Salute a Venezia",
+   "descrizione": "Una storia drammatica tra peste, morti improvvise e 100.000 tronchi sotterranei.\nNon perderti il documentario completo con tutte le mappe e i rilievi sul canale!",
    "hashtag": [
     "#shorts",
-    "#ingegneriacivile",
+    "#storia",
     "#venezia",
-    "#fisica",
-    "#costruzioni",
-    "#divulgazione"
+    "#misteri",
+    "#architettura",
+    "#cultura"
    ],
    "voto": 8,
-   "perche": "Fornisce una spiegazione tecnica ma intuitiva e ad alto valore educativo in meno di un minuto, stimolando la condivisione e il salvataggio del contenuto.",
-   "da_secondo": 69.2
+   "perche": "La combinazione di peste, doge morto il giorno dopo e cantiere durato mezzo secolo offre uno storytelling drammatico e ritmato perfetto per mantenere il retention rate sopra il 90%.",
+   "da_secondo": 117.6
   }
  ]
 }

@@ -2,32 +2,32 @@
 
 Consigliato dall'agente: **Short 1**
 
-## Short 1 · 33.8 s · voto 9
-**Titolo:** Perché il legno a Venezia non marcisce?
+## Short 1 · 34.3 s · voto 9
+**Titolo:** Come fa Venezia a non sprofondare nel fango?
 
-**Descrizione:** Scopri il segreto chimico e ingegneristico che tiene in piedi Venezia da secoli.
-Guarda il documentario completo sul canale per l'analisi dettagliata!
+**Descrizione:** Scopri l'incredibile segreto ingegneristico che tiene a galla Venezia da secoli.
+Guarda il video completo sul canale per tutti i dettagli tecnici!
 
-**Hashtag:** #shorts #venezia #curiosita #ingegneria #storia #scienza
+**Hashtag:** #shorts #venezia #ingegneria #storiaitaliana #curiosita #architettura
 
-*Perche':* Smonta una convinzione comune fin dai primi tre secondi. Il contrasto tra l'aspettativa (il legno marcisce con l'acqua) e la realta scientifica genera fortissima ritenzione e discussione nei commenti.
+*Perche':* L'immagine di una basilica pesantissima retta da tronchi nel fango crea una dissonanza cognitiva immediata che trattiene lo spettatore fino alla domanda finale ad altissima tensione.
 
-## Short 2 · 34.3 s · voto 8
-**Titolo:** Il segreto nascosto sotto Venezia
+## Short 2 · 33.8 s · voto 9
+**Titolo:** Perché il legno a Venezia non marcisce mai?
 
-**Descrizione:** Una citta monumentale costruita interamente su tronchi conficcati nella melma.
-Scopri tutti i retroscena costruttivi nel video completo sul nostro canale!
+**Descrizione:** Sveliamo il falso mito sul legno immerso in laguna e come la scienza lo preserva.
+Approfondisci l'intera storia nel video completo sul nostro canale!
 
-**Hashtag:** #shorts #venezia #architettura #misteri #italia #storiaditalia
+**Hashtag:** #shorts #scienza #curiosita #venezia #divulgazione #ingegneria
 
-*Perche':* L'apertura visiva e mentale e potentissima: il contrasto tra una cupola pesante migliaia di tonnellate e il fango sottostante blocca immediatamente lo scroll.
+*Perche':* Inizia smentendo una credenza diffusa ('la risposta è del tutto sbagliata'), innescando l'effetto curiosità tipico dei video divulgativi virali che stimolano condivisioni e commenti.
 
-## Short 3 · 47.6 s · voto 8
-**Titolo:** Come fa Venezia a non sprofondare?
+## Short 3 · 54.1 s · voto 8
+**Titolo:** La maledizione della Basilica della Salute a Venezia
 
-**Descrizione:** Ecco la fisica geniale dietro le palificate lagunari che sfidano la gravita.
-Non perderti la spiegazione completa delle fondazioni storiche nel video lungo!
+**Descrizione:** Una storia drammatica tra peste, morti improvvise e 100.000 tronchi sotterranei.
+Non perderti il documentario completo con tutte le mappe e i rilievi sul canale!
 
-**Hashtag:** #shorts #ingegneriacivile #venezia #fisica #costruzioni #divulgazione
+**Hashtag:** #shorts #storia #venezia #misteri #architettura #cultura
 
-*Perche':* Fornisce una spiegazione tecnica ma intuitiva e ad alto valore educativo in meno di un minuto, stimolando la condivisione e il salvataggio del contenuto.
+*Perche':* La combinazione di peste, doge morto il giorno dopo e cantiere durato mezzo secolo offre uno storytelling drammatico e ritmato perfetto per mantenere il retention rate sopra il 90%.
