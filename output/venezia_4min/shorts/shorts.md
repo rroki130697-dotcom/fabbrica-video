@@ -3,31 +3,31 @@
 Consigliato dall'agente: **Short 1**
 
 ## Short 1 · 33.8 s · voto 9
-**Titolo:** Perché il legno di Venezia non marcisce?
+**Titolo:** Perché il legno a Venezia non marcisce?
 
-**Descrizione:** Scopri come fanno le palafitte secolari a reggere Venezia senza marcire.
-Guarda il documentario completo sul nostro canale!
+**Descrizione:** Scopri il segreto chimico e ingegneristico che tiene in piedi Venezia da secoli.
+Guarda il documentario completo sul canale per l'analisi dettagliata!
 
-**Hashtag:** #shorts #venezia #ingegneria #storia #curiosita #architettura
+**Hashtag:** #shorts #venezia #curiosita #ingegneria #storia #scienza
 
-*Perche':* Smonta una credenza comune nei primi tre secondi: il paradosso del legno sott'acqua che non marcisce genera forte curiosità e stimola commenti e condivisioni.
+*Perche':* Smonta una convinzione comune fin dai primi tre secondi. Il contrasto tra l'aspettativa (il legno marcisce con l'acqua) e la realta scientifica genera fortissima ritenzione e discussione nei commenti.
 
-## Short 2 · 47.6 s · voto 8
-**Titolo:** Come fa il fango a reggere Venezia?
+## Short 2 · 34.3 s · voto 8
+**Titolo:** Il segreto nascosto sotto Venezia
 
-**Descrizione:** Ecco il segreto della fisica che impedisce ai palazzi di Venezia di sprofondare nella laguna.
-Approfondisci con il video completo!
+**Descrizione:** Una citta monumentale costruita interamente su tronchi conficcati nella melma.
+Scopri tutti i retroscena costruttivi nel video completo sul nostro canale!
 
-**Hashtag:** #shorts #venezia #ingegneriacivile #scienza #curiosita #fisica
+**Hashtag:** #shorts #venezia #architettura #misteri #italia #storiaditalia
 
-*Perche':* Parte con una domanda semplice e visiva che tutti si sono posti, spiegando in modo chiaro e ritmato la genialità dell'attrito laterale e della resistenza di punta.
+*Perche':* L'apertura visiva e mentale e potentissima: il contrasto tra una cupola pesante migliaia di tonnellate e il fango sottostante blocca immediatamente lo scroll.
 
-## Short 3 · 54.1 s · voto 8
-**Titolo:** La maledizione della Basilica di Venezia
+## Short 3 · 47.6 s · voto 8
+**Titolo:** Come fa Venezia a non sprofondare?
 
-**Descrizione:** La drammatica storia dietro la costruzione della Basilica della Salute a Venezia su 100.000 tronchi.
-Non perdere il video completo!
+**Descrizione:** Ecco la fisica geniale dietro le palificate lagunari che sfidano la gravita.
+Non perderti la spiegazione completa delle fondazioni storiche nel video lungo!
 
-**Hashtag:** #shorts #venezia #storiaditalia #mistero #curiositastoriche #architettura
+**Hashtag:** #shorts #ingegneriacivile #venezia #fisica #costruzioni #divulgazione
 
-*Perche':* Usa uno storytelling potente basato su un dramma reale: peste, morti improvvise e un cantiere monumentale lungo cinquant'anni che tiene incollato lo spettatore fino alla fine.
+*Perche':* Fornisce una spiegazione tecnica ma intuitiva e ad alto valore educativo in meno di un minuto, stimolando la condivisione e il salvataggio del contenuto.
