@@ -59,382 +59,382 @@ per secoli non siano marciti, trasformando
 Venezia in una trappola mortale?
 
 16
-00:00:34,840 --> 00:00:36,940
+00:00:34,890 --> 00:00:36,990
 La risposta che quasi tutti danno a questa
 
 17
-00:00:36,790 --> 00:00:38,440
+00:00:36,840 --> 00:00:38,490
 domanda è del tutto sbagliata.
 
 18
-00:00:39,220 --> 00:00:41,200
+00:00:39,270 --> 00:00:41,250
 Si crede comunemente che il legno immerso
 
 19
-00:00:41,050 --> 00:00:43,150
+00:00:41,100 --> 00:00:43,200
 nell'acqua debba marcire nel giro di pochi
 
 20
-00:00:43,000 --> 00:00:44,980
+00:00:43,050 --> 00:00:45,030
 anni a causa dell'umidità costante.
 
 21
-00:00:45,400 --> 00:00:47,950
+00:00:45,450 --> 00:00:48,000
 Ma in ingegneria la realtà funziona al contrario.
 
 22
-00:00:48,520 --> 00:00:51,310
+00:00:48,570 --> 00:00:51,360
 Il legno non marcisce perché è immerso nell'acqua.
 
 23
-00:00:51,580 --> 00:00:53,860
+00:00:51,630 --> 00:00:53,910
 Il vero deterioramento rapido avviene quando
 
 24
-00:00:53,710 --> 00:00:56,140
+00:00:53,760 --> 00:00:56,190
 c'è un'alternanza continua tra secco e umido.
 
 25
-00:00:56,860 --> 00:00:58,930
+00:00:56,910 --> 00:00:58,980
 Sopra il pelo dell'acqua, dove c'è ossigeno,
 
 26
-00:00:59,080 --> 00:01:01,420
+00:00:59,130 --> 00:01:01,470
 si sviluppano funghi e insetti che divorano
 
 27
-00:01:01,270 --> 00:01:02,110
+00:01:01,320 --> 00:01:02,160
 la struttura.
 
 28
-00:01:02,500 --> 00:01:04,780
+00:01:02,550 --> 00:01:04,830
 Ma nel fondale della laguna, costantemente
 
 29
-00:01:04,630 --> 00:01:06,850
+00:01:04,680 --> 00:01:06,900
 sottratti all'aria, quei tronchi si conservano
 
 30
-00:01:06,700 --> 00:01:08,560
+00:01:06,750 --> 00:01:08,610
 quasi intatti per secoli.
 
 31
-00:01:09,220 --> 00:01:10,660
+00:01:09,309 --> 00:01:10,749
 Ma qui c'è un problema.
 
 32
-00:01:10,960 --> 00:01:12,880
+00:01:11,049 --> 00:01:12,969
 Il terreno della laguna è morbido.
 
 33
-00:01:13,150 --> 00:01:15,880
+00:01:13,239 --> 00:01:15,969
 Come fa un semplice palo di legno a sorreggere
 
 34
-00:01:15,730 --> 00:01:17,140
+00:01:15,819 --> 00:01:17,229
 tonnellate di pietra?
 
 35
-00:01:17,680 --> 00:01:19,210
+00:01:17,769 --> 00:01:19,299
 Guarda questo schema animato.
 
 36
-00:01:19,540 --> 00:01:21,880
+00:01:19,629 --> 00:01:21,969
 I costruttori utilizzavano pali ricavati
 
 37
-00:01:21,730 --> 00:01:24,940
+00:01:21,819 --> 00:01:25,029
 da tronchi d'albero come larice, pino, quercia,
 
 38
-00:01:24,910 --> 00:01:27,850
+00:01:24,999 --> 00:01:27,939
 olmo o castagno, con un diametro tra dieci
 
 39
-00:01:27,700 --> 00:01:29,320
+00:01:27,789 --> 00:01:29,409
 e venti centimetri alla punta.
 
 40
-00:01:29,740 --> 00:01:31,930
+00:01:29,829 --> 00:01:32,019
 Questa tecnica ha origine fin dai tempi
 
 41
-00:01:31,780 --> 00:01:32,650
+00:01:31,869 --> 00:01:32,739
 preistorici.
 
 42
-00:01:33,130 --> 00:01:34,990
+00:01:33,219 --> 00:01:35,079
 Quando il palo viene piantato nel suolo
 
 43
-00:01:34,840 --> 00:01:37,270
+00:01:34,929 --> 00:01:37,359
 lagunare, trasmette il carico verticale
 
 44
-00:01:37,120 --> 00:01:39,370
+00:01:37,209 --> 00:01:39,459
 dell'edificio in due modi combinati.
 
 45
-00:01:39,610 --> 00:01:42,280
+00:01:39,699 --> 00:01:42,369
 Il primo è la resistenza di punta: la parte
 
 46
-00:01:42,130 --> 00:01:44,620
+00:01:42,219 --> 00:01:44,709
 inferiore del palo spinge contro gli strati
 
 47
-00:01:44,470 --> 00:01:45,850
+00:01:44,559 --> 00:01:45,939
 di terreno più compatti.
 
 48
-00:01:46,060 --> 00:01:49,240
+00:01:46,149 --> 00:01:49,329
 Il secondo è l'attrito laterale: la superficie
 
 49
-00:01:49,090 --> 00:01:51,280
+00:01:49,179 --> 00:01:51,369
 del tronco sfrega contro il fango denso
 
 50
-00:01:51,130 --> 00:01:53,680
+00:01:51,219 --> 00:01:53,769
 circondante, creando una presa meccanica
 
 51
-00:01:53,530 --> 00:01:55,660
+00:01:53,619 --> 00:01:55,749
 formidabile che impedisce al palazzo di
 
 52
-00:01:55,510 --> 00:01:56,710
+00:01:55,599 --> 00:01:56,799
 scivolare in basso.
 
 53
-00:01:57,640 --> 00:02:00,130
+00:01:57,776 --> 00:02:00,266
 Eppure, dietro una delle più grandi opere
 
 54
-00:01:59,980 --> 00:02:02,410
+00:02:00,116 --> 00:02:02,546
 su pali di Venezia si nasconde una storia
 
 55
-00:02:02,260 --> 00:02:04,660
+00:02:02,396 --> 00:02:04,796
 tragica che nessuno racconta mai.
 
 56
-00:02:05,350 --> 00:02:09,400
+00:02:05,486 --> 00:02:09,536
 Tra il 1630 e il 1631, un'epidemia devastante
 
 57
-00:02:09,250 --> 00:02:12,160
+00:02:09,386 --> 00:02:12,296
 di peste uccise tra quarantacinquemila e
 
 58
-00:02:12,010 --> 00:02:13,510
+00:02:12,146 --> 00:02:13,646
 ottantamila veneziani.
 
 59
-00:02:14,110 --> 00:02:15,820
+00:02:14,246 --> 00:02:15,956
 Per chiedere la fine della tragedia, il
 
 60
-00:02:15,670 --> 00:02:18,190
+00:02:15,806 --> 00:02:18,326
 Senato fece voto di erigere la Basilica
 
 61
-00:02:18,040 --> 00:02:19,690
+00:02:18,176 --> 00:02:19,826
 di Santa Maria della Salute.
 
 62
-00:02:20,530 --> 00:02:23,500
+00:02:20,666 --> 00:02:23,636
 Nel 1631 venne scelto il progetto del giovane
 
 63
-00:02:23,350 --> 00:02:25,780
+00:02:23,486 --> 00:02:25,916
 architetto Baldassare Longhena, all'epoca
 
 64
-00:02:25,660 --> 00:02:26,500
+00:02:25,796 --> 00:02:26,636
 under 30.
 
 65
-00:02:27,160 --> 00:02:29,740
+00:02:27,296 --> 00:02:29,876
 Il doge Nicolò Contarini pose solennemente
 
 66
-00:02:29,590 --> 00:02:31,510
+00:02:29,726 --> 00:02:31,646
 la prima pietra dell'opera, destinata a
 
 67
-00:02:31,360 --> 00:02:34,180
+00:02:31,496 --> 00:02:34,316
 poggiare su oltre centomila pali di legno.
 
 68
-00:02:34,720 --> 00:02:36,670
+00:02:34,856 --> 00:02:36,806
 Ma il giorno dopo la cerimonia, il doge
 
 69
-00:02:36,520 --> 00:02:37,840
+00:02:36,656 --> 00:02:37,976
 morì improvvisamente.
 
 70
-00:02:37,690 --> 00:02:40,660
+00:02:37,826 --> 00:02:40,796
 E il dramma non finì lì: il cantiere fu
 
 71
-00:02:40,510 --> 00:02:42,850
+00:02:40,646 --> 00:02:42,986
 così lungo che lo stesso architetto Longhena
 
 72
-00:02:42,700 --> 00:02:46,480
+00:02:42,836 --> 00:02:46,616
 morì nel 1682, dopo oltre cinquant'anni
 
 73
-00:02:46,330 --> 00:02:48,610
+00:02:46,466 --> 00:02:48,746
 di lavori, senza mai vedere la sua basilica
 
 74
-00:02:48,460 --> 00:02:51,610
+00:02:48,596 --> 00:02:51,746
 completata e benedetta nel 1687.
 
 75
-00:02:52,270 --> 00:02:52,900
+00:02:52,447 --> 00:02:53,077
 E oggi?
 
 76
-00:02:53,290 --> 00:02:55,750
+00:02:53,467 --> 00:02:55,927
 Come sta tenendo questo gigante ingegneristico?
 
 77
-00:02:56,380 --> 00:02:58,540
+00:02:56,557 --> 00:02:58,717
 Venezia poggia ancora su circa centoventi
 
 78
-00:02:58,390 --> 00:03:00,850
+00:02:58,567 --> 00:03:01,027
 isole consolidate da palificate e coperture
 
 79
-00:03:00,700 --> 00:03:02,980
+00:03:00,877 --> 00:03:03,157
 in pietra, solcata da centocinquantotto
 
 80
-00:03:02,830 --> 00:03:03,730
+00:03:03,007 --> 00:03:03,907
 canali minori.
 
 81
-00:03:04,120 --> 00:03:05,830
+00:03:04,297 --> 00:03:06,007
 Ma le fondamenta storiche devono fare i
 
 82
-00:03:05,680 --> 00:03:07,810
+00:03:05,857 --> 00:03:07,987
 conti con minacce sempre più aggressive.
 
 83
-00:03:08,440 --> 00:03:10,840
+00:03:08,617 --> 00:03:11,017
 La combinazione di subsidenza ed eustatismo
 
 84
-00:03:10,840 --> 00:03:12,370
+00:03:11,017 --> 00:03:12,547
 fa salire il livello del mare.
 
 85
-00:03:12,610 --> 00:03:14,350
+00:03:12,787 --> 00:03:14,527
 La soglia di attenzione per l'acqua alta
 
 86
-00:03:14,200 --> 00:03:16,210
+00:03:14,377 --> 00:03:16,387
 scatta a più ottanta centimetri.
 
 87
-00:03:16,510 --> 00:03:18,670
+00:03:16,687 --> 00:03:18,847
 Ma quando la marea raggiunge più centoquaranta
 
 88
-00:03:18,520 --> 00:03:21,400
+00:03:18,697 --> 00:03:21,577
 centimetri, ben il cinquantanove per cento
 
 89
-00:03:21,250 --> 00:03:23,560
+00:03:21,427 --> 00:03:23,737
 del suolo pubblico della città viene sommerso.
 
 90
-00:03:24,490 --> 00:03:26,980
+00:03:24,667 --> 00:03:27,157
 Gli incredibili costi di manutenzione strutturale
 
 91
-00:03:26,830 --> 00:03:28,930
+00:03:27,007 --> 00:03:29,107
 e i disagi quotidiani hanno provocato una
 
 92
-00:03:28,780 --> 00:03:31,180
+00:03:28,957 --> 00:03:31,357
 fuga di massa: la popolazione del centro
 
 93
-00:03:31,030 --> 00:03:33,460
+00:03:31,207 --> 00:03:33,637
 storico è crollata da centosettantacinquemila
 
 94
-00:03:33,310 --> 00:03:37,197
+00:03:33,487 --> 00:03:37,374
 abitanti nel 1951 a meno di cinquantacinquemila
 
 95
-00:03:37,257 --> 00:03:38,350
+00:03:37,434 --> 00:03:38,527
 nel 2016.
 
 96
-00:03:39,060 --> 00:03:42,900
+00:03:39,275 --> 00:03:43,115
 Da centosettantacinquemila a meno di cinquantacinquemila
 
 97
-00:03:42,750 --> 00:03:43,530
+00:03:42,965 --> 00:03:43,745
 residenti.
 
 98
-00:03:43,620 --> 00:03:45,870
+00:03:43,835 --> 00:03:46,085
 La popolazione diminuisce, ma gli oltre
 
 99
-00:03:45,720 --> 00:03:49,020
+00:03:45,935 --> 00:03:49,235
 centomila tronchi piantati nel 1631 sotto
 
 100
-00:03:48,870 --> 00:03:51,750
+00:03:49,085 --> 00:03:51,965
 la Basilica della Salute sono ancora esattamente
 
 101
-00:03:51,600 --> 00:03:54,090
+00:03:51,815 --> 00:03:54,305
 lì, a sorreggere tonnellate di storia.
 
 102
-00:03:54,480 --> 00:03:57,900
+00:03:54,695 --> 00:03:58,115
 Nel 1897 il calcestruzzo armato ha iniziato
 
 103
-00:03:57,750 --> 00:03:59,700
+00:03:57,965 --> 00:03:59,915
 a sostituire i pali di legno nelle grandi
 
 104
-00:03:59,550 --> 00:04:00,690
+00:03:59,765 --> 00:04:00,905
 fondazioni moderne.
 
 105
-00:04:01,140 --> 00:04:03,360
+00:04:01,355 --> 00:04:03,575
 Ma il cemento di oggi riuscirà a resistere
 
 106
-00:04:03,210 --> 00:04:05,100
+00:04:03,425 --> 00:04:05,315
 per oltre quattro secoli come ha fatto il
 
 107
-00:04:04,950 --> 00:04:05,880
+00:04:05,165 --> 00:04:06,095
 legno di Venezia?
 
 108
-00:04:06,240 --> 00:04:08,550
+00:04:06,455 --> 00:04:08,765
 Scrivilo nei commenti e iscriviti al canale
 
 109
-00:04:08,400 --> 00:04:10,350
+00:04:08,615 --> 00:04:10,565
 per non perdere la sfida tra l'ingegneria
 
 110
-00:04:10,200 --> 00:04:11,910
+00:04:10,415 --> 00:04:12,125
 antica e i giganti moderni.
 
