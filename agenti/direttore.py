@@ -72,7 +72,10 @@ def main():
         sys.exit("ERRORE: nessuna analisi dei video virali: il Ricercatore (trend) deve girare prima")
     analisi = json.loads(trend[-1].read_text())
     storico = json.loads(STORICO.read_text()) if STORICO.exists() else []
-    idea = scegli(analisi, storico)
+    # anche i video gia' prodotti a mano contano come fatti
+    gia_prodotti = [{"titolo": json.loads(c.read_text()).get("titolo_lavoro", "")} for c in Path("output").glob("*/copione.json")]
+    gia_prodotti += [{"titolo": json.loads(c.read_text()).get("idea", "")} for c in Path("output").glob("*/ricerca.json")]
+    idea = scegli(analisi, storico + [g for g in gia_prodotti if g["titolo"]])
     if not idea:
         sys.exit("ERRORE: tutte le idee dell'ultima analisi sono gia' state fatte: serve una nuova analisi dei trend")
     nome = f"{slug(idea['titolo_lavoro'])}_{dt.date.today():%m%d}"
