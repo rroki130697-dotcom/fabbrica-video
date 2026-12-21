@@ -1,126 +1,128 @@
 {
-  "titolo": "Venezia, Amsterdam o San Pietroburgo: chi vince sull'acqua?",
-  "descrizione": "Un confronto ingegneristico e storico tra tre celebri città d'acqua: Venezia, Amsterdam e San Pietroburgo. Scopri chi ha gestito meglio il rapporto con le maree e il mare. Dicci la tua nei commenti!",
+  "titolo": "Venezia vs Amsterdam vs San Pietroburgo",
+  "descrizione": "Chi ha costruito la citta' d'acqua perfetta tra Venezia, Amsterdam e San Pietroburgo? Scrivilo nei commenti!",
   "hashtag": [
     "#shorts",
     "#venezia",
     "#amsterdam",
     "#sanpietroburgo",
-    "#ingegneria"
+    "#storia"
   ],
-  "testo_copertina": "Sfida sull'acqua",
+  "testo_copertina": "Venezia o Amsterdam?",
   "gancio": {
-    "voce": "Chi ha vinto davvero la sfida contro le acque in Europa? Tra canali storici e maree, la risposta non è scontata.",
-    "scritta": "Chi ha costruito meglio?",
-    "sotto": "Sfida tra giganti sull'acqua"
+    "voce": "Quale citta' ha vinto la sfida dell'acqua?",
+    "scritta": "Chi ha vinto sull'acqua?",
+    "sotto": "Venezia, Amsterdam o San Pietroburgo?"
   },
   "sfida": {
-    "voce": "Tre città leggendarie si sfidano su tre criteri: altitudine e rischio inondazione, opere di difesa idraulica e tenuta dell'urbanistica nel tempo.",
+    "voce": "Tre citta' fondate sull'acqua. Ecco i tre criteri: abitanti, altitudine e difesa dalle inondazioni.",
     "scritta": "La sfida",
-    "domanda": "Chi domina davvero le acque?",
+    "domanda": "Chi ha gestito meglio l'acqua?",
     "criteri": [
-      "Rischio allagamento",
-      "Difese idrauliche",
-      "Tenuta nel tempo"
+      "abitanti",
+      "altitudine",
+      "difesa"
     ]
   },
   "sfidanti": [
     {
       "nome": "Venezia",
       "wiki": "Venezia",
-      "cerca_immagine": "Venice Grand Canal Italy",
-      "voce": "Venezia è stata capitale per 1100 anni, ma combatte costantemente con l'acqua alta: a quota +140 cm ben il 59% della città finisce allagato. Per proteggere la laguna, nel 2003 sono iniziati i lavori del MOSE.",
+      "cerca_immagine": "Venice canal bridge",
+      "voce": "Partiamo da Venezia, la Serenissima capitale per 1 100 anni.",
       "numeri": [
         {
-          "etichetta": "Marea critica",
-          "valore": "140 cm"
+          "etichetta": "abitanti",
+          "valore": "249 984"
         },
         {
-          "etichetta": "Suolo allagato",
-          "valore": "59%"
+          "etichetta": "altitudine",
+          "valore": "zona 4 sismica"
         },
         {
-          "etichetta": "Avvio MOSE",
-          "valore": "2003"
+          "etichetta": "difesa",
+          "valore": "2003 MOSE"
         }
       ],
       "pro": [
-        "Patrimonio storico unico"
+        "Patrimonio UNESCO",
+        "Potenza navale storica"
       ],
       "contro": [
-        "Vulnerabile all'acqua alta"
+        "Problemi di acqua alta"
       ],
-      "immagine": "output/confronti/venezia_amsterdam_o_san_pietroburgo_chi_ha_costrui/_lavoro/sfidante_1.jpg",
-      "credito": "Ponte di Rialto Venice 1.jpg - kallerna (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Ponte_di_Rialto_Venice_1.jpg"
-    },
-    {
-      "nome": "San Pietroburgo",
-      "wiki": "San Pietroburgo",
-      "cerca_immagine": "Saint Petersburg Neva River",
-      "voce": "San Pietroburgo, fondata nel 1703 sulla foce della Neva, ha dovuto alzare il terreno di oltre 4 metri per resistere alle paludi. Nel 1824 ha subito un'inondazione record di 421 cm, arginata solo nel 2005 con la grande diga.",
-      "numeri": [
-        {
-          "etichetta": "Alluvione record",
-          "valore": "421 cm"
-        },
-        {
-          "etichetta": "Terreno rialzato",
-          "valore": "4 metri"
-        },
-        {
-          "etichetta": "Inaugurazione diga",
-          "valore": "2005"
-        }
-      ],
-      "pro": [
-        "Imponente diga protettiva"
-      ],
-      "contro": [
-        "Inondazioni storiche devastanti"
-      ],
-      "immagine": "output/confronti/venezia_amsterdam_o_san_pietroburgo_chi_ha_costrui/_lavoro/sfidante_2.jpg",
-      "credito": "Санкт-Петербург-новогодняя-.jpg - Simon Kozhin (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D1%8F%D1%8F-.jpg"
+      "immagine": "output/confronti/venezia_amsterdam_o_san_pietroburgo_chi_ha_costrui/_lavoro/sfidante_1.jpg"
     },
     {
       "nome": "Amsterdam",
       "wiki": "Amsterdam",
-      "cerca_immagine": "Amsterdam canals Netherlands",
-      "voce": "Amsterdam sorge a 2 metri sotto il livello del mare, eppure ha trasformato l'acqua in risorsa. Con polder artificiali, canali del XVII secolo e la difesa storica di 42 forti allagabili, prospera dal lontano 1275.",
+      "cerca_immagine": "Amsterdam canals bridge",
+      "voce": "Continuiamo con Amsterdam e i suoi canali del Secolo d'oro.",
       "numeri": [
         {
-          "etichetta": "Livello mare",
-          "valore": "-2 metri"
+          "etichetta": "abitanti",
+          "valore": "921 402"
         },
         {
-          "etichetta": "Forti difensivi",
-          "valore": "42"
+          "etichetta": "altitudine",
+          "valore": "2 metri sotto"
         },
         {
-          "etichetta": "Prime esenzioni",
-          "valore": "1275"
+          "etichetta": "difesa",
+          "valore": "42 forti"
         }
       ],
       "pro": [
-        "Gestione perfetta dei polder"
+        "Cintura di canali UNESCO",
+        "Grande centro rinascimentale"
       ],
       "contro": [
-        "Sotto il livello marino"
+        "Clima umido"
+      ],
+      "immagine": "output/confronti/venezia_amsterdam_o_san_pietroburgo_chi_ha_costrui/_lavoro/sfidante_2.jpg",
+      "credito": "Colorful canal houses at golden hour in Damrak avenue Amsterdam the Netherlands.jpg - Basile Morin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Colorful_canal_houses_at_golden_hour_in_Damrak_avenue_Amsterdam_the_Netherlands.jpg"
+    },
+    {
+      "nome": "San Pietroburgo",
+      "wiki": "San Pietroburgo",
+      "cerca_immagine": "Saint Petersburg Neva river",
+      "voce": "Chiudiamo con San Pietroburgo, fondata da Pietro il Grande.",
+      "numeri": [
+        {
+          "etichetta": "abitanti",
+          "valore": "5 milioni"
+        },
+        {
+          "etichetta": "altitudine",
+          "valore": "175,9 metri"
+        },
+        {
+          "etichetta": "difesa",
+          "valore": "2005 diga"
+        }
+      ],
+      "pro": [
+        "Capitale culturale",
+        "Porto principale"
+      ],
+      "contro": [
+        "Inondazioni disastrose"
       ],
       "immagine": "output/confronti/venezia_amsterdam_o_san_pietroburgo_chi_ha_costrui/_lavoro/sfidante_3.jpg",
-      "credito": "Colorful canal houses at golden hour in Damrak avenue Amsterdam the Netherlands.jpg - Basile Morin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Colorful_canal_houses_at_golden_hour_in_Damrak_avenue_Amsterdam_the_Netherlands.jpg"
+      "credito": "Санкт-Петербург-новогодняя-.jpg - Simon Kozhin (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D1%8F%D1%8F-.jpg"
     }
   ],
   "verdetto": {
     "vincitore": "Amsterdam",
-    "voce": "Vince Amsterdam per la straordinaria gestione del territorio strappato al mare, anche se l'elevata piovosità con 187 giorni di pioggia all'anno rende il clima costantemente umido.",
+    "voce": "Vince Amsterdam per la pianificazione dei canali e la gestione dei polder, pur lottando contro il livello del mare.",
     "punti": [
-      "Ingegneria idraulica dei polder",
-      "Città sotto il livello mare"
+      "Canali UNESCO",
+      "Pianificazione urbana"
     ]
   },
   "domanda": {
-    "voce": "Tu in quale di queste tre città vivresti?",
-    "scritta": "Dove vivresti tra queste tre?"
+    "voce": "Tu in quale di queste tre citta' vivresti?",
+    "scritta": "Tu dove vivresti?"
   },
   "fonti": [
     {
