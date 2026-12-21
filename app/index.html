@@ -141,6 +141,13 @@ main>section{display:none}main>section.on{display:block}
     <div class="campo"><label for="nuovoNome">Nome breve (solo lettere, numeri e _)</label><input id="nuovoNome" placeholder="venezia_tronchi"></div>
     <button class="btn" id="avvia">Avvia la catena</button> <span class="meta" id="esitoAvvio"></span>
   </div>
+  <div class="card" style="margin-bottom:16px;border-top:3px solid #3DDC97">
+    <h3>Nuovo Short a confronto</h3>
+    <p class="meta">Il formato a sfida: gancio a domanda, 3-4 sfidanti con i numeri presi dalle fonti, il favorito che delude per primo, il verdetto e una domanda per i commenti. Lo Short arriva tra le release.</p>
+    <div class="campo"><label for="temaConfronto">Il confronto, come domanda</label><input id="temaConfronto" placeholder="Venezia, Amsterdam o San Pietroburgo: chi ha costruito meglio sull'acqua?"></div>
+    <div class="campo"><label for="sfidantiConfronto">Sfidanti separati da | (vuoto = li sceglie l'AI)</label><input id="sfidantiConfronto" placeholder="Venezia|Amsterdam|San Pietroburgo"></div>
+    <button class="btn" id="avviaConfronto">Crea lo Short</button> <span class="meta" id="esitoConfronto"></span>
+  </div>
   <div class="griglia" id="listaProduzioni"><p class="meta">Caricamento…</p></div>
 </div></section>
 
@@ -454,7 +461,7 @@ const AVATAR = {
   L: { nome: "Nadia",   pelle: 0xf1c7a5, capelli: 0xa0222f, taglio: "caschetto", barba: false, occhiali: false, cuffie: true, cappello: false, abito: "maglia" },
 };
 const AVATAR_PREDEFINITI = { ricercatore: "B", sceneggiatore: "I", controllo_copione: "F", regista: "A", voce: "D", archivista: "E",
-  montatore: "G", shorts: "L", copywriter: "H", controllo_finale: "C", supervisore: "I" };
+  montatore: "G", shorts: "L", confronto: "B", copywriter: "H", controllo_finale: "C", supervisore: "I" };
 const m = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.6, ...o });
 const neon = c => new THREE.MeshBasicMaterial({ color: c });
 function persona(codice, colVestito, seduta) {
@@ -918,6 +925,20 @@ document.getElementById("avvia").addEventListener("click", async () => {
   } catch (e) { out.textContent = "Non avviata: " + e.message; }
 });
 
+document.getElementById("avviaConfronto").addEventListener("click", async () => {
+  const tema = document.getElementById("temaConfronto").value.trim();
+  const sfidanti = document.getElementById("sfidantiConfronto").value.trim();
+  const out = document.getElementById("esitoConfronto");
+  if (!tok()) { out.textContent = "Prima inserisci il codice di accesso nelle Impostazioni."; return; }
+  if (tema.length < 10) { out.textContent = "Scrivi il confronto come domanda."; return; }
+  out.textContent = "Avvio…";
+  try {
+    await gh("/actions/workflows/shorts-confronto.yml/dispatches", { method: "POST", body: JSON.stringify({ ref: "main", inputs: { tema, sfidanti, parole: "190" } }) });
+    out.textContent = "Avviato: lo vedi lavorare nella bolla Montaggio (circa 5 minuti).";
+    setTimeout(aggiornaLavori, 4000);
+  } catch (e) { out.textContent = "Non avviato: " + e.message; }
+});
+
 // ---------- Idee ----------
 async function caricaIdee() {
   const box = document.getElementById("listaIdee");
@@ -1049,6 +1070,7 @@ const COSA_FA = {
   archivista: "Cerca foto e video liberi per ogni inquadratura e li sceglie guardandoli.",
   montatore: "Monta il video: immagini, voce, musica, grafiche e sottotitoli. Lo pubblica nelle release.",
   shorts: "Taglia 3 Shorts verticali dal video, con copertina, titolo, descrizione e hashtag.",
+  confronto: "Crea da zero Shorts a sfida: gancio a domanda, sfidanti con i numeri delle fonti, il favorito che delude per primo, verdetto e domanda per i commenti.",
   copywriter: "Scriverà titolo, descrizione e tag del video lungo (in costruzione).",
   controllo_finale: "Controllerà il video finito e le regole di YouTube prima della pubblicazione (in costruzione)."
 };

@@ -1,0 +1,79 @@
+name: YtB.Vid. -AI Shorts a confronto
+
+on:
+  workflow_dispatch:
+    inputs:
+      tema:
+        description: "Il confronto, come domanda (es. Venezia, Amsterdam o San Pietroburgo: chi ha costruito meglio sull'acqua?)"
+        required: true
+      sfidanti:
+        description: "Sfidanti separati da | (vuoto = li sceglie l'AI)"
+        required: false
+        default: ""
+      parole:
+        description: "Lunghezza della voce in parole (190 = circa 90 secondi)"
+        required: false
+        default: "190"
+
+permissions:
+  contents: write   # pubblica lo Short nelle release e salva l'archivio
+
+jobs:
+  confronto:
+    runs-on: ubuntu-24.04  # ffmpeg 6.1: la stessa versione con cui proviamo in locale
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa strumenti
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install requests pillow vosk
+
+      - name: Modello Vosk italiano (in memoria tra un'esecuzione e l'altra)
+        id: vosk
+        uses: actions/cache@v4
+        with:
+          path: modelli/vosk-it
+          key: vosk-small-it-0.22
+      - name: Scarica il modello Vosk
+        if: steps.vosk.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p modelli && cd modelli
+          curl -sSLf --retry 5 -o vosk.zip https://alphacephei.com/vosk/models/vosk-model-small-it-0.22.zip
+          unzip -q vosk.zip && mv vosk-model-small-it-0.22 vosk-it && rm vosk.zip
+
+      - name: Recupera l'archivio (per riusare la voce gia' fatta)
+        run: bash agenti/archivio.sh scarica
+
+      - name: Crea lo Short a confronto
+        id: crea
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MODELLI_IMMAGINI: ""
+          TEMA: ${{ inputs.tema }}
+          SFIDANTI: ${{ inputs.sfidanti }}
+          PAROLE: ${{ inputs.parole }}
+        run: |
+          NOME=$(python3 -c "import re,os;print(re.sub(r'[^a-z0-9]+','_',os.environ['TEMA'].lower())[:50].strip('_'))")
+          echo "nome=$NOME" >> "$GITHUB_OUTPUT"
+          python agenti/confronto.py --tema "$TEMA" --sfidanti "$SFIDANTI" --parole "$PAROLE" --uscita "$NOME"
+
+      - name: Salva nell'archivio
+        if: always()
+        run: bash agenti/archivio.sh salva "Confronto - ${{ steps.crea.outputs.nome }}" "confronti/${{ steps.crea.outputs.nome }}"
+
+      - name: Pubblica lo Short (release)
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          D="output/confronti/${{ steps.crea.outputs.nome }}"
+          TAG="confronto-${{ steps.crea.outputs.nome }}"
+          TITOLO=$(python3 -c "import json;print(json.load(open('$D/info.json'))['titolo'])")
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Short a confronto: $TITOLO" --notes-file "$D/short.md"
+          gh release upload "$TAG" "$D/short.mp4" "$D/copertina.jpg" "$D/short.md" "$D/info.json" "$D/copione.json" --clobber
