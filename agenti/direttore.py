@@ -52,12 +52,21 @@ def slug(t):
     return "_".join(re.sub(r"[^a-z0-9 ]+", " ", t).split()[:5])[:40]
 
 
+def parole_chiave(t):
+    return {w[:6] for w in re.findall(r"[a-zà-ù]{5,}", t.lower())} - {"perche", "quando", "davve", "segre", "storia", "incre"}
+
+
+def simile(a, b):
+    """Stesso argomento se il titolo e' quasi uguale o se condividono almeno 2 parole importanti."""
+    return SequenceMatcher(None, a.lower(), b.lower()).ratio() >= 0.6 or len(parole_chiave(a) & parole_chiave(b)) >= 2
+
+
 def scegli(analisi, storico):
-    fatti = [s["titolo"].lower() for s in storico]
+    fatti = [s["titolo"] for s in storico if s.get("titolo")]
     idee = sorted(analisi.get("idee", []), key=lambda x: -(x.get("punteggio") or 0))
     for idea in idee:
         titolo = idea.get("titolo_lavoro", "")
-        if titolo and all(SequenceMatcher(None, titolo.lower(), f).ratio() < 0.6 for f in fatti):
+        if titolo and not any(simile(titolo, f) for f in fatti):
             return idea
     return None
 
