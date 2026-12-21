@@ -93,7 +93,16 @@ def chiedi_gemini(istruzioni, richiesta, max_token=8000, cerca_google=False, fon
         corpo["generationConfig"].pop("responseMimeType")  # non compatibile con la ricerca Google
         corpo["tools"] = [{"google_search": {}}]
     ultimo = ""
-    for modello in (GEMINI_MODELLI_RICERCA if cerca_google else GEMINI_MODELLI):
+    modelli = list(GEMINI_MODELLI_RICERCA if cerca_google else GEMINI_MODELLI)
+    # se tutti i modelli sono sovraccarichi (503) si fa un secondo giro dopo una pausa: i picchi durano pochi minuti
+    giri = modelli + ["_pausa"] + modelli
+    for modello in giri:
+        if modello == "_pausa":
+            if not any(c in ultimo for c in ("HTTP 500", "HTTP 502", "HTTP 503", "HTTP 504")):
+                break
+            print("  tutti i modelli sono sovraccarichi: aspetto 3 minuti e faccio un secondo giro")
+            time.sleep(180)
+            continue
         for tentativo in range(3):
             r = requests.post(GEMINI_API.format(modello=modello), params={"key": chiave}, json=corpo, timeout=300)
             if r.status_code == 200:
