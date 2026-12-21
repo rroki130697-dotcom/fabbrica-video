@@ -213,12 +213,15 @@ def immagini(c, cartella):
         candidati, visti = [], set()
         inglese = nome_inglese(s.get("wiki") or s["nome"])
         for q in dict.fromkeys(x for x in (s.get("cerca_immagine"), inglese, s["nome"], f"{inglese} panorama") if x):
-            try:
-                trovati = cerca_wikimedia(q)
-            except Exception as e:
-                print(f"    ricerca '{q}' fallita: {str(e)[:80]}")
-                time.sleep(4)
-                continue
+            trovati = []
+            for prova in range(3):  # Commons a volte risponde vuoto sotto carico: si riprova
+                try:
+                    trovati = cerca_wikimedia(q)
+                except Exception as e:
+                    print(f"    ricerca '{q}' fallita: {str(e)[:80]}")
+                if trovati:
+                    break
+                time.sleep(3 * (prova + 1))
             print(f"    '{q}': {len(trovati)} risultati")
             for x in trovati:
                 if x["url"] not in visti and (x.get("larghezza") or 0) >= (x.get("altezza") or 1) * 0.9:
