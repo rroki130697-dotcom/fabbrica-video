@@ -153,9 +153,12 @@ def scrivi_copione(tema, fonti, parole):
     richiesta = (f"TEMA: {tema}\nSFIDANTI: {', '.join(f['nome'] for f in fonti)}\n"
                  f"Lunghezza totale della voce: circa {parole} parole (tutte le parti insieme).\n\nFORMATO:\n{FORMATO}\n\nFONTI:\n{blocchi}")
     nota = ""
-    for tentativo in range(2):
+    for tentativo in range(3):
         c = chiedi_json(ISTRUZIONI, richiesta + nota, 6000)
         problemi = numeri_non_trovati(c, fonti)
+        n_parole = sum(len(x.get("voce", "").split()) for x in [c.get("gancio", {}), c.get("sfida", {}), *c.get("sfidanti", []), c.get("verdetto", {}), c.get("domanda", {})])
+        if n_parole < parole * 0.75:
+            problemi.append(f"la voce ha solo {n_parole} parole: ne servono circa {parole} (allunga le parti degli sfidanti con fatti dalle fonti)")
         titolo = c.get("titolo", "").lower()
         problemi += [f"titolo con parola acchiappaclic '{v}'" for v in VIETATE if v in titolo]
         if not problemi:
@@ -193,14 +196,31 @@ def scarica_immagine(cand, dest):
     return False
 
 
+def nome_inglese(titolo_it):
+    """Il titolo inglese della pagina Wikipedia: su Wikimedia Commons le foto sono descritte in inglese."""
+    try:
+        d = requests.get("https://it.wikipedia.org/w/api.php", params={"action": "query", "titles": titolo_it, "prop": "langlinks",
+                         "lllang": "en", "redirects": 1, "format": "json"}, headers=UA, timeout=30).json()
+        pg = next(iter(d["query"]["pages"].values()))
+        return (pg.get("langlinks") or [{}])[0].get("*") or titolo_it
+    except Exception:
+        return titolo_it
+
+
 def immagini(c, cartella):
     for k, s in enumerate(c["sfidanti"]):
         dest = cartella / f"sfidante_{k + 1}.jpg"
         candidati, visti = [], set()
-        for q in (s.get("cerca_immagine"), s["nome"], f"{s['nome']} city view"):
-            if not q:
+        inglese = nome_inglese(s.get("wiki") or s["nome"])
+        for q in dict.fromkeys(x for x in (s.get("cerca_immagine"), inglese, s["nome"], f"{inglese} panorama") if x):
+            try:
+                trovati = cerca_wikimedia(q)
+            except Exception as e:
+                print(f"    ricerca '{q}' fallita: {str(e)[:80]}")
+                time.sleep(4)
                 continue
-            for x in cerca_wikimedia(q):
+            print(f"    '{q}': {len(trovati)} risultati")
+            for x in trovati:
                 if x["url"] not in visti and (x.get("larghezza") or 0) >= (x.get("altezza") or 1) * 0.9:
                     visti.add(x["url"])
                     candidati.append(x)
