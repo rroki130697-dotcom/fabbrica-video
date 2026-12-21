@@ -19,6 +19,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 import requests
@@ -51,7 +52,9 @@ Il formato e' una SFIDA tra 3 o 4 sfidanti, costruito per trattenere fino alla f
 5. DOMANDA finale per i commenti, semplice ("Tu dove vivresti?").
 REGOLE FERREE:
 - Usa SOLO fatti e numeri presenti nelle FONTI fornite. Nessun numero inventato o arrotondato in modo diverso.
-- Scrivi i numeri in cifre come nelle fonti (es. 1275, 118, 400).
+- Scrivi i numeri in cifre come nelle fonti, senza spazi (es. 1275, 1100, 118).
+- I 3 numeri della scheda di ogni sfidante devono riguardare i criteri della sfida (non abitanti o meteo se non c'entrano),
+  e devono essere confrontabili tra sfidanti (stessa etichetta quando possibile).
 - Titolo onesto e chiaro con i nomi degli sfidanti: niente parole come maledizione, shock, incredibile, segreto.
 - Nessun contenuto ingannevole: e' un confronto divulgativo, non una classifica ufficiale.
 Rispondi solo con JSON valido."""
@@ -154,30 +157,62 @@ def scrivi_copione(tema, fonti, parole):
 
 
 # ---------- 3) immagini (Wikimedia, scelte guardandole) ----------
+def scarica_immagine(cand, dest):
+    """Prova la versione grande, poi 1280 px, poi l'originale; dice cosa e' andato storto."""
+    url = cand.get("url") or ""
+    prove = [url, re.sub(r"/\d+px-", "/1280px-", url), re.sub(r"/thumb(/.+)/[^/]+$", r"\1", url)]
+    for u in dict.fromkeys(x for x in prove if x):
+        for tentativo in range(3):
+            try:
+                r = requests.get(u, headers=UA, timeout=60)
+            except requests.RequestException as e:
+                print(f"    download fallito ({e.__class__.__name__}) {u[:90]}")
+                break
+            if r.status_code == 429:
+                time.sleep(5 * (tentativo + 1))
+                continue
+            if r.status_code == 200 and len(r.content) > 20000:
+                dest.write_bytes(r.content)
+                try:
+                    Image.open(dest).convert("RGB").save(dest, quality=92)
+                    return True
+                except Exception:
+                    print(f"    file non leggibile {u[:90]}")
+            else:
+                print(f"    HTTP {r.status_code} {u[:90]}")
+            break
+    return False
+
+
 def immagini(c, cartella):
     for k, s in enumerate(c["sfidanti"]):
         dest = cartella / f"sfidante_{k + 1}.jpg"
-        candidati = []
-        for q in (s.get("cerca_immagine"), s["nome"]):
-            if q:
-                candidati += [x for x in cerca_wikimedia(q) if (x.get("larghezza") or 0) >= (x.get("altezza") or 1) * 0.9]
-            if len(candidati) >= 4:
+        candidati, visti = [], set()
+        for q in (s.get("cerca_immagine"), s["nome"], f"{s['nome']} city view"):
+            if not q:
+                continue
+            for x in cerca_wikimedia(q):
+                if x["url"] not in visti and (x.get("larghezza") or 0) >= (x.get("altezza") or 1) * 0.9:
+                    visti.add(x["url"])
+                    candidati.append(x)
+            if len(candidati) >= 6:
                 break
+        print(f"  {s['nome']}: {len(candidati)} immagini trovate")
         scelta, motivo = (scegli_con_gli_occhi({"descrizione": f"Foto iconica e riconoscibile di {s['nome']}", "cerca": s.get("cerca_immagine")},
                                                candidati, s.get("voce", "")[:200]) if candidati else (None, "nessun candidato"))
-        scelta = scelta or (candidati[0] if candidati else None)
-        if scelta:
-            r = requests.get(scelta["url"], headers=UA, timeout=60)
-            if r.status_code == 200:
-                dest.write_bytes(r.content)
-                Image.open(dest).convert("RGB").save(dest, quality=92)
+        ordine = ([scelta] if scelta else []) + [x for x in candidati if x is not scelta]
+        for cand in ordine[:5]:
+            if scarica_immagine(cand, dest):
                 s["immagine"] = str(dest)
-                s["credito"] = f"{scelta.get('titolo')} - {scelta.get('autore')} ({scelta.get('licenza')}) {scelta.get('pagina')}"
-                print(f"  immagine {s['nome']}: {scelta.get('titolo')} [{motivo[:60]}]")
-                continue
-        print(f"  ! nessuna immagine per {s['nome']}: uso una scheda grafica")
-        Image.new("RGB", (1600, 1200), (24, 30, 58)).save(dest)
-        s["immagine"] = str(dest)
+                s["credito"] = f"{cand.get('titolo')} - {cand.get('autore')} ({cand.get('licenza')}) {cand.get('pagina')}"
+                print(f"  immagine {s['nome']}: {cand.get('titolo')} [{(motivo if cand is scelta else 'riserva')[:60]}]")
+                break
+        else:
+            print(f"::warning::Nessuna immagine scaricabile per {s['nome']}: uso una scheda grafica")
+            scheda = Image.new("RGB", (1600, 1200), (24, 30, 58))
+            ImageDraw.Draw(scheda).text((800, 600), s["nome"].upper(), font=font(120), fill=BIANCO, anchor="mm")
+            scheda.save(dest)
+            s["immagine"] = str(dest)
 
 
 # ---------- 4) grafica ----------
@@ -297,8 +332,8 @@ def pannello(sezione, c, cartella, k):
         cornice(d, col)
         immagine = s["immagine"]
         y = scheda_numeri(d, s.get("numeri", []), CARD[3] + 30)
-        y = chips(d, s.get("pro", [])[:2], y, VERDE, "✓")
-        chips(d, s.get("contro", [])[:1], y - 10, ROSSO, "✗")
+        y = chips(d, s.get("pro", [])[:1], y, VERDE, "✓")
+        chips(d, s.get("contro", [])[:1], y - 6, ROSSO, "✗")
     elif tipo == "verdetto":
         corona(d, W - 150, 215)
         titoli(d, "Il verdetto", vincitore["nome"].upper(), None, GIALLO)

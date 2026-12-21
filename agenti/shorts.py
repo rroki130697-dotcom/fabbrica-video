@@ -166,10 +166,13 @@ def sottotitoli_ass(parole, t0, velocita, gancio, destinazione):
             gruppo = []
     if gruppo:
         gruppi.append(gruppo)
-    for g in gruppi:
+    for n, g in enumerate(gruppi):
+        prossimo = gruppi[n + 1][0]["da"] / velocita - t0 if n + 1 < len(gruppi) else None
         for k, p in enumerate(g):
             da = p["da"] / velocita - t0
             a = (g[k + 1]["da"] / velocita - t0) if k + 1 < len(g) else (g[-1]["a"] / velocita - t0 + 0.08)
+            if prossimo is not None:
+                a = min(a, prossimo)  # mai due righe di sottotitoli insieme (si sovrapporrebbero)
             testo = " ".join(("{\\c&H0028C8FF&}" + x["parola"].upper() + "{\\c&H00FFFFFF&}") if j == k else x["parola"].upper()
                              for j, x in enumerate(g))
             righe.append(f"Dialogue: 0,{ass_tempo(da)},{ass_tempo(a)},Sub,,0,0,0,,{{\\pos({W // 2},{int(H * 0.68)})}}{testo}")
