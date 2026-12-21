@@ -1,12 +1,18 @@
 {
   "video": "venezia_4min",
+  "stile": "motion",
+  "luogo": {
+    "nome": "Venezia",
+    "lon": 12.3358,
+    "lat": 45.4371
+  },
   "nota": "Generata dal Regista. fonte: pixabay_video | pixabay_foto | wikimedia | grafica (le grafiche le disegna il Montatore, l'Archivista le salta).",
   "titolo": "Le fondazioni in legno di Venezia",
   "scene": [
     {
       "id": "01-gancio",
-      "capitolo": "La Foresta Sotterranea",
-      "musica": "meraviglia",
+      "capitolo": "La foresta invisibile",
+      "musica": "mistero",
       "riprese": [
         {
           "id": "r001",
@@ -16,343 +22,474 @@
           "alternative": [
             {
               "fonte": "wikimedia",
-              "cerca": "Santa Maria della Salute Venice aerial"
+              "cerca": "Santa Maria della Salute Canaletto"
             },
             {
               "fonte": "pixabay_foto",
-              "cerca": "venice grand canal dome"
+              "cerca": "venice grand canal"
             }
           ],
           "prompt": null,
-          "descrizione": "Veduta aerea cinematografica a volo d'uccello della Basilica di Santa Maria della Salute al sorgere del sole.",
-          "da_frase": "Immagina una basilica imponente con",
+          "descrizione": "Volo aereo maestoso che rivela la Basilica di Santa Maria della Salute e il Canal Grande.",
+          "da_frase": "Immagina una basilica imponente",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Basilica della Salute"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r002",
-          "inquadratura": "DETTAGLIO",
-          "fonte": "pixabay_foto",
-          "cerca": "underwater log post",
-          "alternative": [
-            {
-              "fonte": "pixabay_video",
-              "cerca": "underwater water wood"
-            },
-            {
-              "fonte": "wikimedia",
-              "cerca": "Venetian lagoon wooden pile underwater"
-            }
-          ],
-          "prompt": null,
-          "descrizione": "Primo piano subacqueo del fango della laguna che avvolge la base di un grande tronco di pino scuro.",
-          "da_frase": "pesante migliaia di tonnellate. Ora",
-          "grafica": null,
-          "da_frase_trovata": true
-        },
-        {
-          "id": "r003",
           "inquadratura": "GRAFICA",
           "fonte": "grafica",
           "cerca": "",
           "alternative": [],
           "prompt": null,
-          "descrizione": "Mappa grafica stilizzata dell'arcipelago veneziano con evidenziate le 120 isole.",
-          "da_frase": "Sotto le circa centoventi isole",
+          "descrizione": "Visualizzazione del dato numerico colossale: 100.000 tronchi d'albero sotto la struttura.",
+          "da_frase": "Ora immagina che l'intera",
           "grafica": {
-            "tipo": "mappa",
-            "testo": "120 Isole della Laguna di Venezia"
+            "tipo": "numero",
+            "testo": "100.000 tronchi nel fango"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 100000.0,
+            "prefisso": "> ",
+            "suffisso": "",
+            "etichetta": "Tronchi sotto la Salute"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r003",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Jacopo de Barbari Venice map",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Venice bird eye view historical"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "venice lagoon map"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Antica veduta a volo d'uccello delle centoventi isole della Serenissima.",
+          "da_frase": "Sotto le circa centoventi isole",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "120 isole lagunari"
+              }
+            ]
           },
           "da_frase_trovata": true
         },
         {
           "id": "r004",
-          "inquadratura": "RICOSTRUZIONE",
-          "fonte": "ricostruzione",
-          "cerca": "",
-          "alternative": [],
-          "prompt": "Cinematic side cross-section cutaway photography of Venice soil, showing dense underground forest of oak and larch timber piles hammered into muddy seabed under historic stone buildings, hyperrealistic, dramatic underground side lighting, 16:9, no text",
-          "descrizione": "Spettacolare spaccato 3D del sottosuolo veneziano che rivela la fitta foresta di tronchi conficcati nel fango.",
-          "da_frase": "si nasconde una foresta sotterranea",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "wooden piles water",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "wood poles river"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Venice wooden piling foundation"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Primo piano sull'acqua torbida che lambisce antichi tronchi di palificata intrisi d'acqua.",
+          "da_frase": "spinta a forza nel terreno",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Tronchi sommersi"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r005",
-          "inquadratura": "ARCHIVIO",
-          "fonte": "wikimedia",
-          "cerca": "Jacopo de Barbari map Venice",
-          "alternative": [
-            {
-              "fonte": "wikimedia",
-              "cerca": "Canaletto view of Venice lagoon"
-            },
-            {
-              "fonte": "pixabay_foto",
-              "cerca": "venice antique map"
-            }
-          ],
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
           "prompt": null,
-          "descrizione": "Dettaglio dell'incisione rinascimentale di Jacopo de' Barbari del 1500 raffigurante le fondamenta di Venezia.",
+          "descrizione": "Testo a schermo interrogativo sul mistero del mancato sprofondamento.",
           "da_frase": "Ma come fa una città",
-          "grafica": null,
+          "grafica": {
+            "tipo": "confronto",
+            "testo": "Come non sprofonda Venezia?"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Come non sprofonda la città?"
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r006",
-          "inquadratura": "PANORAMICA",
-          "fonte": "pixabay_video",
-          "cerca": "venice lagoon sunset",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "wood texture underwater",
           "alternative": [
             {
               "fonte": "pixabay_video",
-              "cerca": "venice canal low angle"
+              "cerca": "rotten wood water"
             },
             {
               "fonte": "wikimedia",
-              "cerca": "Venice lagoon view sunset"
+              "cerca": "Submerged wood preservation"
             }
           ],
           "prompt": null,
-          "descrizione": "Ampia panoramica dei canali di Venezia al tramonto con le rifrazioni dell'acqua sui basamenti delle case.",
+          "descrizione": "Macro sul legno secolare intriso di limo e fango della laguna senza tracce di marcescenza.",
           "da_frase": "E soprattutto, com'è possibile che",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Legno intatto"
+              }
+            ]
+          },
           "da_frase_trovata": true
         }
       ]
     },
     {
       "id": "02-luogo-comune",
-      "capitolo": "Il Mito del Legno",
-      "musica": "mistero",
+      "capitolo": "Il segreto anaerobico",
+      "musica": "meraviglia",
       "riprese": [
         {
           "id": "r007",
-          "inquadratura": "DETTAGLIO",
-          "fonte": "pixabay_video",
-          "cerca": "rotting wood macro",
-          "alternative": [
-            {
-              "fonte": "pixabay_foto",
-              "cerca": "decayed wood log"
-            },
-            {
-              "fonte": "wikimedia",
-              "cerca": "Rotted timber close up"
-            }
-          ],
-          "prompt": null,
-          "descrizione": "Macro spinta sulle crepe e sulla superficie sgretolata di un pezzo di legno marcio esposto al sole.",
-          "da_frase": "La risposta che quasi tutti",
-          "grafica": null,
-          "da_frase_trovata": true
-        },
-        {
-          "id": "r008",
           "inquadratura": "GRAFICA",
           "fonte": "grafica",
           "cerca": "",
           "alternative": [],
           "prompt": null,
-          "descrizione": "Grafica di confronto tra degradazione all'aria e preservazione anaerobica in ambiente subacqueo.",
-          "da_frase": "Si crede comunemente che il",
+          "descrizione": "Frase ad effetto che smonta il luogo comune diffuso sul legno e l'acqua.",
+          "da_frase": "La risposta che quasi tutti",
           "grafica": {
             "tipo": "confronto",
-            "testo": "Aria + Ossigeno = Decomposizione | Fango Anaerobico = Conservazione"
+            "testo": "Mito sfatato: legno e acqua"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "La convinzione del tutto errata"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r008",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "decaying wood fungi",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "rotten wood texture"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Wood rot bracket fungus"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Legno marcescente all'aria aperta attaccato da colonie di muffe e funghi.",
+          "da_frase": "Si crede comunemente che il",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Decomposizione aerea"
+              }
+            ]
           },
           "da_frase_trovata": true
         },
         {
           "id": "r009",
-          "inquadratura": "PANORAMICA",
-          "fonte": "pixabay_video",
-          "cerca": "venice lagoon water aerial",
-          "alternative": [
-            {
-              "fonte": "pixabay_foto",
-              "cerca": "venice sea water"
-            },
-            {
-              "fonte": "wikimedia",
-              "cerca": "Venetian lagoon waters"
-            }
-          ],
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
           "prompt": null,
-          "descrizione": "Panoramica aerea radente sulla superficie tranquilla e torbida dell'acqua lagunare.",
+          "descrizione": "Documento di principio ingegneristico che evidenzia il fattore critico dell'ossigeno.",
           "da_frase": "Ma in ingegneria la realtà",
-          "grafica": null,
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Regola aurea della conservazione"
+          },
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "Principio Idraulico",
+            "titolo": "Conservazione del Legno Sommerso",
+            "testo": "Il legno non marcisce perché è immerso nell'acqua.",
+            "evidenzia": "non marcisce"
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r010",
-          "inquadratura": "ARCHIVIO",
-          "fonte": "wikimedia",
-          "cerca": "Canaletto View of the Grand Canal",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "venice water level canal",
           "alternative": [
             {
               "fonte": "wikimedia",
-              "cerca": "Gardi Venice canal painting"
+              "cerca": "Venice canal tide high water"
             },
             {
               "fonte": "pixabay_foto",
-              "cerca": "old venice painting"
+              "cerca": "venice tide water steps"
             }
           ],
           "prompt": null,
-          "descrizione": "Dipinto del Canaletto che mostra le palificate a fior d'acqua lungo il Canal Grande.",
-          "da_frase": "Il legno non marcisce perché",
+          "descrizione": "La linea di bagnasciuga lungo i gradini e le pareti dei canali veneziani.",
+          "da_frase": "Il vero deterioramento rapido avviene",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Alternanza secco-umido"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r011",
-          "inquadratura": "RICOSTRUZIONE",
-          "fonte": "ricostruzione",
-          "cerca": "",
-          "alternative": [],
-          "prompt": "Macro photo of deep dark underwater lagoon silt seabed, completely sealed oxygen-free mud layer surrounding smooth ancient oak wooden piles, highly detailed, realistic underwater particles, soft moody blue underwater lighting, 16:9, no text",
-          "descrizione": "Ricostruzione cinematografica dell'ambiente privo di ossigeno nel fango profondo della laguna.",
-          "da_frase": "Il vero deterioramento rapido avviene",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "wood fungus macro",
+          "alternative": [
+            {
+              "fonte": "pixabay_video",
+              "cerca": "bark beetles wood"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Serpula lacrymans dry rot"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio ravvicinato di funghi parassiti che consumano la cellulosa in presenza di ossigeno.",
+          "da_frase": "Sopra il pelo dell'acqua, dove",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Azione dell'ossigeno"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r012",
-          "inquadratura": "DETTAGLIO",
-          "fonte": "pixabay_foto",
-          "cerca": "ancient wood texture",
-          "alternative": [
-            {
-              "fonte": "pixabay_video",
-              "cerca": "old wood grain texture"
-            },
-            {
-              "fonte": "wikimedia",
-              "cerca": "Petrified wood sample"
-            }
-          ],
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
           "prompt": null,
-          "descrizione": "Dettaglio ravvicinato delle venature integre e mineralizzate di un tronco di larice conservatosi per secoli.",
-          "da_frase": "Sopra il pelo dell'acqua, dove",
-          "grafica": null,
+          "descrizione": "Schema a sezioni che illustra la zona anaerobica sul fondale fangoso privo di aria.",
+          "da_frase": "Ma nel fondale della laguna,",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Fondale lagunare: assenza di O2"
+          },
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "Ambiente Anaerobico",
+            "titolo": "Barriera Naturale nel Fondale",
+            "testo": "Nel fondale della laguna i tronchi si conservano quasi intatti per secoli.",
+            "evidenzia": "costantemente sottratti all'aria"
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r013",
-          "inquadratura": "PANORAMICA",
-          "fonte": "pixabay_video",
-          "cerca": "venice water surface",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Venice canal Giovanni Bellini",
           "alternative": [
             {
-              "fonte": "pixabay_video",
-              "cerca": "venice boat waves"
+              "fonte": "wikimedia",
+              "cerca": "Vittore Carpaccio Venice lagoon"
             },
             {
-              "fonte": "wikimedia",
-              "cerca": "Venice tide waters"
+              "fonte": "pixabay_foto",
+              "cerca": "venice canal foundations"
             }
           ],
           "prompt": null,
-          "descrizione": "Inquadratura a pelo d'acqua dei muri in pietra d'Istria sommersi dai flutti della marea.",
-          "da_frase": "Ma nel fondale della laguna,",
+          "descrizione": "Dipinto rinascimentale con le basi dei palazzi veneziani emergenti dalle acque lagunari.",
+          "da_frase": "quei tronchi si conservano quasi",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Secoli di intattezza"
+              }
+            ]
+          },
           "da_frase_trovata": true
         }
       ]
     },
     {
       "id": "03-come-funziona",
-      "capitolo": "Fisica delle Fondazioni",
-      "musica": "tensione",
+      "capitolo": "Fisica della palificata",
+      "musica": "epico",
       "riprese": [
         {
           "id": "r014",
-          "inquadratura": "PANORAMICA",
+          "inquadratura": "DETTAGLIO",
           "fonte": "pixabay_video",
-          "cerca": "venice lagoon mud",
+          "cerca": "mud puddle water splash",
           "alternative": [
             {
               "fonte": "pixabay_foto",
-              "cerca": "marshland mud water"
+              "cerca": "wet mud texture"
             },
             {
               "fonte": "wikimedia",
-              "cerca": "Venetian lagoon bare soil"
+              "cerca": "Venetian lagoon mud flat"
             }
           ],
           "prompt": null,
-          "descrizione": "Panoramica lenta sulle barene e sui fondali melmosi affioranti durante la bassa marea.",
+          "descrizione": "Consistenza melmosa e soffice della caranto e del fango di laguna.",
           "da_frase": "Ma qui c'è un problema.",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Limo di laguna"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r015",
-          "inquadratura": "DETTAGLIO",
-          "fonte": "pixabay_foto",
-          "cerca": "mud clay texture",
-          "alternative": [
-            {
-              "fonte": "pixabay_video",
-              "cerca": "wet mud splash"
-            },
-            {
-              "fonte": "wikimedia",
-              "cerca": "Clay soil sample"
-            }
-          ],
-          "prompt": null,
-          "descrizione": "Inquadratura ravvicinata e tattile della consistenza molle del fango superficiale lagunare.",
-          "da_frase": "Il terreno della laguna è",
-          "grafica": null,
-          "da_frase_trovata": true
-        },
-        {
-          "id": "r016",
           "inquadratura": "GRAFICA",
           "fonte": "grafica",
           "cerca": "",
           "alternative": [],
           "prompt": null,
-          "descrizione": "Schema ingegneristico dinamico che illustra il carico verticale, la resistenza di punta e l'attrito laterale.",
-          "da_frase": "Come fa un semplice palo",
+          "descrizione": "Schema tecnico che introduce le forze fisiche in gioco nella palificata lagunare.",
+          "da_frase": "Guarda questo schema animato.",
           "grafica": {
             "tipo": "schema",
-            "testo": "Forze in Gioco: Carico Verticale vs Attrito Laterale + Resistenza di Punta"
+            "testo": "Distribuzione del carico sui pali"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "La fisica della palificata"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r016",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "pine wood logs stacked",
+          "alternative": [
+            {
+              "fonte": "pixabay_video",
+              "cerca": "timber oak logs"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Larix decidua timber"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Tronchi di larice e quercia accatastati pronti per essere conficcati nel terreno.",
+          "da_frase": "I costruttori utilizzavano pali ricavati",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Larice e rovere"
+              }
+            ]
           },
           "da_frase_trovata": true
         },
         {
           "id": "r017",
-          "inquadratura": "ARCHIVIO",
-          "fonte": "wikimedia",
-          "cerca": "Vittore Carpaccio Venice",
-          "alternative": [
-            {
-              "fonte": "wikimedia",
-              "cerca": "Gentile Bellini Venice miracle"
-            },
-            {
-              "fonte": "pixabay_foto",
-              "cerca": "vintage venice wood engraving"
-            }
-          ],
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
           "prompt": null,
-          "descrizione": "Incisione storica che raffigura gli antichi maestri marangoni intenti a preparare i tronchi di quercia.",
-          "da_frase": "Guarda questo schema animato.",
-          "grafica": null,
+          "descrizione": "Grafica dimensionale del diametro della punta del palo: tra 10 e 20 centimetri.",
+          "da_frase": "con un diametro tra dieci",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "Diametro punta: 10 - 20 cm"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 20.0,
+            "prefisso": "Fino a ",
+            "suffisso": " cm",
+            "etichetta": "Diametro del palo"
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r018",
-          "inquadratura": "RICOSTRUZIONE",
-          "fonte": "ricostruzione",
-          "cerca": "",
-          "alternative": [],
-          "prompt": "Cinematic historical reconstruction of prehistoric workers driving sharp wooden piles into marshy shoreline soil, bronze age tools, dramatic sunset illumination, photorealistic, 16:9, no text",
-          "descrizione": "Ricostruzione storica dettagliata della palificazione preistorica lungo le sponde della palude.",
-          "da_frase": "I costruttori utilizzavano pali ricavati",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Prehistoric pile dwellings Alps",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Palafitte Lake Ledro"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "stilt house wooden"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Reperti archeologici e incisioni di palafitte preistoriche montate su tronchi appuntiti.",
+          "da_frase": "Questa tecnica ha origine fin",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Origini palafitticole"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
@@ -362,94 +499,135 @@
           "cerca": "",
           "alternative": [],
           "prompt": null,
-          "descrizione": "Schema stratigrafico con i diversi strati di terreno: fango molle, sabbia e lo strato duro di caranto.",
-          "da_frase": "Questa tecnica ha origine fin",
+          "descrizione": "Schema ingegneristico che mostra i due vettori di forza per la trasmissione del carico verticale.",
+          "da_frase": "Quando il palo viene piantato",
           "grafica": {
             "tipo": "schema",
-            "testo": "Stratigrafia: Fango (Molle) -> Sabbia -> Caranto (Argilla Compattata)"
+            "testo": "2 forze: punta + attrito laterale"
+          },
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "Ingegneria Geotecnica",
+            "titolo": "Ripartizione del Carico",
+            "testo": "Il palo trasmette il carico verticale dell'edificio in due modi combinati.",
+            "evidenzia": "resistenza di punta"
           },
           "da_frase_trovata": true
         },
         {
           "id": "r020",
-          "inquadratura": "RICOSTRUZIONE",
-          "fonte": "ricostruzione",
-          "cerca": "",
-          "alternative": [],
-          "prompt": "Underwater close-up photo of a sharp wooden pile tip embedded deep inside dense light gray clay soil called Caranto, high contrast underwater light, photorealistic, 8k, 16:9, no text",
-          "descrizione": "Ricostruzione iperrealistica della punta del palo di legno conficcata nello strato di argilla hard-packed chiamato caranto.",
-          "da_frase": "Quando il palo viene piantato",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "pile driving hammer",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Pile driver machine historical"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "wooden stake ground"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Punta del tronco che penetra con violenza gli strati profondi e compatti di suolo duro (caranto).",
+          "da_frase": "Il primo è la resistenza",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Punta su caranto"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r021",
-          "inquadratura": "PANORAMICA",
-          "fonte": "pixabay_video",
-          "cerca": "venice palace waterfront",
-          "alternative": [
-            {
-              "fonte": "pixabay_foto",
-              "cerca": "venice stone facade"
-            },
-            {
-              "fonte": "wikimedia",
-              "cerca": "Palazzo Ducale Venice canal"
-            }
-          ],
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
           "prompt": null,
-          "descrizione": "Panoramica maestosa dalla base in pietra d'Istria verso la cima della facciata di un palazzo veneziano.",
-          "da_frase": "Il primo è la resistenza",
-          "grafica": null,
+          "descrizione": "Diagramma delle forze d'attrito lungo il fusto del palo immerso nella fanghiglia.",
+          "da_frase": "Il secondo è l'attrito",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Attrito laterale su tutta la superficie"
+          },
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "Attrito Meccanico",
+            "titolo": "Presa Continua nel Limo",
+            "testo": "La superficie del tronco sfrega contro il fango denso circondante.",
+            "evidenzia": "presa meccanica formidabile"
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r022",
-          "inquadratura": "DETTAGLIO",
+          "inquadratura": "PANORAMICA",
           "fonte": "pixabay_foto",
-          "cerca": "wooden pile water line",
+          "cerca": "venice grand canal palace",
           "alternative": [
             {
-              "fonte": "pixabay_video",
-              "cerca": "wood post water waves"
+              "fonte": "wikimedia",
+              "cerca": "Palazzo Ducale Venice canal"
             },
             {
-              "fonte": "wikimedia",
-              "cerca": "Briccola Venice detail"
+              "fonte": "pixabay_video",
+              "cerca": "venice palace facade water"
             }
           ],
           "prompt": null,
-          "descrizione": "Dettaglio ravvicinato del punto di contatto tra la palificata di legno e l'acqua salmastra del canale.",
-          "da_frase": "Il secondo è l'attrito laterale:",
+          "descrizione": "I grandi palazzi marmorei di Venezia saldamente stabili sull'acqua grazie alle palificate.",
+          "da_frase": "impedisce al palazzo di scivolare",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Stabilità secolare"
+              }
+            ]
+          },
           "da_frase_trovata": true
         }
       ]
     },
     {
       "id": "04-colpo-di-scena",
-      "capitolo": "La Maledizione della Salute",
-      "musica": "epico",
+      "capitolo": "Il voto e la tragedia",
+      "musica": "tensione",
       "riprese": [
         {
           "id": "r023",
-          "inquadratura": "PANORAMICA",
-          "fonte": "pixabay_video",
-          "cerca": "venice fog sea",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Canaletto Santa Maria della Salute",
           "alternative": [
             {
-              "fonte": "pixabay_foto",
-              "cerca": "venice misty morning"
+              "fonte": "wikimedia",
+              "cerca": "Francesco Guardi Santa Maria della Salute"
             },
             {
-              "fonte": "wikimedia",
-              "cerca": "Santa Maria della Salute fog"
+              "fonte": "pixabay_foto",
+              "cerca": "salute church venice"
             }
           ],
           "prompt": null,
-          "descrizione": "Inquadratura panoramica suggestiva e nebbiosa della silhouette della Basilica della Salute.",
+          "descrizione": "Celebre veduta della Basilica della Salute a Venezia di Canaletto.",
           "da_frase": "Eppure, dietro una delle più",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Canaletto - La Salute"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
@@ -459,11 +637,22 @@
           "cerca": "",
           "alternative": [],
           "prompt": null,
-          "descrizione": "Grafica di impatto visivo con la cifra drammatica delle vittime della peste a Venezia nel 1630.",
+          "descrizione": "Mappa cronologica che evidenzia l'anno 1630 a Venezia durante l'epidemia di peste.",
           "da_frase": "Tra il 1630 e il",
           "grafica": {
-            "tipo": "numero",
-            "testo": "1630-1631: 80.000 Vittime della Peste a Venezia"
+            "tipo": "linea_tempo",
+            "testo": "1630-1631: Peste a Venezia"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1630",
+            "citta": [
+              {
+                "nome": "Venezia",
+                "lon": 12.3358,
+                "lat": 45.4371
+              }
+            ]
           },
           "da_frase_trovata": true
         },
@@ -471,54 +660,80 @@
           "id": "r025",
           "inquadratura": "ARCHIVIO",
           "fonte": "wikimedia",
-          "cerca": "Peste Venezia 1630",
+          "cerca": "Plague in Venice 1630 painting",
           "alternative": [
             {
               "fonte": "wikimedia",
-              "cerca": "Plague doctor Venice historical print"
+              "cerca": "Lazzaretto Vecchio Venice plague"
             },
             {
-              "fonte": "pixabay_foto",
-              "cerca": "old historical painting plague"
+              "fonte": "wikimedia",
+              "cerca": "Zandomeneghi plague Venice"
             }
           ],
           "prompt": null,
-          "descrizione": "Dipinto d'epoca seicentesco che ritrae la tragedia della peste e il dolore della cittadinanza veneziana.",
-          "da_frase": "Per chiedere la fine della",
+          "descrizione": "Rappresentazione storica drammatica delle vittime dell'epidemia di peste a Venezia.",
+          "da_frase": "un'epidemia devastante di peste",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Peste del 1630"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r026",
-          "inquadratura": "DETTAGLIO",
-          "fonte": "pixabay_foto",
-          "cerca": "architectural compass blueprint",
-          "alternative": [
-            {
-              "fonte": "pixabay_video",
-              "cerca": "old paper blueprint draw"
-            },
-            {
-              "fonte": "wikimedia",
-              "cerca": "Longhena architectural plan Salute"
-            }
-          ],
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
           "prompt": null,
-          "descrizione": "Primo piano di un compasso d'epoca posato sulle planimetrie originali a inchiostro della chiesa.",
-          "da_frase": "Nel 1631 venne scelto il",
-          "grafica": null,
+          "descrizione": "Conteggio drammatico delle vittime registrate durante l'epidemia veneziana.",
+          "da_frase": "uccise tra quarantacinquemila e ottantamila",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "Fino a 80.000 vittime"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 80000.0,
+            "prefisso": "Fino a ",
+            "suffisso": "",
+            "etichetta": "Vittime della peste"
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r027",
-          "inquadratura": "RICOSTRUZIONE",
-          "fonte": "ricostruzione",
-          "cerca": "",
-          "alternative": [],
-          "prompt": "Cinematic historical portrait of Doge Nicolò Contarini in golden velvet robes laying the ceremonial first marble foundation stone along Venice Grand Canal in 1631, realistic direct sunlight, 16:9, no text",
-          "descrizione": "Ricostruzione cinematografica del Doge Contarini vestito con gli abiti cerimoniali mentre posa la prima pietra.",
-          "da_frase": "Il doge Nicolò Contarini pose",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Baldassarre Longhena portrait",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Baldassare Longhena architecture"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Santa Maria della Salute plan Longhena"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Ritratto e incisioni progettuali del giovane architetto Baldassare Longhena.",
+          "da_frase": "Nel 1631 venne scelto il",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Baldassare Longhena"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
@@ -528,157 +743,234 @@
           "cerca": "",
           "alternative": [],
           "prompt": null,
-          "descrizione": "Grafica con conteggio animato a rilievo fino al numero di pali impiegati per la Basilica.",
-          "da_frase": "destinata a poggiare su oltre",
+          "descrizione": "Data storica della posa della prima pietra a Venezia.",
+          "da_frase": "Il doge Nicolò Contarini pose",
           "grafica": {
-            "tipo": "numero",
-            "testo": "110.657 Tronchi d'Albero Piantati"
+            "tipo": "linea_tempo",
+            "testo": "1631: Posa prima pietra"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1631",
+            "citta": [
+              {
+                "nome": "Venezia",
+                "lon": 12.3358,
+                "lat": 45.4371
+              }
+            ]
           },
           "da_frase_trovata": true
         },
         {
           "id": "r029",
-          "inquadratura": "DETTAGLIO",
-          "fonte": "pixabay_video",
-          "cerca": "candle flame dark",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Nicolo Contarini doge portrait",
           "alternative": [
             {
-              "fonte": "pixabay_foto",
-              "cerca": "candle blow out smoke"
+              "fonte": "wikimedia",
+              "cerca": "Doge Nicolo Contarini"
             },
             {
               "fonte": "wikimedia",
-              "cerca": "Vanitas painting 17th century"
+              "cerca": "Doge of Venice Correr museum"
             }
           ],
           "prompt": null,
-          "descrizione": "Primo piano drammatico di una candela che si spegne improvvisamente lasciando una scia di fumo nell'oscurità.",
+          "descrizione": "Ritratto ufficiale del doge Nicolò Contarini nel suo abito dogale.",
           "da_frase": "Ma il giorno dopo la",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Doge N. Contarini"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r030",
-          "inquadratura": "RICOSTRUZIONE",
-          "fonte": "ricostruzione",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
           "cerca": "",
           "alternative": [],
-          "prompt": "A massive 17th-century construction site of Santa Maria della Salute basilica in Venice, huge wooden pile drivers, scaffolding, stone transport barges on water, overcast sky, photorealistic atmospheric painting style, 16:9, no text",
-          "descrizione": "Ricostruzione del titanico cantiere seicentesco della chiesa tra argani in legno e chiatte cariche di pali.",
+          "prompt": null,
+          "descrizione": "Documento che registra la morte del doge e la durata titanica dei lavori della Basilica.",
           "da_frase": "E il dramma non finì",
-          "grafica": null,
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1631-1687: Oltre cinquant'anni"
+          },
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "Archivio di Stato",
+            "titolo": "La Fabbrica della Salute",
+            "testo": "L'architetto Longhena morì nel 1682 senza mai vedere la sua basilica completata.",
+            "evidenzia": "oltre cinquant'anni di lavori"
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r031",
           "inquadratura": "ARCHIVIO",
           "fonte": "wikimedia",
-          "cerca": "Baldassare Longhena Salute",
+          "cerca": "Santa Maria della Salute engraving 17th century",
           "alternative": [
             {
               "fonte": "wikimedia",
-              "cerca": "Santa Maria della Salute engraving 17th century"
+              "cerca": "Luca Carlevarijs Santa Maria della Salute"
             },
             {
               "fonte": "pixabay_foto",
-              "cerca": "antique portrait man 17th century"
+              "cerca": "salute venice dome"
             }
           ],
           "prompt": null,
-          "descrizione": "Incisione d'epoca raffigurante il ritratto del celebre architetto veneziano Baldassare Longhena in tarda età.",
-          "da_frase": "lo stesso architetto Longhena morì",
+          "descrizione": "Stampa seicentesca dell'inaugurazione e benedizione solenne della basilica.",
+          "da_frase": "senza mai vedere la sua",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Consacrazione 1687"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r032",
-          "inquadratura": "PANORAMICA",
-          "fonte": "pixabay_foto",
-          "cerca": "santa maria della salute venice",
-          "alternative": [
-            {
-              "fonte": "pixabay_video",
-              "cerca": "venice salute canal wide"
-            },
-            {
-              "fonte": "wikimedia",
-              "cerca": "Santa Maria della Salute Grand Canal view"
-            }
-          ],
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
           "prompt": null,
-          "descrizione": "Panoramica maestosa a pieno campo della Basilica completata che si riflette sulle acque del Canal Grande.",
-          "da_frase": "senza mai vedere la sua",
-          "grafica": null,
+          "descrizione": "Data conclusiva della solenne benedizione del tempio longheniano.",
+          "da_frase": "completata e benedetta nel 1687.",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1687: Consacrazione finale"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1687",
+            "citta": [
+              {
+                "nome": "Venezia",
+                "lon": 12.3358,
+                "lat": 45.4371
+              }
+            ]
+          },
           "da_frase_trovata": true
         }
       ]
     },
     {
       "id": "05-italia",
-      "capitolo": "La Minaccia del Mare",
+      "capitolo": "L'assedio delle maree",
       "musica": "tensione",
       "riprese": [
         {
           "id": "r033",
           "inquadratura": "PANORAMICA",
           "fonte": "pixabay_video",
-          "cerca": "venice aerial view",
+          "cerca": "venice canal gondola",
           "alternative": [
             {
               "fonte": "pixabay_foto",
-              "cerca": "venice rooftops aerial"
+              "cerca": "venice canals aerial"
             },
             {
               "fonte": "wikimedia",
-              "cerca": "Venice bird eye view panorama"
+              "cerca": "Canal Grande Venice panorama"
             }
           ],
           "prompt": null,
-          "descrizione": "Ripresa aerea spettacolare ad alta quota dei tetti Rossi e dei canali intrecciati della città moderna.",
+          "descrizione": "Navigazione lungo i canali minori tra ponti e palificazioni storiche a pelo d'acqua.",
           "da_frase": "E oggi? Come sta tenendo",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Canali veneziani"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r034",
-          "inquadratura": "DETTAGLIO",
-          "fonte": "pixabay_foto",
-          "cerca": "venice water stone wall",
-          "alternative": [
-            {
-              "fonte": "pixabay_video",
-              "cerca": "canal stone wall underwater"
-            },
-            {
-              "fonte": "wikimedia",
-              "cerca": "Istrian stone foundation Venice"
-            }
-          ],
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
           "prompt": null,
-          "descrizione": "Dettaglio ravvicinato dei blocchi di pietra d'Istria intaccati dai molluschi marini lungo il livello della marea.",
+          "descrizione": "Mappa delle rotte e canali interni che collegano la rete delle 120 isole.",
           "da_frase": "Venezia poggia ancora su circa",
-          "grafica": null,
+          "grafica": {
+            "tipo": "mappa",
+            "testo": "Rete idrografica lagunare"
+          },
+          "motion": {
+            "tipo": "collegamenti",
+            "citta": [
+              {
+                "nome": "San Marco",
+                "lon": 12.3397,
+                "lat": 45.4342
+              },
+              {
+                "nome": "Rialto",
+                "lon": 12.3359,
+                "lat": 45.4381
+              },
+              {
+                "nome": "Giudecca",
+                "lon": 12.3318,
+                "lat": 45.4258
+              },
+              {
+                "nome": "Murano",
+                "lon": 12.3565,
+                "lat": 45.4589
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r035",
-          "inquadratura": "PANORAMICA",
+          "inquadratura": "DETTAGLIO",
           "fonte": "pixabay_video",
-          "cerca": "venice flooded st mark square",
+          "cerca": "venice high water flooded",
           "alternative": [
             {
               "fonte": "pixabay_foto",
-              "cerca": "acqua alta venice flooded"
+              "cerca": "venice acqua alta"
             },
             {
               "fonte": "wikimedia",
-              "cerca": "Acqua alta St Mark Square flooded"
+              "cerca": "Acqua alta Piazza San Marco"
             }
           ],
           "prompt": null,
-          "descrizione": "Panoramica drammatica di Piazza San Marco completamente allagata dall'acqua alta.",
-          "da_frase": "Ma le fondamenta storiche devono",
+          "descrizione": "L'acqua salsa che risale dalle caditoie e allaga i marciapiedi di piazza San Marco.",
+          "da_frase": "La soglia di attenzione per",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Acqua alta a +80cm"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
@@ -688,196 +980,274 @@
           "cerca": "",
           "alternative": [],
           "prompt": null,
-          "descrizione": "Grafica di confronto che mostra la percentuale di suolo allagato al salire della marea.",
-          "da_frase": "La combinazione di subsidenza ed",
+          "descrizione": "Rappresentazione grafica della percentuale di città sommersa con marea eccezionale.",
+          "da_frase": "Ma quando la marea raggiunge",
           "grafica": {
-            "tipo": "confronto",
-            "testo": "+80 cm: Livello Soglia | +140 cm: 59% del Suolo Pubblico Sommerso"
+            "tipo": "numero",
+            "testo": "59% del suolo sommerso a +140cm"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 59.0,
+            "prefisso": "",
+            "suffisso": "%",
+            "etichetta": "Città allagata a +140cm"
           },
           "da_frase_trovata": true
         },
         {
           "id": "r037",
-          "inquadratura": "DETTAGLIO",
-          "fonte": "pixabay_video",
-          "cerca": "flooded doorway venice",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_foto",
+          "cerca": "venice flood st marks",
           "alternative": [
             {
-              "fonte": "pixabay_foto",
-              "cerca": "water splash venice door"
+              "fonte": "pixabay_video",
+              "cerca": "venice st mark square flood"
             },
             {
               "fonte": "wikimedia",
-              "cerca": "Venice water level doorway"
+              "cerca": "Flooding in Venice November 2019"
             }
           ],
           "prompt": null,
-          "descrizione": "Primo piano dell'acqua della laguna che guzza ed entra oltre le paratie dei portoni dei palazzi.",
-          "da_frase": "Ma quando la marea raggiunge",
+          "descrizione": "Piazza San Marco trasformata in uno specchio d'acqua con pedane mobili sommerse.",
+          "da_frase": "il cinquantanove per cento del",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Piazza San Marco"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r038",
-          "inquadratura": "ARCHIVIO",
-          "fonte": "wikimedia",
-          "cerca": "Venice old photo 1950",
-          "alternative": [
-            {
-              "fonte": "wikimedia",
-              "cerca": "Venice crowd vintage photograph"
-            },
-            {
-              "fonte": "pixabay_foto",
-              "cerca": "old black white photo city"
-            }
-          ],
-          "prompt": null,
-          "descrizione": "Fotografia storica in bianco e nero degli anni '50 raffigurante le callette veneziane gremite di residenti.",
-          "da_frase": "Gli incredibili costi di manutenzione",
-          "grafica": null,
-          "da_frase_trovata": true
-        },
-        {
-          "id": "r039",
           "inquadratura": "GRAFICA",
           "fonte": "grafica",
           "cerca": "",
           "alternative": [],
           "prompt": null,
-          "descrizione": "Linea del tempo animata che illustra il crollo della popolazione dal 1951 al 2016.",
-          "da_frase": "hanno provocato una fuga di",
+          "descrizione": "Grafico sull'inesorabile declino demografico del centro storico veneziano.",
+          "da_frase": "Gli incredibili costi di manutenzione",
           "grafica": {
-            "tipo": "linea_tempo",
-            "testo": "Abitanti Centro Storico: 1951 (175.000) -> 2016 (55.000)"
+            "tipo": "confronto",
+            "testo": "1951: 175.000 vs 2016: 55.000"
+          },
+          "motion": {
+            "tipo": "grafico",
+            "punti": [
+              [
+                1951,
+                175000
+              ],
+              [
+                2016,
+                55000
+              ]
+            ],
+            "etichetta": "Popolazione centro storico"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r039",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "venice empty alley",
+          "alternative": [
+            {
+              "fonte": "pixabay_video",
+              "cerca": "venice narrow canal quiet"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Calle veneziana empty"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Una calle veneziana silenziosa e priva di residenti, simbolo dello spopolamento urbano.",
+          "da_frase": "la popolazione del centro storico",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Spopolamento urbano"
+              }
+            ]
           },
           "da_frase_trovata": true
         },
         {
           "id": "r040",
-          "inquadratura": "PANORAMICA",
-          "fonte": "pixabay_video",
-          "cerca": "empty venice alleyway",
-          "alternative": [
-            {
-              "fonte": "pixabay_foto",
-              "cerca": "quiet venice canal night"
-            },
-            {
-              "fonte": "wikimedia",
-              "cerca": "Silent Venice canal photo"
-            }
-          ],
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
           "prompt": null,
-          "descrizione": "Slow pan lungo una calle veneziana completamente deserta e silenziosa nel tardo pomeriggio.",
-          "da_frase": "la popolazione del centro storico",
-          "grafica": null,
+          "descrizione": "Dato finale sul minimo demografico toccato nel 2016.",
+          "da_frase": "a meno di cinquantacinquemila nel",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "Popolazione nel 2016: < 55.000"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 55000.0,
+            "prefisso": "< ",
+            "suffisso": "",
+            "etichetta": "Residenti nel 2016"
+          },
           "da_frase_trovata": true
         }
       ]
     },
     {
       "id": "06-finale",
-      "capitolo": "Legno contro Cemento",
-      "musica": "epico",
+      "capitolo": "Il test del tempo",
+      "musica": "calmo",
       "riprese": [
         {
           "id": "r041",
-          "inquadratura": "GRAFICA",
-          "fonte": "grafica",
-          "cerca": "",
-          "alternative": [],
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "venice salute sunset",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Santa Maria della Salute sunset Canaletto"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "venice sunset canal"
+            }
+          ],
           "prompt": null,
-          "descrizione": "Grafica con numero d'impatto sul totale dei secoli di durata della palificata storica.",
-          "da_frase": "Da centosettantacinquemila a meno",
-          "grafica": {
-            "tipo": "numero",
-            "testo": "400+ Anni di Resistenza Ininterrotta"
+          "descrizione": "Tramonto cinematografico con la sagoma della Basilica della Salute che domina la laguna.",
+          "da_frase": "Da centosettantacinquemila a meno di",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Basilica al tramonto"
+              }
+            ]
           },
           "da_frase_trovata": true
         },
         {
           "id": "r042",
-          "inquadratura": "DETTAGLIO",
-          "fonte": "pixabay_foto",
-          "cerca": "submerged ancient timber",
-          "alternative": [
-            {
-              "fonte": "pixabay_video",
-              "cerca": "old wood underwater"
-            },
-            {
-              "fonte": "wikimedia",
-              "cerca": "Venetian wooden pile underwater section"
-            }
-          ],
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
           "prompt": null,
-          "descrizione": "Macro nitida del legno di larice di quasi quattro secoli fa, perfettamente rigido e solido sott'acqua.",
-          "da_frase": "La popolazione diminuisce, ma gli",
-          "grafica": null,
+          "descrizione": "Datazione storica della posa dei pali sotto la Basilica della Salute.",
+          "da_frase": "ma gli oltre centomila tronchi",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "Pali piantati nel 1631"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1631",
+            "citta": [
+              {
+                "nome": "Venezia",
+                "lon": 12.3358,
+                "lat": 45.4371
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r043",
-          "inquadratura": "ARCHIVIO",
-          "fonte": "wikimedia",
-          "cerca": "Early reinforced concrete bridge construction",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "reinforced concrete construction",
           "alternative": [
             {
-              "fonte": "wikimedia",
-              "cerca": "19th century concrete foundation building"
+              "fonte": "pixabay_video",
+              "cerca": "concrete pouring bridge"
             },
             {
-              "fonte": "pixabay_foto",
-              "cerca": "vintage industrial construction photo"
+              "fonte": "wikimedia",
+              "cerca": "Hennebique reinforced concrete"
             }
           ],
           "prompt": null,
-          "descrizione": "Foto d'epoca di fine Ottocento con i primi cantieri che utilizzavano le gettate in calcestruzzo armato.",
+          "descrizione": "Calcestruzzo armato moderno con barre d'acciaio a vista per fondazioni.",
           "da_frase": "Nel 1897 il calcestruzzo armato",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Calcestruzzo armato"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r044",
-          "inquadratura": "DETTAGLIO",
-          "fonte": "pixabay_video",
-          "cerca": "concrete rebar foundation",
-          "alternative": [
-            {
-              "fonte": "pixabay_foto",
-              "cerca": "reinforced concrete steel"
-            },
-            {
-              "fonte": "wikimedia",
-              "cerca": "Reinforced concrete pile foundation"
-            }
-          ],
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
           "prompt": null,
-          "descrizione": "Inquadratura dettagliata di armature in acciaio e colate di cemento armato in un cantiere navale o di ingegneria moderna.",
-          "da_frase": "Ma il cemento di oggi",
-          "grafica": null,
+          "descrizione": "Data di svolta dell'ingegneria delle fondazioni col calcestruzzo moderno.",
+          "da_frase": "ha iniziato a sostituire i",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1897: Avvento del cemento"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1897",
+            "citta": [
+              {
+                "nome": "Venezia",
+                "lon": 12.3358,
+                "lat": 45.4371
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
           "id": "r045",
-          "inquadratura": "PANORAMICA",
-          "fonte": "pixabay_video",
-          "cerca": "venice salute sunset drone",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Bernardo Bellotto Venice Grand Canal",
           "alternative": [
             {
-              "fonte": "pixabay_foto",
-              "cerca": "venice silhouette sunset"
+              "fonte": "wikimedia",
+              "cerca": "Canaletto Punta della Dogana"
             },
             {
-              "fonte": "wikimedia",
-              "cerca": "Santa Maria della Salute at sunset"
+              "fonte": "pixabay_foto",
+              "cerca": "venice historical buildings"
             }
           ],
           "prompt": null,
-          "descrizione": "Spettacolare panoramica aerea al tramonto con la Basilica della Salute in primo piano e l'intera laguna sullo sfondo.",
-          "da_frase": "resistere per oltre quattro secoli",
+          "descrizione": "Veduta senza tempo di Bernardo Bellotto che celebra la grandezza eterna di Venezia.",
+          "da_frase": "Ma il cemento di oggi",
           "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Bernardo Bellotto"
+              }
+            ]
+          },
           "da_frase_trovata": true
         },
         {
@@ -887,11 +1257,15 @@
           "cerca": "",
           "alternative": [],
           "prompt": null,
-          "descrizione": "Grafica finale con la chiamata all'azione per commentare e iscriversi al canale YouTube.",
+          "descrizione": "Call to action finale sul confronto tra ingegneria moderna e antica.",
           "da_frase": "Scrivilo nei commenti e iscriviti",
           "grafica": {
-            "tipo": "schema",
-            "testo": "Cosa Ne Pensi? Lascia un Commento & Iscriviti per Altri Video"
+            "tipo": "confronto",
+            "testo": "Legno antico vs Cemento moderno"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Resisterà quattro secoli il cemento?"
           },
           "da_frase_trovata": true
         }
