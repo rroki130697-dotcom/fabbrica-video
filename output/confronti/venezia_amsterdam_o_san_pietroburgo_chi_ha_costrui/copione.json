@@ -1,5 +1,5 @@
 {
-  "titolo": "Venezia vs Amsterdam vs San Pietroburgo",
+  "titolo": "Venezia, Amsterdam o San Pietroburgo: chi ha vinto?",
   "descrizione": "Chi ha costruito la citta' d'acqua perfetta tra Venezia, Amsterdam e San Pietroburgo? Scrivilo nei commenti!",
   "hashtag": [
     "#shorts",
@@ -8,120 +8,108 @@
     "#sanpietroburgo",
     "#storia"
   ],
-  "testo_copertina": "Venezia o Amsterdam?",
+  "testo_copertina": "Citta' sull'acqua",
   "gancio": {
-    "voce": "Quale citta' ha vinto la sfida dell'acqua?",
-    "scritta": "Chi ha vinto sull'acqua?",
-    "sotto": "Venezia, Amsterdam o San Pietroburgo?"
+    "voce": "Chi ha domato meglio l'acqua tra Venezia, Amsterdam e San Pietroburgo?",
+    "scritta": "Chi ha vinto?",
+    "sotto": "La sfida delle citta' d'acqua"
   },
   "sfida": {
-    "voce": "Tre citta' fondate sull'acqua. Ecco i tre criteri: abitanti, altitudine e difesa dalle inondazioni.",
+    "voce": "Tre capitali nate sull'acqua a confronto su tre criteri: eta', quota sul mare e protezione dalle piene.",
     "scritta": "La sfida",
-    "domanda": "Chi ha gestito meglio l'acqua?",
+    "domanda": "Quale citta' ha la difesa migliore?",
     "criteri": [
-      "abitanti",
-      "altitudine",
-      "difesa"
+      "Anni di storia",
+      "Quota sul mare",
+      "Barriere antiallagamento"
     ]
   },
   "sfidanti": [
     {
       "nome": "Venezia",
       "wiki": "Venezia",
-      "cerca_immagine": "Venice canal bridge",
-      "voce": "Partiamo da Venezia, la Serenissima capitale per 1 100 anni.",
+      "cerca_immagine": "Venice canal aerial view",
+      "voce": "Partiamo da Venezia. Ha alle spalle ben 1 100 anni di storia come capitale della Serenissima, sorge a livello del mare e combatte le maree con il sistema MOSE avviato nel 2003. Un capolavoro unico, ma fragile contro le acque alte.",
       "numeri": [
         {
-          "etichetta": "abitanti",
-          "valore": "249 984"
+          "etichetta": "Storia",
+          "valore": "1 100 anni"
         },
         {
-          "etichetta": "altitudine",
-          "valore": "zona 4 sismica"
-        },
-        {
-          "etichetta": "difesa",
-          "valore": "2003 MOSE"
+          "etichetta": "Barriera",
+          "valore": "MOSE 2003"
         }
       ],
       "pro": [
         "Patrimonio UNESCO",
-        "Potenza navale storica"
+        "Storia millenaria"
       ],
       "contro": [
-        "Problemi di acqua alta"
+        "Problema acqua alta"
       ],
-      "immagine": "output/confronti/venezia_amsterdam_o_san_pietroburgo_chi_ha_costrui/_lavoro/sfidante_1.jpg"
+      "immagine": "output/confronti/venezia_amsterdam_o_san_pietroburgo_chi_ha_costrui/_lavoro/sfidante_1.jpg",
+      "credito": "Saint Mark's Campanile and Palazzo Ducale, Venice, September 2017 -2.jpg - Martin Falbisoner (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Saint_Mark%27s_Campanile_and_Palazzo_Ducale,_Venice,_September_2017_-2.jpg"
     },
     {
       "nome": "Amsterdam",
       "wiki": "Amsterdam",
-      "cerca_immagine": "Amsterdam canals bridge",
-      "voce": "Continuiamo con Amsterdam e i suoi canali del Secolo d'oro.",
+      "cerca_immagine": "Amsterdam canals drone",
+      "voce": "Passiamo ad Amsterdam. Nata nel XIII secolo, si trova a 2 metri sotto il livello del mare e sfrutta grandi polder artificiali e canali concentrici del Secolo d'oro. Una gestione geniale del territorio, ma profondamente vulnerabile.",
       "numeri": [
         {
-          "etichetta": "abitanti",
-          "valore": "921 402"
-        },
-        {
-          "etichetta": "altitudine",
-          "valore": "2 metri sotto"
-        },
-        {
-          "etichetta": "difesa",
-          "valore": "42 forti"
+          "etichetta": "Quota",
+          "valore": "-2 metri"
         }
       ],
       "pro": [
-        "Cintura di canali UNESCO",
-        "Grande centro rinascimentale"
+        "Canali rinascimentali",
+        "Pianificazione urbana"
       ],
       "contro": [
-        "Clima umido"
+        "Sotto livello mare"
       ],
-      "immagine": "output/confronti/venezia_amsterdam_o_san_pietroburgo_chi_ha_costrui/_lavoro/sfidante_2.jpg",
-      "credito": "Colorful canal houses at golden hour in Damrak avenue Amsterdam the Netherlands.jpg - Basile Morin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Colorful_canal_houses_at_golden_hour_in_Damrak_avenue_Amsterdam_the_Netherlands.jpg"
+      "immagine": "output/confronti/venezia_amsterdam_o_san_pietroburgo_chi_ha_costrui/_lavoro/sfidante_2.jpg"
     },
     {
       "nome": "San Pietroburgo",
       "wiki": "San Pietroburgo",
-      "cerca_immagine": "Saint Petersburg Neva river",
-      "voce": "Chiudiamo con San Pietroburgo, fondata da Pietro il Grande.",
+      "cerca_immagine": "Saint Petersburg canals",
+      "voce": "Chiudiamo con San Pietroburgo. Fondata nel 1703 da Pietro il Grande, sorge in gran parte sotto i 4 metri sul livello del mare e si affida alla diga inaugurata nel 2005 per prevenire le disastrose inondazioni del Baltico.",
       "numeri": [
         {
-          "etichetta": "abitanti",
-          "valore": "5 milioni"
+          "etichetta": "Storia",
+          "valore": "1703"
         },
         {
-          "etichetta": "altitudine",
-          "valore": "175,9 metri"
+          "etichetta": "Quota",
+          "valore": "4 metri"
         },
         {
-          "etichetta": "difesa",
-          "valore": "2005 diga"
+          "etichetta": "Barriera",
+          "valore": "Diga 2005"
         }
       ],
       "pro": [
         "Capitale culturale",
-        "Porto principale"
+        "Imponente diga"
       ],
       "contro": [
-        "Inondazioni disastrose"
+        "Inondazioni storiche"
       ],
       "immagine": "output/confronti/venezia_amsterdam_o_san_pietroburgo_chi_ha_costrui/_lavoro/sfidante_3.jpg",
-      "credito": "Санкт-Петербург-новогодняя-.jpg - Simon Kozhin (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D1%8F%D1%8F-.jpg"
+      "credito": "Peter & Paul fortress in SPB 03.jpg - Florstein (Telegram:WikiPhoto.Space) (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Peter_%26_Paul_fortress_in_SPB_03.jpg"
     }
   ],
   "verdetto": {
-    "vincitore": "Amsterdam",
-    "voce": "Vince Amsterdam per la pianificazione dei canali e la gestione dei polder, pur lottando contro il livello del mare.",
+    "vincitore": "Venezia",
+    "voce": "Vince Venezia. Pur con i problemi legati all'acqua alta, la sua storia millenaria e il MOSE restano l'esempio piu' affascinante di sfida vinta contro la laguna.",
     "punti": [
-      "Canali UNESCO",
-      "Pianificazione urbana"
+      "Millenaria storia di dominio",
+      "Sistema MOSE attivo"
     ]
   },
   "domanda": {
-    "voce": "Tu in quale di queste tre citta' vivresti?",
+    "voce": "Tu in quale di queste tre citta' vorresti vivere?",
     "scritta": "Tu dove vivresti?"
   },
   "fonti": [

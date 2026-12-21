@@ -1,399 +1,904 @@
 {
   "parole": [
     {
-      "parola": "Quale",
-      "da": 0.031,
-      "a": 0.27
-    },
-    {
-      "parola": "citta'",
-      "da": 0.27,
-      "a": 0.66
+      "parola": "Chi",
+      "da": 0.0,
+      "a": 0.09
     },
     {
       "parola": "ha",
-      "da": 0.66,
-      "a": 0.69
+      "da": 0.09,
+      "a": 0.18
     },
     {
-      "parola": "vinto",
-      "da": 0.69,
-      "a": 1.02
+      "parola": "domato",
+      "da": 0.18,
+      "a": 0.57
     },
     {
-      "parola": "la",
-      "da": 1.02,
-      "a": 1.11
+      "parola": "meglio",
+      "da": 0.57,
+      "a": 0.99
     },
     {
-      "parola": "sfida",
-      "da": 1.11,
-      "a": 1.5
+      "parola": "l'acqua",
+      "da": 0.99,
+      "a": 1.44
     },
     {
-      "parola": "dell'acqua?",
-      "da": 1.5,
-      "a": 2.1
-    },
-    {
-      "parola": "Tre",
-      "da": 2.46,
-      "a": 2.7
-    },
-    {
-      "parola": "citta'",
-      "da": 2.7,
-      "a": 3.09
-    },
-    {
-      "parola": "fondate",
-      "da": 3.12,
-      "a": 3.57
-    },
-    {
-      "parola": "sull'acqua.",
-      "da": 3.57,
-      "a": 4.17
-    },
-    {
-      "parola": "Ecco",
-      "da": 4.53,
-      "a": 4.74
-    },
-    {
-      "parola": "i",
-      "da": 4.74,
-      "a": 4.77
-    },
-    {
-      "parola": "tre",
-      "da": 4.77,
-      "a": 4.92
-    },
-    {
-      "parola": "criteri:",
-      "da": 4.92,
-      "a": 5.37
-    },
-    {
-      "parola": "abitanti,",
-      "da": 5.79,
-      "a": 6.51
-    },
-    {
-      "parola": "altitudine",
-      "da": 6.72,
-      "a": 7.44
-    },
-    {
-      "parola": "e",
-      "da": 7.59,
-      "a": 7.71
-    },
-    {
-      "parola": "difesa",
-      "da": 7.71,
-      "a": 8.07
-    },
-    {
-      "parola": "dalle",
-      "da": 8.07,
-      "a": 8.28
-    },
-    {
-      "parola": "inondazioni.",
-      "da": 8.28,
-      "a": 8.91
-    },
-    {
-      "parola": "Partiamo",
-      "da": 9.54,
-      "a": 9.9
-    },
-    {
-      "parola": "da",
-      "da": 9.9,
-      "a": 9.96
+      "parola": "tra",
+      "da": 1.44,
+      "a": 1.65
     },
     {
       "parola": "Venezia,",
-      "da": 9.96,
-      "a": 10.53
-    },
-    {
-      "parola": "la",
-      "da": 10.62,
-      "a": 10.77
-    },
-    {
-      "parola": "Serenissima",
-      "da": 10.77,
-      "a": 11.4
-    },
-    {
-      "parola": "capitale",
-      "da": 11.4,
-      "a": 11.85
-    },
-    {
-      "parola": "per",
-      "da": 11.85,
-      "a": 12.031
-    },
-    {
-      "parola": "1",
-      "da": 12.031,
-      "a": 12.421
-    },
-    {
-      "parola": "100",
-      "da": 12.421,
-      "a": 12.81
-    },
-    {
-      "parola": "anni.",
-      "da": 12.81,
-      "a": 13.14
-    },
-    {
-      "parola": "Continuiamo",
-      "da": 13.65,
-      "a": 14.22
-    },
-    {
-      "parola": "con",
-      "da": 14.22,
-      "a": 14.37
+      "da": 1.664,
+      "a": 2.37
     },
     {
       "parola": "Amsterdam",
-      "da": 14.37,
-      "a": 14.88
+      "da": 2.43,
+      "a": 3.06
     },
     {
       "parola": "e",
-      "da": 14.94,
-      "a": 15.0
-    },
-    {
-      "parola": "i",
-      "da": 15.0,
-      "a": 15.06
-    },
-    {
-      "parola": "suoi",
-      "da": 15.06,
-      "a": 15.27
-    },
-    {
-      "parola": "canali",
-      "da": 15.27,
-      "a": 15.57
-    },
-    {
-      "parola": "del",
-      "da": 15.57,
-      "a": 15.72
-    },
-    {
-      "parola": "Secolo",
-      "da": 15.72,
-      "a": 16.02
-    },
-    {
-      "parola": "d'oro.",
-      "da": 16.02,
-      "a": 16.35
-    },
-    {
-      "parola": "Chiudiamo",
-      "da": 16.86,
-      "a": 17.4
-    },
-    {
-      "parola": "con",
-      "da": 17.43,
-      "a": 17.67
+      "da": 3.12,
+      "a": 3.18
     },
     {
       "parola": "San",
-      "da": 17.67,
-      "a": 17.94
+      "da": 3.18,
+      "a": 3.36
     },
     {
-      "parola": "Pietroburgo,",
-      "da": 17.94,
-      "a": 18.63
+      "parola": "Pietroburgo?",
+      "da": 3.36,
+      "a": 4.05
     },
     {
-      "parola": "fondata",
-      "da": 18.78,
-      "a": 19.23
+      "parola": "Tre",
+      "da": 4.35,
+      "a": 4.56
     },
     {
-      "parola": "da",
-      "da": 19.23,
-      "a": 19.35
+      "parola": "capitali",
+      "da": 4.56,
+      "a": 4.98
     },
     {
-      "parola": "Pietro",
-      "da": 19.35,
-      "a": 19.71
+      "parola": "nate",
+      "da": 4.98,
+      "a": 5.19
     },
     {
-      "parola": "il",
-      "da": 19.71,
-      "a": 19.77
+      "parola": "sull'acqua",
+      "da": 5.19,
+      "a": 5.76
     },
     {
-      "parola": "Grande.",
-      "da": 19.77,
-      "a": 20.16
+      "parola": "a",
+      "da": 5.82,
+      "a": 5.88
     },
     {
-      "parola": "Vince",
-      "da": 20.79,
-      "a": 21.12
+      "parola": "confronto",
+      "da": 5.88,
+      "a": 6.42
     },
     {
-      "parola": "Amsterdam",
-      "da": 21.139,
-      "a": 21.69
-    },
-    {
-      "parola": "per",
-      "da": 21.78,
-      "a": 21.96
-    },
-    {
-      "parola": "la",
-      "da": 21.96,
-      "a": 22.08
-    },
-    {
-      "parola": "pianificazione",
-      "da": 22.08,
-      "a": 22.8
-    },
-    {
-      "parola": "dei",
-      "da": 22.8,
-      "a": 22.89
-    },
-    {
-      "parola": "canali",
-      "da": 22.89,
-      "a": 23.28
-    },
-    {
-      "parola": "e",
-      "da": 23.28,
-      "a": 23.34
-    },
-    {
-      "parola": "la",
-      "da": 23.34,
-      "a": 23.46
-    },
-    {
-      "parola": "gestione",
-      "da": 23.46,
-      "a": 23.85
-    },
-    {
-      "parola": "dei",
-      "da": 23.85,
-      "a": 24.0
-    },
-    {
-      "parola": "polder,",
-      "da": 24.0,
-      "a": 24.42
-    },
-    {
-      "parola": "pur",
-      "da": 24.69,
-      "a": 24.87
-    },
-    {
-      "parola": "lottando",
-      "da": 24.87,
-      "a": 25.38
-    },
-    {
-      "parola": "contro",
-      "da": 25.38,
-      "a": 25.65
-    },
-    {
-      "parola": "il",
-      "da": 25.65,
-      "a": 25.71
-    },
-    {
-      "parola": "livello",
-      "da": 25.71,
-      "a": 25.98
-    },
-    {
-      "parola": "del",
-      "da": 25.98,
-      "a": 26.13
-    },
-    {
-      "parola": "mare.",
-      "da": 26.13,
-      "a": 26.46
-    },
-    {
-      "parola": "Tu",
-      "da": 27.0,
-      "a": 27.18
-    },
-    {
-      "parola": "in",
-      "da": 27.18,
-      "a": 27.27
-    },
-    {
-      "parola": "quale",
-      "da": 27.27,
-      "a": 27.48
-    },
-    {
-      "parola": "di",
-      "da": 27.48,
-      "a": 27.57
-    },
-    {
-      "parola": "queste",
-      "da": 27.57,
-      "a": 27.81
+      "parola": "su",
+      "da": 6.42,
+      "a": 6.6
     },
     {
       "parola": "tre",
-      "da": 27.81,
-      "a": 27.96
+      "da": 6.66,
+      "a": 6.984
+    },
+    {
+      "parola": "criteri:",
+      "da": 7.02,
+      "a": 7.59
+    },
+    {
+      "parola": "eta',",
+      "da": 7.95,
+      "a": 8.31
+    },
+    {
+      "parola": "quota",
+      "da": 8.58,
+      "a": 8.85
+    },
+    {
+      "parola": "sul",
+      "da": 8.85,
+      "a": 9.03
+    },
+    {
+      "parola": "mare",
+      "da": 9.03,
+      "a": 9.33
+    },
+    {
+      "parola": "e",
+      "da": 9.51,
+      "a": 9.6
+    },
+    {
+      "parola": "protezione",
+      "da": 9.6,
+      "a": 10.08
+    },
+    {
+      "parola": "dalle",
+      "da": 10.08,
+      "a": 10.29
+    },
+    {
+      "parola": "piene.",
+      "da": 10.29,
+      "a": 10.59
+    },
+    {
+      "parola": "Partiamo",
+      "da": 11.28,
+      "a": 11.64
+    },
+    {
+      "parola": "da",
+      "da": 11.64,
+      "a": 11.73
+    },
+    {
+      "parola": "Venezia.",
+      "da": 11.73,
+      "a": 12.21
+    },
+    {
+      "parola": "Ha",
+      "da": 12.21,
+      "a": 12.375
+    },
+    {
+      "parola": "alle",
+      "da": 12.54,
+      "a": 12.78
+    },
+    {
+      "parola": "spalle",
+      "da": 12.78,
+      "a": 13.08
+    },
+    {
+      "parola": "ben",
+      "da": 13.08,
+      "a": 13.32
+    },
+    {
+      "parola": "1",
+      "da": 13.35,
+      "a": 13.845
+    },
+    {
+      "parola": "100",
+      "da": 13.845,
+      "a": 14.34
+    },
+    {
+      "parola": "anni",
+      "da": 14.34,
+      "a": 14.64
+    },
+    {
+      "parola": "di",
+      "da": 14.64,
+      "a": 14.73
+    },
+    {
+      "parola": "storia",
+      "da": 14.73,
+      "a": 15.27
+    },
+    {
+      "parola": "come",
+      "da": 15.27,
+      "a": 15.45
+    },
+    {
+      "parola": "capitale",
+      "da": 15.45,
+      "a": 15.87
+    },
+    {
+      "parola": "della",
+      "da": 15.87,
+      "a": 16.05
+    },
+    {
+      "parola": "Serenissima,",
+      "da": 16.05,
+      "a": 16.8
+    },
+    {
+      "parola": "sorge",
+      "da": 17.04,
+      "a": 17.4
+    },
+    {
+      "parola": "a",
+      "da": 17.4,
+      "a": 17.43
+    },
+    {
+      "parola": "livello",
+      "da": 17.43,
+      "a": 17.73
+    },
+    {
+      "parola": "del",
+      "da": 17.73,
+      "a": 17.88
+    },
+    {
+      "parola": "mare",
+      "da": 17.88,
+      "a": 18.21
+    },
+    {
+      "parola": "e",
+      "da": 18.21,
+      "a": 18.27
+    },
+    {
+      "parola": "combatte",
+      "da": 18.273,
+      "a": 18.72
+    },
+    {
+      "parola": "le",
+      "da": 18.725,
+      "a": 18.87
+    },
+    {
+      "parola": "maree",
+      "da": 18.87,
+      "a": 19.218
+    },
+    {
+      "parola": "con",
+      "da": 19.254,
+      "a": 19.44
+    },
+    {
+      "parola": "il",
+      "da": 19.44,
+      "a": 19.53
+    },
+    {
+      "parola": "sistema",
+      "da": 19.53,
+      "a": 19.89
+    },
+    {
+      "parola": "MOSE",
+      "da": 19.89,
+      "a": 20.16
+    },
+    {
+      "parola": "avviato",
+      "da": 20.25,
+      "a": 20.64
+    },
+    {
+      "parola": "nel",
+      "da": 20.64,
+      "a": 20.79
+    },
+    {
+      "parola": "2003.",
+      "da": 20.79,
+      "a": 21.33
+    },
+    {
+      "parola": "Un",
+      "da": 21.69,
+      "a": 21.9
+    },
+    {
+      "parola": "capolavoro",
+      "da": 21.9,
+      "a": 22.59
+    },
+    {
+      "parola": "unico,",
+      "da": 22.59,
+      "a": 23.13
+    },
+    {
+      "parola": "ma",
+      "da": 23.19,
+      "a": 23.43
+    },
+    {
+      "parola": "fragile",
+      "da": 23.43,
+      "a": 24.06
+    },
+    {
+      "parola": "contro",
+      "da": 24.09,
+      "a": 24.42
+    },
+    {
+      "parola": "le",
+      "da": 24.42,
+      "a": 24.51
+    },
+    {
+      "parola": "acque",
+      "da": 24.51,
+      "a": 24.78
+    },
+    {
+      "parola": "alte.",
+      "da": 24.78,
+      "a": 25.14
+    },
+    {
+      "parola": "Passiamo",
+      "da": 25.8,
+      "a": 26.16
+    },
+    {
+      "parola": "ad",
+      "da": 26.16,
+      "a": 26.22
+    },
+    {
+      "parola": "Amsterdam.",
+      "da": 26.22,
+      "a": 26.79
+    },
+    {
+      "parola": "Nata",
+      "da": 27.06,
+      "a": 27.33
+    },
+    {
+      "parola": "nel",
+      "da": 27.33,
+      "a": 27.48
+    },
+    {
+      "parola": "XIII",
+      "da": 27.48,
+      "a": 28.08
+    },
+    {
+      "parola": "secolo,",
+      "da": 28.08,
+      "a": 28.47
+    },
+    {
+      "parola": "si",
+      "da": 28.47,
+      "a": 28.59
+    },
+    {
+      "parola": "trova",
+      "da": 28.59,
+      "a": 28.83
+    },
+    {
+      "parola": "a",
+      "da": 28.83,
+      "a": 28.86
+    },
+    {
+      "parola": "2",
+      "da": 28.86,
+      "a": 29.16
+    },
+    {
+      "parola": "metri",
+      "da": 29.16,
+      "a": 29.52
+    },
+    {
+      "parola": "sotto",
+      "da": 29.52,
+      "a": 29.94
+    },
+    {
+      "parola": "il",
+      "da": 29.94,
+      "a": 30.0
+    },
+    {
+      "parola": "livello",
+      "da": 30.0,
+      "a": 30.33
+    },
+    {
+      "parola": "del",
+      "da": 30.33,
+      "a": 30.48
+    },
+    {
+      "parola": "mare",
+      "da": 30.48,
+      "a": 30.81
+    },
+    {
+      "parola": "e",
+      "da": 30.96,
+      "a": 31.08
+    },
+    {
+      "parola": "sfrutta",
+      "da": 31.08,
+      "a": 31.47
+    },
+    {
+      "parola": "grandi",
+      "da": 31.47,
+      "a": 31.95
+    },
+    {
+      "parola": "polder",
+      "da": 31.95,
+      "a": 32.34
+    },
+    {
+      "parola": "artificiali",
+      "da": 32.346,
+      "a": 33.03
+    },
+    {
+      "parola": "e",
+      "da": 33.03,
+      "a": 33.09
+    },
+    {
+      "parola": "canali",
+      "da": 33.09,
+      "a": 33.42
+    },
+    {
+      "parola": "concentrici",
+      "da": 33.42,
+      "a": 34.11
+    },
+    {
+      "parola": "del",
+      "da": 34.11,
+      "a": 34.26
+    },
+    {
+      "parola": "Secolo",
+      "da": 34.26,
+      "a": 34.65
+    },
+    {
+      "parola": "d'oro.",
+      "da": 34.65,
+      "a": 34.98
+    },
+    {
+      "parola": "Una",
+      "da": 35.31,
+      "a": 35.52
+    },
+    {
+      "parola": "gestione",
+      "da": 35.52,
+      "a": 35.904
+    },
+    {
+      "parola": "geniale",
+      "da": 35.91,
+      "a": 36.78
+    },
+    {
+      "parola": "del",
+      "da": 36.81,
+      "a": 37.02
+    },
+    {
+      "parola": "territorio,",
+      "da": 37.02,
+      "a": 37.77
+    },
+    {
+      "parola": "ma",
+      "da": 38.01,
+      "a": 38.19
+    },
+    {
+      "parola": "profondamente",
+      "da": 38.22,
+      "a": 38.88
+    },
+    {
+      "parola": "vulnerabile.",
+      "da": 38.88,
+      "a": 39.57
+    },
+    {
+      "parola": "Chiudiamo",
+      "da": 40.35,
+      "a": 40.59
+    },
+    {
+      "parola": "con",
+      "da": 40.59,
+      "a": 40.71
+    },
+    {
+      "parola": "San",
+      "da": 40.71,
+      "a": 40.86
+    },
+    {
+      "parola": "Pietroburgo.",
+      "da": 40.86,
+      "a": 41.43
+    },
+    {
+      "parola": "Fondata",
+      "da": 41.7,
+      "a": 42.09
+    },
+    {
+      "parola": "nel",
+      "da": 42.09,
+      "a": 42.24
+    },
+    {
+      "parola": "1703",
+      "da": 42.24,
+      "a": 43.2
+    },
+    {
+      "parola": "da",
+      "da": 43.2,
+      "a": 43.32
+    },
+    {
+      "parola": "Pietro",
+      "da": 43.32,
+      "a": 43.65
+    },
+    {
+      "parola": "il",
+      "da": 43.65,
+      "a": 43.74
+    },
+    {
+      "parola": "Grande,",
+      "da": 43.74,
+      "a": 44.22
+    },
+    {
+      "parola": "sorge",
+      "da": 44.25,
+      "a": 44.58
+    },
+    {
+      "parola": "in",
+      "da": 44.58,
+      "a": 44.67
+    },
+    {
+      "parola": "gran",
+      "da": 44.67,
+      "a": 44.88
+    },
+    {
+      "parola": "parte",
+      "da": 44.88,
+      "a": 45.27
+    },
+    {
+      "parola": "sotto",
+      "da": 45.27,
+      "a": 45.66
+    },
+    {
+      "parola": "i",
+      "da": 45.66,
+      "a": 45.72
+    },
+    {
+      "parola": "4",
+      "da": 45.72,
+      "a": 46.05
+    },
+    {
+      "parola": "metri",
+      "da": 46.05,
+      "a": 46.35
+    },
+    {
+      "parola": "sul",
+      "da": 46.35,
+      "a": 46.5
+    },
+    {
+      "parola": "livello",
+      "da": 46.5,
+      "a": 46.8
+    },
+    {
+      "parola": "del",
+      "da": 46.8,
+      "a": 46.92
+    },
+    {
+      "parola": "mare",
+      "da": 46.92,
+      "a": 47.22
+    },
+    {
+      "parola": "e",
+      "da": 47.49,
+      "a": 47.58
+    },
+    {
+      "parola": "si",
+      "da": 47.58,
+      "a": 47.7
+    },
+    {
+      "parola": "affida",
+      "da": 47.7,
+      "a": 47.94
+    },
+    {
+      "parola": "alla",
+      "da": 47.94,
+      "a": 48.09
+    },
+    {
+      "parola": "diga",
+      "da": 48.09,
+      "a": 48.36
+    },
+    {
+      "parola": "inaugurata",
+      "da": 48.36,
+      "a": 48.84
+    },
+    {
+      "parola": "nel",
+      "da": 48.84,
+      "a": 48.99
+    },
+    {
+      "parola": "2005",
+      "da": 48.99,
+      "a": 49.65
+    },
+    {
+      "parola": "per",
+      "da": 49.65,
+      "a": 49.77
+    },
+    {
+      "parola": "prevenire",
+      "da": 49.77,
+      "a": 50.43
+    },
+    {
+      "parola": "le",
+      "da": 50.43,
+      "a": 50.55
+    },
+    {
+      "parola": "disastrose",
+      "da": 50.55,
+      "a": 51.236
+    },
+    {
+      "parola": "inondazioni",
+      "da": 51.236,
+      "a": 51.75
+    },
+    {
+      "parola": "del",
+      "da": 51.75,
+      "a": 51.9
+    },
+    {
+      "parola": "Baltico.",
+      "da": 51.9,
+      "a": 52.41
+    },
+    {
+      "parola": "Vince",
+      "da": 53.28,
+      "a": 53.52
+    },
+    {
+      "parola": "Venezia.",
+      "da": 53.527,
+      "a": 54.0
+    },
+    {
+      "parola": "Pur",
+      "da": 54.42,
+      "a": 54.6
+    },
+    {
+      "parola": "con",
+      "da": 54.6,
+      "a": 54.72
+    },
+    {
+      "parola": "i",
+      "da": 54.72,
+      "a": 54.78
+    },
+    {
+      "parola": "problemi",
+      "da": 54.78,
+      "a": 55.11
+    },
+    {
+      "parola": "legati",
+      "da": 55.11,
+      "a": 55.41
+    },
+    {
+      "parola": "all'acqua",
+      "da": 55.41,
+      "a": 55.8
+    },
+    {
+      "parola": "alta,",
+      "da": 55.8,
+      "a": 56.07
+    },
+    {
+      "parola": "la",
+      "da": 56.28,
+      "a": 56.4
+    },
+    {
+      "parola": "sua",
+      "da": 56.4,
+      "a": 56.52
+    },
+    {
+      "parola": "storia",
+      "da": 56.52,
+      "a": 56.79
+    },
+    {
+      "parola": "millenaria",
+      "da": 56.79,
+      "a": 57.51
+    },
+    {
+      "parola": "e",
+      "da": 57.57,
+      "a": 57.651
+    },
+    {
+      "parola": "il",
+      "da": 57.651,
+      "a": 57.75
+    },
+    {
+      "parola": "MOSE",
+      "da": 57.78,
+      "a": 58.2
+    },
+    {
+      "parola": "restano",
+      "da": 58.41,
+      "a": 58.77
+    },
+    {
+      "parola": "l'esempio",
+      "da": 58.77,
+      "a": 59.19
+    },
+    {
+      "parola": "piu'",
+      "da": 59.19,
+      "a": 59.43
+    },
+    {
+      "parola": "affascinante",
+      "da": 59.43,
+      "a": 60.3
+    },
+    {
+      "parola": "di",
+      "da": 60.3,
+      "a": 60.39
+    },
+    {
+      "parola": "sfida",
+      "da": 60.39,
+      "a": 60.72
+    },
+    {
+      "parola": "vinta",
+      "da": 60.72,
+      "a": 61.08
+    },
+    {
+      "parola": "contro",
+      "da": 61.08,
+      "a": 61.47
+    },
+    {
+      "parola": "la",
+      "da": 61.47,
+      "a": 61.59
+    },
+    {
+      "parola": "laguna.",
+      "da": 61.59,
+      "a": 62.01
+    },
+    {
+      "parola": "Tu",
+      "da": 62.55,
+      "a": 62.73
+    },
+    {
+      "parola": "in",
+      "da": 62.73,
+      "a": 62.85
+    },
+    {
+      "parola": "quale",
+      "da": 62.85,
+      "a": 63.09
+    },
+    {
+      "parola": "di",
+      "da": 63.09,
+      "a": 63.15
+    },
+    {
+      "parola": "queste",
+      "da": 63.15,
+      "a": 63.39
+    },
+    {
+      "parola": "tre",
+      "da": 63.39,
+      "a": 63.585
     },
     {
       "parola": "citta'",
-      "da": 27.96,
-      "a": 28.2
+      "da": 63.585,
+      "a": 63.78
     },
     {
-      "parola": "vivresti?",
-      "da": 28.2,
-      "a": 28.62
+      "parola": "vorresti",
+      "da": 63.78,
+      "a": 64.17
+    },
+    {
+      "parola": "vivere?",
+      "da": 64.17,
+      "a": 64.47
     }
   ],
   "confini": [
     0.0,
-    2.34,
-    9.42,
-    13.530000000000001,
-    16.74,
-    20.669999999999998,
-    26.88,
-    29.856
+    4.2299999999999995,
+    11.16,
+    25.68,
+    40.230000000000004,
+    53.160000000000004,
+    62.43,
+    65.749
   ]
 }
