@@ -104,7 +104,14 @@ def chiedi_gemini(istruzioni, richiesta, max_token=8000, cerca_google=False, fon
             time.sleep(180)
             continue
         for tentativo in range(3):
-            r = requests.post(GEMINI_API.format(modello=modello), params={"key": chiave}, json=corpo, timeout=300)
+            try:
+                r = requests.post(GEMINI_API.format(modello=modello), params={"key": chiave}, json=corpo, timeout=420)
+            except requests.RequestException as e:
+                # rete lenta o risposta troppo lunga: si tratta come un sovraccarico passeggero
+                ultimo = f"{modello} HTTP 503: nessuna risposta ({e.__class__.__name__})"
+                print(f"  {ultimo}, riprovo tra {30 * (tentativo + 1)}s")
+                time.sleep(30 * (tentativo + 1))
+                continue
             if r.status_code == 200:
                 dati = r.json()
                 candidati = dati.get("candidates") or []
