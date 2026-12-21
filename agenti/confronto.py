@@ -236,8 +236,8 @@ def sfondo():
     return img
 
 
-def testo_adatto(d, testo, dim, larghezza, bold=True):
-    while dim > 30 and d.textbbox((0, 0), testo, font=font(dim, bold))[2] > larghezza:
+def testo_adatto(d, testo, dim, larghezza, bold=True, minimo=30):
+    while dim > minimo and d.textbbox((0, 0), testo, font=font(dim, bold))[2] > larghezza:
         dim -= 4
     return font(dim, bold)
 
@@ -277,7 +277,7 @@ def scheda_numeri(d, numeri, y):
     for k, n in enumerate(numeri):
         x = 60 + k * (larg + 20)
         d.rounded_rectangle([x, y, x + larg, y + 150], radius=18, fill=(18, 23, 46), outline=(45, 55, 95), width=2)
-        d.text((x + 22, y + 34), (n.get("etichetta") or "").upper(), font=testo_adatto(d, (n.get("etichetta") or "").upper(), 28, larg - 40), fill=GRIGIO, anchor="lm")
+        d.text((x + 22, y + 34), (n.get("etichetta") or "").upper(), font=testo_adatto(d, (n.get("etichetta") or "").upper(), 28, larg - 40, minimo=18), fill=GRIGIO, anchor="lm")
         v = str(n.get("valore") or "")
         d.text((x + 22, y + 100), v, font=testo_adatto(d, v, 58, larg - 40), fill=ARANCIO, anchor="lm")
     return y + 175
@@ -354,8 +354,9 @@ def pannello(sezione, c, cartella, k):
 
 def clip_sezione(pannello_png, immagine, secondi, uscita, zoom_dentro):
     cw, ch = CARD[2] - CARD[0], CARD[3] - CARD[1]
-    gw, gh = int(cw * 1.14), int(ch * 1.14)
-    x = f"(iw-{cw})*t/{secondi:.3f}" if zoom_dentro else f"(iw-{cw})*(1-t/{secondi:.3f})"
+    fermo = Path(immagine).name == "mosaico.jpg"  # il mosaico non scorre: i nomi ai bordi resterebbero tagliati
+    gw, gh = (cw, ch) if fermo else (int(cw * 1.14), int(ch * 1.14))
+    x = "0" if fermo else (f"(iw-{cw})*t/{secondi:.3f}" if zoom_dentro else f"(iw-{cw})*(1-t/{secondi:.3f})")
     ff("-loop", "1", "-t", f"{secondi:.3f}", "-i", str(pannello_png), "-loop", "1", "-t", f"{secondi:.3f}", "-i", str(immagine),
        "-filter_complex",
        f"[1:v]scale={gw}:{gh}:force_original_aspect_ratio=increase,crop={gw}:{gh},crop={cw}:{ch}:'{x}':'(ih-{ch})/2',"
@@ -392,6 +393,35 @@ def mixa(voce_mp3, secondi, tagli, cartella, uscita, umore="tensione"):
         mix.append(f"[w{i}]")
     filtri.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=first,apad,atrim=0:{secondi:.3f},alimiter=limit=0.8,asetpts=N/SR/TB[a]")
     ff(*ingressi, "-filter_complex", ";".join(filtri), "-map", "[a]", "-ar", "48000", str(uscita))
+
+
+def controlla_sottotitoli(video, parole, campioni=8, altezza=0.86):
+    """Legge i sottotitoli dai fotogrammi (OCR) nel momento in cui ogni parola viene detta: devono corrispondere."""
+    from difflib import SequenceMatcher
+    if not shutil.which("tesseract"):
+        print("  (tesseract assente: controllo dei sottotitoli saltato)")
+        return
+    lunghe = [p for p in parole if len(re.sub(r"\W", "", p["parola"])) >= 6]
+    scelte = lunghe[:: max(1, len(lunghe) // campioni)][:campioni]
+    lette = giuste = 0
+    for p in scelte:
+        img = Path(video).with_suffix(f".{len(str(p['da']))}.png")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{p['da'] + 0.12:.2f}", "-i", str(video), "-frames:v", "1",
+                        "-vf", f"crop={W}:300:0:{int(H * altezza) - 150},negate,format=gray", str(img)], check=True)
+        testo = subprocess.run(["tesseract", str(img), "-", "--psm", "6", "-l", "ita"], capture_output=True, text=True).stdout.upper()
+        img.unlink()
+        parole_lette = re.findall(r"[A-ZÀ-Ü']{3,}", testo)
+        if not parole_lette:
+            continue
+        lette += 1
+        cercata = re.sub(r"[^A-ZÀ-Ü']", "", p["parola"].upper())
+        if max(SequenceMatcher(None, cercata, x).ratio() for x in parole_lette) >= 0.7:
+            giuste += 1
+        else:
+            print(f"    a {p['da']:.1f}s si dice '{p['parola']}' ma a schermo c'e': {' '.join(parole_lette)[:60]}")
+    print(f"  sottotitoli: {giuste} giusti su {lette} letti")
+    if lette >= 3 and giuste / lette < 0.5:
+        sys.exit(f"ERRORE: sottotitoli fuori tempo ({giuste} giusti su {lette} controllati)")
 
 
 def main():
@@ -470,6 +500,8 @@ def main():
        "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(finale))
     controlla_video(finale, totale, "Short a confronto")
     controlla_audio(finale, totale, "Short a confronto")
+    controlla_sottotitoli(finale, parole)
+    scrivi_json(cartella / "tempi.json", {"parole": parole, "confini": confini})
 
     print("6) Copertina e testi")
     foto = lavoro / "fotogramma.jpg"
