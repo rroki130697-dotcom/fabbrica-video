@@ -1,116 +1,129 @@
 {
-  "titolo": "Venezia, Amsterdam o San Pietroburgo: chi ha vinto?",
-  "descrizione": "Chi ha costruito la citta' d'acqua perfetta tra Venezia, Amsterdam e San Pietroburgo? Scrivilo nei commenti!",
+  "titolo": "Venezia, Amsterdam o San Pietroburgo: chi vince sull'acqua?",
+  "descrizione": "Tre grandi città europee hanno sfidato fiumi, lagune e maree per secoli. Scopriamo quale sistema ingegneristico ha retto meglio la prova dell'acqua. Dicci nei commenti dove vorresti vivere!",
   "hashtag": [
     "#shorts",
+    "#storia",
+    "#ingegneria",
     "#venezia",
-    "#amsterdam",
-    "#sanpietroburgo",
-    "#storia"
+    "#amsterdam"
   ],
-  "testo_copertina": "Citta' sull'acqua",
+  "testo_copertina": "Città sull'acqua a confronto",
   "gancio": {
-    "voce": "Chi ha domato meglio l'acqua tra Venezia, Amsterdam e San Pietroburgo?",
-    "scritta": "Chi ha vinto?",
-    "sotto": "La sfida delle citta' d'acqua"
+    "voce": "Quale città domina davvero le acque senza farsi sommergere?",
+    "scritta": "Chi vince sull'acqua?",
+    "sotto": "Sfida tra tre metropoli uniche"
   },
   "sfida": {
-    "voce": "Tre capitali nate sull'acqua a confronto su tre criteri: eta', quota sul mare e protezione dalle piene.",
+    "voce": "Sfida tra Venezia, San Pietroburgo e Amsterdam su tre fronti: quote critiche, difese idrauliche e resistenza agli allagamenti.",
     "scritta": "La sfida",
-    "domanda": "Quale citta' ha la difesa migliore?",
+    "domanda": "Chi ha costruito meglio sull'acqua?",
     "criteri": [
-      "Anni di storia",
-      "Quota sul mare",
-      "Barriere antiallagamento"
+      "Quota critica",
+      "Difese idriche",
+      "Resistenza storica"
     ]
   },
   "sfidanti": [
     {
       "nome": "Venezia",
       "wiki": "Venezia",
-      "cerca_immagine": "Venice canal aerial view",
-      "voce": "Partiamo da Venezia. Ha alle spalle ben 1 100 anni di storia come capitale della Serenissima, sorge a livello del mare e combatte le maree con il sistema MOSE avviato nel 2003. Un capolavoro unico, ma fragile contro le acque alte.",
+      "cerca_immagine": "venice grand canal aerial",
+      "voce": "Venezia fu per 1100 anni capitale della Serenissima su isole lagunari. Eppure soffre di subsidenza ed eustatismo: a quota +140 cm di marea si allaga il 59% della città. Dal 2003 il MOSE protegge la laguna con paratoie mobili, ma l'acqua alta resta una minaccia costante.",
       "numeri": [
         {
-          "etichetta": "Storia",
-          "valore": "1 100 anni"
+          "etichetta": "Quota critica",
+          "valore": "140 cm"
         },
         {
-          "etichetta": "Barriera",
-          "valore": "MOSE 2003"
+          "etichetta": "Anno chiave",
+          "valore": "1100 anni"
+        },
+        {
+          "etichetta": "Difesa idrica",
+          "valore": "2003"
         }
       ],
       "pro": [
-        "Patrimonio UNESCO",
-        "Storia millenaria"
+        "Capitale per 1100 anni",
+        "Protezione con MOSE"
       ],
       "contro": [
-        "Problema acqua alta"
+        "59% allagato a 140 cm"
       ],
       "immagine": "output/confronti/venezia_amsterdam_o_san_pietroburgo_chi_ha_costrui/_lavoro/sfidante_1.jpg",
-      "credito": "Saint Mark's Campanile and Palazzo Ducale, Venice, September 2017 -2.jpg - Martin Falbisoner (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Saint_Mark%27s_Campanile_and_Palazzo_Ducale,_Venice,_September_2017_-2.jpg"
-    },
-    {
-      "nome": "Amsterdam",
-      "wiki": "Amsterdam",
-      "cerca_immagine": "Amsterdam canals drone",
-      "voce": "Passiamo ad Amsterdam. Nata nel XIII secolo, si trova a 2 metri sotto il livello del mare e sfrutta grandi polder artificiali e canali concentrici del Secolo d'oro. Una gestione geniale del territorio, ma profondamente vulnerabile.",
-      "numeri": [
-        {
-          "etichetta": "Quota",
-          "valore": "-2 metri"
-        }
-      ],
-      "pro": [
-        "Canali rinascimentali",
-        "Pianificazione urbana"
-      ],
-      "contro": [
-        "Sotto livello mare"
-      ],
-      "immagine": "output/confronti/venezia_amsterdam_o_san_pietroburgo_chi_ha_costrui/_lavoro/sfidante_2.jpg"
+      "credito": "Panorama Piazza San Marco and Venice on Easter 2013.jpg - This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract. (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Panorama_Piazza_San_Marco_and_Venice_on_Easter_2013.jpg"
     },
     {
       "nome": "San Pietroburgo",
       "wiki": "San Pietroburgo",
-      "cerca_immagine": "Saint Petersburg canals",
-      "voce": "Chiudiamo con San Pietroburgo. Fondata nel 1703 da Pietro il Grande, sorge in gran parte sotto i 4 metri sul livello del mare e si affida alla diga inaugurata nel 2005 per prevenire le disastrose inondazioni del Baltico.",
+      "cerca_immagine": "saint petersburg neva river",
+      "voce": "Fondata nel 1703 sulla Neva, San Pietroburgo fu rialzata artificialmente di oltre 4 metri. Ha subito inondazioni storiche tremende: nel 1824 il livello salì a 421 centimetri, distruggendo oltre trecento edifici. La sua grande diga difensiva è stata completata solo nel 2005.",
       "numeri": [
         {
-          "etichetta": "Storia",
+          "etichetta": "Quota critica",
+          "valore": "421 cm"
+        },
+        {
+          "etichetta": "Anno chiave",
           "valore": "1703"
         },
         {
-          "etichetta": "Quota",
-          "valore": "4 metri"
-        },
-        {
-          "etichetta": "Barriera",
-          "valore": "Diga 2005"
+          "etichetta": "Difesa idrica",
+          "valore": "2005"
         }
       ],
       "pro": [
-        "Capitale culturale",
-        "Imponente diga"
+        "Terreno rialzato di 4 metri",
+        "Diga inaugurata nel 2005"
       ],
       "contro": [
-        "Inondazioni storiche"
+        "Alluvione record a 421 cm"
+      ],
+      "immagine": "output/confronti/venezia_amsterdam_o_san_pietroburgo_chi_ha_costrui/_lavoro/sfidante_2.jpg",
+      "credito": "Palace of Peter II Neva Saint Petersburg.jpg - This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract. (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Palace_of_Peter_II_Neva_Saint_Petersburg.jpg"
+    },
+    {
+      "nome": "Amsterdam",
+      "wiki": "Amsterdam",
+      "cerca_immagine": "amsterdam canals aerial",
+      "voce": "Amsterdam, citata già nel 1275, sorge a 2 metri sotto il livello del mare. I suoi ingegneri hanno prosciugato polder, creato il lago IJsselmeer separando lo Zuiderzee e difeso il territorio con 42 forti alluvionabili, piegando l'acqua alle proprie esigenze urbane.",
+      "numeri": [
+        {
+          "etichetta": "Quota critica",
+          "valore": "-2 metri"
+        },
+        {
+          "etichetta": "Anno chiave",
+          "valore": "1275"
+        },
+        {
+          "etichetta": "Difesa idrica",
+          "valore": "42 forti"
+        }
+      ],
+      "pro": [
+        "Prosciugamento con polder",
+        "42 forti difensivi"
+      ],
+      "contro": [
+        "2 metri sotto il mare"
       ],
       "immagine": "output/confronti/venezia_amsterdam_o_san_pietroburgo_chi_ha_costrui/_lavoro/sfidante_3.jpg",
-      "credito": "Peter & Paul fortress in SPB 03.jpg - Florstein (Telegram:WikiPhoto.Space) (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Peter_%26_Paul_fortress_in_SPB_03.jpg"
+      "credito": "Colorful canal houses at golden hour in Damrak avenue Amsterdam the Netherlands.jpg - Basile Morin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Colorful_canal_houses_at_golden_hour_in_Damrak_avenue_Amsterdam_the_Netherlands.jpg"
     }
   ],
   "verdetto": {
-    "vincitore": "Venezia",
-    "voce": "Vince Venezia. Pur con i problemi legati all'acqua alta, la sua storia millenaria e il MOSE restano l'esempio piu' affascinante di sfida vinta contro la laguna.",
+    "vincitore": "Amsterdam",
+    "voce": "Vince Amsterdam, capace di prosperare stabilmente a 2 metri sotto il mare. Il suo limite: dipende da un controllo idraulico perenne.",
     "punti": [
-      "Millenaria storia di dominio",
-      "Sistema MOSE attivo"
+      "Stabilità sotto il mare",
+      "Geniale sistema polder"
     ]
   },
   "domanda": {
-    "voce": "Tu in quale di queste tre citta' vorresti vivere?",
-    "scritta": "Tu dove vivresti?"
+    "voce": "Tu dove preferiresti vivere?",
+    "scritta": "Tu dove preferiresti vivere?"
   },
   "fonti": [
     {

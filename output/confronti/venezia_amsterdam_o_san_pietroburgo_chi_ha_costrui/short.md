@@ -1,10 +1,10 @@
-# Venezia, Amsterdam o San Pietroburgo: chi ha vinto?
+# Venezia, Amsterdam o San Pietroburgo: chi vince sull'acqua?
 
-**Durata:** 66 s
+**Durata:** 72 s
 
 **Descrizione:**
 
-Chi ha costruito la citta' d'acqua perfetta tra Venezia, Amsterdam e San Pietroburgo? Scrivilo nei commenti!
+Tre grandi città europee hanno sfidato fiumi, lagune e maree per secoli. Scopriamo quale sistema ingegneristico ha retto meglio la prova dell'acqua. Dicci nei commenti dove vorresti vivere!
 
 Fonti:
 - Wikipedia (it): Venezia: https://it.wikipedia.org/wiki/Venezia
@@ -12,9 +12,30 @@ Fonti:
 - Wikipedia (it): San Pietroburgo: https://it.wikipedia.org/wiki/San_Pietroburgo
 
 Immagini (Wikimedia Commons):
-- Saint Mark's Campanile and Palazzo Ducale, Venice, September 2017 -2.jpg - Martin Falbisoner (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Saint_Mark%27s_Campanile_and_Palazzo_Ducale,_Venice,_September_2017_-2.jpg
-- Peter & Paul fortress in SPB 03.jpg - Florstein (Telegram:WikiPhoto.Space) (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Peter_%26_Paul_fortress_in_SPB_03.jpg
+- Panorama Piazza San Marco and Venice on Easter 2013.jpg - This Photo was taken by Wolfgang Moroder.  
+
+Feel free to use my photos, but please mention me as the author and send me a  message. 
+
+
+
+This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.
+
+
+
+Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract. (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Panorama_Piazza_San_Marco_and_Venice_on_Easter_2013.jpg
+- Palace of Peter II Neva Saint Petersburg.jpg - This Photo was taken by Wolfgang Moroder.  
+
+Feel free to use my photos, but please mention me as the author and send me a  message. 
+
+
+
+This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.
+
+
+
+Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract. (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Palace_of_Peter_II_Neva_Saint_Petersburg.jpg
+- Colorful canal houses at golden hour in Damrak avenue Amsterdam the Netherlands.jpg - Basile Morin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Colorful_canal_houses_at_golden_hour_in_Damrak_avenue_Amsterdam_the_Netherlands.jpg
 
 Voce sintetica generata con AI.
 
-#shorts #venezia #amsterdam #sanpietroburgo #storia
+#shorts #storia #ingegneria #venezia #amsterdam
