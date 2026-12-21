@@ -75,6 +75,17 @@ FORMATO = """{
 }"""
 
 
+def chiedi_json(istruzioni, richiesta, max_token, tentativi=3):
+    """Chiede all'AI una risposta JSON; se arriva rotta riprova (succede con le risposte lunghe)."""
+    for k in range(tentativi):
+        testo, _ = chiedi_ai(istruzioni, richiesta, max_token=max_token)
+        try:
+            return estrai_json(testo)
+        except SystemExit as e:
+            print(f"  risposta JSON non valida (tentativo {k + 1}): {str(e)[:80]}")
+    sys.exit("ERRORE: l'AI ha risposto 3 volte con JSON non valido: riprova piu' tardi")
+
+
 def slug(t):
     return re.sub(r"[^a-z0-9]+", "_", t.lower())[:50].strip("_")
 
@@ -86,10 +97,9 @@ def cifre(t):
 
 # ---------- 1) sfidanti e fonti ----------
 def scegli_sfidanti(tema):
-    testo, _ = chiedi_ai("Scegli gli sfidanti per uno Short a confronto. Rispondi solo con JSON valido.",
-                         f"Tema: {tema}\nScegli 3 o 4 sfidanti confrontabili, con pagina su Wikipedia in italiano.\n"
-                         '{"sfidanti":[{"nome":"...","wiki":"titolo esatto pagina it.wikipedia"}]}', max_token=800)
-    return estrai_json(testo)["sfidanti"][:4]
+    return chiedi_json("Scegli gli sfidanti per uno Short a confronto. Rispondi solo con JSON valido.",
+                       f"Tema: {tema}\nScegli 3 o 4 sfidanti confrontabili, con pagina su Wikipedia in italiano.\n"
+                       '{"sfidanti":[{"nome":"...","wiki":"titolo esatto pagina it.wikipedia"}]}', 800)["sfidanti"][:4]
 
 
 def raccogli_fonti(sfidanti):
@@ -144,8 +154,7 @@ def scrivi_copione(tema, fonti, parole):
                  f"Lunghezza totale della voce: circa {parole} parole (tutte le parti insieme).\n\nFORMATO:\n{FORMATO}\n\nFONTI:\n{blocchi}")
     nota = ""
     for tentativo in range(2):
-        testo, _ = chiedi_ai(ISTRUZIONI, richiesta + nota, max_token=6000)
-        c = estrai_json(testo)
+        c = chiedi_json(ISTRUZIONI, richiesta + nota, 6000)
         problemi = numeri_non_trovati(c, fonti)
         titolo = c.get("titolo", "").lower()
         problemi += [f"titolo con parola acchiappaclic '{v}'" for v in VIETATE if v in titolo]
