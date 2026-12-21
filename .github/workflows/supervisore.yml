@@ -1,0 +1,29 @@
+name: YtB.Vid. -AI Supervisore
+
+# Ogni ora controlla gli agenti: rilancia gli errori passeggeri, aspetta la quota, segnala a Claude il resto.
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+  checks: read
+
+concurrency:
+  group: supervisore
+
+jobs:
+  supervisore:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Controlla gli agenti
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 agenti/supervisore.py
+      - name: Salva il rapporto
+        if: always()
+        run: bash agenti/archivio.sh salva "Supervisore - rapporto" "_supervisore"

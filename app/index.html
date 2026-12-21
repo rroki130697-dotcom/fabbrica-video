@@ -71,6 +71,7 @@ main>section{display:none}main>section.on{display:block}
   <div id="scena"></div>
   <div class="legenda" id="legenda"></div>
   <div id="pannello">
+    <div id="rapportoSup" class="rapporto"><b>Supervisore</b> <span>controllo in corso…</span></div>
     <h3>Cosa succede adesso</h3>
     <ul id="attivita"><li>In attesa dei dati…</li></ul>
   </div>
@@ -131,6 +132,9 @@ main>section{display:none}main>section.on{display:block}
 .f-errore{background:#2a0f1a;border:1px solid #5a1a2c;border-radius:12px;padding:4px 14px 12px;margin-top:10px}
 .f-errore h4{color:#ff8fa3!important}
 #tornaSala{position:absolute;left:16px;top:16px;z-index:3;display:flex;gap:12px;align-items:center;flex-wrap:wrap}#tornaSala .btn{text-decoration:none}
+.rapporto{font-size:13px;padding:8px 10px;margin:-4px -4px 10px;border-radius:10px;background:#16203a;border-left:4px solid #5b6b9a}
+.rapporto.ok{border-left-color:#3DDC97}.rapporto.attesa{border-left-color:#FFB547}.rapporto.errore{border-left-color:#FF5C7A}
+.rapporto small{display:block;color:var(--dim);margin-top:4px;line-height:1.4}
 </style>
 <section id="produzioni"><div class="pagina">
   <h2>Produzioni</h2><p class="sotto">Ogni video finito con i suoi Shorts, copertine, sottotitoli e crediti.</p>
@@ -140,6 +144,11 @@ main>section{display:none}main>section.on{display:block}
     <div class="campo"><label for="nuovaIdea">Idea del video</label><input id="nuovaIdea" placeholder="Come fa Venezia a non sprofondare su milioni di tronchi?"></div>
     <div class="campo"><label for="nuovoNome">Nome breve (solo lettere, numeri e _)</label><input id="nuovoNome" placeholder="venezia_tronchi"></div>
     <button class="btn" id="avvia">Avvia la catena</button> <span class="meta" id="esitoAvvio"></span>
+  </div>
+  <div class="card" style="margin-bottom:16px;border-top:3px solid #FFB547">
+    <h3>Produzione automatica</h3>
+    <p class="meta">Il Direttore lavora da solo ogni 5 giorni: analizza i video virali, sceglie l'idea migliore che non abbiamo ancora fatto e fa partire tutta la catena fino al video finito e ai 3 Shorts. Con questo pulsante lo fai partire subito.</p>
+    <button class="btn" id="avviaDirettore">Nuovo video adesso</button> <span class="meta" id="esitoDirettore"></span>
   </div>
   <div class="card" style="margin-bottom:16px;border-top:3px solid #3DDC97">
     <h3>Nuovo Short a confronto</h3>
@@ -233,8 +242,20 @@ async function aggiornaLavori() {
   }
   if (DEMO) statoDemo();
   attivita();
+  rapportoSupervisore();
   if (document.getElementById("agenti").classList.contains("on")) disegnaAgenti();
   aggiornaScena();
+}
+async function rapportoSupervisore() {
+  const box = document.getElementById("rapportoSup");
+  try {
+    const r = await (await fetch(RAW + "/media/output/_supervisore/rapporto.json?" + Date.now())).json();
+    const testi = { ok: "tutto in ordine", attesa: "aspetta il ripristino della quota gratuita", errore: "c'è un problema: lo segnala a Claude" };
+    box.className = "rapporto " + r.stato;
+    const dett = [...(r.azioni || []), ...(r.problemi || []).map(p => `${p.agente.replace("YtB.Vid. -AI ", "")}: ${p.cosa_faccio}`)];
+    box.innerHTML = `<b>Supervisore</b> <span>${testi[r.stato] || r.stato} · ${quando(r.aggiornato)} fa</span>` +
+      (dett.length ? `<small>${dett.slice(0, 3).map(esc).join("<br>")}</small>` : "");
+  } catch { box.innerHTML = "<b>Supervisore</b> <span>primo controllo entro un'ora</span>"; }
 }
 const nomeDi = id => registro.agenti.find(a => a.id === id)?.nome || id;
 function quando(t) { const m = Math.round((Date.now() - new Date(t)) / 60000); return m < 1 ? "ora" : m < 60 ? m + " min" : m < 1440 ? Math.round(m / 60) + " h" : Math.round(m / 1440) + " g"; }
@@ -460,7 +481,7 @@ const AVATAR = {
   I: { nome: "Tommaso", pelle: 0xf5d6c0, capelli: 0xb7b7b7, taglio: "corto",   barba: true,  occhiali: true,  cuffie: false, cappello: false, abito: "giacca" },
   L: { nome: "Nadia",   pelle: 0xf1c7a5, capelli: 0xa0222f, taglio: "caschetto", barba: false, occhiali: false, cuffie: true, cappello: false, abito: "maglia" },
 };
-const AVATAR_PREDEFINITI = { ricercatore: "B", sceneggiatore: "I", controllo_copione: "F", regista: "A", voce: "D", archivista: "E",
+const AVATAR_PREDEFINITI = { direttore: "C", ricercatore: "B", sceneggiatore: "I", controllo_copione: "F", regista: "A", voce: "D", archivista: "E",
   montatore: "G", shorts: "L", confronto: "B", copywriter: "H", controllo_finale: "C", supervisore: "I" };
 const m = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.6, ...o });
 const neon = c => new THREE.MeshBasicMaterial({ color: c });
@@ -925,6 +946,16 @@ document.getElementById("avvia").addEventListener("click", async () => {
   } catch (e) { out.textContent = "Non avviata: " + e.message; }
 });
 
+document.getElementById("avviaDirettore").addEventListener("click", async () => {
+  const out = document.getElementById("esitoDirettore");
+  if (!tok()) { out.textContent = "Prima inserisci il codice di accesso nelle Impostazioni."; return; }
+  out.textContent = "Avvio…";
+  try {
+    await gh("/actions/workflows/direttore.yml/dispatches", { method: "POST", body: JSON.stringify({ ref: "main", inputs: { nuova_analisi: true } }) });
+    out.textContent = "Il Direttore sta scegliendo l'idea: poi la catena va avanti da sola.";
+    setTimeout(aggiornaLavori, 4000);
+  } catch (e) { out.textContent = "Non avviato: " + e.message; }
+});
 document.getElementById("avviaConfronto").addEventListener("click", async () => {
   const tema = document.getElementById("temaConfronto").value.trim();
   const sfidanti = document.getElementById("sfidantiConfronto").value.trim();
@@ -1062,6 +1093,7 @@ const mondi = [];
 
 // ---------- finestra di lavoro di un agente ----------
 const COSA_FA = {
+  direttore: "Il cervello: ogni 5 giorni analizza i video virali, sceglie l'idea migliore che non abbiamo ancora fatto e fa partire tutta la catena da solo.",
   ricercatore: "Trova le idee che stanno funzionando su YouTube e raccoglie le fonti vere (Wikipedia e i siti che cita).",
   sceneggiatore: "Scrive il copione in 6 scene partendo dalle fonti, con titoli e testo per la miniatura.",
   controllo_copione: "Controlla il copione: promesse mantenute, niente fatti senza fonte. Se non va, lo rimanda indietro.",

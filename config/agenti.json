@@ -34,6 +34,17 @@
   ],
   "agenti": [
     {
+      "id": "direttore",
+      "nome": "Direttore",
+      "reparto": "ricerca",
+      "workflow": "direttore.yml",
+      "passa_a": [
+        "ricercatore"
+      ],
+      "stato": "operativo",
+      "descrizione": "Ogni 5 giorni sceglie l'idea virale migliore non ancora fatta e avvia tutta la catena"
+    },
+    {
       "id": "ricercatore",
       "nome": "Ricercatore",
       "reparto": "ricerca",

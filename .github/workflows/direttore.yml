@@ -1,0 +1,47 @@
+name: YtB.Vid. -AI Direttore
+
+# Il cervello della fabbrica: ogni 5 giorni analizza i video virali, sceglie la migliore idea nuova
+# e fa partire tutta la catena fino al video finito e agli Shorts. Si puo' avviare anche a mano o dall'app.
+on:
+  schedule:
+    - cron: "17 5 */5 * *"
+  workflow_dispatch:
+    inputs:
+      nuova_analisi:
+        description: "Rifai prima l'analisi dei video virali"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: media
+
+jobs:
+  direttore:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4 pypdf
+      - name: Recupera l'archivio
+        run: bash agenti/archivio.sh scarica
+      - name: Analisi dei video virali (Ricercatore)
+        if: github.event_name == 'schedule' || inputs.nuova_analisi
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python agenti/ricercatore.py trend
+      - name: Sceglie l'idea e avvia la catena
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python agenti/direttore.py
+      - name: Salva nell'archivio
+        if: always()
+        run: bash agenti/archivio.sh salva "Direttore - $(date +%F)"
