@@ -35,57 +35,30 @@
  {
   "id": "r002",
   "scena": "01-gancio",
-  "descrizione": "Primo piano subacqueo del fango della laguna che avvolge la base di un grande tronco di pino scuro.",
-  "fonte_richiesta": "pixabay_foto",
-  "fonte": "da trovare"
- },
- {
-  "id": "r003",
-  "scena": "01-gancio",
-  "descrizione": "Mappa grafica stilizzata dell'arcipelago veneziano con evidenziate le 120 isole.",
+  "descrizione": "Visualizzazione del dato numerico colossale: 100.000 tronchi d'albero sotto la struttura.",
   "fonte_richiesta": "grafica",
   "fonte": "grafica"
  },
  {
+  "id": "r003",
+  "scena": "01-gancio",
+  "descrizione": "Antica veduta a volo d'uccello delle centoventi isole della Serenissima.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
   "id": "r004",
   "scena": "01-gancio",
-  "descrizione": "Spettacolare spaccato 3D del sottosuolo veneziano che rivela la fitta foresta di tronchi conficcati nel fango.",
-  "fonte_richiesta": "ricostruzione",
-  "fonte": "da trovare",
-  "prompt": "Cinematic side cross-section cutaway photography of Venice soil, showing dense underground forest of oak and larch timber piles hammered into muddy seabed under historic stone buildings, hyperrealistic, dramatic underground side lighting, 16:9, no text"
+  "descrizione": "Primo piano sull'acqua torbida che lambisce antichi tronchi di palificata intrisi d'acqua.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
  },
  {
   "id": "r005",
-  "scena": "02-luogo-comune",
-  "descrizione": "Dettaglio di pali di legno che emergono lentamente dall'acqua con riflessi e onde lagunari.",
-  "fonte_richiesta": "pixabay_video",
-  "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2021/10/06/91064-625091880_large.mp4",
-  "larghezza": 3840,
-  "altezza": 2160,
-  "durata": 29,
-  "autore": "NickyPe",
-  "pagina": "https://pixabay.com/videos/id-91064/",
-  "licenza": "Pixabay Content License",
-  "fonte": "Pixabay",
-  "file": "r005.mp4",
-  "alternative": [
-   {
-    "pagina": "https://pixabay.com/videos/id-109457/",
-    "autore": "Joe_hackney",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-45140/",
-    "autore": "AndyFaeth",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-108514/",
-    "autore": "Engin_Akyurt",
-    "licenza": "Pixabay Content License"
-   }
-  ]
+  "scena": "01-gancio",
+  "descrizione": "Testo a schermo interrogativo sul mistero del mancato sprofondamento.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "r006",
@@ -122,49 +95,23 @@
  {
   "id": "r007",
   "scena": "02-luogo-comune",
-  "descrizione": "Macro spinta sulle crepe e sulla superficie sgretolata di un pezzo di legno marcio esposto al sole.",
-  "fonte_richiesta": "pixabay_video",
-  "fonte": "da trovare"
- },
- {
-  "id": "r008",
-  "scena": "02-luogo-comune",
-  "descrizione": "Grafica di confronto tra degradazione all'aria e preservazione anaerobica in ambiente subacqueo.",
+  "descrizione": "Frase ad effetto che smonta il luogo comune diffuso sul legno e l'acqua.",
   "fonte_richiesta": "grafica",
   "fonte": "grafica"
  },
  {
-  "id": "r009",
-  "scena": "03-come-funziona",
-  "descrizione": "Base in pietra massiccia d'Istria di un palazzo veneziano lambito dall'acqua dei canali.",
+  "id": "r008",
+  "scena": "02-luogo-comune",
+  "descrizione": "Legno marcescente all'aria aperta attaccato da colonie di muffe e funghi.",
   "fonte_richiesta": "pixabay_video",
-  "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2020/10/21/53023-471336858_large.mp4",
-  "larghezza": 1920,
-  "altezza": 1080,
-  "durata": 12,
-  "autore": "Alexandra_Koch",
-  "pagina": "https://pixabay.com/videos/id-53023/",
-  "licenza": "Pixabay Content License",
-  "fonte": "Pixabay",
-  "file": "r009.mp4",
-  "alternative": [
-   {
-    "pagina": "https://pixabay.com/videos/id-50095/",
-    "autore": "Alexandra_Koch",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-212268/",
-    "autore": "detait",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-68318/",
-    "autore": "Kmeel_com",
-    "licenza": "Pixabay Content License"
-   }
-  ]
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r009",
+  "scena": "02-luogo-comune",
+  "descrizione": "Documento di principio ingegneristico che evidenzia il fattore critico dell'ossigeno.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "r010",
@@ -233,42 +180,16 @@
  },
  {
   "id": "r012",
-  "scena": "03-come-funziona",
-  "descrizione": "Illustrazione o reperto storico di antiche palafitte preistoriche dell'arco alpino.",
-  "fonte_richiesta": "wikimedia",
-  "tipo": "foto",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Photo_Remains_of_a_prehistoric_pile_dwelling_found_on_Isolone_del_Mincio_near_Volta_Mantovana_1957_-_Touring_Club_Italiano_07_0566.jpg/1920px-Photo_Remains_of_a_prehistoric_pile_dwelling_found_on_Isolone_del_Mincio_near_Volta_Mantovana_1957_-_Touring_Club_Italiano_07_0566.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "larghezza": 3124,
-  "altezza": 3439,
-  "autore": "Unknown authorUnknown author",
-  "titolo": "Photo Remains of a prehistoric pile dwelling found on Isolone del Mincio near Volta Mantovana 1957 - Touring Club Italiano 07 0566.jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Photo_Remains_of_a_prehistoric_pile_dwelling_found_on_Isolone_del_Mincio_near_Volta_Mantovana_1957_-_Touring_Club_Italiano_07_0566.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "fonte": "Wikimedia Commons",
-  "file": "r012.jpg",
-  "alternative": [
-   {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Photo_Isolino_Virginia_on_Lake_Varese._Excavations_of_a_prehistoric_pile_dwelling_dating_back_to_3000_B.C._1957_-_Touring_Club_Italiano_07_0563.jpg",
-    "autore": "Unknown authorUnknown author",
-    "licenza": "CC BY-SA 4.0"
-   },
-   {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Ig_Pile-Dwellings.jpg",
-    "autore": "Greg-si",
-    "licenza": "CC BY-SA 3.0"
-   },
-   {
-    "pagina": "https://commons.wikimedia.org/wiki/File:WV_banner_Prehistoric_Pile_Dwellings_Around_the_Alps_Replicas_in_Unteruhldingen.jpg",
-    "autore": "Nikater",
-    "licenza": "CC0"
-   }
-  ]
+  "scena": "02-luogo-comune",
+  "descrizione": "Schema a sezioni che illustra la zona anaerobica sul fondale fangoso privo di aria.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "r013",
   "scena": "02-luogo-comune",
-  "descrizione": "Inquadratura a pelo d'acqua dei muri in pietra d'Istria sommersi dai flutti della marea.",
-  "fonte_richiesta": "pixabay_video",
+  "descrizione": "Dipinto rinascimentale con le basi dei palazzi veneziani emergenti dalle acque lagunari.",
+  "fonte_richiesta": "wikimedia",
   "fonte": "da trovare"
  },
  {
@@ -291,74 +212,48 @@
  {
   "id": "r015",
   "scena": "03-come-funziona",
-  "descrizione": "Inquadratura ravvicinata e tattile della consistenza molle del fango superficiale lagunare.",
-  "fonte_richiesta": "pixabay_foto",
-  "tipo": "foto",
-  "url": "https://pixabay.com/get/gc64221d418042885d0a0a30ece0884c266645306562f130537b01f10a0c1a7b9814bc22ce0b49073b2316a096a4aacf66037ceb8eff6e040a0c103b7efd36cac_1280.jpg",
-  "larghezza": 4288,
-  "altezza": 3216,
-  "autore": "Lirinya",
-  "pagina": "https://pixabay.com/photos/watt-mud-dirty-foot-feet-1012402/",
-  "licenza": "Pixabay Content License",
-  "fonte": "Pixabay",
-  "file": "r015.jpg",
-  "alternative": [
-   {
-    "pagina": "https://pixabay.com/photos/drought-aridity-dry-earth-soil-780088/",
-    "autore": "daeron",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/photos/art-pottery-clay-craft-hands-man-1837073/",
-    "autore": "Pexels",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/photos/crack-land-drought-the-soil-dry-995370/",
-    "autore": "klimkin",
-    "licenza": "Pixabay Content License"
-   }
-  ]
- },
- {
-  "id": "r016",
-  "scena": "03-come-funziona",
-  "descrizione": "Schema ingegneristico dinamico che illustra il carico verticale, la resistenza di punta e l'attrito laterale.",
+  "descrizione": "Schema tecnico che introduce le forze fisiche in gioco nella palificata lagunare.",
   "fonte_richiesta": "grafica",
   "fonte": "grafica"
  },
  {
-  "id": "r017",
+  "id": "r016",
   "scena": "03-come-funziona",
-  "descrizione": "Incisione storica che raffigura gli antichi maestri marangoni intenti a preparare i tronchi di quercia.",
-  "fonte_richiesta": "wikimedia",
+  "descrizione": "Tronchi di larice e quercia accatastati pronti per essere conficcati nel terreno.",
+  "fonte_richiesta": "pixabay_foto",
   "tipo": "foto",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vittore_Carpaccio_-_Young_Knight_in_a_Landscape_-_Google_Art_ProjectFXD.jpg/1920px-Vittore_Carpaccio_-_Young_Knight_in_a_Landscape_-_Google_Art_ProjectFXD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "larghezza": 33283,
-  "altezza": 47823,
-  "autore": "Vittore Carpaccio",
-  "titolo": "Vittore Carpaccio - Young Knight in a Landscape - Google Art ProjectFXD.jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Vittore_Carpaccio_-_Young_Knight_in_a_Landscape_-_Google_Art_ProjectFXD.jpg",
-  "licenza": "Public domain",
-  "fonte": "Wikimedia Commons",
-  "file": "r017.jpg",
+  "url": "https://pixabay.com/get/g6a2e1cfbf5774ceb21521e291d7360fd9904e0dd9600e17e9f741b324f76814122fd8dd72fdb4d2124d516c5718650cd21b533279e3942135e5c95148d17cfd2_1280.jpg",
+  "larghezza": 3072,
+  "altezza": 2048,
+  "autore": "KdesignZV",
+  "pagina": "https://pixabay.com/photos/wood-high-tatry-calamity-1613940/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r016.jpg",
   "alternative": [
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Accademia_-_Miracle_of_the_Holy_Cross_at_Rialto_by_Vittore_Carpaccio.jpg",
-    "autore": "Didier Descouens",
-    "licenza": "Public domain"
+    "pagina": "https://pixabay.com/photos/wood-high-tatry-calamity-1613940/",
+    "autore": "KdesignZV",
+    "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:(Venice)_Ritratto_d%27uomo_col_berretto_rosso_by_Vittore_Carpaccio_-_Correr_Museum.jpg",
-    "autore": "Didier Descouens",
-    "licenza": "Public domain"
+    "pagina": "https://pixabay.com/photos/wood-pile-of-wood-timber-industry-2371661/",
+    "autore": "bernswaelz",
+    "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Accademia_-_Presentation_of_Jesus_in_the_Temple_by_Vittore_Carpaccio_Cat.44.jpg",
-    "autore": "Didier Descouens",
-    "licenza": "Public domain"
+    "pagina": "https://pixabay.com/photos/annual-rings-strain-tribes-wood-341475/",
+    "autore": "zdenet",
+    "licenza": "Pixabay Content License"
    }
   ]
+ },
+ {
+  "id": "r017",
+  "scena": "03-come-funziona",
+  "descrizione": "Grafica dimensionale del diametro della punta del palo: tra 10 e 20 centimetri.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "r018",
@@ -396,50 +291,23 @@
  {
   "id": "r019",
   "scena": "03-come-funziona",
-  "descrizione": "Schema stratigrafico con i diversi strati di terreno: fango molle, sabbia e lo strato duro di caranto.",
+  "descrizione": "Schema ingegneristico che mostra i due vettori di forza per la trasmissione del carico verticale.",
   "fonte_richiesta": "grafica",
   "fonte": "grafica"
  },
  {
   "id": "r020",
   "scena": "03-come-funziona",
-  "descrizione": "Ricostruzione iperrealistica della punta del palo di legno conficcata nello strato di argilla hard-packed chiamato caranto.",
-  "fonte_richiesta": "ricostruzione",
-  "fonte": "da trovare",
-  "prompt": "Underwater close-up photo of a sharp wooden pile tip embedded deep inside dense light gray clay soil called Caranto, high contrast underwater light, photorealistic, 8k, 16:9, no text"
+  "descrizione": "Punta del tronco che penetra con violenza gli strati profondi e compatti di suolo duro (caranto).",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
  },
  {
   "id": "r021",
-  "scena": "05-italia",
-  "descrizione": "Ripresa sul Canal Grande all'altezza dell'imboccatura del bacino di San Marco.",
-  "fonte_richiesta": "pixabay_video",
-  "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2022/08/24/128984-742902102_large.mp4",
-  "larghezza": 1920,
-  "altezza": 1080,
-  "durata": 53,
-  "autore": "GAPR86",
-  "pagina": "https://pixabay.com/videos/id-128984/",
-  "licenza": "Pixabay Content License",
-  "fonte": "Pixabay",
-  "file": "r021.mp4",
-  "alternative": [
-   {
-    "pagina": "https://pixabay.com/videos/id-28298/",
-    "autore": "caelan",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-10662/",
-    "autore": "2427999",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-13566/",
-    "autore": "Stuchy",
-    "licenza": "Pixabay Content License"
-   }
-  ]
+  "scena": "03-come-funziona",
+  "descrizione": "Diagramma delle forze d'attrito lungo il fusto del palo immerso nella fanghiglia.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "r022",
@@ -510,7 +378,7 @@
  {
   "id": "r024",
   "scena": "04-colpo-di-scena",
-  "descrizione": "Grafica di impatto visivo con la cifra drammatica delle vittime della peste a Venezia nel 1630.",
+  "descrizione": "Mappa cronologica che evidenzia l'anno 1630 a Venezia durante l'epidemia di peste.",
   "fonte_richiesta": "grafica",
   "fonte": "grafica"
  },
@@ -550,25 +418,9 @@
  {
   "id": "r026",
   "scena": "04-colpo-di-scena",
-  "descrizione": "Primo piano di un compasso d'epoca posato sulle planimetrie originali a inchiostro della chiesa.",
-  "fonte_richiesta": "pixabay_foto",
-  "tipo": "foto",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Muttoni_56.jpg/1920px-Muttoni_56.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "larghezza": 2663,
-  "altezza": 4013,
-  "autore": "Francesco Muttoni",
-  "titolo": "Muttoni 56.jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Muttoni_56.jpg",
-  "licenza": "Public domain",
-  "fonte": "Wikimedia Commons",
-  "file": "r026.jpg",
-  "alternative": [
-   {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Muttoni_56b.jpg",
-    "autore": "Francesco Muttoni",
-    "licenza": "Public domain"
-   }
-  ]
+  "descrizione": "Conteggio drammatico delle vittime registrate durante l'epidemia veneziana.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "r027",
@@ -606,24 +458,23 @@
  {
   "id": "r028",
   "scena": "04-colpo-di-scena",
-  "descrizione": "Grafica con conteggio animato a rilievo fino al numero di pali impiegati per la Basilica.",
+  "descrizione": "Data storica della posa della prima pietra a Venezia.",
   "fonte_richiesta": "grafica",
   "fonte": "grafica"
  },
  {
   "id": "r029",
   "scena": "04-colpo-di-scena",
-  "descrizione": "Primo piano drammatico di una candela che si spegne improvvisamente lasciando una scia di fumo nell'oscurità.",
-  "fonte_richiesta": "pixabay_video",
+  "descrizione": "Ritratto ufficiale del doge Nicolò Contarini nel suo abito dogale.",
+  "fonte_richiesta": "wikimedia",
   "fonte": "da trovare"
  },
  {
   "id": "r030",
   "scena": "04-colpo-di-scena",
-  "descrizione": "Ricostruzione del titanico cantiere seicentesco della chiesa tra argani in legno e chiatte cariche di pali.",
-  "fonte_richiesta": "ricostruzione",
-  "fonte": "da trovare",
-  "prompt": "A massive 17th-century construction site of Santa Maria della Salute basilica in Venice, huge wooden pile drivers, scaffolding, stone transport barges on water, overcast sky, photorealistic atmospheric painting style, 16:9, no text"
+  "descrizione": "Documento che registra la morte del doge e la durata titanica dei lavori della Basilica.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "r031",
@@ -661,34 +512,9 @@
  {
   "id": "r032",
   "scena": "04-colpo-di-scena",
-  "descrizione": "Panoramica maestosa a pieno campo della Basilica completata che si riflette sulle acque del Canal Grande.",
-  "fonte_richiesta": "pixabay_foto",
-  "tipo": "foto",
-  "url": "https://pixabay.com/get/g3360e1d3a19f3381525d650f4568a60fa9146cde6492c9cbcb60e9083dcbc89509e078f4b8942cb35b30085f175e3fa30d771973d6e654607dcbaec1d2a7b453_1280.jpg",
-  "larghezza": 6016,
-  "altezza": 4016,
-  "autore": "bogitw",
-  "pagina": "https://pixabay.com/photos/channel-venice-gondolas-italy-3547224/",
-  "licenza": "Pixabay Content License",
-  "fonte": "Pixabay",
-  "file": "r032.jpg",
-  "alternative": [
-   {
-    "pagina": "https://pixabay.com/photos/venice-architecture-historic-center-4817571/",
-    "autore": "Peggychoucair",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/photos/architecture-building-cathedral-1835749/",
-    "autore": "Pexels",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/photos/venice-santa-maria-della-salute-2085860/",
-    "autore": "LunarSeaArt",
-    "licenza": "Pixabay Content License"
-   }
-  ]
+  "descrizione": "Data conclusiva della solenne benedizione del tempio longheniano.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "r033",
@@ -720,117 +546,116 @@
  {
   "id": "r034",
   "scena": "05-italia",
-  "descrizione": "Dettaglio ravvicinato dei blocchi di pietra d'Istria intaccati dai molluschi marini lungo il livello della marea.",
-  "fonte_richiesta": "pixabay_foto",
-  "fonte": "da trovare"
+  "descrizione": "Mappa delle rotte e canali interni che collegano la rete delle 120 isole.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "r035",
   "scena": "05-italia",
-  "descrizione": "Panoramica drammatica di Piazza San Marco completamente allagata dall'acqua alta.",
+  "descrizione": "L'acqua salsa che risale dalle caditoie e allaga i marciapiedi di piazza San Marco.",
   "fonte_richiesta": "pixabay_video",
-  "fonte": "da trovare"
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Acqua_alta_Venezia_Piazza_San_Marco01_2008-09-15.jpg/1920px-Acqua_alta_Venezia_Piazza_San_Marco01_2008-09-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 1936,
+  "altezza": 4359,
+  "autore": "KlausFoehl",
+  "titolo": "Acqua alta Venezia Piazza San Marco01 2008-09-15.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Acqua_alta_Venezia_Piazza_San_Marco01_2008-09-15.jpg",
+  "licenza": "CC BY-SA 3.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r035.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Acqua_alta_in_Piazza_San_Marco-original.jpg",
+    "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Acqua_alta_in_Piazza_San_Marco.jpg",
+    "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Acqua_alta_Venezia_Piazza_San_Marco01_2008-09-15.jpg",
+    "autore": "KlausFoehl",
+    "licenza": "CC BY-SA 3.0"
+   }
+  ]
  },
  {
   "id": "r036",
   "scena": "05-italia",
-  "descrizione": "Grafica di confronto che mostra la percentuale di suolo allagato al salire della marea.",
+  "descrizione": "Rappresentazione grafica della percentuale di città sommersa con marea eccezionale.",
   "fonte_richiesta": "grafica",
   "fonte": "grafica"
  },
  {
   "id": "r037",
   "scena": "05-italia",
-  "descrizione": "Primo piano dell'acqua della laguna che guzza ed entra oltre le paratie dei portoni dei palazzi.",
-  "fonte_richiesta": "pixabay_video",
+  "descrizione": "Piazza San Marco trasformata in uno specchio d'acqua con pedane mobili sommerse.",
+  "fonte_richiesta": "pixabay_foto",
   "fonte": "da trovare"
  },
  {
   "id": "r038",
   "scena": "05-italia",
-  "descrizione": "Fotografia storica in bianco e nero degli anni '50 raffigurante le callette veneziane gremite di residenti.",
-  "fonte_richiesta": "wikimedia",
-  "tipo": "foto",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ca%27_Rezzonico_%28Venice%29_-_Portego.jpg/1920px-Ca%27_Rezzonico_%28Venice%29_-_Portego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "larghezza": 4231,
-  "altezza": 4301,
-  "autore": "Didier Descouens",
-  "titolo": "Ca' Rezzonico (Venice) - Portego.jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_(Venice)_-_Portego.jpg",
-  "licenza": "Public domain",
-  "fonte": "Wikimedia Commons",
-  "file": "r038.jpg",
-  "alternative": [
-   {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_(Venice)_-_Longhi_Room.jpg",
-    "autore": "Didier Descouens",
-    "licenza": "Public domain"
-   },
-   {
-    "pagina": "https://commons.wikimedia.org/wiki/File:(Venice)_Cavaliere_turco_in_battaglia_-_Francesco_Simonini.jpg",
-    "autore": "Didier Descouens",
-    "licenza": "Public domain"
-   },
-   {
-    "pagina": "https://commons.wikimedia.org/wiki/File:(Venice)_View_of_Venice_by_Jacopo_de%27_Barbari_-_Museo_Correr.jpg",
-    "autore": "Jacopo de' Barbari",
-    "licenza": "Public domain"
-   }
-  ]
+  "descrizione": "Grafico sull'inesorabile declino demografico del centro storico veneziano.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "r039",
   "scena": "05-italia",
-  "descrizione": "Linea del tempo animata che illustra il crollo della popolazione dal 1951 al 2016.",
-  "fonte_richiesta": "grafica",
-  "fonte": "grafica"
+  "descrizione": "Una calle veneziana silenziosa e priva di residenti, simbolo dello spopolamento urbano.",
+  "fonte_richiesta": "pixabay_foto",
+  "fonte": "da trovare"
  },
  {
   "id": "r040",
   "scena": "05-italia",
-  "descrizione": "Slow pan lungo una calle veneziana completamente deserta e silenziosa nel tardo pomeriggio.",
-  "fonte_richiesta": "pixabay_video",
-  "tipo": "foto",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%28Venice%29_Adolfo_Wildt_-_Uomo_che_tace_-_Museo_d%27arte_moderna.jpg/1920px-%28Venice%29_Adolfo_Wildt_-_Uomo_che_tace_-_Museo_d%27arte_moderna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "larghezza": 7174,
-  "altezza": 5204,
-  "autore": "Didier Descouens",
-  "titolo": "(Venice) Adolfo Wildt - Uomo che tace - Museo d'arte moderna.jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:(Venice)_Adolfo_Wildt_-_Uomo_che_tace_-_Museo_d%27arte_moderna.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "fonte": "Wikimedia Commons",
-  "file": "r040.jpg",
-  "alternative": [
-   {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Martin_Wuttke_at_82nd_Venice_International_Film_Festival-1.jpg",
-    "autore": "LucaFazPhoto",
-    "licenza": "CC BY-SA 4.0"
-   },
-   {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Silent_Nobles_of_Venice.jpg",
-    "autore": "黃景淵",
-    "licenza": "CC BY-SA 4.0"
-   },
-   {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Enzo_Brumm_at_82nd_Venice_International_Film_Festival-1.jpg",
-    "autore": "LucaFazPhoto",
-    "licenza": "CC BY-SA 4.0"
-   }
-  ]
- },
- {
-  "id": "r041",
-  "scena": "06-finale",
-  "descrizione": "Grafica con numero d'impatto sul totale dei secoli di durata della palificata storica.",
+  "descrizione": "Dato finale sul minimo demografico toccato nel 2016.",
   "fonte_richiesta": "grafica",
   "fonte": "grafica"
  },
  {
+  "id": "r041",
+  "scena": "06-finale",
+  "descrizione": "Tramonto cinematografico con la sagoma della Basilica della Salute che domina la laguna.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/gd86f91115b8000ef8b6e0bace93734f1190dd8fa2e88ab45d4eade601d8edc44e818b9a5354acc8d06fbd0297cc63efeecd27fc004c20976d3088cac1064432b_1280.jpg",
+  "larghezza": 2200,
+  "altezza": 1467,
+  "autore": "12019",
+  "pagina": "https://pixabay.com/photos/grand-canal-venice-italy-city-1933559/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r041.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/venice-italy-boats-city-urban-2451047/",
+    "autore": "12019",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/grand-canal-venice-italy-city-1933559/",
+    "autore": "12019",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/canal-venice-italy-architecture-839282/",
+    "autore": "Foundry",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
   "id": "r042",
   "scena": "06-finale",
-  "descrizione": "Macro nitida del legno di larice di quasi quattro secoli fa, perfettamente rigido e solido sott'acqua.",
-  "fonte_richiesta": "pixabay_foto",
-  "fonte": "da trovare"
+  "descrizione": "Datazione storica della posa dei pali sotto la Basilica della Salute.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "r043",
@@ -863,47 +688,47 @@
  {
   "id": "r044",
   "scena": "06-finale",
-  "descrizione": "Inquadratura dettagliata di armature in acciaio e colate di cemento armato in un cantiere navale o di ingegneria moderna.",
-  "fonte_richiesta": "pixabay_video",
-  "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2020/06/01/40812-426920956_large.mp4",
-  "larghezza": 3840,
-  "altezza": 2160,
-  "durata": 16,
-  "autore": "AlexKopeykin",
-  "pagina": "https://pixabay.com/videos/id-40812/",
-  "licenza": "Pixabay Content License",
-  "fonte": "Pixabay",
-  "file": "r044.mp4",
-  "alternative": [
-   {
-    "pagina": "https://pixabay.com/videos/id-52888/",
-    "autore": "LadislavBur",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-73468/",
-    "autore": "zbswdzh",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-73469/",
-    "autore": "zbswdzh",
-    "licenza": "Pixabay Content License"
-   }
-  ]
+  "descrizione": "Data di svolta dell'ingegneria delle fondazioni col calcestruzzo moderno.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
  },
  {
   "id": "r045",
   "scena": "06-finale",
-  "descrizione": "Spettacolare panoramica aerea al tramonto con la Basilica della Salute in primo piano e l'intera laguna sullo sfondo.",
-  "fonte_richiesta": "pixabay_video",
-  "fonte": "da trovare"
+  "descrizione": "Veduta senza tempo di Bernardo Bellotto che celebra la grandezza eterna di Venezia.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/%28Venice%29_Il_rio_dei_Mendicanti_e_la_Scuola_Grande_di_San_Marco_-_Bernardo_Bellotto_-_Gallerie_Accademia.jpg/1920px-%28Venice%29_Il_rio_dei_Mendicanti_e_la_Scuola_Grande_di_San_Marco_-_Bernardo_Bellotto_-_Gallerie_Accademia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 10030,
+  "altezza": 7014,
+  "autore": "Didier Descouens",
+  "titolo": "(Venice) Il rio dei Mendicanti e la Scuola Grande di San Marco - Bernardo Bellotto - Gallerie Accademia.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:(Venice)_Il_rio_dei_Mendicanti_e_la_Scuola_Grande_di_San_Marco_-_Bernardo_Bellotto_-_Gallerie_Accademia.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r045.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:(Venice)_Il_rio_dei_Mendicanti_e_la_Scuola_Grande_di_San_Marco_-_Bernardo_Bellotto_-_Gallerie_Accademia.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:(Venice)_Veduta_del_Canal_Grande_dalla_Punta_della_Dogana_-_Bernardo_Bellotto.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bellotto_-_Venice-_The_Grand_Canal_facing_Santa_Croce.jpg",
+    "autore": "Bernardo Bellotto",
+    "licenza": "Public domain"
+   }
+  ]
  },
  {
   "id": "r046",
   "scena": "06-finale",
-  "descrizione": "Grafica finale con la chiamata all'azione per commentare e iscriversi al canale YouTube.",
+  "descrizione": "Call to action finale sul confronto tra ingegneria moderna e antica.",
   "fonte_richiesta": "grafica",
   "fonte": "grafica"
  }
