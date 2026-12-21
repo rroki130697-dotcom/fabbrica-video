@@ -237,12 +237,21 @@ def main():
             continue
         k = len(fatti) + 1
         pezzi = []
+        if montaggio.get("stile") == "motion":
+            # stile "tavolo": lo Short prende il tratto del video lungo, in verticale su fondo sfocato
+            muto = lavoro / f"muto{k}.mp4"
+            ff("-ss", f"{t0:.3f}", "-t", f"{t1 - t0:.3f}", "-i", str(base / "video" / "video.mp4"), "-filter_complex",
+               f"[0:v]split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=40:2,eq=brightness=-0.12[bg];"
+               f"[b]scale={W}:-2[fg];[bg][fg]overlay=0:(H-h)/2-200,setpts=N/{FPS}/TB,fps={FPS},format=yuv420p",
+               "-an", "-fps_mode", "passthrough", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", str(muto))
+            controlla_video(muto, t1 - t0, f"immagini dello Short {k}")
+            pezzi = [muto]
         # le stesse riprese del video lungo nello stesso momento, rifatte in verticale a tutto schermo
         nel_tratto = [sg for sg in montaggio["segmenti"] if min(sg["a"], t1) - max(sg["da"], t0) >= 0.2]
         vere = [sg for sg in nel_tratto if sg.get("file") and (base / "archivio" / sg["file"]).exists()]
         nel_tratto.sort(key=lambda x: x["da"])
         inizio_pezzo = t0
-        for i, sg in enumerate(nel_tratto):
+        for i, sg in enumerate([] if montaggio.get("stile") == "motion" else nel_tratto):
             # pezzi contigui: ogni pezzo arriva fino all'inizio del successivo, l'ultimo fino alla fine dello Short
             fine_pezzo = t1 if i == len(nel_tratto) - 1 else max(min(nel_tratto[i + 1]["da"], t1), inizio_pezzo + 0.2)
             da, a2 = inizio_pezzo, fine_pezzo
@@ -272,13 +281,14 @@ def main():
         if not pezzi:
             print(f"  proposta {n}: nessuna ripresa nel tratto {t0:.0f}-{t1:.0f}s, scartata")
             continue
-        elenco = lavoro / f"elenco{k}.txt"
-        elenco.write_text("".join(f"file '{x.resolve()}'\n" for x in pezzi))
-        muto = lavoro / f"muto{k}.mp4"
-        # unione rifatta (non copiata): tempi puliti a 30 fotogrammi al secondo, nessun fotogramma perso dopo
-        ff("-f", "concat", "-safe", "0", "-i", str(elenco), "-vf", f"setpts=N/{FPS}/TB,fps={FPS},format=yuv420p",
-           "-fps_mode", "passthrough", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-an", str(muto))
-        controlla_video(muto, t1 - t0, f"immagini dello Short {k}")
+        if montaggio.get("stile") != "motion":
+            elenco = lavoro / f"elenco{k}.txt"
+            elenco.write_text("".join(f"file '{x.resolve()}'\n" for x in pezzi))
+            muto = lavoro / f"muto{k}.mp4"
+            # unione rifatta (non copiata): tempi puliti a 30 fotogrammi al secondo, nessun fotogramma perso dopo
+            ff("-f", "concat", "-safe", "0", "-i", str(elenco), "-vf", f"setpts=N/{FPS}/TB,fps={FPS},format=yuv420p",
+               "-fps_mode", "passthrough", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-an", str(muto))
+            controlla_video(muto, t1 - t0, f"immagini dello Short {k}")
         ass = lavoro / f"sub{k}.ass"
         sottotitoli_ass(parole_short, t0, velocita, pr.get("gancio_schermo", ""), ass)
         whoosh = effetto("whoosh", lavoro)

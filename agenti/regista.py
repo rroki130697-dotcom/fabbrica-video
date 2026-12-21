@@ -47,6 +47,29 @@ Per pixabay e wikimedia dai sempre 2 "alternative" (altre ricerche, anche con fo
 non dia immagini all'altezza. Niente volti generati di persone reali. Rispondi solo con JSON valido."""
 
 
+MOTION = """
+STILE DOCUMENTARIO "TAVOLO" (obbligatorio): il video e' un unico tavolo scuro con la mappa vera del luogo e la camera
+scivola senza tagli tra gli elementi. OGNI ripresa ha "motion" con UNO di questi tipi, scelto per cio' che dice la voce:
+- {"tipo":"foto","etichette":[{"testo":"max 3 parole"}]}: persone, monumenti, opere, luoghi, materiali. Serve una fonte
+  wikimedia o pixabay con "cerca". 0-2 etichette che nominano cosa si vede (es. "Cupola - 21 m", "Canaletto").
+- {"tipo":"anno","anno":"1631","citta":[{"nome":"Venezia","lon":12.335,"lat":45.437}]}: la voce dice una data legata a un luogo.
+- {"tipo":"collegamenti","citta":[{"nome":"...","lon":0,"lat":0}, ...]}: 2-5 luoghi legati (rotte, provenienze, isole).
+- {"tipo":"numero","valore":100000,"prefisso":"","suffisso":"","etichetta":"max 4 parole"}: un numero chiave detto dalla voce.
+- {"tipo":"documento","intestazione":"max 4 parole","titolo":"max 6 parole","testo":"1-2 frasi dette dalla voce",
+   "evidenzia":"2-4 parole ESATTE di testo da cerchiare in rosso"}: un fatto chiave, una scoperta, una legge.
+- {"tipo":"frase","testo":"max 6 parole"}: domanda o colpo di scena; al massimo una per scena.
+- {"tipo":"grafico","punti":[[1900,10],[1950,20]],"etichetta":"..."}: solo se la voce dice una crescita o un calo con numeri.
+Regole del tavolo: almeno meta' delle riprese sono foto; mai due tipi uguali di fila (le foto si', se soggetti diversi);
+coordinate reali in gradi decimali; anni e numeri devono comparire nel testo della scena (anche scritti in lettere).
+Per i tipi diversi da "foto": "fonte":"grafica" e "cerca" vuoto.
+Aggiungi in cima al JSON "luogo":{"nome":"...","lon":0,"lat":0} = il luogo principale del video."""
+TIPI_MOTION = ("foto", "anno", "collegamenti", "numero", "documento", "frase", "grafico")
+
+
+def stile_motion():
+    return leggi_json("config/canale.json").get("stile_video", "motion") == "motion"
+
+
 def quante_riprese(testo):
     return max(3, round(len(testo.split()) / PAROLE_PER_RIPRESA))
 
@@ -59,6 +82,7 @@ def istruzioni_attive():
     testo = ISTRUZIONI.replace("RICOSTRUZIONE (com'era o come si costruiva: immagine generata),", "")
     testo = testo.replace('"ricostruzione" o "wikimedia" (dipinti e incisioni d\'epoca)',
                           '"wikimedia" (dipinti di Canaletto, Guardi, Bellotto, incisioni, mappe e foto d\'epoca)')
+    testo = testo + (MOTION if stile_motion() else "")
     return testo + (
         "\nIMPORTANTE: le ricostruzioni generate NON sono disponibili. Non usare mai la fonte \"ricostruzione\".\n"
         "Per le scene storiche usa wikimedia con nomi di artisti, opere, mappe o luoghi precisi, e dai sempre\n"
@@ -80,8 +104,9 @@ Per ogni scena indica anche "capitolo" (titolo breve, 2-4 parole, mostrato a sch
 Formato:
 {{"scene":[{{"id":"01-gancio","capitolo":"","musica":"mistero","riprese":[{{"id":"s1r1","inquadratura":"PANORAMICA",
 "fonte":"pixabay_video","cerca":"","alternative":[{{"fonte":"wikimedia","cerca":""}},{{"fonte":"pixabay_foto","cerca":""}}],
-"prompt":null,"descrizione":"","da_frase":"","grafica":null}}]}}]}}
-Per le grafiche: "cerca" vuoto e "grafica" valorizzato."""
+"prompt":null,"descrizione":"","da_frase":"","grafica":null,"motion":{{"tipo":"foto","etichette":[]}}}}]}}]}}
+Per le grafiche: "cerca" vuoto e "grafica" valorizzato.""" + ("""
+Stile tavolo: aggiungi in cima "luogo":{{"nome":"","lon":0,"lat":0}} e compila "motion" in ogni ripresa.""" if stile_motion() else "")
     testo, _ = chiedi_ai(istruzioni_attive(), richiesta, max_token=16000)
     return estrai_json(testo)
 
@@ -120,6 +145,27 @@ def normalizza(regia, copione, video):
             viste.add(chiave)
             if r["fonte"] == "grafica" and not r.get("grafica"):
                 r["grafica"] = {"tipo": "titolo", "testo": r.get("descrizione", "")[:60]}
+            mo = r.get("motion") if isinstance(r.get("motion"), dict) else {}
+            if mo.get("tipo") not in TIPI_MOTION:
+                mo = {"tipo": "foto" if r["fonte"] != "grafica" else "frase"}
+            if mo["tipo"] == "foto" and r["fonte"] == "grafica":
+                mo = {"tipo": "frase", "testo": (r.get("grafica") or {}).get("testo") or r.get("descrizione", "")[:50]}
+            if mo["tipo"] in ("anno", "collegamenti"):
+                citta = [c for c in mo.get("citta", []) if isinstance(c.get("lon"), (int, float)) and isinstance(c.get("lat"), (int, float))
+                         and -180 <= c["lon"] <= 180 and -90 <= c["lat"] <= 90 and c.get("nome")]
+                if not citta:
+                    mo = {"tipo": "frase", "testo": str(mo.get("anno") or r.get("descrizione", "")[:40])}
+                    problemi.append(f"{r['id']}: mappa senza coordinate valide -> frase")
+                else:
+                    mo["citta"] = citta
+            if mo["tipo"] == "numero":
+                try:
+                    mo["valore"] = float(str(mo.get("valore")).replace(".", "").replace(",", "."))
+                except ValueError:
+                    mo = {"tipo": "frase", "testo": mo.get("etichetta") or ""}
+            if mo["tipo"] != "foto":
+                r["fonte"], r["cerca"] = "grafica", ""
+            r["motion"] = mo
             frase = re.sub(r"\s+", " ", (r.get("da_frase") or "")).lower().strip(" .,;:")
             if not frase or frase not in testi[scena["id"]]:
                 r["da_frase_trovata"] = False
@@ -132,7 +178,10 @@ def normalizza(regia, copione, video):
                        "riprese": riprese})
     mancanti = [s for s in testi if s not in [x["id"] for x in uscita]]
     problemi += [f"scena senza regia: {s}" for s in mancanti]
-    return {"video": video, "nota": "Generata dal Regista. fonte: pixabay_video | pixabay_foto | wikimedia | grafica "
+    luogo = regia.get("luogo") if isinstance(regia.get("luogo"), dict) else None
+    if luogo and not all(isinstance(luogo.get(k), (int, float)) for k in ("lon", "lat")):
+        luogo = None
+    return {"video": video, "stile": "motion" if stile_motion() else "classico", "luogo": luogo, "nota": "Generata dal Regista. fonte: pixabay_video | pixabay_foto | wikimedia | grafica "
                                     "(le grafiche le disegna il Montatore, l'Archivista le salta).",
             "titolo": copione.get("titolo_lavoro", ""), "scene": uscita}, problemi
 

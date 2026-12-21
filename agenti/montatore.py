@@ -338,6 +338,50 @@ def provino(video, d, destinazione, n=6):
     foglio.save(destinazione, quality=85)
 
 
+def frase_della_voce(r, scena_id, testi_scene, titolo=""):
+    """La frase che la voce dice all'inizio della ripresa (per le grafiche di riserva)."""
+    frase = r.get("da_frase") or ""
+    testo = testi_scene.get(scena_id, "")
+    k = testo.lower().find(frase.lower()) if frase else -1
+    pezzo = testo[k:] if k >= 0 else frase
+    frase_intera = re.split(r"(?<=[.!?])\s", pezzo)[0]
+    return " ".join(frase_intera.split()[:9]).strip(" ,;:") or titolo
+
+
+def monta_motion(segmenti, materiale, base, lavoro, testi_scene, regia, info_scene):
+    """Stile documentario "tavolo": un unico movimento di camera sulla mappa con foto, documenti, numeri."""
+    from motion import gira
+    cartella = lavoro / "img"
+    cartella.mkdir(parents=True, exist_ok=True)
+    riprese, montaggio, sfx = [], [], []
+    for i, s in enumerate(segmenti):
+        r = s["ripresa"]
+        mo = dict(r.get("motion") or {"tipo": "foto"})
+        m = materiale.get(r["id"], {})
+        file = base / "archivio" / m["file"] if m.get("file") else None
+        if mo["tipo"] == "foto":
+            if file and file.exists():
+                nome = f"{i:03d}.jpg"
+                if m.get("tipo") == "video":
+                    ff("-ss", "1", "-i", str(file), "-frames:v", "1", "-q:v", "2", str(cartella / nome))
+                else:
+                    ff("-i", str(file), "-q:v", "2", str(cartella / nome))
+                mo["file"] = nome
+            else:
+                mo = {"tipo": "frase", "testo": frase_della_voce(r, s["scena"], testi_scene, regia.get("titolo", ""))}
+        mo["da"], mo["a"] = s["da"], s["a"]
+        riprese.append(mo)
+        if i:
+            prima = segmenti[i - 1]["scena"] != s["scena"]
+            sfx.append(("whoosh" if prima or mo["tipo"] in ("anno", "collegamenti") else "tic", s["da"]))
+        montaggio.append({"ripresa": r["id"], "scena": s["scena"], "da": s["da"], "a": s["a"], "tipo": mo["tipo"],
+                          "file": m.get("file") if mo["tipo"] == "foto" else None})
+        print(f"  {s['da']:7.1f}s  {mo['tipo']:12s} {r['id']}  {(mo.get('testo') or mo.get('titolo') or mo.get('anno') or r.get('cerca') or '')[:40]}")
+    video = lavoro / "gradato.mp4"
+    gira({"durata": segmenti[-1]["a"], "luogo": regia.get("luogo"), "riprese": riprese}, cartella, video)
+    return video, montaggio, sfx
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--video", required=True)
@@ -380,6 +424,22 @@ def main():
     info_scene = {sc["id"]: sc for sc in regia["scene"]}
     ordine_scene = [sc["id"] for sc in regia["scene"]]
 
+    if regia.get("stile") == "motion":
+        gradato, montaggio, sfx = monta_motion(segmenti, materiale, base, lavoro, testi_scene, regia, info_scene)
+        simili = []
+    else:
+        gradato, montaggio, sfx, simili = monta_classico(segmenti, materiale, base, lavoro, testi_scene, regia, info_scene, ordine_scene)
+    totale = durata(gradato)
+    voce = lavoro / "voce.wav"
+    ff("-i", str(base / "voce" / "voce_completa.mp3"), "-af", f"atempo={a.velocita}", "-ar", "48000", str(voce))
+    audio = mixa_audio(voce, totale, segmenti, info_scene, sfx, lavoro)
+    finale = base / "video" / "video.mp4"
+    ff("-i", str(gradato), "-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+       "-shortest", "-movflags", "+faststart", str(finale))
+    return fine_montaggio(a, base, tempi, finale, impronta, simili, montaggio, lavoro, regia.get("stile", "classico"))
+
+
+def monta_classico(segmenti, materiale, base, lavoro, testi_scene, regia, info_scene, ordine_scene):
     pezzi, montaggio, impronte, sfx = [], [], {}, []
     for i, s in enumerate(segmenti):
         r = s["ripresa"]
@@ -406,12 +466,7 @@ def main():
             spec = r.get("grafica")
             if not spec:
                 # nessuna immagine all'altezza: tipografia animata con la frase della voce, mai un riuso
-                frase = r.get("da_frase") or ""
-                testo = testi_scene.get(s["scena"], "")
-                k = testo.lower().find(frase.lower()) if frase else -1
-                pezzo = testo[k:] if k >= 0 else frase
-                frase_intera = re.split(r"(?<=[.!?])\s", pezzo)[0]
-                spec = {"tipo": "titolo", "testo": " ".join(frase_intera.split()[:9]).strip(" ,;:") or regia.get("titolo", "")}
+                spec = {"tipo": "titolo", "testo": frase_della_voce(r, s["scena"], testi_scene, regia.get("titolo", ""))}
             png = lavoro / f"{i:03d}.jpg"
             if not (spec.get("tipo") == "numero" and not sovra and segmento_conteggio(spec, secondi, uscita, lavoro / f"c{i:03d}")):
                 disegna_grafica(spec, png)
@@ -451,18 +506,14 @@ def main():
     gradato = lavoro / "gradato.mp4"
     ff("-i", str(muto), "-vf", "eq=contrast=1.06:saturation=1.10:gamma=0.98,vignette=angle=PI/6,noise=alls=3:allf=t,format=yuv420p",
        "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", str(gradato))
-    totale = durata(gradato)
-    voce = lavoro / "voce.wav"
-    ff("-i", str(base / "voce" / "voce_completa.mp3"), "-af", f"atempo={a.velocita}", "-ar", "48000", str(voce))
-    audio = mixa_audio(voce, totale, segmenti, info_scene, sfx, lavoro)
-    finale = base / "video" / "video.mp4"
-    ff("-i", str(gradato), "-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
-       "-shortest", "-movflags", "+faststart", str(finale))
+    return gradato, montaggio, sfx, simili
 
+
+def fine_montaggio(a, base, tempi, finale, impronta, simili, montaggio, lavoro, stile):
     n = sottotitoli(tempi, a.velocita, base / "video" / "sottotitoli.srt")
     shutil.copy(base / "archivio" / "crediti.txt", base / "video" / "crediti.txt")
     (base / "video" / "montaggio.json").write_text(json.dumps(
-        {"video": a.video, "impronta": impronta, "velocita_voce": a.velocita, "durata": durata(finale),
+        {"video": a.video, "impronta": impronta, "velocita_voce": a.velocita, "stile": stile, "durata": durata(finale),
          "immagini_simili": simili, "segmenti": montaggio},
         ensure_ascii=False, indent=1))
     # provino: 6 fotogrammi per controllare a colpo d'occhio
@@ -472,7 +523,9 @@ def main():
     except Exception as e:
         print(f"  provino non creato ({e}); il video e' comunque pronto")
     shutil.rmtree(lavoro)
-    conta = {t: sum(x["tipo"] == t for x in montaggio) for t in ("video", "foto", "grafica")}
+    conta = {}
+    for x in montaggio:
+        conta[x["tipo"]] = conta.get(x["tipo"], 0) + 1
     mm, ss = divmod(int(d), 60)
     Path(os.environ.get("GITHUB_OUTPUT", os.devnull)).open("a").write("montato=si\n")
     print(f"Fatto: video.mp4 ({mm}:{ss:02d}, {finale.stat().st_size / 1e6:.0f} MB), {conta}, {n} sottotitoli")

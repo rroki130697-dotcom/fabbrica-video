@@ -30,7 +30,7 @@ jobs:
       - name: Installa strumenti
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-          pip install pillow
+          pip install pillow numpy opencv-python-headless
       - name: Recupera l'archivio
         run: bash agenti/archivio.sh scarica
       - name: Monta il video
