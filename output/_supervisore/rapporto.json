@@ -1,19 +1,7 @@
 {
- "aggiornato": "2026-12-22T18:16+00:00",
- "stato": "errore",
+ "aggiornato": "2026-12-22T23:33+00:00",
+ "stato": "ok",
  "in_corso": [],
- "azioni": [
-  "Shorts · venezia_4min: errore passeggero, rilanciato (tentativo 2)"
- ],
- "problemi": [
-  {
-   "agente": "Shorts · venezia_4min",
-   "quando": "2026-12-22T14:24:21Z",
-   "tentativo": 1,
-   "motivo": "passo: Crea gli Shorts | Process completed with exit code 1. | ERRORE: audio dello Short 3 ha l'audio di 32.6s invece di 32.9s (buchi nella voce)",
-   "link": "https://github.com/rroki130697-dotcom/fabbrica-video/actions/runs/51081512545",
-   "tipo": "codice",
-   "cosa_faccio": "serve una correzione: lo segnalo a Claude"
-  }
- ]
+ "azioni": [],
+ "problemi": []
 }
