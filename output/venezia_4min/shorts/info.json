@@ -1,24 +1,24 @@
 {
  "video": "venezia_4min",
- "consigliato": 2,
+ "consigliato": 1,
  "shorts": [
   {
    "numero": 1,
    "file": "short_1.mp4",
    "copertina": "copertina_1.jpg",
    "durata": 34.3,
-   "titolo": "Come fa Venezia a non sprofondare?",
-   "descrizione": "Scopri l'incredibile segreto ingegneristico che tiene in piedi Venezia da secoli.\nGuarda il documentario completo sul canale per vedere come fu costruita!",
+   "titolo": "Come fa Venezia a stare in piedi?",
+   "descrizione": "Scopri l'incredibile foresta invisibile che sostiene i palazzi e le chiese di Venezia.\nGuarda il video completo sul canale per capire tutti i segreti della laguna!",
    "hashtag": [
-    "#shorts",
     "#venezia",
     "#storia",
-    "#ingegneria",
     "#curiosita",
-    "#architettura"
+    "#ingegneria",
+    "#architettura",
+    "#shorts"
    ],
    "voto": 9,
-   "perche": "Crea una potente dissonanza cognitiva tra l'idea di una basilica in pietra pesante migliaia di tonnellate e il fango sostenuto da pali di legno, chiudendosi con un gancio ad alta tensione che spinge a voler sapere la risposta.",
+   "perche": "Forte impatto visivo ed evocativo fin dal primo secondo, pone una domanda che cattura subito l'attenzione dell'utente.",
    "da_secondo": 0.0
   },
   {
@@ -26,38 +26,38 @@
    "file": "short_2.mp4",
    "copertina": "copertina_2.jpg",
    "durata": 33.8,
-   "titolo": "Perché il legno di Venezia non marcisce?",
-   "descrizione": "Pensavi che il legno sott'acqua marcisse sempre? La scienza dimostra il contrario.\nApprofondisci tutti i segreti della laguna nel video completo sul canale!",
+   "titolo": "Perché il legno a Venezia non marcisce?",
+   "descrizione": "Pensavi che l'acqua distruggesse il legno nel giro di pochi anni? Ti sbagliavi.\nScopri l'ingegneria dietro la laguna nel video completo sul canale!",
    "hashtag": [
-    "#shorts",
-    "#curiosita",
     "#scienza",
     "#venezia",
+    "#curiosita",
     "#ingegneria",
-    "#divulgazione"
+    "#imparaconyoutube",
+    "#shorts"
    ],
-   "voto": 10,
-   "perche": "Sfatare un falso mito comune nei primissimi secondi garantisce un tasso di ritenzione altissimo: chiunque sia convinto che l'acqua distrugga il legno si ferma ad ascoltare la spiegazione scientifica controintuitiva.",
-   "da_secondo": 34.8
+   "voto": 9,
+   "perche": "Sfatare un mito comune è una delle tecniche più efficaci su YouTube Shorts per generare ritenzione e commenti di dibattito.",
+   "da_secondo": 34.9
   },
   {
    "numero": 3,
    "file": "short_3.mp4",
    "copertina": "copertina_3.jpg",
    "durata": 54.1,
-   "titolo": "La maledizione della basilica di Venezia",
-   "descrizione": "Una serie di morti drammatiche dietro le cento mila fondamenta di Santa Maria della Salute.\nScopri la storia completa delle palificate di Venezia nel nostro video lungo!",
+   "titolo": "La storia drammatica della chiesa più famosa",
+   "descrizione": "Dietro i centomila pali di legno della Basilica della Salute si nasconde un dramma storico incredibile.\nGuarda il video completo per la storia integrale!",
    "hashtag": [
-    "#shorts",
     "#venezia",
-    "#storiaitaliana",
+    "#storiaditalia",
+    "#peste",
     "#mistero",
-    "#architettura",
-    "#curiositastoriche"
+    "#curiositastoriche",
+    "#shorts"
    ],
    "voto": 8,
-   "perche": "Sfrutta una narrazione biografica drammatica e misteriosa legata a morti improvvise e cantieri infiniti, intercettando il pubblico appassionato di storytelling storico e colpi di scena reali.",
-   "da_secondo": 117.6
+   "perche": "Ottimo ritmo di storytelling basato su dramma, coincidenze tragiche ed epidemie, perfetto per appassionare il pubblico.",
+   "da_secondo": 117.8
   }
  ]
 }
