@@ -6,41 +6,39 @@
    "numero": 1,
    "file": "short_1.mp4",
    "copertina": "copertina_1.jpg",
-   "durata": 34.3,
-   "titolo": "Il segreto nascosto sotto i palazzi di Venezia",
-   "descrizione": "Scopri come una foresta sotterranea invisibile sostiene l'intera laguna di Venezia. Guarda il video completo per tutti i dettagli storici.",
+   "durata": 33.8,
+   "titolo": "Perché il legno di Venezia non marcisce?",
+   "descrizione": "Scopri il paradosso ingegneristico che salva le fondamenta di Venezia da secoli.\nGuarda il documentario completo sul canale per tutta la verità!",
    "hashtag": [
     "#shorts",
     "#venezia",
-    "#storia",
-    "#ingegneria",
-    "#architettura",
     "#curiosita",
-    "#italia"
+    "#ingegneria",
+    "#storia",
+    "#architettura"
    ],
    "voto": 9,
-   "perche": "Unisce un'immagine mentale fortissima (una basilica su alberi) a un mistero controintuitivo che spinge a restare fino alla fine.",
-   "da_secondo": 0.0
+   "perche": "Demolisce una credenza comune nei primi tre secondi, stimolando una forte ritenzione grazie a una spiegazione scientifica chiara e controintuitiva.",
+   "da_secondo": 34.9
   },
   {
    "numero": 2,
    "file": "short_2.mp4",
    "copertina": "copertina_2.jpg",
-   "durata": 33.8,
-   "titolo": "Perché il legno di Venezia non marcisce?",
-   "descrizione": "Tutti pensano che l'acqua marcisca il legno, ma l'ingegneria svela la verità. Guarda il video completo per capire le fondazioni antiche.",
+   "durata": 47.6,
+   "titolo": "Come fa il fango a reggere Venezia?",
+   "descrizione": "Come fanno semplici pali di legno nel fango a reggere palazzi pesanti migliaia di tonnellate?\nScopri tutti i segreti costruttivi nel video completo!",
    "hashtag": [
     "#shorts",
     "#venezia",
-    "#scienza",
     "#ingegneria",
-    "#fatti",
-    "#curiosita",
-    "#segreti"
+    "#scienza",
+    "#architettura",
+    "#costruzioni"
    ],
    "voto": 8,
-   "perche": "Sfatare un mito comune è una tecnica virale potentissima perché attiva immediatamente la curiosità e il desiderio di apprendere.",
-   "da_secondo": 34.9
+   "perche": "Pone un interrogativo visivo immediato e svela il principio fisico (attrito laterale e resistenza di punta) in modo accessibile e ritmato.",
+   "da_secondo": 69.3
   },
   {
    "numero": 3,
@@ -48,18 +46,17 @@
    "copertina": "copertina_3.jpg",
    "durata": 54.1,
    "titolo": "La maledizione della Basilica di Venezia",
-   "descrizione": "Una storia tragica fatta di peste, dogi morti e cantieri infiniti. Guarda il video completo sulla costruzione della Basilica della Salute.",
+   "descrizione": "La drammatica storia umana nascosta dietro i centomila pali della Salute a Venezia.\nTrovi la storia integrale e tutti i retroscena nel video completo sul canale!",
    "hashtag": [
     "#shorts",
     "#venezia",
-    "#storia",
+    "#storiaitaliana",
     "#mistero",
-    "#curiosita",
-    "#basilica",
-    "#passato"
+    "#leggende",
+    "#curiositastoriche"
    ],
-   "voto": 9,
-   "perche": "Mescola ingegneria e dramma storico umano (peste e morti sospette), mantenendo altissima la tensione narrativa dall'inizio alla fine.",
+   "voto": 8,
+   "perche": "Leva narrativa drammatica ed emotiva: unisce la peste, morti improvvise e un cantiere durato mezzo secolo, perfetta per trattenere fino all'ultimo secondo.",
    "da_secondo": 117.8
   }
  ]

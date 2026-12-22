@@ -2,29 +2,32 @@
 
 Consigliato dall'agente: **Short 1**
 
-## Short 1 · 34.3 s · voto 9
-**Titolo:** Il segreto nascosto sotto i palazzi di Venezia
-
-**Descrizione:** Scopri come una foresta sotterranea invisibile sostiene l'intera laguna di Venezia. Guarda il video completo per tutti i dettagli storici.
-
-**Hashtag:** #shorts #venezia #storia #ingegneria #architettura #curiosita #italia
-
-*Perche':* Unisce un'immagine mentale fortissima (una basilica su alberi) a un mistero controintuitivo che spinge a restare fino alla fine.
-
-## Short 2 · 33.8 s · voto 8
+## Short 1 · 33.8 s · voto 9
 **Titolo:** Perché il legno di Venezia non marcisce?
 
-**Descrizione:** Tutti pensano che l'acqua marcisca il legno, ma l'ingegneria svela la verità. Guarda il video completo per capire le fondazioni antiche.
+**Descrizione:** Scopri il paradosso ingegneristico che salva le fondamenta di Venezia da secoli.
+Guarda il documentario completo sul canale per tutta la verità!
 
-**Hashtag:** #shorts #venezia #scienza #ingegneria #fatti #curiosita #segreti
+**Hashtag:** #shorts #venezia #curiosita #ingegneria #storia #architettura
 
-*Perche':* Sfatare un mito comune è una tecnica virale potentissima perché attiva immediatamente la curiosità e il desiderio di apprendere.
+*Perche':* Demolisce una credenza comune nei primi tre secondi, stimolando una forte ritenzione grazie a una spiegazione scientifica chiara e controintuitiva.
 
-## Short 3 · 54.1 s · voto 9
+## Short 2 · 47.6 s · voto 8
+**Titolo:** Come fa il fango a reggere Venezia?
+
+**Descrizione:** Come fanno semplici pali di legno nel fango a reggere palazzi pesanti migliaia di tonnellate?
+Scopri tutti i segreti costruttivi nel video completo!
+
+**Hashtag:** #shorts #venezia #ingegneria #scienza #architettura #costruzioni
+
+*Perche':* Pone un interrogativo visivo immediato e svela il principio fisico (attrito laterale e resistenza di punta) in modo accessibile e ritmato.
+
+## Short 3 · 54.1 s · voto 8
 **Titolo:** La maledizione della Basilica di Venezia
 
-**Descrizione:** Una storia tragica fatta di peste, dogi morti e cantieri infiniti. Guarda il video completo sulla costruzione della Basilica della Salute.
+**Descrizione:** La drammatica storia umana nascosta dietro i centomila pali della Salute a Venezia.
+Trovi la storia integrale e tutti i retroscena nel video completo sul canale!
 
-**Hashtag:** #shorts #venezia #storia #mistero #curiosita #basilica #passato
+**Hashtag:** #shorts #venezia #storiaitaliana #mistero #leggende #curiositastoriche
 
-*Perche':* Mescola ingegneria e dramma storico umano (peste e morti sospette), mantenendo altissima la tensione narrativa dall'inizio alla fine.
+*Perche':* Leva narrativa drammatica ed emotiva: unisce la peste, morti improvvise e un cantiere durato mezzo secolo, perfetta per trattenere fino all'ultimo secondo.
