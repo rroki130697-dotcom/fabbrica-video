@@ -33,6 +33,13 @@ jobs:
           pip install pillow requests numpy opencv-python-headless
       - name: Recupera l'archivio
         run: bash agenti/archivio.sh scarica
+      - name: Scarica il video finito (sta nelle release, non nell'archivio)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "output/${{ inputs.video }}/video"
+          gh release download "video-${{ inputs.video }}" -p video.mp4 -D "output/${{ inputs.video }}/video" --clobber
+          ls -la "output/${{ inputs.video }}/video/video.mp4"
       - name: Crea gli Shorts
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
