@@ -242,9 +242,11 @@ def segmento_video(clip, secondi, uscita, sovrimpressione=None):
 
 
 def srt_tempo(t):
-    h, r = divmod(t, 3600)
-    m, s = divmod(r, 60)
-    return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s % 1) * 1000)) % 1000:03d}"
+    ms = int(round(max(0.0, t) * 1000))  # in millesimi interi: 4,9996 s diventa 00:00:05,000 e non 00:00:04,000
+    h, r = divmod(ms, 3600000)
+    m, r = divmod(r, 60000)
+    s, ms = divmod(r, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
 
 
 def sottotitoli(tempi, velocita, destinazione, ritardo=0.0):
@@ -262,7 +264,10 @@ def sottotitoli(tempi, velocita, destinazione, ritardo=0.0):
             attuale = []
     with open(destinazione, "w", encoding="utf-8") as f:
         for i, r in enumerate(righe, 1):
-            f.write(f"{i}\n{srt_tempo(r[0]['da'] / velocita + ritardo)} --> {srt_tempo(r[-1]['a'] / velocita + 0.15 + ritardo)}\n"
+            fine = r[-1]['a'] / velocita + 0.15
+            if i < len(righe):
+                fine = min(fine, righe[i][0]['da'] / velocita)  # mai due righe sullo schermo insieme
+            f.write(f"{i}\n{srt_tempo(r[0]['da'] / velocita + ritardo)} --> {srt_tempo(fine + ritardo)}\n"
                     f"{' '.join(x['parola'] for x in r)}\n\n")
     return len(righe)
 
