@@ -3,31 +3,28 @@
 Consigliato dall'agente: **Short 1**
 
 ## Short 1 · 34.3 s · voto 9
-**Titolo:** Il segreto sotto l'acqua di Venezia
+**Titolo:** Il segreto nascosto sotto i palazzi di Venezia
 
-**Descrizione:** Scopri l'incredibile segreto ingegneristico che tiene a galla Venezia da secoli.
-Guarda il video completo sul canale per tutti i dettagli!
+**Descrizione:** Scopri come una foresta sotterranea invisibile sostiene l'intera laguna di Venezia. Guarda il video completo per tutti i dettagli storici.
 
-**Hashtag:** #shorts #venezia #ingegneria #storia #curiosita #architettura
+**Hashtag:** #shorts #venezia #storia #ingegneria #architettura #curiosita #italia
 
-*Perche':* L'apertura con immagini mentali di scala titanica crea un contrasto immediato con il fango della laguna, innescando un doppio gancio finale ad altissimo tasso di curiosità.
+*Perche':* Unisce un'immagine mentale fortissima (una basilica su alberi) a un mistero controintuitivo che spinge a restare fino alla fine.
 
-## Short 2 · 33.8 s · voto 9
-**Titolo:** Perché il legno a Venezia non marcisce?
+## Short 2 · 33.8 s · voto 8
+**Titolo:** Perché il legno di Venezia non marcisce?
 
-**Descrizione:** Sfatato il più grande falso mito sulle fondamenta storiche della laguna.
-Trovi la spiegazione completa e animata nel video intero!
+**Descrizione:** Tutti pensano che l'acqua marcisca il legno, ma l'ingegneria svela la verità. Guarda il video completo per capire le fondazioni antiche.
 
-**Hashtag:** #shorts #scienza #curiosita #venezia #ingegneria #divulgazione
+**Hashtag:** #shorts #venezia #scienza #ingegneria #fatti #curiosita #segreti
 
-*Perche':* Smontare una credenza comune nei primi tre secondi è la leva con la retention rate più alta sugli Shorts, stimolando dibattito e condivisioni immediate.
+*Perche':* Sfatare un mito comune è una tecnica virale potentissima perché attiva immediatamente la curiosità e il desiderio di apprendere.
 
-## Short 3 · 54.1 s · voto 8
-**Titolo:** La basilica maledetta di Venezia
+## Short 3 · 54.1 s · voto 9
+**Titolo:** La maledizione della Basilica di Venezia
 
-**Descrizione:** Peste, morti misteriose e cantieri infiniti dietro il capolavoro veneziano.
-Scopri l'intera vicenda storica nel video completo sul nostro canale!
+**Descrizione:** Una storia tragica fatta di peste, dogi morti e cantieri infiniti. Guarda il video completo sulla costruzione della Basilica della Salute.
 
-**Hashtag:** #shorts #storia #mistero #venezia #architettura #cultura
+**Hashtag:** #shorts #venezia #storia #mistero #curiosita #basilica #passato
 
-*Perche':* Storytelling drammatico a ritmo serrato che sfrutta numeri d'impatto (la peste) e colpi di scena consecutivi (le morti improvvise di doge e architetto).
+*Perche':* Mescola ingegneria e dramma storico umano (peste e morti sospette), mantenendo altissima la tensione narrativa dall'inizio alla fine.

@@ -7,18 +7,19 @@
    "file": "short_1.mp4",
    "copertina": "copertina_1.jpg",
    "durata": 34.3,
-   "titolo": "Il segreto sotto l'acqua di Venezia",
-   "descrizione": "Scopri l'incredibile segreto ingegneristico che tiene a galla Venezia da secoli.\nGuarda il video completo sul canale per tutti i dettagli!",
+   "titolo": "Il segreto nascosto sotto i palazzi di Venezia",
+   "descrizione": "Scopri come una foresta sotterranea invisibile sostiene l'intera laguna di Venezia. Guarda il video completo per tutti i dettagli storici.",
    "hashtag": [
     "#shorts",
     "#venezia",
-    "#ingegneria",
     "#storia",
+    "#ingegneria",
+    "#architettura",
     "#curiosita",
-    "#architettura"
+    "#italia"
    ],
    "voto": 9,
-   "perche": "L'apertura con immagini mentali di scala titanica crea un contrasto immediato con il fango della laguna, innescando un doppio gancio finale ad altissimo tasso di curiosità.",
+   "perche": "Unisce un'immagine mentale fortissima (una basilica su alberi) a un mistero controintuitivo che spinge a restare fino alla fine.",
    "da_secondo": 0.0
   },
   {
@@ -26,18 +27,19 @@
    "file": "short_2.mp4",
    "copertina": "copertina_2.jpg",
    "durata": 33.8,
-   "titolo": "Perché il legno a Venezia non marcisce?",
-   "descrizione": "Sfatato il più grande falso mito sulle fondamenta storiche della laguna.\nTrovi la spiegazione completa e animata nel video intero!",
+   "titolo": "Perché il legno di Venezia non marcisce?",
+   "descrizione": "Tutti pensano che l'acqua marcisca il legno, ma l'ingegneria svela la verità. Guarda il video completo per capire le fondazioni antiche.",
    "hashtag": [
     "#shorts",
-    "#scienza",
-    "#curiosita",
     "#venezia",
+    "#scienza",
     "#ingegneria",
-    "#divulgazione"
+    "#fatti",
+    "#curiosita",
+    "#segreti"
    ],
-   "voto": 9,
-   "perche": "Smontare una credenza comune nei primi tre secondi è la leva con la retention rate più alta sugli Shorts, stimolando dibattito e condivisioni immediate.",
+   "voto": 8,
+   "perche": "Sfatare un mito comune è una tecnica virale potentissima perché attiva immediatamente la curiosità e il desiderio di apprendere.",
    "da_secondo": 34.9
   },
   {
@@ -45,18 +47,19 @@
    "file": "short_3.mp4",
    "copertina": "copertina_3.jpg",
    "durata": 54.1,
-   "titolo": "La basilica maledetta di Venezia",
-   "descrizione": "Peste, morti misteriose e cantieri infiniti dietro il capolavoro veneziano.\nScopri l'intera vicenda storica nel video completo sul nostro canale!",
+   "titolo": "La maledizione della Basilica di Venezia",
+   "descrizione": "Una storia tragica fatta di peste, dogi morti e cantieri infiniti. Guarda il video completo sulla costruzione della Basilica della Salute.",
    "hashtag": [
     "#shorts",
+    "#venezia",
     "#storia",
     "#mistero",
-    "#venezia",
-    "#architettura",
-    "#cultura"
+    "#curiosita",
+    "#basilica",
+    "#passato"
    ],
-   "voto": 8,
-   "perche": "Storytelling drammatico a ritmo serrato che sfrutta numeri d'impatto (la peste) e colpi di scena consecutivi (le morti improvvise di doge e architetto).",
+   "voto": 9,
+   "perche": "Mescola ingegneria e dramma storico umano (peste e morti sospette), mantenendo altissima la tensione narrativa dall'inizio alla fine.",
    "da_secondo": 117.8
   }
  ]
