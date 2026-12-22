@@ -493,6 +493,13 @@ def linea_tempo(frame, anni, attuale, t):
     sovrapponi(frame, testo_png(str(int(round(attuale))), F_MONO, 34, ROSSO, ombra=False), xa - 46, y + 6)
 
 
+def numero_it(v, finale):
+    """Numero all'italiana; tiene i decimali se il valore finale li ha (0,3 % non diventa 0 %)."""
+    finale = float(finale or 0)
+    dec = 0 if finale == int(finale) or abs(finale) >= 100 else (1 if abs(finale * 10 - round(finale * 10)) < 1e-6 else 2)
+    return f"{v:,.{dec}f}".replace(",", " ").replace(".", ",").replace(" ", ".")
+
+
 def grana(seme):
     rng = np.random.default_rng(seme)
     return [cv2.GaussianBlur(rng.normal(0, 4, (OH // 2, OW // 2)).astype(np.float32), (0, 0), 0.6) for _ in range(6)]
@@ -578,7 +585,7 @@ def gira(spec, cartella, uscita, crf=21):
         if prec is not None and prec["tipo"] == "numero" and u < 1.2:
             # durante il passaggio il numero gia' contato resta sul tavolo
             v = float(prec.get("valore", 0))
-            testo_p = f"{prec.get('prefisso', '')}{v:,.0f}{prec.get('suffisso', '')}".replace(",", ".")
+            testo_p = f"{prec.get('prefisso', '')}{numero_it(v, prec.get('valore'))}{prec.get('suffisso', '')}"
             sx, sy = sc(*prec["_centro"])
             pp = testo_png(testo_p, F_TITOLO, max(20, int(220 * z / (OW / 2100))), BIANCO)
             sovrapponi(frame, pp, sx - pp.shape[1] / 2, sy - pp.shape[0] / 2 - 40)
@@ -633,7 +640,7 @@ def gira(spec, cartella, uscita, crf=21):
             durata_conta = max(0.6, ev - 0.3) if ev is not None and ev > 0.9 else max(0.5, (r["a"] - r["da"]) * 0.55)
             e = ease((u - 0.3) / durata_conta)   # il numero arriva al valore quando la voce lo dice
             v = float(r.get("valore", 0)) * e
-            testo = f"{r.get('prefisso', '')}{v:,.0f}{r.get('suffisso', '')}".replace(",", ".")
+            testo = f"{r.get('prefisso', '')}{numero_it(v, r.get('valore'))}{r.get('suffisso', '')}"
             sx, sy = sc(*r["_centro"])
             p = testo_png(testo, F_TITOLO, int(220 * z / (OW / 2100)), BIANCO)
             sovrapponi(frame, p, sx - p.shape[1] / 2, sy - p.shape[0] / 2 - 40)
