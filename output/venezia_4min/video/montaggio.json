@@ -1,6 +1,6 @@
 {
  "video": "venezia_4min",
- "impronta": "5586580c349c",
+ "impronta": "82d1f2ce9bc7",
  "velocita_voce": 1.0,
  "stile": "motion",
  "durata": 266.433333,
@@ -37,7 +37,7 @@
    "da": 18.78,
    "a": 22.98,
    "tipo": "foto",
-   "file": "r004.jpg"
+   "file": "r004.mp4"
   },
   {
    "ripresa": "r005",
@@ -52,7 +52,7 @@
    "scena": "01-gancio",
    "da": 25.86,
    "a": 34.89,
-   "tipo": "frase",
+   "tipo": "anno",
    "file": null
   },
   {
@@ -84,8 +84,8 @@
    "scena": "02-luogo-comune",
    "da": 48.57,
    "a": 56.91,
-   "tipo": "foto",
-   "file": "r010.jpg"
+   "tipo": "anno",
+   "file": null
   },
   {
    "ripresa": "r011",
@@ -156,7 +156,7 @@
    "scena": "03-come-funziona",
    "da": 93.219,
    "a": 99.699,
-   "tipo": "frase",
+   "tipo": "anno",
    "file": null
   },
   {
@@ -244,7 +244,7 @@
    "scena": "04-colpo-di-scena",
    "da": 157.826,
    "a": 162.836,
-   "tipo": "frase",
+   "tipo": "anno",
    "file": null
   },
   {
@@ -364,7 +364,7 @@
    "scena": "06-finale",
    "da": 244.625,
    "a": 246.455,
-   "tipo": "frase",
+   "tipo": "anno",
    "file": null
   },
   {
@@ -372,7 +372,7 @@
    "scena": "06-finale",
    "da": 246.455,
    "a": 252.163,
-   "tipo": "frase",
+   "tipo": "anno",
    "file": null
   }
  ]
