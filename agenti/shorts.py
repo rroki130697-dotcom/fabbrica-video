@@ -240,7 +240,7 @@ def main():
         if montaggio.get("stile") == "motion":
             # stile "tavolo": lo Short prende il tratto del video lungo, in verticale su fondo sfocato
             muto = lavoro / f"muto{k}.mp4"
-            ff("-ss", f"{t0:.3f}", "-t", f"{t1 - t0:.3f}", "-i", str(base / "video" / "video.mp4"), "-filter_complex",
+            ff("-ss", f"{t0 + montaggio.get('intro', 0):.3f}", "-t", f"{t1 - t0:.3f}", "-i", str(base / "video" / "video.mp4"), "-filter_complex",
                f"[0:v]split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=40:2,eq=brightness=-0.12[bg];"
                f"[b]scale={W}:-2[fg];[bg][fg]overlay=0:(H-h)/2-200,setpts=N/{FPS}/TB,fps={FPS},format=yuv420p",
                "-an", "-fps_mode", "passthrough", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", str(muto))

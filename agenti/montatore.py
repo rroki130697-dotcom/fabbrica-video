@@ -247,7 +247,7 @@ def srt_tempo(t):
     return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s % 1) * 1000)) % 1000:03d}"
 
 
-def sottotitoli(tempi, velocita, destinazione):
+def sottotitoli(tempi, velocita, destinazione, ritardo=0.0):
     """Righe brevi (max ~42 caratteri), spezzate anche alla punteggiatura."""
     righe, attuale = [], []
     for s in tempi["scene"]:
@@ -262,7 +262,7 @@ def sottotitoli(tempi, velocita, destinazione):
             attuale = []
     with open(destinazione, "w", encoding="utf-8") as f:
         for i, r in enumerate(righe, 1):
-            f.write(f"{i}\n{srt_tempo(r[0]['da'] / velocita)} --> {srt_tempo(r[-1]['a'] / velocita + 0.15)}\n"
+            f.write(f"{i}\n{srt_tempo(r[0]['da'] / velocita + ritardo)} --> {srt_tempo(r[-1]['a'] / velocita + 0.15 + ritardo)}\n"
                     f"{' '.join(x['parola'] for x in r)}\n\n")
     return len(righe)
 
@@ -509,11 +509,31 @@ def monta_classico(segmenti, materiale, base, lavoro, testi_scene, regia, info_s
     return gradato, montaggio, sfx, simili
 
 
+def aggiungi_sigla(finale, lavoro):
+    """Attacca la sigla del canale (assets/intro.mp4 prima, assets/outro.mp4 dopo). Ritorna la durata dell'intro."""
+    intro, outro = Path("assets/intro.mp4"), Path("assets/outro.mp4")
+    canale = json.loads(Path("config/canale.json").read_text(encoding="utf-8"))
+    if not canale.get("sigla", True) or not intro.exists() or not outro.exists():
+        return 0.0
+    corpo = lavoro / "corpo.mp4"
+    shutil.move(str(finale), corpo)
+    ff("-i", str(intro), "-i", str(corpo), "-i", str(outro), "-filter_complex",
+       "[0:v]fps=30,format=yuv420p,setsar=1[v0];[1:v]fps=30,format=yuv420p,setsar=1[v1];[2:v]fps=30,format=yuv420p,setsar=1[v2];"
+       "[0:a]aformat=sample_rates=48000:channel_layouts=stereo[a0];[1:a]aformat=sample_rates=48000:channel_layouts=stereo[a1];"
+       "[2:a]aformat=sample_rates=48000:channel_layouts=stereo[a2];[v0][a0][v1][a1][v2][a2]concat=n=3:v=1:a=1[v][a]",
+       "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "16M", "-bufsize", "32M",
+       "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(finale))
+    d = durata(intro)
+    print(f"  sigla aggiunta: intro {d:.1f}s + outro {durata(outro):.1f}s")
+    return d
+
+
 def fine_montaggio(a, base, tempi, finale, impronta, simili, montaggio, lavoro, stile):
-    n = sottotitoli(tempi, a.velocita, base / "video" / "sottotitoli.srt")
+    ritardo = aggiungi_sigla(finale, lavoro)
+    n = sottotitoli(tempi, a.velocita, base / "video" / "sottotitoli.srt", ritardo)
     shutil.copy(base / "archivio" / "crediti.txt", base / "video" / "crediti.txt")
     (base / "video" / "montaggio.json").write_text(json.dumps(
-        {"video": a.video, "impronta": impronta, "velocita_voce": a.velocita, "stile": stile, "durata": durata(finale),
+        {"video": a.video, "impronta": impronta, "velocita_voce": a.velocita, "stile": stile, "durata": durata(finale), "intro": ritardo,
          "immagini_simili": simili, "segmenti": montaggio},
         ensure_ascii=False, indent=1))
     # provino: 6 fotogrammi per controllare a colpo d'occhio

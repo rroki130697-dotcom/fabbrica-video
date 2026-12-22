@@ -154,6 +154,100 @@ def cerca_wikimedia(testo):
     return candidati
 
 
+# ---------- altre biblioteche libere (nessuna chiave): piu' scelta per ogni ripresa ----------
+def cerca_openverse(testo):
+    """Openverse: milioni di foto con licenza libera (Flickr, musei, archivi), solo licenze che permettono l'uso commerciale."""
+    dati = get("https://api.openverse.org/v1/images/", {"q": testo, "license_type": "commercial", "page_size": 20,
+                                                         "aspect_ratio": "wide,square", "size": "large,medium"})
+    out = []
+    for h in dati.get("results", []):
+        if not h.get("url") or (h.get("width") or 0) < 1000:
+            continue
+        lic = f"CC {h.get('license', '').upper()} {h.get('license_version') or ''}".strip().replace("CC CC0", "CC0").replace("CC PDM", "Public domain")
+        out.append({"tipo": "foto", "url": h["url"], "larghezza": h.get("width"), "altezza": h.get("height"),
+                    "autore": h.get("creator") or "Sconosciuto", "titolo": h.get("title") or "", "pagina": h.get("foreign_landing_url") or h["url"],
+                    "licenza": lic, "fonte": f"Openverse ({h.get('source', '')})", "anteprima": h.get("thumbnail") or h["url"]})
+    return out
+
+
+def cerca_met(testo, quanti=6):
+    """The Metropolitan Museum of Art: opere in pubblico dominio (CC0), ottime per storia e arte."""
+    base = "https://collectionapi.metmuseum.org/public/collection/v1/"
+    ids = (get(base + "search", {"q": testo, "hasImages": "true"}).get("objectIDs") or [])[:quanti * 2]
+    out = []
+    for i in ids:
+        try:
+            o = get(base + f"objects/{i}", {})
+        except Exception:
+            continue
+        if o.get("isPublicDomain") and o.get("primaryImage"):
+            out.append({"tipo": "foto", "url": o["primaryImage"], "larghezza": None, "altezza": None,
+                        "autore": o.get("artistDisplayName") or "The Met", "titolo": o.get("title", ""), "pagina": o.get("objectURL"),
+                        "licenza": "CC0 (The Met Open Access)", "fonte": "The Metropolitan Museum of Art",
+                        "anteprima": o.get("primaryImageSmall") or o["primaryImage"]})
+        if len(out) >= quanti:
+            break
+    return out
+
+
+def cerca_loc(testo):
+    """Library of Congress: foto storiche, mappe e stampe senza restrizioni note."""
+    dati = get("https://www.loc.gov/photos/", {"q": testo, "fo": "json", "c": 15})
+    out = []
+    for h in dati.get("results", []):
+        imgs = [u for u in h.get("image_url", []) if u.split("#")[0].endswith((".jpg", ".jpeg"))]
+        if not imgs or h.get("access_restricted"):
+            continue
+        diritti = " ".join(h.get("rights") or []) if isinstance(h.get("rights"), list) else str(h.get("rights") or "")
+        if diritti and "no known restrictions" not in diritti.lower() and "public domain" not in diritti.lower():
+            continue
+        grande = imgs[-1].split("#")[0]
+        out.append({"tipo": "foto", "url": grande, "larghezza": None, "altezza": None, "autore": "Library of Congress",
+                    "titolo": h.get("title", ""), "pagina": h.get("url") or h.get("id"), "licenza": "Library of Congress - no known restrictions",
+                    "fonte": "Library of Congress", "anteprima": imgs[0].split("#")[0]})
+    return out
+
+
+def cerca_nasa(testo):
+    dati = get("https://images-api.nasa.gov/search", {"q": testo, "media_type": "image"})
+    out = []
+    for it in (dati.get("collection") or {}).get("items", [])[:12]:
+        d = (it.get("data") or [{}])[0]
+        nid = d.get("nasa_id")
+        if not nid:
+            continue
+        out.append({"tipo": "foto", "url": f"https://images-assets.nasa.gov/image/{nid}/{nid}~large.jpg", "larghezza": None, "altezza": None,
+                    "autore": d.get("photographer") or d.get("center") or "NASA", "titolo": d.get("title", ""),
+                    "pagina": f"https://images.nasa.gov/details/{nid}", "licenza": "NASA (pubblico dominio)", "fonte": "NASA",
+                    "anteprima": (it.get("links") or [{}])[0].get("href")})
+    return out
+
+
+def cerca_ovunque(chiave, testo, gia_usate):
+    """Cerca la stessa cosa in tutte le biblioteche libere e mescola i risultati: poi gli occhi scelgono la migliore."""
+    gruppi = []
+    for nome, funzione in (("Wikimedia", lambda: cerca("wikimedia", chiave, testo, gia_usate)),
+                           ("Openverse", lambda: cerca_openverse(testo)),
+                           ("Pixabay", lambda: cerca_pixabay_foto(chiave, testo) if chiave else []),
+                           ("The Met", lambda: cerca_met(testo)),
+                           ("Library of Congress", lambda: cerca_loc(testo)),
+                           ("NASA", lambda: cerca_nasa(testo) if re.search(r"spazi|space|luna|moon|mars|marte|nasa|apollo|razzo|rocket|satellit|terra vista|earth from", testo, re.I) else [])):
+        try:
+            trovati = [c for c in funzione() if c.get("pagina") not in gia_usate]
+        except Exception as e:
+            print(f"    {nome}: errore ({str(e)[:60]})")
+            trovati = []
+        for c in trovati:
+            c.pop("_testo", None)
+        if trovati:
+            gruppi.append(trovati)
+        print(f"    {nome}: {len(trovati)}")
+    misti = []
+    for k in range(max((len(g) for g in gruppi), default=0)):
+        misti += [g[k] for g in gruppi if k < len(g) and k < 3]  # i primi 3 di ogni biblioteca, alternati
+    return misti
+
+
 def varianti(testo):
     """La frase intera, poi via via piu' corta (minimo 2 parole): Wikimedia trova poco con frasi lunghe."""
     vuote = {"di", "del", "della", "dei", "e", "a", "the", "of", "in", "via", "da"}
@@ -247,7 +341,7 @@ Rispondi solo con JSON valido."""
 def scegli_con_gli_occhi(r, candidati, contesto):
     """Gemini guarda fino a 6 candidati e sceglie il migliore; None se nessuno e' all'altezza."""
     validi, immagini = [], []
-    for c in candidati[:8]:
+    for c in candidati[:12]:
         if not c.get("anteprima"):
             continue
         try:
@@ -257,7 +351,7 @@ def scegli_con_gli_occhi(r, candidati, contesto):
                 immagini.append(img.content)
         except requests.RequestException:
             continue
-        if len(validi) == 6:
+        if len(validi) == 8:
             break
     if not validi:
         return candidati[0] if candidati else None, "nessuna anteprima: scelta per parole chiave"
@@ -396,9 +490,10 @@ def main():
             scelto, candidati = None, []
             ricerche = [(r["fonte"], r["cerca"])] + [(alt.get("fonte", r["fonte"]), alt.get("cerca"))
                                                      for alt in r.get("alternative", []) if alt.get("cerca")]
+            ovunque = (r.get("motion") or {}).get("tipo") == "foto"  # stile tavolo: servono foto, da qualsiasi biblioteca libera
             for fonte, q in ricerche[:3]:
                 try:
-                    candidati = cerca(fonte, chiave, q, gia_usate)
+                    candidati = cerca_ovunque(chiave, q, gia_usate) if ovunque else cerca(fonte, chiave, q, gia_usate)
                 except Exception as e:
                     print(f"  errore nella ricerca \"{q}\": {e}")
                     candidati = []
