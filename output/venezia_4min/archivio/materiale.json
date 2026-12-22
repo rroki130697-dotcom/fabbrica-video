@@ -5,7 +5,7 @@
   "descrizione": "Volo aereo maestoso sopra il Canal Grande e la Basilica della Salute",
   "fonte_richiesta": "pixabay_video",
   "tipo": "foto",
-  "url": "https://pixabay.com/get/gfad5bb759d11b0238944ab76b497989dd7605fc0057f97c5971e7bbc042842a1b96849816fe513fb17a37d370b16e844f97ee882f77da722e4cc7089454025c3_1280.jpg",
+  "url": "https://pixabay.com/get/gd31577c1818a7529c38f03f95342bc8d47153ac7c9e782254e9d20f5349bc672785f97cae835446ab3f018cfcda8f23fb92b40d4b542f4ef718086dfda7edb10_1280.jpg",
   "larghezza": 1999,
   "altezza": 1333,
   "autore": "12019",
@@ -15,19 +15,19 @@
   "file": "r001.jpg",
   "alternative": [
    {
-    "pagina": "https://pixabay.com/photos/venice-italy-city-urban-buildings-2647436/",
-    "autore": "12019",
-    "licenza": "Pixabay Content License"
-   },
-   {
     "pagina": "https://www.loc.gov/item/2025713087/",
     "autore": "Library of Congress",
     "licenza": "Library of Congress - no known restrictions"
    },
    {
-    "pagina": "https://commons.wikimedia.org/w/index.php?curid=26068345",
-    "autore": "Horst-schlaemma",
-    "licenza": "CC0 1.0"
+    "pagina": "https://pixabay.com/photos/venice-italy-city-urban-buildings-2647436/",
+    "autore": "12019",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-68518/",
+    "autore": "Kmeel_com",
+    "licenza": "Pixabay Content License"
    }
   ]
  },
@@ -50,30 +50,31 @@
   "scena": "01-gancio",
   "descrizione": "Pali di legno piantati nella melma lagunare bagnati dalle onde",
   "fonte_richiesta": "pixabay_video",
-  "tipo": "foto",
-  "url": "https://pixabay.com/get/g42b9753840b770f9c780bc534a0e029fc42dfeab10d05bf6e8e206f1dcb669440cc49f047037f37abcedcdcad6ec81c432dfd2616e0d7657e82a14a549f4ab76_1280.jpg",
-  "larghezza": 4303,
-  "altezza": 2808,
-  "autore": "Tommy_Rau",
-  "pagina": "https://pixabay.com/photos/stilt-houses-germanic-tribes-2726815/",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2021/11/26/98989-650523453_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 57,
+  "autore": "Engin_Akyurt",
+  "pagina": "https://pixabay.com/videos/id-98989/",
   "licenza": "Pixabay Content License",
   "fonte": "Pixabay",
-  "file": "r004.jpg",
+  "file": "r004.mp4",
   "alternative": [
+   {
+    "pagina": "https://www.europeana.eu/item/601/S_VVM_photo_VvmKBDC00842?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "autore": "Photograph unknown",
+    "licenza": "http://creativecommons.org/publicdomain/zero/1.0/"
+   },
    {
     "pagina": "https://www.flickr.com/photos/73228447@N02/15225483531",
     "autore": "Phil Gradwell",
     "licenza": "CC BY 2.0"
    },
    {
-    "pagina": "https://pixabay.com/photos/wooden-poles-wooden-posts-lake-6839632/",
-    "autore": "MemoryCatcher",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://www.loc.gov/item/ca3002/",
-    "autore": "Library of Congress",
-    "licenza": "Library of Congress - no known restrictions"
+    "pagina": "https://www.artic.edu/artworks/16568",
+    "autore": "Claude Monet",
+    "licenza": "CC0 (Art Institute of Chicago)"
    }
   ]
  },
@@ -104,7 +105,7 @@
   "descrizione": "Primo piano di legno marcescente e scheggiato all'aria",
   "fonte_richiesta": "pixabay_video",
   "tipo": "foto",
-  "url": "https://pixabay.com/get/g49eab122ce01b5231df4a4602f5a9f6b12c3bd0bbeee327247ad0ff98ac236df36fadd308b8e3ff1781c011d44b18275588b8f43411a6decfa733fc0b430476c_1280.jpg",
+  "url": "https://pixabay.com/get/gf2ed4617604dd2fe19cb0c76c1a8bd89d2b59a2c33655185c826e42010204b70baa5d66182e3f89779d2fcb9736cd70189022e9b91663782f0fac09c81ba3eff_1280.jpg",
   "larghezza": 5335,
   "altezza": 3667,
   "autore": "Emphyrio",
@@ -114,14 +115,14 @@
   "file": "r008.jpg",
   "alternative": [
    {
-    "pagina": "https://pixabay.com/photos/apple-rotten-spoiled-unworthy-old-6881017/",
-    "autore": "661512",
-    "licenza": "Pixabay Content License"
-   },
-   {
     "pagina": "https://www.loc.gov/item/08031428/",
     "autore": "Library of Congress",
     "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/66296",
+    "autore": "Alfred Stieglitz",
+    "licenza": "CC0 (Art Institute of Chicago)"
    },
    {
     "pagina": "https://pixabay.com/photos/wood-woodworm-broken-old-texture-4524613/",
@@ -142,63 +143,37 @@
   "scena": "02-luogo-comune",
   "descrizione": "La linea di galleggiamento che sbatte contro un palo di legno tra asciutto e bagnato",
   "fonte_richiesta": "pixabay_video",
-  "tipo": "foto",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Water_poles%2C_Venice_%2815272147217%29.jpg/1920px-Water_poles%2C_Venice_%2815272147217%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "larghezza": 4608,
-  "altezza": 3456,
-  "autore": "Iain Cameron",
-  "titolo": "Water poles, Venice (15272147217).jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Water_poles,_Venice_(15272147217).jpg",
-  "licenza": "CC BY 2.0",
-  "fonte": "Wikimedia Commons",
-  "file": "r010.jpg",
-  "alternative": [
-   {
-    "pagina": "https://www.loc.gov/item/08031602/",
-    "autore": "Library of Congress",
-    "licenza": "Library of Congress - no known restrictions"
-   },
-   {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_(1775-1851)_-_Riva_degli_Schiavone,_Venice,_Water_F%C3%AAte_-_N04661_-_National_Gallery.jpg",
-    "autore": "J. M. W. Turner",
-    "licenza": "Public domain"
-   },
-   {
-    "pagina": "https://www.loc.gov/item/07000760/",
-    "autore": "Library of Congress",
-    "licenza": "Library of Congress - no known restrictions"
-   }
-  ]
+  "fonte": "da trovare"
  },
  {
   "id": "r011",
-  "scena": "03-come-funziona",
-  "descrizione": "Catasta di tronchi di pino e larice scortecciati pronti per essere utilizzati in carpenteria.",
+  "scena": "02-luogo-comune",
+  "descrizione": "Macro di funghi xilofagi che crescono sul legno a contatto con l'aria",
   "fonte_richiesta": "pixabay_foto",
   "tipo": "foto",
-  "url": "https://pixabay.com/get/gac94787d197b104e706845e85f0e04e9bd5853fb888afa8f280abd91d9dda1856d749ae19d8d193274b0290c7df79af42a1fcfe340258267b506e6f748c739b2_1280.jpg",
-  "larghezza": 2201,
-  "altezza": 1467,
-  "autore": "12019",
-  "pagina": "https://pixabay.com/photos/log-cabin-cottage-house-home-1886620/",
+  "url": "https://pixabay.com/get/g72349813bcfe879a424dfaa11c2ab6b6552d8c747b976d3e75c4355e3c288f5e8b74fb7aee38e568d68a45f564dd1ceaccea423e9aa63ee74a26ebbb916a1c3e_1280.jpg",
+  "larghezza": 4160,
+  "altezza": 2340,
+  "autore": "tassilo111",
+  "pagina": "https://pixabay.com/photos/baumschwamm-reishi-770055/",
   "licenza": "Pixabay Content License",
   "fonte": "Pixabay",
   "file": "r011.jpg",
   "alternative": [
    {
-    "pagina": "https://pixabay.com/photos/log-cabin-house-home-rural-rustic-1594361/",
-    "autore": "12019",
+    "pagina": "https://www.artic.edu/artworks/69697",
+    "autore": "Georges Seurat",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/baumschwamm-reishi-770055/",
+    "autore": "tassilo111",
     "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://pixabay.com/photos/png-trunk-lena-tree-2653383/",
-    "autore": "Angeleses",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/photos/autumn-fall-foliage-landscape-1748644/",
-    "autore": "12019",
-    "licenza": "Pixabay Content License"
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bracket_fungus_inside_tree_trunk_-_geograph.org.uk_-_7186308.jpg",
+    "autore": "Alan Hughes",
+    "licenza": "CC BY-SA 2.0"
    }
   ]
  },
