@@ -1,6 +1,6 @@
 {
  "video": "venezia_4min",
- "impronta": "82d1f2ce9bc7",
+ "impronta": "100e58714aee",
  "velocita_voce": 1.0,
  "stile": "motion",
  "durata": 266.433333,
@@ -52,8 +52,8 @@
    "scena": "01-gancio",
    "da": 25.86,
    "a": 34.89,
-   "tipo": "anno",
-   "file": null
+   "tipo": "foto",
+   "file": "r006.mp4"
   },
   {
    "ripresa": "r007",
@@ -364,16 +364,16 @@
    "scena": "06-finale",
    "da": 244.625,
    "a": 246.455,
-   "tipo": "anno",
-   "file": null
+   "tipo": "foto",
+   "file": "r045.jpg"
   },
   {
    "ripresa": "r046",
    "scena": "06-finale",
    "da": 246.455,
    "a": 252.163,
-   "tipo": "anno",
-   "file": null
+   "tipo": "foto",
+   "file": "r046.jpg"
   }
  ]
 }

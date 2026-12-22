@@ -5,7 +5,7 @@
 | 0:13.8 | Sotto le circa centoventi isole di Venezia si nasconde | numero che conta (colpo a 15.1s) | ~120.0 isole di Venezia |
 | 0:18.8 | spinta a forza nel terreno per sostenere palazzi e | foto: 003.jpg | Palificata lagunare |
 | 0:23.0 | Ma come fa una città intera a non sprofondare? | frase a schermo | Come fa a non sprofondare? |
-| 0:25.9 | E soprattutto, com'è possibile che tronchi di legno immersi | mappa + anno |  |
+| 0:25.9 | E soprattutto, com'è possibile che tronchi di legno immersi | foto: 005.jpg | Fondale anaerobico |
 | 0:34.9 | La risposta che quasi tutti danno a questa domanda | frase a schermo | Risposta del tutto sbagliata |
 | 0:39.3 | Si crede comunemente che il legno immerso nell'acqua debba | foto: 007.jpg (colpo a 40.5s) | Legno esposto |
 | 0:45.5 | Ma in ingegneria la realtà funziona al contrario. | documento: Conservazione anaerobica del legno | Il legno non marcisce per l'acqua ma per l'alternanza secco e umido. |
@@ -44,5 +44,5 @@
 | 3:54.7 | Nel 1897 il calcestruzzo armato ha iniziato a sostituire | mappa + anno (colpo a 234.9s) | 1897 |
 | 3:57.5 | ha iniziato a sostituire i pali di legno nelle | foto: 042.jpg | Calcestruzzo armato · Pali moderni |
 | 4:01.4 | Ma il cemento di oggi riuscirà a resistere per | frase a schermo | Resisterà per quattro secoli? |
-| 4:04.6 | come ha fatto il legno di Venezia? | mappa + anno |  |
-| 4:06.5 | Scrivilo nei commenti e iscriviti al canale per non | mappa + anno |  |
+| 4:04.6 | come ha fatto il legno di Venezia? | foto: 044.jpg | Anelli di accrescimento · Lignina preservata |
+| 4:06.5 | Scrivilo nei commenti e iscriviti al canale per non | foto: 045.jpg | Venezia Millenaria |
