@@ -403,8 +403,22 @@ def monta_motion(segmenti, materiale, base, lavoro, testi_scene, regia, info_sce
                 else:
                     ff("-i", str(file), "-q:v", "2", str(cartella / nome))
                 mo["file"] = nome
+            elif riprese:
+                # nessuna foto: resta sulla ripresa precedente (niente viaggio a vuoto sulla mappa)
+                riprese[-1]["a"] = s["a"]
+                montaggio[-1]["a"] = s["a"]
+                voci[-1] += " " + frase_della_voce(r, s["scena"], testi_scene)
+                print(f"  {s['da']:7.1f}s  (senza foto: allungo la ripresa precedente) {r['id']}")
+                continue
             else:
                 mo = riserva(regia)
+        if mo["tipo"] == "numero":
+            try:
+                zero = float(mo.get("valore") or 0) == 0
+            except (TypeError, ValueError):
+                zero = True
+            if zero:
+                mo = {"tipo": "frase", "testo": " ".join(str(mo.get("etichetta") or "").split()[:5]) or regia.get("titolo", "")[:40]}
         if mo["tipo"] == "frase" and len(str(mo.get("testo", "")).split()) > 5:
             mo = riserva(regia)  # niente frasi lunghe che ripetono la voce: torno sulla mappa del luogo
         mo["da"], mo["a"] = s["da"], s["a"]

@@ -422,7 +422,11 @@ def piano_camera(riprese, durata):
         da, a, cx, cy, z = chiavi[i]
         nx, ny = (chiavi[i + 1][2], chiavi[i + 1][3]) if i + 1 < len(chiavi) else (cx, cy)
         u = max(0.0, min(1.0, (t - da) / max(0.1, a - da)))
-        return cx + (nx - cx) * DERIVA * u, cy + (ny - cy) * DERIVA * u, z * (1 + SPINTA * u)
+        # scivola verso la prossima ripresa, ma al massimo di ~90 pixel sullo schermo: il protagonista resta in quadro
+        dx, dy = nx - cx, ny - cy
+        dist = math.hypot(dx, dy)
+        passo = min(dist * DERIVA, 90 / z) / dist if dist > 1 else 0
+        return cx + dx * passo * u, cy + dy * passo * u, z * (1 + SPINTA * u)
 
     def camera(t):
         i = max(0, min(len(chiavi) - 1, next((k for k, c in enumerate(chiavi) if c[0] <= t < c[1]), len(chiavi) - 1)))
