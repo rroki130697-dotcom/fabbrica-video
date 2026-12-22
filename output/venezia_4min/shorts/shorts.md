@@ -3,31 +3,31 @@
 Consigliato dall'agente: **Short 1**
 
 ## Short 1 · 34.3 s · voto 9
-**Titolo:** Come fa Venezia a stare in piedi?
+**Titolo:** Il segreto sotto l'acqua di Venezia
 
-**Descrizione:** Scopri l'incredibile foresta invisibile che sostiene i palazzi e le chiese di Venezia.
-Guarda il video completo sul canale per capire tutti i segreti della laguna!
+**Descrizione:** Scopri l'incredibile segreto ingegneristico che tiene a galla Venezia da secoli.
+Guarda il video completo sul canale per tutti i dettagli!
 
-**Hashtag:** #venezia #storia #curiosita #ingegneria #architettura #shorts
+**Hashtag:** #shorts #venezia #ingegneria #storia #curiosita #architettura
 
-*Perche':* Forte impatto visivo ed evocativo fin dal primo secondo, pone una domanda che cattura subito l'attenzione dell'utente.
+*Perche':* L'apertura con immagini mentali di scala titanica crea un contrasto immediato con il fango della laguna, innescando un doppio gancio finale ad altissimo tasso di curiosità.
 
 ## Short 2 · 33.8 s · voto 9
 **Titolo:** Perché il legno a Venezia non marcisce?
 
-**Descrizione:** Pensavi che l'acqua distruggesse il legno nel giro di pochi anni? Ti sbagliavi.
-Scopri l'ingegneria dietro la laguna nel video completo sul canale!
+**Descrizione:** Sfatato il più grande falso mito sulle fondamenta storiche della laguna.
+Trovi la spiegazione completa e animata nel video intero!
 
-**Hashtag:** #scienza #venezia #curiosita #ingegneria #imparaconyoutube #shorts
+**Hashtag:** #shorts #scienza #curiosita #venezia #ingegneria #divulgazione
 
-*Perche':* Sfatare un mito comune è una delle tecniche più efficaci su YouTube Shorts per generare ritenzione e commenti di dibattito.
+*Perche':* Smontare una credenza comune nei primi tre secondi è la leva con la retention rate più alta sugli Shorts, stimolando dibattito e condivisioni immediate.
 
 ## Short 3 · 54.1 s · voto 8
-**Titolo:** La storia drammatica della chiesa più famosa
+**Titolo:** La basilica maledetta di Venezia
 
-**Descrizione:** Dietro i centomila pali di legno della Basilica della Salute si nasconde un dramma storico incredibile.
-Guarda il video completo per la storia integrale!
+**Descrizione:** Peste, morti misteriose e cantieri infiniti dietro il capolavoro veneziano.
+Scopri l'intera vicenda storica nel video completo sul nostro canale!
 
-**Hashtag:** #venezia #storiaditalia #peste #mistero #curiositastoriche #shorts
+**Hashtag:** #shorts #storia #mistero #venezia #architettura #cultura
 
-*Perche':* Ottimo ritmo di storytelling basato su dramma, coincidenze tragiche ed epidemie, perfetto per appassionare il pubblico.
+*Perche':* Storytelling drammatico a ritmo serrato che sfrutta numeri d'impatto (la peste) e colpi di scena consecutivi (le morti improvvise di doge e architetto).
