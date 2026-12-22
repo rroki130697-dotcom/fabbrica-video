@@ -75,16 +75,8 @@
    "ripresa": "r009",
    "scena": "02-luogo-comune",
    "da": 45.45,
-   "a": 48.57,
-   "tipo": "documento",
-   "file": null
-  },
-  {
-   "ripresa": "r010",
-   "scena": "02-luogo-comune",
-   "da": 48.57,
    "a": 56.91,
-   "tipo": "anno",
+   "tipo": "documento",
    "file": null
   },
   {
@@ -147,17 +139,9 @@
    "ripresa": "r018",
    "scena": "03-come-funziona",
    "da": 89.829,
-   "a": 93.219,
+   "a": 99.699,
    "tipo": "foto",
    "file": "r018.jpg"
-  },
-  {
-   "ripresa": "r019",
-   "scena": "03-come-funziona",
-   "da": 93.219,
-   "a": 99.699,
-   "tipo": "anno",
-   "file": null
   },
   {
    "ripresa": "r020",
@@ -235,16 +219,8 @@
    "ripresa": "r029",
    "scena": "04-colpo-di-scena",
    "da": 154.856,
-   "a": 157.826,
-   "tipo": "documento",
-   "file": null
-  },
-  {
-   "ripresa": "r030",
-   "scena": "04-colpo-di-scena",
-   "da": 157.826,
    "a": 162.836,
-   "tipo": "anno",
+   "tipo": "documento",
    "file": null
   },
   {
