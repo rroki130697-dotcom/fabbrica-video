@@ -2,32 +2,32 @@
 
 Consigliato dall'agente: **Short 1**
 
-## Short 1 · 33.8 s · voto 9
+## Short 1 · 29.5 s · voto 9
 **Titolo:** Perché il legno di Venezia non marcisce mai?
 
-**Descrizione:** Il segreto chimico e ingegneristico che tiene in piedi Venezia da secoli.
-Guarda il video completo per scoprire tutti i dettagli della laguna!
+**Descrizione:** Scopri il segreto ingegneristico che tiene in piedi Venezia da secoli.
+Guarda il documentario completo sul canale per l'analisi integrale!
 
-**Hashtag:** #shorts #venezia #ingegneria #curiosita #scienza #architettura
+**Hashtag:** #shorts #venezia #ingegneria #curiosita #scienza #storia
 
-*Perche':* Demolisce all'istante un luogo comune diffusissimo con una spiegazione scientifica controintuitiva, stimolando forte dibattito nei commenti e alta retention.
+*Perche':* Smonta una convinzione comune fin dai primi secondi con una spiegazione scientifica chiara, sorprendente e ad altissimo tasso di completamento.
 
-## Short 2 · 34.3 s · voto 8.5
-**Titolo:** Cosa c'è DAVVERO sotto Venezia?
+## Short 2 · 43.7 s · voto 8
+**Titolo:** Come fa il fango a reggere i palazzi di Venezia?
 
-**Descrizione:** Oltre 100.000 tronchi nel fango per reggere una cupola colossale.
-Scopri nel video completo i segreti delle fondamenta di Venezia!
+**Descrizione:** Ecco la fisica geniale dietro le palificate secolari della laguna.
+Trovi tutti i dettagli tecnici nel video completo sul nostro canale!
 
-**Hashtag:** #shorts #venezia #ingegneria #misteri #storia #architettura
+**Hashtag:** #shorts #venezia #architettura #ingegneriacivile #divulgazione #tecnologia
 
-*Perche':* Visualizzazione potente della scala dell'opera e numeri impressionanti fin dal primo secondo, chiudendo su un dilemma ad altissima curiosità che rimanda al lungo.
+*Perche':* Inizia con una domanda intuitiva che tutti si pongono e spiega due principi fisici complessi in modo visivo, rapido ed estremamente soddisfacente.
 
 ## Short 3 · 54.1 s · voto 8
-**Titolo:** La maledizione della Basilica di Venezia
+**Titolo:** La maledizione della basilica più famosa di Venezia
 
-**Descrizione:** Una basilica nata dalla peste e segnata da morti improvvise.
-Trovi la storia completa e l'analisi ingegneristica nel video sul canale!
+**Descrizione:** Centomila pali di legno e una serie incredibile di morti illustri.
+Approfondisci l'intera storia di Venezia nel video lungo sul canale!
 
-**Hashtag:** #shorts #storia #venezia #mistero #curiosita #chiesa
+**Hashtag:** #shorts #venezia #storiaitaliana #mistero #cultura #curiositastoriche
 
-*Perche':* Punta sullo storytelling umano e tragico dietro a un monumento celebre; il colpo di scena della morte del doge e dell'architetto tiene incollati fino alla fine.
+*Perche':* Sfrutta lo storytelling drammatico con elementi di mistero (peste, morte del Doge, cantiere infinito) che trattengono lo spettatore fino all'ultimo secondo.
