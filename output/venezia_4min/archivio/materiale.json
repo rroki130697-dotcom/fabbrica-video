@@ -90,7 +90,33 @@
   "scena": "01-gancio",
   "descrizione": "Macroscopica superficie d'acqua torbida e fondale limaccioso",
   "fonte_richiesta": "pixabay_video",
-  "fonte": "da trovare"
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2021/10/27/93515-640240237_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 20,
+  "autore": "NickyPe",
+  "pagina": "https://pixabay.com/videos/id-93515/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r006.mp4",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/16568",
+    "autore": "Claude Monet",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-93515/",
+    "autore": "NickyPe",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/06008871/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   }
+  ]
  },
  {
   "id": "r007",
@@ -753,13 +779,64 @@
   "scena": "06-finale",
   "descrizione": "Incredibile macro delle venature del legno pietrificato, intatto dopo 400 anni",
   "fonte_richiesta": "pixabay_video",
-  "fonte": "da trovare"
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/gb0f634b0e0aa0763059888b3b1cd0ed0dec3ba000c749cd11e7b43786d240b6b2f20e3167ad3e98c49f0bb37042760af0816caacf90a759834abd86b24e8d82b_1280.jpg",
+  "larghezza": 4268,
+  "altezza": 3201,
+  "autore": "makamuki0",
+  "pagina": "https://pixabay.com/photos/nail-old-rusty-door-log-iron-1303410/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r045.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/venice-gondola-italy-gondolas-sea-2269316/",
+    "autore": "dianagoje",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.europeana.eu/item/945/EUROPEANHERITAGEAWARDSXARCHIVEXEUX2390?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "autore": "Project Leader: Bernhard Lösch, Architect (San Candido/Innichen - IT)",
+    "licenza": "http://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/34630",
+    "autore": "Johan Barthold Jongkind",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
  },
  {
   "id": "r046",
   "scena": "06-finale",
   "descrizione": "Camera lenta che arretra su Venezia al crepuscolo mentre compaiono gli elementi interattivi",
   "fonte_richiesta": "pixabay_video",
-  "fonte": "da trovare"
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Punta_della_Dogana_and_Santa_Maria_della_Salute_seen_from_above_at_dusk_%282023%29.jpg/1920px-Punta_della_Dogana_and_Santa_Maria_della_Salute_seen_from_above_at_dusk_%282023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 7907,
+  "altezza": 5274,
+  "autore": "Paul Colin Hennig firstdorsal.eu",
+  "titolo": "Punta della Dogana and Santa Maria della Salute seen from above at dusk (2023).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Punta_della_Dogana_and_Santa_Maria_della_Salute_seen_from_above_at_dusk_(2023).jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r046.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_At_dusk-Venice.jpg",
+    "autore": "Yair Haklai",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/55621",
+    "autore": "Michele Giovanni Marieschi",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/38024572/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   }
+  ]
  }
 ]
