@@ -401,6 +401,9 @@ scritte o loghi o filigrane sopra, aspetto finto/3D/AI, immagini sfocate, vertic
 Rispondi solo con JSON valido."""
 
 
+RISERVA = [(0, None, "")]  # la candidata migliore vista finora, anche sotto il 6
+
+
 def scegli_con_gli_occhi(r, candidati, contesto):
     """Gemini guarda fino a 6 candidati e sceglie il migliore; None se nessuno e' all'altezza."""
     validi, immagini = [], []
@@ -430,6 +433,9 @@ Se nessuna merita almeno 6, metti "migliore": 0."""
         return validi[0], f"occhi non disponibili ({e}): scelta per parole chiave"
     n = int(esito.get("migliore") or 0)
     voti = {int(v.get("immagine", 0)): v for v in esito.get("voti", [])}
+    migliori = sorted(((v.get("voto") or 0, k) for k, v in voti.items() if 1 <= k <= len(validi)), reverse=True)
+    if migliori and migliori[0][0] > RISERVA[0][0]:
+        RISERVA[0] = (migliori[0][0], validi[migliori[0][1] - 1], voti[migliori[0][1]].get("motivo", ""))
     if n < 1 or n > len(validi) or voti.get(n, {}).get("voto", 10) < 6:
         motivi = "; ".join(f"{k}:{v.get('voto')} {v.get('motivo', '')}" for k, v in sorted(voti.items()))[:300]
         return None, f"scartate tutte ({motivi})"
@@ -575,7 +581,11 @@ def main():
             ricerche = [(r["fonte"], r["cerca"])] + [(alt.get("fonte", r["fonte"]), alt.get("cerca"))
                                                      for alt in r.get("alternative", []) if alt.get("cerca")]
             ovunque = (r.get("motion") or {}).get("tipo") == "foto"  # stile tavolo: servono foto, da qualsiasi biblioteca libera
-            for fonte, q in ricerche[:3]:
+            RISERVA[0] = (0, None, "")
+            luogo = (regia.get("luogo") or {}).get("nome")
+            if ovunque and luogo:
+                ricerche = ricerche[:3] + [(r["fonte"], f"{luogo} {r['cerca'].split()[0]}")]  # ultima prova: ricerca piu' semplice
+            for fonte, q in ricerche[:4]:
                 try:
                     candidati = cerca_ovunque(chiave, q, gia_usate) if ovunque else cerca(fonte, chiave, q, gia_usate)
                 except Exception as e:
@@ -589,6 +599,9 @@ def main():
                 if scelto:
                     break
                 time.sleep(2)
+            if not scelto and RISERVA[0][0] >= 4:
+                scelto = RISERVA[0][1]
+                print(f"  nessuna da 6: tengo la migliore vista (voto {RISERVA[0][0]}: {RISERVA[0][2]})")
             if not scelto:
                 print("  niente all'altezza: la ripresa diventa una ricostruzione o una grafica")
                 mancanti.append(r["id"])

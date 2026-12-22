@@ -170,6 +170,8 @@ def normalizza(regia, copione, video):
                     mo["valore"] = float(str(mo.get("valore")).replace(".", "").replace(",", "."))
                 except ValueError:
                     mo = {"tipo": "frase", "testo": mo.get("etichetta") or ""}
+                if mo.get("tipo") == "numero" and mo.get("valore") == 0:
+                    mo = {"tipo": "frase", "testo": " ".join(str(mo.get("etichetta") or "zero").split()[:5])}  # contare fino a 0 non dice niente
             if mo["tipo"] != "foto":
                 r["fonte"], r["cerca"] = "grafica", ""
             r["motion"] = mo

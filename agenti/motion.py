@@ -645,7 +645,7 @@ def gira(spec, cartella, uscita, crf=21):
         if anni:
             obiettivo = int(r["anno"]) if str(r.get("anno", "")).lstrip("-").isdigit() else anno_attuale
             anno_attuale += (obiettivo - anno_attuale) * 0.08
-            linea_tempo(frame, anni, anno_attuale, t)
+            pass  # niente barra del tempo: decorazione che si sovrapponeva alle etichette (meno e' meglio)
         # pellicola: bagliore + grana + vignetta
         frame = bagliore(frame)
         g = cv2.resize(rumore[i % 6], (OW, OH), interpolation=cv2.INTER_NEAREST)
