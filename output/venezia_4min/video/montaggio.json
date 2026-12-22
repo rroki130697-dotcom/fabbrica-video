@@ -1,9 +1,10 @@
 {
  "video": "venezia_4min",
- "impronta": "e4f6f3d72465",
+ "impronta": "5586580c349c",
  "velocita_voce": 1.0,
  "stile": "motion",
- "durata": 251.904,
+ "durata": 266.433333,
+ "intro": 2.5,
  "immagini_simili": [],
  "segmenti": [
   {
@@ -36,7 +37,7 @@
    "da": 18.78,
    "a": 22.98,
    "tipo": "foto",
-   "file": "r004.mp4"
+   "file": "r004.jpg"
   },
   {
    "ripresa": "r005",
@@ -51,8 +52,8 @@
    "scena": "01-gancio",
    "da": 25.86,
    "a": 34.89,
-   "tipo": "foto",
-   "file": "r006.jpg"
+   "tipo": "frase",
+   "file": null
   },
   {
    "ripresa": "r007",
