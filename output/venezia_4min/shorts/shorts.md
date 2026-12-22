@@ -1,33 +1,33 @@
 # Shorts di venezia_4min
 
-Consigliato dall'agente: **Short 1**
+Consigliato dall'agente: **Short 2**
 
-## Short 1 · 33.8 s · voto 9
-**Titolo:** Perché il legno di Venezia non marcisce?
+## Short 1 · 34.3 s · voto 9
+**Titolo:** Perché Venezia non sprofonda in mare?
 
-**Descrizione:** Scopri il paradosso ingegneristico che salva le fondamenta di Venezia da secoli.
-Guarda il documentario completo sul canale per tutta la verità!
+**Descrizione:** Scopri l'incredibile segreto ingegneristico che tiene a galla Venezia da secoli.
+Guarda il documentario completo sul nostro canale per tutti i dettagli!
 
-**Hashtag:** #shorts #venezia #curiosita #ingegneria #storia #architettura
+**Hashtag:** #shorts #venezia #ingegneria #architettura #storia #curiosita
 
-*Perche':* Demolisce una credenza comune nei primi tre secondi, stimolando una forte ritenzione grazie a una spiegazione scientifica chiara e controintuitiva.
+*Perche':* Il contrasto tra l'imponenza dei palazzi e la palafitta sotterranea cattura subito lo spettatore; le domande finali creano una curiosità irresistibile.
 
-## Short 2 · 47.6 s · voto 8
-**Titolo:** Come fa il fango a reggere Venezia?
+## Short 2 · 33.8 s · voto 10
+**Titolo:** Il legno sott'acqua marcisce? Errore!
 
-**Descrizione:** Come fanno semplici pali di legno nel fango a reggere palazzi pesanti migliaia di tonnellate?
-Scopri tutti i segreti costruttivi nel video completo!
+**Descrizione:** Sapevi perché i pali di legno a Venezia non marciscono mai?
+Trovi la spiegazione scientifica completa nel video sul canale!
 
-**Hashtag:** #shorts #venezia #ingegneria #scienza #architettura #costruzioni
+**Hashtag:** #shorts #scienza #curiosita #divulgazione #ingegneria #venezia
 
-*Perche':* Pone un interrogativo visivo immediato e svela il principio fisico (attrito laterale e resistenza di punta) in modo accessibile e ritmato.
+*Perche':* Sfatare una credenza comune nei primi tre secondi genera picchi di retention altissimi e accende discussioni immediate nei commenti.
 
 ## Short 3 · 54.1 s · voto 8
-**Titolo:** La maledizione della Basilica di Venezia
+**Titolo:** La basilica maledetta di Venezia
 
-**Descrizione:** La drammatica storia umana nascosta dietro i centomila pali della Salute a Venezia.
-Trovi la storia integrale e tutti i retroscena nel video completo sul canale!
+**Descrizione:** Dietro le centomila fondamenta della Basilica della Salute c'è una storia drammatica.
+Scopri tutti i retroscena nel nostro video lungo dedicato a Venezia!
 
-**Hashtag:** #shorts #venezia #storiaitaliana #mistero #leggende #curiositastoriche
+**Hashtag:** #shorts #storia #venezia #mistero #cultura #architettura
 
-*Perche':* Leva narrativa drammatica ed emotiva: unisce la peste, morti improvvise e un cantiere durato mezzo secolo, perfetta per trattenere fino all'ultimo secondo.
+*Perche':* Lo storytelling basato su una tragica fatalità e colpi di scena storici intrattiene e stimola la curiosità fino all'ultimo secondo.

@@ -1,62 +1,62 @@
 {
  "video": "venezia_4min",
- "consigliato": 1,
+ "consigliato": 2,
  "shorts": [
   {
    "numero": 1,
    "file": "short_1.mp4",
    "copertina": "copertina_1.jpg",
-   "durata": 33.8,
-   "titolo": "Perché il legno di Venezia non marcisce?",
-   "descrizione": "Scopri il paradosso ingegneristico che salva le fondamenta di Venezia da secoli.\nGuarda il documentario completo sul canale per tutta la verità!",
+   "durata": 34.3,
+   "titolo": "Perché Venezia non sprofonda in mare?",
+   "descrizione": "Scopri l'incredibile segreto ingegneristico che tiene a galla Venezia da secoli.\nGuarda il documentario completo sul nostro canale per tutti i dettagli!",
    "hashtag": [
     "#shorts",
     "#venezia",
-    "#curiosita",
     "#ingegneria",
+    "#architettura",
     "#storia",
-    "#architettura"
+    "#curiosita"
    ],
    "voto": 9,
-   "perche": "Demolisce una credenza comune nei primi tre secondi, stimolando una forte ritenzione grazie a una spiegazione scientifica chiara e controintuitiva.",
-   "da_secondo": 34.9
+   "perche": "Il contrasto tra l'imponenza dei palazzi e la palafitta sotterranea cattura subito lo spettatore; le domande finali creano una curiosità irresistibile.",
+   "da_secondo": 0.0
   },
   {
    "numero": 2,
    "file": "short_2.mp4",
    "copertina": "copertina_2.jpg",
-   "durata": 47.6,
-   "titolo": "Come fa il fango a reggere Venezia?",
-   "descrizione": "Come fanno semplici pali di legno nel fango a reggere palazzi pesanti migliaia di tonnellate?\nScopri tutti i segreti costruttivi nel video completo!",
+   "durata": 33.8,
+   "titolo": "Il legno sott'acqua marcisce? Errore!",
+   "descrizione": "Sapevi perché i pali di legno a Venezia non marciscono mai?\nTrovi la spiegazione scientifica completa nel video sul canale!",
    "hashtag": [
     "#shorts",
-    "#venezia",
-    "#ingegneria",
     "#scienza",
-    "#architettura",
-    "#costruzioni"
+    "#curiosita",
+    "#divulgazione",
+    "#ingegneria",
+    "#venezia"
    ],
-   "voto": 8,
-   "perche": "Pone un interrogativo visivo immediato e svela il principio fisico (attrito laterale e resistenza di punta) in modo accessibile e ritmato.",
-   "da_secondo": 69.3
+   "voto": 10,
+   "perche": "Sfatare una credenza comune nei primi tre secondi genera picchi di retention altissimi e accende discussioni immediate nei commenti.",
+   "da_secondo": 34.9
   },
   {
    "numero": 3,
    "file": "short_3.mp4",
    "copertina": "copertina_3.jpg",
    "durata": 54.1,
-   "titolo": "La maledizione della Basilica di Venezia",
-   "descrizione": "La drammatica storia umana nascosta dietro i centomila pali della Salute a Venezia.\nTrovi la storia integrale e tutti i retroscena nel video completo sul canale!",
+   "titolo": "La basilica maledetta di Venezia",
+   "descrizione": "Dietro le centomila fondamenta della Basilica della Salute c'è una storia drammatica.\nScopri tutti i retroscena nel nostro video lungo dedicato a Venezia!",
    "hashtag": [
     "#shorts",
+    "#storia",
     "#venezia",
-    "#storiaitaliana",
     "#mistero",
-    "#leggende",
-    "#curiositastoriche"
+    "#cultura",
+    "#architettura"
    ],
    "voto": 8,
-   "perche": "Leva narrativa drammatica ed emotiva: unisce la peste, morti improvvise e un cantiere durato mezzo secolo, perfetta per trattenere fino all'ultimo secondo.",
+   "perche": "Lo storytelling basato su una tragica fatalità e colpi di scena storici intrattiene e stimola la curiosità fino all'ultimo secondo.",
    "da_secondo": 117.8
   }
  ]
