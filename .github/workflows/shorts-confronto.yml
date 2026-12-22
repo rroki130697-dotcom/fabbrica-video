@@ -1,4 +1,5 @@
 name: YtB.Vid. -AI Shorts a confronto
+run-name: "Shorts a confronto · ${{ inputs.tema }}"
 
 on:
   workflow_dispatch:

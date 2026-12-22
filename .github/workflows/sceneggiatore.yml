@@ -1,4 +1,5 @@
 name: YtB.Vid. -AI Sceneggiatore
+run-name: "Sceneggiatore · ${{ inputs.video || inputs.compito || 'automatico' }}"
 
 on:
   workflow_dispatch:

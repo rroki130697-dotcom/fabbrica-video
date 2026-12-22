@@ -1,4 +1,5 @@
 name: YtB.Vid. -AI Shorts
+run-name: "Shorts · ${{ inputs.video || inputs.compito || 'automatico' }}"
 
 on:
   workflow_dispatch:

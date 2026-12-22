@@ -20,6 +20,7 @@ Uso:
 import argparse
 import json
 import os
+import random
 import re
 import subprocess
 import sys
@@ -170,24 +171,78 @@ def cerca_openverse(testo):
     return out
 
 
-def cerca_met(testo, quanti=6):
-    """The Metropolitan Museum of Art: opere in pubblico dominio (CC0), ottime per storia e arte."""
-    base = "https://collectionapi.metmuseum.org/public/collection/v1/"
-    ids = (get(base + "search", {"q": testo, "hasImages": "true"}).get("objectIDs") or [])[:quanti * 2]
+def cerca_aic(testo):
+    """Art Institute of Chicago: opere in pubblico dominio (CC0), immagini IIIF ad alta risoluzione."""
+    dati = get("https://api.artic.edu/api/v1/artworks/search", {"q": testo, "limit": 15, "query[term][is_public_domain]": "true",
+                                                                 "fields": "id,title,artist_title,image_id,is_public_domain"})
+    iiif = (dati.get("config") or {}).get("iiif_url") or "https://www.artic.edu/iiif/2"
+    return [{"tipo": "foto", "url": f"{iiif}/{h['image_id']}/full/1686,/0/default.jpg", "larghezza": None, "altezza": None,
+             "autore": h.get("artist_title") or "Art Institute of Chicago", "titolo": h.get("title", ""),
+             "pagina": f"https://www.artic.edu/artworks/{h['id']}", "licenza": "CC0 (Art Institute of Chicago)",
+             "fonte": "Art Institute of Chicago", "anteprima": f"{iiif}/{h['image_id']}/full/400,/0/default.jpg"}
+            for h in dati.get("data", []) if h.get("image_id") and h.get("is_public_domain")]
+
+
+def cerca_cleveland(testo):
+    """Cleveland Museum of Art: oltre 60.000 opere CC0, foto storiche comprese."""
+    dati = get("https://openaccess-api.clevelandart.org/api/artworks/", {"q": testo, "cc0": 1, "has_image": 1, "limit": 15})
     out = []
-    for i in ids:
-        try:
-            o = get(base + f"objects/{i}", {})
-        except Exception:
-            continue
-        if o.get("isPublicDomain") and o.get("primaryImage"):
-            out.append({"tipo": "foto", "url": o["primaryImage"], "larghezza": None, "altezza": None,
-                        "autore": o.get("artistDisplayName") or "The Met", "titolo": o.get("title", ""), "pagina": o.get("objectURL"),
-                        "licenza": "CC0 (The Met Open Access)", "fonte": "The Metropolitan Museum of Art",
-                        "anteprima": o.get("primaryImageSmall") or o["primaryImage"]})
-        if len(out) >= quanti:
-            break
+    for h in dati.get("data", []):
+        img = (h.get("images") or {})
+        grande = (img.get("print") or img.get("web") or {}).get("url")
+        if grande:
+            out.append({"tipo": "foto", "url": grande, "larghezza": None, "altezza": None,
+                        "autore": ", ".join(c.get("description", "") for c in h.get("creators") or [])[:80] or "Cleveland Museum of Art",
+                        "titolo": h.get("title", ""), "pagina": h.get("url"), "licenza": "CC0 (Cleveland Museum of Art)",
+                        "fonte": "Cleveland Museum of Art", "anteprima": (img.get("web") or {}).get("url") or grande})
     return out
+
+
+def cerca_europeana(testo):
+    """Europeana: archivi e musei di tutta Europa, solo materiale riutilizzabile liberamente."""
+    dati = get("https://api.europeana.eu/record/v2/search.json", {"wskey": os.environ.get("EUROPEANA_API_KEY") or "api2demo", "query": testo,
+                                                                   "reusability": "open", "media": "true", "qf": "TYPE:IMAGE", "rows": 15})
+    out = []
+    for h in dati.get("items", []):
+        url = (h.get("edmIsShownBy") or [None])[0]
+        lic = (h.get("rights") or [""])[0]
+        if not url or not re.search(r"publicdomain|/by/|/by-sa/|zero", lic):
+            continue
+        out.append({"tipo": "foto", "url": url, "larghezza": None, "altezza": None, "autore": ((h.get("dcCreator") or ["Europeana"])[0])[:80],
+                    "titolo": (h.get("title") or [""])[0], "pagina": h.get("guid") or url, "licenza": lic, "fonte": f"Europeana ({(h.get('dataProvider') or [''])[0]})",
+                    "anteprima": (h.get("edmPreview") or [url])[0]})
+    return out
+
+
+def cerca_wellcome(testo):
+    """Wellcome Collection: immagini storiche di scienza, medicina, mappe e societa' (pubblico dominio / CC BY)."""
+    dati = get("https://api.wellcomecollection.org/catalogue/v2/images", {"query": testo, "pageSize": 15, "locations.license": "pdm,cc-0,cc-by"})
+    out = []
+    for h in dati.get("results", []):
+        loc = (h.get("locations") or [{}])[0]
+        info = loc.get("url", "")
+        if not info.endswith("info.json"):
+            continue
+        radice = info[:-len("/info.json")]
+        lic = (loc.get("license") or {}).get("label", "")
+        out.append({"tipo": "foto", "url": radice + "/full/1600,/0/default.jpg", "larghezza": None, "altezza": None,
+                    "autore": "Wellcome Collection", "titolo": (h.get("source") or {}).get("title", ""),
+                    "pagina": f"https://wellcomecollection.org/works/{(h.get('source') or {}).get('id', '')}", "licenza": lic,
+                    "fonte": "Wellcome Collection", "anteprima": radice + "/full/400,/0/default.jpg"})
+    return out
+
+
+def cerca_pexels(testo):
+    """Pexels (foto e video stock gratuiti): usato solo se nei Secrets c'e' PEXELS_API_KEY."""
+    k = os.environ.get("PEXELS_API_KEY")
+    if not k:
+        return []
+    r = requests.get("https://api.pexels.com/v1/search", params={"query": testo, "per_page": 15, "orientation": "landscape"},
+                     headers={**UA, "Authorization": k}, timeout=60)
+    r.raise_for_status()
+    return [{"tipo": "foto", "url": h["src"]["large2x"], "larghezza": h.get("width"), "altezza": h.get("height"),
+             "autore": h.get("photographer") or "Pexels", "titolo": h.get("alt") or "", "pagina": h["url"],
+             "licenza": "Pexels License", "fonte": "Pexels", "anteprima": h["src"]["medium"]} for h in r.json().get("photos", [])]
 
 
 def cerca_loc(testo):
@@ -226,15 +281,21 @@ def cerca_nasa(testo):
 
 def cerca_ovunque(chiave, testo, gia_usate):
     """Cerca la stessa cosa in tutte le biblioteche libere e mescola i risultati: poi gli occhi scelgono la migliore."""
+    fonti = [("Wikimedia", lambda: cerca("wikimedia", chiave, testo, gia_usate)),
+             ("Openverse", lambda: cerca_openverse(testo)),
+             ("Pixabay foto", lambda: cerca_pixabay_foto(chiave, testo) if chiave else []),
+             ("Pixabay video", lambda: cerca_pixabay_video(chiave, testo) if chiave else []),
+             ("Pexels", lambda: cerca_pexels(testo)),
+             ("Library of Congress", lambda: cerca_loc(testo)),
+             ("Europeana", lambda: cerca_europeana(testo)),
+             ("Art Institute of Chicago", lambda: cerca_aic(testo)),
+             ("Cleveland Museum", lambda: cerca_cleveland(testo)),
+             ("Wellcome Collection", lambda: cerca_wellcome(testo)),
+             ("NASA", lambda: cerca_nasa(testo) if re.search(r"spazi|space|luna|moon|mars|marte|nasa|apollo|razzo|rocket|satellit|terra vista|earth from", testo, re.I) else [])]
     gruppi = []
-    for nome, funzione in (("Wikimedia", lambda: cerca("wikimedia", chiave, testo, gia_usate)),
-                           ("Openverse", lambda: cerca_openverse(testo)),
-                           ("Pixabay", lambda: cerca_pixabay_foto(chiave, testo) if chiave else []),
-                           ("The Met", lambda: cerca_met(testo)),
-                           ("Library of Congress", lambda: cerca_loc(testo)),
-                           ("NASA", lambda: cerca_nasa(testo) if re.search(r"spazi|space|luna|moon|mars|marte|nasa|apollo|razzo|rocket|satellit|terra vista|earth from", testo, re.I) else [])):
+    for nome, funzione in fonti:
         try:
-            trovati = [c for c in funzione() if c.get("pagina") not in gia_usate]
+            trovati = [c for c in funzione() if c.get("pagina") not in gia_usate and c.get("url") not in gia_usate]
         except Exception as e:
             print(f"    {nome}: errore ({str(e)[:60]})")
             trovati = []
@@ -243,9 +304,10 @@ def cerca_ovunque(chiave, testo, gia_usate):
         if trovati:
             gruppi.append(trovati)
         print(f"    {nome}: {len(trovati)}")
+    random.shuffle(gruppi)  # ogni ripresa parte da una biblioteca diversa: piu' varieta'
     misti = []
-    for k in range(max((len(g) for g in gruppi), default=0)):
-        misti += [g[k] for g in gruppi if k < len(g) and k < 3]  # i primi 3 di ogni biblioteca, alternati
+    for k in range(3):
+        misti += [g[k] for g in gruppi if k < len(g)]  # i primi 3 di ogni biblioteca, alternati
     return misti
 
 
@@ -441,6 +503,25 @@ def crediti(materiale):
     return "\n".join(righe) + "\n"
 
 
+def usate_in_altri_video(video):
+    """Foto e video gia' usati negli altri video del canale: non li riprendiamo (niente contenuti ripetitivi)."""
+    usate = set()
+    for f in Path("output").glob("*/archivio/materiale.json"):
+        if f.parent.parent.name == video:
+            continue
+        try:
+            for m in json.loads(f.read_text()):
+                if m.get("file"):
+                    usate |= {m.get("pagina"), m.get("url")}
+        except Exception:
+            pass
+    usate.discard(None)
+    return usate
+
+
+USATE_ALTROVE = set()
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("file_regia")
@@ -455,6 +536,8 @@ def main():
     precedente = {m["id"]: m for m in json.loads(indice_path.read_text())} if indice_path.exists() else {}
     solo = {x.strip() for x in (a.solo or "").split(",") if x.strip()}
     chiave = os.environ.get("PIXABAY_API_KEY")
+    USATE_ALTROVE.update(usate_in_altri_video(regia["video"]))
+    print(f"Escludo {len(USATE_ALTROVE)} foto/video gia' usati negli altri video del canale")
 
     materiale, mancanti = [], []
     for scena in regia["scene"]:
@@ -486,7 +569,7 @@ def main():
             if r["fonte"].startswith("pixabay") and not chiave:
                 sys.exit("Manca PIXABAY_API_KEY nei Secrets")
             # niente doppioni: escludi cio' che e' gia' usato in altre riprese di questo video
-            gia_usate = {m.get("pagina") for m in materiale if m.get("file")}
+            gia_usate = {m.get("pagina") for m in materiale if m.get("file")} | USATE_ALTROVE
             gia_usate |= {m.get("pagina") for k, m in precedente.items() if k != r["id"] and m.get("file")}
             scelto, candidati = None, []
             ricerche = [(r["fonte"], r["cerca"])] + [(alt.get("fonte", r["fonte"]), alt.get("cerca"))

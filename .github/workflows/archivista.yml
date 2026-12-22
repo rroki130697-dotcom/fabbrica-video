@@ -1,4 +1,5 @@
 name: YtB.Vid. -AI Archivista
+run-name: "Archivista · ${{ inputs.video || inputs.compito || 'automatico' }}"
 
 on:
   workflow_dispatch:
@@ -43,6 +44,7 @@ jobs:
       - name: Cerca e scarica il materiale
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MODELLI_IMMAGINI: ${{ vars.MODELLI_IMMAGINI }}
         run: |

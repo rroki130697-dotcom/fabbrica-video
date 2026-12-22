@@ -243,23 +243,24 @@ def documento(r, seme):
         d.text((w / 2, y), riga, font=f, fill=(28, 26, 24), anchor="mt")
         y += 100
     y += 30
-    f = font(F_MACCHINA, 44)
+    # regola: niente testo di riempimento leggibile. Il corpo e' fatto di righe grigie tenui,
+    # leggibile resta solo la frase che la voce sta dicendo (quella che verra' cerchiata)
+    f = font(F_MACCHINA, 58)
     frase = (r.get("evidenzia") or "").strip()
+    rng = np.random.default_rng(seme)
+    righe = max(5, min(8, (h - y - 90) // 74))
+    pos_frase = int(rng.integers(1, max(2, righe - 1))) if frase else -1
     riquadro = None
-    for riga in a_capo(r.get("testo") or "", f, w - 260, d)[:8]:
-        x = 130
-        d.text((x, y), riga, font=f, fill=(48, 44, 40))
-        if frase and riquadro is None and frase.lower() in riga.lower():
-            i = riga.lower().index(frase.lower())
-            x0 = x + d.textlength(riga[:i], font=f)
-            x1 = x0 + d.textlength(riga[i:i + len(frase)], font=f)
-            riquadro = (x0 - 16, y - 10, x1 + 16, y + 56)
-        y += 66
-    if frase and riquadro is None:  # la frase non era nel testo: la scrivo io in fondo
-        y += 20
-        x1 = 130 + d.textlength(frase, font=f)
-        d.text((130, y), frase, font=f, fill=(48, 44, 40))
-        riquadro = (114, y - 10, x1 + 16, y + 56)
+    for k in range(righe):
+        if k == pos_frase:
+            testo = a_capo(frase, f, w - 260, d)[0]
+            d.text((130, y - 6), testo, font=f, fill=(30, 27, 24))
+            x1 = 130 + d.textlength(testo, font=f)
+            riquadro = (110, y - 16, x1 + 20, y + 66)
+        else:
+            lung = (w - 260) * (rng.uniform(0.55, 0.98) if k < righe - 1 else rng.uniform(0.3, 0.6))
+            d.rounded_rectangle([130, y + 18, 130 + lung, y + 34], radius=8, fill=(178, 170, 158))
+        y += 74
     return img, riquadro
 
 
@@ -280,7 +281,7 @@ def foto_incorniciata(percorso, larghezza=1700):
     return tela
 
 
-def etichetta_png(testo, dim=30):
+def etichetta_png(testo, dim=52):
     f = font(F_MONO, dim)
     w = int(f.getlength(testo.upper())) + 36
     img = Image.new("RGBA", (w, dim + 26), (12, 14, 16, 225))
@@ -345,7 +346,7 @@ def impagina(spec, cartella):
             cx, cy = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
             larg = max(1500, (max(xs) - min(xs)) * 2.2, (max(ys) - min(ys)) * 2.2 * 16 / 9)
             r["_vista"] = (cx, cy, larg)
-            if t == "anno":
+            if t == "anno" and r.get("anno"):
                 r["_anno_png"] = testo_png(" ".join(str(r.get("anno", ""))), F_SERIF, 200, BIANCO)
             continue
         cx, cy = r["_centro"]
@@ -361,7 +362,7 @@ def impagina(spec, cartella):
                 if e.get("x") is not None and e.get("y") is not None:
                     r["_etichette"].append((etichetta_png(e["testo"]), (cx - fw / 2 + e["x"] * fw, cy - fh / 2 + e["y"] * fh), False))
                 else:
-                    r["_etichette"].append((etichetta_png(e["testo"]), (cx - fw / 2 + 40, cy + fh / 2 - 60 - j * 70), True))
+                    r["_etichette"].append((etichetta_png(e["testo"]), (cx - fw / 2 + 40, cy + fh / 2 - 80 - j * 100), True))
         elif t == "documento":
             doc, riq = documento(r, k + 3)
             img, m = con_ombra(doc, rotazione=r.get("rotazione", -1.5 if k % 2 else 1.2))
@@ -402,25 +403,48 @@ def impagina(spec, cartella):
 
 
 # ---------- camera ----------
+DERIVA, SPINTA = 0.06, 0.07
+
+
+def mano_libera(t):
+    """Leggero tremolio da camera a mano (pixel dello schermo), somma di onde lente non periodiche."""
+    dx = 2.6 * math.sin(t * 2.31) + 1.4 * math.sin(t * 4.47 + 1.3) + 0.6 * math.sin(t * 9.1 + 0.4)
+    dy = 2.2 * math.sin(t * 1.93 + 2.1) + 1.2 * math.sin(t * 5.03 + 0.7) + 0.5 * math.sin(t * 8.3 + 2.6)
+    return dx, dy
+
+
 def piano_camera(riprese, durata):
-    chiavi = []
-    for r in riprese:
-        cx, cy, larg = r["_vista"]
-        chiavi.append((r["da"], r["a"], cx, cy, OW / larg))
+    """Un unico movimento continuo: in ogni ripresa la camera spinge piano in avanti e scivola gia' verso la
+    successiva (non si ferma mai), poi un passaggio ammorbidito ad arco porta alla ripresa dopo."""
+    chiavi = [(r["da"], r["a"], r["_vista"][0], r["_vista"][1], OW / r["_vista"][2]) for r in riprese]
+
+    def dentro(i, t):
+        da, a, cx, cy, z = chiavi[i]
+        nx, ny = (chiavi[i + 1][2], chiavi[i + 1][3]) if i + 1 < len(chiavi) else (cx, cy)
+        u = max(0.0, min(1.0, (t - da) / max(0.1, a - da)))
+        return cx + (nx - cx) * DERIVA * u, cy + (ny - cy) * DERIVA * u, z * (1 + SPINTA * u)
+
     def camera(t):
         i = max(0, min(len(chiavi) - 1, next((k for k, c in enumerate(chiavi) if c[0] <= t < c[1]), len(chiavi) - 1)))
-        da, a, cx, cy, z = chiavi[i]
-        spinta = 1 + 0.06 * ease((t - da) / max(0.1, a - da))      # lenta spinta in avanti durante la ripresa
+        da, a = chiavi[i][0], chiavi[i][1]
+        x, y, z = dentro(i, t)
         if i > 0:
-            transizione = min(1.1, (a - da) * 0.4)
+            transizione = min(1.3, (a - da) * 0.45)
             u = (t - da) / transizione
             if u < 1:
-                _, _, px, py, pz = chiavi[i - 1]
+                px, py, pz = dentro(i - 1, chiavi[i - 1][1])
                 e = ease(u)
-                # arco: la camera si allontana un po' a meta' strada, come una gru
-                arco = 1 - 0.28 * math.sin(math.pi * e)
-                return px + (cx - px) * e, py + (cy - py) * e, (pz * 1.06 * (1 - e) + z * spinta * e) * arco
-        return cx, cy, z * spinta
+                arco = 1 - 0.28 * math.sin(math.pi * e)   # si allarga a meta' strada, come una gru
+                x, y, z = px + (x - px) * e, py + (y - py) * e, (pz + (z - pz) * e) * arco
+        return x, y, z
+
+    def fuoco(t):
+        """1 = soggetto a fuoco e resto sfocato; 0 durante i passaggi (li' c'e' il motion blur)."""
+        i = max(0, min(len(chiavi) - 1, next((k for k, c in enumerate(chiavi) if c[0] <= t < c[1]), len(chiavi) - 1)))
+        da, a = chiavi[i][0], chiavi[i][1]
+        transizione = min(1.3, (a - da) * 0.45) if i > 0 else 0
+        return ease((t - da - transizione) / 0.6) if i > 0 else ease((t - da) / 0.6)
+    camera.fuoco = fuoco
     return camera
 
 
@@ -462,7 +486,7 @@ def linea_tempo(frame, anni, attuale, t):
         cv2.line(frame, (x, y - (8 if k % 5 == 0 else 4)), (x, y), (90, 96, 100), 1, cv2.LINE_AA)
     xa = x0 + (x1 - x0) * (attuale - a0) / (a1 - a0)
     cv2.line(frame, (int(xa), y - 18), (int(xa), y + 6), rgb2bgr(ROSSO), 2, cv2.LINE_AA)
-    sovrapponi(frame, testo_png(str(int(round(attuale))), F_MONO, 24, ROSSO, ombra=False), xa - 34, y + 6)
+    sovrapponi(frame, testo_png(str(int(round(attuale))), F_MONO, 34, ROSSO, ombra=False), xa - 46, y + 6)
 
 
 def grana(seme):
@@ -476,6 +500,31 @@ def vignetta():
     return np.clip(1.08 - 0.42 * d ** 2, 0.45, 1.0)[:, :, None]
 
 
+def maschera_fuoco():
+    """Ellisse morbida al centro: il protagonista resta nitido, i bordi vanno fuori fuoco."""
+    yy, xx = np.mgrid[0:OH, 0:OW].astype(np.float32)
+    d = np.sqrt(((xx - OW / 2) / (OW * 0.36)) ** 2 + ((yy - OH / 2) / (OH * 0.40)) ** 2)
+    return np.clip(1.6 - 0.9 * d, 0, 1).astype(np.float32)
+
+
+def sfoca_bordi(frame, m, forza):
+    if forza <= 0.02:
+        return frame
+    piccolo = cv2.GaussianBlur(cv2.resize(frame, (OW // 4, OH // 4), interpolation=cv2.INTER_AREA), (0, 0), 2.2)
+    sfocato = cv2.resize(piccolo, (OW, OH), interpolation=cv2.INTER_LINEAR)
+    w1 = (1 - (1 - m) * forza).astype(np.float32)
+    return cv2.blendLinear(frame, sfocato, w1, 1 - w1)
+
+
+def bagliore(frame):
+    piccolo = cv2.resize(frame, (OW // 4, OH // 4), interpolation=cv2.INTER_AREA)
+    luci = cv2.GaussianBlur(cv2.subtract(piccolo, (165, 165, 165, 0)), (0, 0), 7)
+    return cv2.addWeighted(frame, 1.0, cv2.resize(luci, (OW, OH)), 0.55, 0)
+
+
+FORZA_FUOCO = {"foto": 1.0, "documento": 1.0, "numero": 0.9, "frase": 0.9, "anno": 0.45, "collegamenti": 0.35, "grafico": 0.4}
+
+
 def gira(spec, cartella, uscita, crf=21):
     cartella = Path(cartella)
     riprese = sorted(spec["riprese"], key=lambda r: r["da"])
@@ -485,6 +534,8 @@ def gira(spec, cartella, uscita, crf=21):
     anni = [int(r["anno"]) for r in riprese if str(r.get("anno", "")).lstrip("-").isdigit()]
     vig = vignetta()
     rumore = grana(7)
+    mfuoco = maschera_fuoco()
+    prima = None
     proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{OW}x{OH}",
                              "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-tune", "film", "-crf", str(crf), "-maxrate", "16M", "-bufsize", "32M",
                              "-pix_fmt", "yuv420p", str(uscita)], stdin=subprocess.PIPE)
@@ -494,6 +545,8 @@ def gira(spec, cartella, uscita, crf=21):
     for i in range(n):
         t = i / FPS
         cx, cy, z = camera(t)
+        hx, hy = mano_libera(t)
+        cx, cy = cx - hx / z, cy - hy / z
         M = np.float32([[z, 0, OW / 2 - cx * z], [0, z, OH / 2 - cy * z]])
         mx, my = OW / 2 / z, OH / 2 / z
         if regione is None or not (rx0 <= cx - mx and cx + mx <= rx1 and ry0 <= cy - my and cy + my <= ry1):
@@ -502,10 +555,21 @@ def gira(spec, cartella, uscita, crf=21):
             regione = tavolo.regione(rx0, ry0, math.ceil(rx1), math.ceil(ry1))
         Mr = np.float32([[z, 0, OW / 2 - (cx - rx0) * z], [0, z, OH / 2 - (cy - ry0) * z]])
         frame = cv2.warpAffine(regione, Mr, (OW, OH), flags=cv2.INTER_LINEAR, borderValue=rgb2bgr(SFONDO))
+        # motion blur: nei movimenti veloci mescolo con la posizione di mezzo fotogramma prima
+        if prima is not None:
+            velocita = math.hypot((cx - prima[0]) * z, (cy - prima[1]) * z) + abs(z - prima[2]) / z * OW
+            if velocita > 14:
+                bx, by, bz = (cx + prima[0]) / 2, (cy + prima[1]) / 2, (z + prima[2]) / 2
+                if rx0 <= bx - OW / 2 / bz and bx + OW / 2 / bz <= rx1 and ry0 <= by - OH / 2 / bz and by + OH / 2 / bz <= ry1:
+                    Mb = np.float32([[bz, 0, OW / 2 - (bx - rx0) * bz], [0, bz, OH / 2 - (by - ry0) * bz]])
+                    meta = cv2.warpAffine(regione, Mb, (OW, OH), flags=cv2.INTER_LINEAR, borderValue=rgb2bgr(SFONDO))
+                    frame = cv2.addWeighted(frame, 0.5, meta, 0.5, 0)
+        prima = (cx, cy, z)
         sc = lambda x, y: (x * z + M[0, 2], y * z + M[1, 2])       # noqa: E731  tavolo -> schermo
         r = next((x for x in riprese if x["da"] <= t < x["a"]), riprese[-1])
         u = t - r["da"]
         tipo = r["tipo"]
+        frame = sfoca_bordi(frame, mfuoco, FORZA_FUOCO.get(tipo, 0.6) * camera.fuoco(t))
         prec = riprese[riprese.index(r) - 1] if riprese.index(r) > 0 else None
         if prec is not None and prec["tipo"] == "numero" and u < 1.2:
             # durante il passaggio il numero gia' contato resta sul tavolo
@@ -540,14 +604,16 @@ def gira(spec, cartella, uscita, crf=21):
                                  (int(ax + (bx - ax) * f1), int(ay + (by - ay) * f1)), rgb2bgr(ROSSO), 3, cv2.LINE_AA)
         elif tipo == "documento" and "_cerchio" in r:
             fx, fy, rx, ry, ang = r["_cerchio"]
-            e = ease((u - 0.7) / 0.9)
+            ev = r.get("evento")
+            e = ease((u - (ev - 0.25 if ev is not None else 0.7)) / 0.8)
             if e > 0:
                 (sx, sy) = sc(fx, fy)
                 cv2.ellipse(frame, (int(sx), int(sy)), (int(rx * z * 1.05), int(ry * z * 1.25)), ang, -100, -100 + 370 * e,
                             rgb2bgr(ROSSO), max(2, int(6 * z)), cv2.LINE_AA)
         elif tipo == "foto":
             for k, (patch, (px, py), didascalia) in enumerate(r.get("_etichette", [])):
-                e = ease((u - 0.6 - k * 0.7) / 0.4)
+                ev = r.get("evento")
+                e = ease((u - ((ev - 0.2) if ev is not None and k == 0 else 0.6 + k * 0.7)) / 0.4)
                 if e <= 0:
                     continue
                 sx, sy = sc(px, py)
@@ -559,13 +625,15 @@ def gira(spec, cartella, uscita, crf=21):
                 cv2.line(frame, (int(sx), int(sy)), (int(sx + (lx - sx) * e), int(sy + (ly + 28 - sy) * e)), rgb2bgr(BIANCO), 2, cv2.LINE_AA)
                 sovrapponi(frame, patch, lx, ly, e)
         elif tipo == "numero":
-            e = ease((u - 0.3) / max(0.5, (r["a"] - r["da"]) * 0.55))
+            ev = r.get("evento")
+            durata_conta = max(0.6, ev - 0.3) if ev is not None and ev > 0.9 else max(0.5, (r["a"] - r["da"]) * 0.55)
+            e = ease((u - 0.3) / durata_conta)   # il numero arriva al valore quando la voce lo dice
             v = float(r.get("valore", 0)) * e
             testo = f"{r.get('prefisso', '')}{v:,.0f}{r.get('suffisso', '')}".replace(",", ".")
             sx, sy = sc(*r["_centro"])
             p = testo_png(testo, F_TITOLO, int(220 * z / (OW / 2100)), BIANCO)
             sovrapponi(frame, p, sx - p.shape[1] / 2, sy - p.shape[0] / 2 - 40)
-            lab = testo_png((r.get("etichetta") or "").upper(), F_MONO, 40, ROSSO, ombra=False)
+            lab = testo_png((r.get("etichetta") or "").upper(), F_MONO, 56, ROSSO, ombra=False)
             sovrapponi(frame, lab, sx - lab.shape[1] / 2, sy + p.shape[0] / 2 - 30, min(1, e * 2))
         elif tipo == "grafico" and r.get("_linea"):
             e = ease((u - 0.3) / max(0.6, (r["a"] - r["da"]) * 0.6))
@@ -578,7 +646,8 @@ def gira(spec, cartella, uscita, crf=21):
             obiettivo = int(r["anno"]) if str(r.get("anno", "")).lstrip("-").isdigit() else anno_attuale
             anno_attuale += (obiettivo - anno_attuale) * 0.08
             linea_tempo(frame, anni, anno_attuale, t)
-        # pellicola: grana + vignetta
+        # pellicola: bagliore + grana + vignetta
+        frame = bagliore(frame)
         g = cv2.resize(rumore[i % 6], (OW, OH), interpolation=cv2.INTER_NEAREST)
         frame = np.clip(frame.astype(np.float32) * vig + g[:, :, None], 0, 255).astype(np.uint8)
         proc.stdin.write(frame.tobytes())

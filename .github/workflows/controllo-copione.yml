@@ -1,4 +1,5 @@
 name: YtB.Vid. -AI Controllo qualità copione
+run-name: "Controllo qualità copione · ${{ inputs.video || inputs.compito || 'automatico' }}"
 
 on:
   workflow_dispatch:

@@ -57,11 +57,18 @@ scivola senza tagli tra gli elementi. OGNI ripresa ha "motion" con UNO di questi
 - {"tipo":"numero","valore":100000,"prefisso":"","suffisso":"","etichetta":"max 4 parole"}: un numero chiave detto dalla voce.
 - {"tipo":"documento","intestazione":"max 4 parole","titolo":"max 6 parole","testo":"1-2 frasi dette dalla voce",
    "evidenzia":"2-4 parole ESATTE di testo da cerchiare in rosso"}: un fatto chiave, una scoperta, una legge.
-- {"tipo":"frase","testo":"max 6 parole"}: domanda o colpo di scena; al massimo una per scena.
+- {"tipo":"frase","testo":"max 5 parole"}: solo una domanda secca o un colpo di scena ("Risposta sbagliata."); al massimo una per scena.
 - {"tipo":"grafico","punti":[[1900,10],[1950,20]],"etichetta":"..."}: solo se la voce dice una crescita o un calo con numeri.
 Regole del tavolo: almeno meta' delle riprese sono foto; mai due tipi uguali di fila (le foto si', se soggetti diversi);
 coordinate reali in gradi decimali; anni e numeri devono comparire nel testo della scena (anche scritti in lettere).
 Per i tipi diversi da "foto": "fonte":"grafica" e "cerca" vuoto.
+Regole di leggibilita' (fondamentali, stile documentario Netflix):
+1. Un'idea per frase della voce: ogni ripresa ha UN solo protagonista sullo schermo (una foto, un numero, un documento).
+2. Ogni parola compare a schermo una volta sola: se un concetto lo mostra un documento non lo ripeti come testo, e
+   le scritte NON copiano la frase della voce (niente sottotitolo duplicato): solo 1-4 parole chiave.
+3. Meno e' meglio: niente etichette, timbri o scritte decorative che non aggiungono informazione.
+4. Le parole di "etichetta", "evidenzia" e i numeri devono essere dette dalla voce DENTRO quella ripresa: il colpo visivo
+   (cerchio rosso, numero che arriva, etichetta) cade proprio su quella parola.
 Aggiungi in cima al JSON "luogo":{"nome":"...","lon":0,"lat":0} = il luogo principale del video."""
 TIPI_MOTION = ("foto", "anno", "collegamenti", "numero", "documento", "frase", "grafico")
 
@@ -149,7 +156,7 @@ def normalizza(regia, copione, video):
             if mo.get("tipo") not in TIPI_MOTION:
                 mo = {"tipo": "foto" if r["fonte"] != "grafica" else "frase"}
             if mo["tipo"] == "foto" and r["fonte"] == "grafica":
-                mo = {"tipo": "frase", "testo": (r.get("grafica") or {}).get("testo") or r.get("descrizione", "")[:50]}
+                mo = {"tipo": "frase", "testo": " ".join(((r.get("grafica") or {}).get("testo") or r.get("descrizione", "")).split()[:5])}
             if mo["tipo"] in ("anno", "collegamenti"):
                 citta = [c for c in mo.get("citta", []) if isinstance(c.get("lon"), (int, float)) and isinstance(c.get("lat"), (int, float))
                          and -180 <= c["lon"] <= 180 and -90 <= c["lat"] <= 90 and c.get("nome")]

@@ -1,4 +1,5 @@
 name: YtB.Vid. -AI Researcher
+run-name: "Researcher · ${{ inputs.video || inputs.compito || 'automatico' }}"
 
 on:
   workflow_dispatch:

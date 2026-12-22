@@ -348,12 +348,48 @@ def frase_della_voce(r, scena_id, testi_scene, titolo=""):
     return " ".join(frase_intera.split()[:9]).strip(" ,;:") or titolo
 
 
-def monta_motion(segmenti, materiale, base, lavoro, testi_scene, regia, info_scene):
+def riserva(regia):
+    """Quando manca la foto: la camera torna sulla mappa del luogo (nessun testo che ripete la voce)."""
+    lg = regia.get("luogo") or {}
+    if isinstance(lg.get("lon"), (int, float)) and isinstance(lg.get("lat"), (int, float)):
+        return {"tipo": "anno", "citta": [{"nome": lg.get("nome", ""), "lon": lg["lon"], "lat": lg["lat"]}]}
+    return {"tipo": "frase", "testo": regia.get("titolo", "")[:40]}
+
+
+VUOTE = set("il lo la i gli le un una uno di da in con su per tra fra e o ma che a al alla del della dei delle nel nella si non è era sono".split())
+
+
+def quando_detto(testo, da, a, parole, velocita):
+    """Secondo (nel video) in cui la voce pronuncia la parola chiave di `testo` dentro la ripresa [da, a]."""
+    chiavi = [w for w in pulisci(str(testo)) if w not in VUOTE and len(w) > 2] or pulisci(str(testo))
+    for w0 in chiavi[:3]:
+        for w, t in parole:
+            tv = t / velocita
+            if da - 0.2 <= tv < a and (w == w0 or (len(w0) > 4 and w.startswith(w0[:5]))):
+                return round(tv - da, 2)
+    return None
+
+
+def tabella_tempi(riprese, testi_voce, dest):
+    """Beat table: tempo -> cosa dice la voce -> protagonista sullo schermo -> testo a video."""
+    righe = ["| Tempo | Voce | Protagonista sullo schermo | Testo a video |", "|---|---|---|---|"]
+    for mo, voce in zip(riprese, testi_voce):
+        prot = {"foto": "foto: " + str(mo.get("file", "")), "documento": "documento: " + str(mo.get("titolo", "")),
+                "numero": "numero che conta", "anno": "mappa + anno", "collegamenti": "mappa: collegamento tra città",
+                "frase": "frase a schermo", "grafico": "grafico"}.get(mo["tipo"], mo["tipo"])
+        testo = mo.get("testo") or mo.get("evidenzia") or (f"{mo.get('prefisso', '')}{mo.get('valore', '')}{mo.get('suffisso', '')} {mo.get('etichetta', '')}" if mo["tipo"] == "numero" else "") \
+            or " · ".join(e.get("testo", "") for e in mo.get("etichette", []) or []) or str(mo.get("anno", "") or "")
+        ev = f" (colpo a {mo['da'] + mo['evento']:.1f}s)" if mo.get("evento") is not None else ""
+        righe.append(f"| {int(mo['da'] // 60)}:{mo['da'] % 60:04.1f} | {voce} | {prot}{ev} | {testo.strip()} |")
+    dest.write_text("\n".join(righe) + "\n", encoding="utf-8")
+
+
+def monta_motion(segmenti, materiale, base, lavoro, testi_scene, regia, info_scene, tempi=None, velocita=1.0):
     """Stile documentario "tavolo": un unico movimento di camera sulla mappa con foto, documenti, numeri."""
     from motion import gira
     cartella = lavoro / "img"
     cartella.mkdir(parents=True, exist_ok=True)
-    riprese, montaggio, sfx = [], [], []
+    riprese, montaggio, sfx, voci = [], [], [], []
     for i, s in enumerate(segmenti):
         r = s["ripresa"]
         mo = dict(r.get("motion") or {"tipo": "foto"})
@@ -368,15 +404,28 @@ def monta_motion(segmenti, materiale, base, lavoro, testi_scene, regia, info_sce
                     ff("-i", str(file), "-q:v", "2", str(cartella / nome))
                 mo["file"] = nome
             else:
-                mo = {"tipo": "frase", "testo": frase_della_voce(r, s["scena"], testi_scene, regia.get("titolo", ""))}
+                mo = riserva(regia)
+        if mo["tipo"] == "frase" and len(str(mo.get("testo", "")).split()) > 5:
+            mo = riserva(regia)  # niente frasi lunghe che ripetono la voce: torno sulla mappa del luogo
         mo["da"], mo["a"] = s["da"], s["a"]
+        # il "colpo" visivo (cerchio, numero che arriva, etichetta) cade sulla parola detta dalla voce
+        if tempi:
+            parole = [(pulisci(p["parola"])[0] if pulisci(p["parola"]) else "", p["da"]) for sc in tempi["scene"] for p in sc["parole"]]
+            chiave = {"documento": mo.get("evidenzia"), "numero": mo.get("etichetta") or mo.get("valore"),
+                      "foto": (mo.get("etichette") or [{}])[0].get("testo") if mo.get("etichette") else None,
+                      "anno": mo.get("anno")}.get(mo["tipo"])
+            if chiave:
+                mo["evento"] = quando_detto(chiave, s["da"], s["a"], parole, velocita)
         riprese.append(mo)
+        voci.append(frase_della_voce(r, s["scena"], testi_scene))
         if i:
             prima = segmenti[i - 1]["scena"] != s["scena"]
             sfx.append(("whoosh" if prima or mo["tipo"] in ("anno", "collegamenti") else "tic", s["da"]))
         montaggio.append({"ripresa": r["id"], "scena": s["scena"], "da": s["da"], "a": s["a"], "tipo": mo["tipo"],
                           "file": m.get("file") if mo["tipo"] == "foto" else None})
         print(f"  {s['da']:7.1f}s  {mo['tipo']:12s} {r['id']}  {(mo.get('testo') or mo.get('titolo') or mo.get('anno') or r.get('cerca') or '')[:40]}")
+    tabella_tempi(riprese, voci, base / "video" / "tabella_tempi.md")
+    print("  tabella dei tempi salvata in video/tabella_tempi.md")
     video = lavoro / "gradato.mp4"
     gira({"durata": segmenti[-1]["a"], "luogo": regia.get("luogo"), "riprese": riprese}, cartella, video)
     return video, montaggio, sfx
@@ -425,7 +474,7 @@ def main():
     ordine_scene = [sc["id"] for sc in regia["scene"]]
 
     if regia.get("stile") == "motion":
-        gradato, montaggio, sfx = monta_motion(segmenti, materiale, base, lavoro, testi_scene, regia, info_scene)
+        gradato, montaggio, sfx = monta_motion(segmenti, materiale, base, lavoro, testi_scene, regia, info_scene, tempi, a.velocita)
         simili = []
     else:
         gradato, montaggio, sfx, simili = monta_classico(segmenti, materiale, base, lavoro, testi_scene, regia, info_scene, ordine_scene)

@@ -65,7 +65,7 @@ main>section{display:none}main>section.on{display:block}
   <div class="f-errore" hidden><h4>Perché si è fermato</h4><p class="f-motivo"></p><button class="btn f-riprova">Riprova il lavoro</button> <span class="meta f-esitoRip"></span></div>
   <h4>Avatar</h4><div class="f-avatar"></div><p class="f-esitoAv meta"></p>
   <h4>Ultimo lavoro, passo per passo</h4><ul class="f-passi"></ul>
-  <h4>Lavori recenti</h4><ul class="f-storia"></ul>
+  <h4>Tutti i suoi ultimi lavori</h4><ul class="f-storia" style="max-height:46vh;overflow:auto"></ul>
 </div></div>
 <section id="sala" class="on">
   <div id="scena"></div>
@@ -1131,8 +1131,21 @@ function apriFinestra(id) {
     passi.innerHTML = ls.length ? ls.map(s => `<li class="${s.conclusion || "corso"}"><b>${s.conclusion ? (ic[s.conclusion] || "·") : "…"}</b> ${esc(s.name)}</li>`).join("") : "<li class='meta'>nessun passaggio</li>";
   }).catch(() => { passi.innerHTML = "<li class='meta'>Passaggi non leggibili ora (limite di GitHub senza codice).</li>"; });
   else passi.innerHTML = "<li class='meta'>Non ha ancora lavorato.</li>";
-  if (a.workflow) gh("/actions/workflows/" + a.workflow + "/runs?per_page=6").then(d => {
-    storia.innerHTML = (d.workflow_runs || []).map(r => `<li><span class="pallino ${r.status !== "completed" ? "lavora" : r.conclusion === "success" ? "fatto" : "errore"}"></span>${esc(r.display_title || r.name)} <span class="meta">· ${quando(r.created_at)} fa</span> <a href="${r.html_url}" target="_blank" rel="noopener">apri</a></li>`).join("") || "<li class='meta'>Nessun lavoro.</li>";
+  if (a.workflow) gh("/actions/workflows/" + a.workflow + "/runs?per_page=25").then(d => {
+    const REPO_WEB = "https://github.com/" + REPO;
+    storia.innerHTML = (d.workflow_runs || []).map(r => {
+      const titolo = r.display_title || r.name, video = (titolo.split(" · ")[1] || "").trim();
+      const stato = r.status !== "completed" ? "lavora" : r.conclusion === "success" ? "fatto" : "errore";
+      let ris = "";
+      if (stato === "fatto" && video && video !== "automatico") {
+        if (id === "montatore") ris = `<a href="${REPO_WEB}/releases/tag/video-${video}" target="_blank" rel="noopener">▶ video</a> · <a href="${REPO_WEB}/blob/media/output/${video}/video/tabella_tempi.md" target="_blank" rel="noopener">tabella tempi</a>`;
+        else if (id === "shorts") ris = `<a href="${REPO_WEB}/releases/tag/video-${video}" target="_blank" rel="noopener">▶ shorts</a>`;
+        else if (id === "confronto") ris = `<a href="${REPO_WEB}/releases?q=confronto" target="_blank" rel="noopener">▶ short</a>`;
+        else { const cart = { voce: "voce", archivista: "archivio", regista: "regia.json", sceneggiatore: "copione.md", controllo_copione: "controllo_copione.json", ricercatore: "ricerca.json" }[id] || "";
+          ris = `<a href="${REPO_WEB}/${/\./.test(cart) ? "blob" : "tree"}/media/output/${video}/${cart}" target="_blank" rel="noopener">📄 risultato</a>`; }
+      }
+      return `<li><span class="pallino ${stato}"></span><b>${esc(video || titolo)}</b> <span class="meta">· ${quando(r.created_at)} fa</span><br>${ris} ${ris ? "· " : ""}<a href="${r.html_url}" target="_blank" rel="noopener">dettagli</a></li>`;
+    }).join("") || "<li class='meta'>Nessun lavoro.</li>";
   }).catch(() => {});
 }
 document.addEventListener("click", e => { if (e.target.closest(".f-chiudi") || e.target.id === "finestra") document.getElementById("finestra").hidden = true; });

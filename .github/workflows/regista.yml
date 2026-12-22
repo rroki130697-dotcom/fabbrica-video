@@ -1,4 +1,5 @@
 name: YtB.Vid. -AI Regista
+run-name: "Regista · ${{ inputs.video || inputs.compito || 'automatico' }}"
 
 on:
   workflow_dispatch:
