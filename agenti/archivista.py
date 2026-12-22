@@ -196,8 +196,9 @@ def cerca_loc(testo):
     out = []
     for h in dati.get("results", []):
         imgs = [u for u in h.get("image_url", []) if u.split("#")[0].endswith((".jpg", ".jpeg"))]
-        if not imgs or h.get("access_restricted"):
-            continue
+        formati = " ".join(h.get("original_format") or []).lower()
+        if not imgs or h.get("access_restricted") or not re.search(r"photo|print|map|drawing|negative", formati):
+            continue  # niente pagine di libri o manoscritti
         diritti = " ".join(h.get("rights") or []) if isinstance(h.get("rights"), list) else str(h.get("rights") or "")
         if diritti and "no known restrictions" not in diritti.lower() and "public domain" not in diritti.lower():
             continue
