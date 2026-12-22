@@ -1,11 +1,19 @@
 {
- "aggiornato": "2026-12-21T21:50+00:00",
- "stato": "ok",
+ "aggiornato": "2026-12-22T03:30+00:00",
+ "stato": "errore",
  "in_corso": [],
  "azioni": [
-  "YtB.Vid. -AI Regista: errore passeggero, rilanciato (tentativo 2)",
-  "YtB.Vid. -AI Regista: errore passeggero, rilanciato (tentativo 2)",
-  "YtB.Vid. -AI Regista: errore passeggero, rilanciato (tentativo 2)"
+  "YtB.Vid. -AI Shorts: errore passeggero, rilanciato (tentativo 2)"
  ],
- "problemi": []
+ "problemi": [
+  {
+   "agente": "YtB.Vid. -AI Shorts",
+   "quando": "2026-12-21T22:04:08Z",
+   "tentativo": 1,
+   "motivo": "passo: Crea gli Shorts | Process completed with exit code 1. | CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-ss', '34.890', '-t', '33.820', '-i', 'output/venezia_4min/video/video.mp4', '-filter_complex', '[0:v]split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=40:2,eq=brightness=-0.12[bg];[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2-200,setpts=N/30/TB,fps=30,format=yuv420p', '-an', '-fps_mode', 'passthrough', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', 'output/venezia_4min/shorts/_lavoro/muto1.mp4']' returned non-zer",
+   "link": "https://github.com/rroki130697-dotcom/fabbrica-video/actions/runs/50910065057",
+   "tipo": "codice",
+   "cosa_faccio": "serve una correzione: lo segnalo a Claude"
+  }
+ ]
 }
