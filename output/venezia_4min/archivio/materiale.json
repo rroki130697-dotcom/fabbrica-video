@@ -2,33 +2,32 @@
  {
   "id": "r001",
   "scena": "01-gancio",
-  "descrizione": "Veduta aerea cinematografica a volo d'uccello della Basilica di Santa Maria della Salute al sorgere del sole.",
+  "descrizione": "Volo aereo maestoso sopra il Canal Grande e la Basilica della Salute",
   "fonte_richiesta": "pixabay_video",
   "tipo": "foto",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Basilica_Santa_Maria_della_Salute_Dorsoduro_Venezia.jpg/1920px-Basilica_Santa_Maria_della_Salute_Dorsoduro_Venezia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "larghezza": 10405,
-  "altezza": 11267,
-  "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
-  "titolo": "Basilica Santa Maria della Salute Dorsoduro Venezia.jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Basilica_Santa_Maria_della_Salute_Dorsoduro_Venezia.jpg",
-  "licenza": "CC BY 3.0",
-  "fonte": "Wikimedia Commons",
+  "url": "https://pixabay.com/get/gfad5bb759d11b0238944ab76b497989dd7605fc0057f97c5971e7bbc042842a1b96849816fe513fb17a37d370b16e844f97ee882f77da722e4cc7089454025c3_1280.jpg",
+  "larghezza": 1999,
+  "altezza": 1333,
+  "autore": "12019",
+  "pagina": "https://pixabay.com/photos/venice-italy-city-urban-buildings-2647436/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
   "file": "r001.jpg",
   "alternative": [
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_from_Hotel_Monaco_nightview.jpg",
-    "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
-    "licenza": "CC BY-SA 3.0"
+    "pagina": "https://pixabay.com/photos/venice-italy-city-urban-buildings-2647436/",
+    "autore": "12019",
+    "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_from_Hotel_Monaco.jpg",
-    "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
-    "licenza": "CC BY-SA 3.0"
+    "pagina": "https://www.loc.gov/item/2025713087/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
    },
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_(Venice)_-_Main_altar.jpg",
-    "autore": "Didier Descouens",
-    "licenza": "CC BY-SA 4.0"
+    "pagina": "https://commons.wikimedia.org/w/index.php?curid=26068345",
+    "autore": "Horst-schlaemma",
+    "licenza": "CC0 1.0"
    }
   ]
  },
@@ -51,31 +50,30 @@
   "scena": "01-gancio",
   "descrizione": "Pali di legno piantati nella melma lagunare bagnati dalle onde",
   "fonte_richiesta": "pixabay_video",
-  "tipo": "video",
-  "url": "https://cdn.pixabay.com/video/2021/11/26/98989-650523453_large.mp4",
-  "larghezza": 3840,
-  "altezza": 2160,
-  "durata": 57,
-  "autore": "Engin_Akyurt",
-  "pagina": "https://pixabay.com/videos/id-98989/",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g42b9753840b770f9c780bc534a0e029fc42dfeab10d05bf6e8e206f1dcb669440cc49f047037f37abcedcdcad6ec81c432dfd2616e0d7657e82a14a549f4ab76_1280.jpg",
+  "larghezza": 4303,
+  "altezza": 2808,
+  "autore": "Tommy_Rau",
+  "pagina": "https://pixabay.com/photos/stilt-houses-germanic-tribes-2726815/",
   "licenza": "Pixabay Content License",
   "fonte": "Pixabay",
-  "file": "r004.mp4",
+  "file": "r004.jpg",
   "alternative": [
    {
-    "pagina": "https://pixabay.com/videos/id-98989/",
-    "autore": "Engin_Akyurt",
+    "pagina": "https://www.flickr.com/photos/73228447@N02/15225483531",
+    "autore": "Phil Gradwell",
+    "licenza": "CC BY 2.0"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/wooden-poles-wooden-posts-lake-6839632/",
+    "autore": "MemoryCatcher",
     "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://pixabay.com/videos/id-9389/",
-    "autore": "days_go_by",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/videos/id-99014/",
-    "autore": "Engin_Akyurt",
-    "licenza": "Pixabay Content License"
+    "pagina": "https://www.loc.gov/item/ca3002/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
    }
   ]
  },
@@ -88,35 +86,10 @@
  },
  {
   "id": "r006",
-  "scena": "02-luogo-comune",
-  "descrizione": "Dettaglio ravvicinato di legno marcito ed esposto alle intemperie all'aria aperta.",
-  "fonte_richiesta": "pixabay_foto",
-  "tipo": "foto",
-  "url": "https://pixabay.com/get/g91510d5fb2eb2abdba0f008ebf493f836380ca115507d22acb9234c9e239096fbebbf2379d1e1160ec204f72671e0dd19c6c60f651bb3db9808b7796302a4ac6_1280.jpg",
-  "larghezza": 4000,
-  "altezza": 3000,
-  "autore": "LittleGreen",
-  "pagina": "https://pixabay.com/photos/tree-fallen-dead-dead-wood-250224/",
-  "licenza": "Pixabay Content License",
-  "fonte": "Pixabay",
-  "file": "r006.jpg",
-  "alternative": [
-   {
-    "pagina": "https://pixabay.com/photos/mushroom-wild-nature-forest-food-411732/",
-    "autore": "Mhy",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/photos/nature-tree-fungi-bryophyta-3245020/",
-    "autore": "KIMDAEJEUNG",
-    "licenza": "Pixabay Content License"
-   },
-   {
-    "pagina": "https://pixabay.com/photos/tree-tribe-tree-stump-storm-damage-1221740/",
-    "autore": "Antranias",
-    "licenza": "Pixabay Content License"
-   }
-  ]
+  "scena": "01-gancio",
+  "descrizione": "Macroscopica superficie d'acqua torbida e fondale limaccioso",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
  },
  {
   "id": "r007",
@@ -131,28 +104,28 @@
   "descrizione": "Primo piano di legno marcescente e scheggiato all'aria",
   "fonte_richiesta": "pixabay_video",
   "tipo": "foto",
-  "url": "https://pixabay.com/get/ga2d5de759a7ef34816efeb6daa09d3ab845eaa7be3dd744ea5ae79c4b68086f0758d7e21f45aca73030bebccb2ca6cc25c45647d622b5d2bfc9259c1f2f04d6a_1280.jpg",
-  "larghezza": 2592,
-  "altezza": 1944,
-  "autore": "EtienneL",
-  "pagina": "https://pixabay.com/photos/forest-tree-wood-rotten-nature-970204/",
+  "url": "https://pixabay.com/get/g49eab122ce01b5231df4a4602f5a9f6b12c3bd0bbeee327247ad0ff98ac236df36fadd308b8e3ff1781c011d44b18275588b8f43411a6decfa733fc0b430476c_1280.jpg",
+  "larghezza": 5335,
+  "altezza": 3667,
+  "autore": "Emphyrio",
+  "pagina": "https://pixabay.com/photos/wood-woodworm-broken-old-texture-4524613/",
   "licenza": "Pixabay Content License",
   "fonte": "Pixabay",
   "file": "r008.jpg",
   "alternative": [
    {
-    "pagina": "https://pixabay.com/photos/tree-tree-damage-favor-storm-damage-2386169/",
-    "autore": "congerdesign",
+    "pagina": "https://pixabay.com/photos/apple-rotten-spoiled-unworthy-old-6881017/",
+    "autore": "661512",
     "licenza": "Pixabay Content License"
    },
    {
-    "pagina": "https://pixabay.com/photos/tree-dead-wood-moss-fallen-log-264726/",
-    "autore": "amayaeguizabal",
-    "licenza": "Pixabay Content License"
+    "pagina": "https://www.loc.gov/item/08031428/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
    },
    {
-    "pagina": "https://pixabay.com/photos/forest-tree-wood-rotten-nature-970204/",
-    "autore": "EtienneL",
+    "pagina": "https://pixabay.com/photos/wood-woodworm-broken-old-texture-4524613/",
+    "autore": "Emphyrio",
     "licenza": "Pixabay Content License"
    }
   ]
@@ -167,33 +140,33 @@
  {
   "id": "r010",
   "scena": "02-luogo-comune",
-  "descrizione": "Dipinto del Canaletto che mostra le palificate a fior d'acqua lungo il Canal Grande.",
-  "fonte_richiesta": "wikimedia",
+  "descrizione": "La linea di galleggiamento che sbatte contro un palo di legno tra asciutto e bagnato",
+  "fonte_richiesta": "pixabay_video",
   "tipo": "foto",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/View_of_the_Grand_Canal_by_Canaletto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "larghezza": 1200,
-  "altezza": 714,
-  "autore": "Giovanni Antonio Canal",
-  "titolo": "View of the Grand Canal by Canaletto.jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:View_of_the_Grand_Canal_by_Canaletto.jpg",
-  "licenza": "Public domain",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Water_poles%2C_Venice_%2815272147217%29.jpg/1920px-Water_poles%2C_Venice_%2815272147217%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 4608,
+  "altezza": 3456,
+  "autore": "Iain Cameron",
+  "titolo": "Water poles, Venice (15272147217).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Water_poles,_Venice_(15272147217).jpg",
+  "licenza": "CC BY 2.0",
   "fonte": "Wikimedia Commons",
   "file": "r010.jpg",
   "alternative": [
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:P1110631_Wallraf_museum_Canaletto_Grand_canal_de_Venise_WRM2549_rwk.JPG",
-    "autore": "Bernardo Bellotto",
+    "pagina": "https://www.loc.gov/item/08031602/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_(1775-1851)_-_Riva_degli_Schiavone,_Venice,_Water_F%C3%AAte_-_N04661_-_National_Gallery.jpg",
+    "autore": "J. M. W. Turner",
     "licenza": "Public domain"
    },
    {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Canal,_il_Canaletto_-_View_of_the_Grand_Canal_-_WGA03911.jpg",
-    "autore": "Bernardo Bellotto",
-    "licenza": "Public domain"
-   },
-   {
-    "pagina": "https://commons.wikimedia.org/wiki/File:Canaletto_-_Veduta_del_Canal_Grande_-_Google_Art_Project.jpg",
-    "autore": "Giovanni Antonio Canal",
-    "licenza": "Public domain"
+    "pagina": "https://www.loc.gov/item/07000760/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
    }
   ]
  },
