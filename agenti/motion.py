@@ -300,7 +300,7 @@ def impagina(spec, cartella):
         citta = [c for r in riprese for c in r.get("citta", [])] or [luogo]
         lons, lats = [c["lon"] for c in citta], [c["lat"] for c in citta]
         km = max((max(lons) - min(lons)) * 111.32 * math.cos(math.radians(luogo["lat"])), (max(lats) - min(lats)) * 111.32)
-        luogo["km"] = min(1500, max(45, km * 5))
+        luogo["km"] = min(1500, max(8, km * 5))
     # posizione degli elementi lungo un percorso a zig-zag (la camera scorre sempre nella stessa direzione)
     # la mappa sta nella fascia alta del tavolo (citta' principale in alto a sinistra),
     # documenti, foto e numeri scorrono nella fascia bassa: cosi' non coprono mai le citta'
@@ -320,12 +320,21 @@ def impagina(spec, cartella):
     for r in riprese:
         for c in r.get("citta", []):
             nomi[c["nome"]] = nomi.get(c["nome"], False) or (r["tipo"] == "anno" and c.get("evidenzia", True))
+    occupati = []
     for nome_c, rosso in nomi.items():
         c = next(c for r in riprese for c in r.get("citta", []) if c["nome"] == nome_c)
         px, py = pr(c["lon"], c["lat"])
-        lab = Image.new("RGBA", (900, 80), (0, 0, 0, 0))
-        ImageDraw.Draw(lab).text((0, 10), nome_c.upper(), font=font(F_MONO, 42), fill=(*(ROSSO if rosso else GRIGIO), 255))
-        incolla(tavolo, lab, px + 34, py - 38)
+        f = font(F_MONO, 42)
+        lw, lh = int(f.getlength(nome_c.upper())) + 10, 60
+        # prova a destra, a sinistra, sopra, sotto: la prima posizione libera
+        for dx, dy in ((34, -38), (-lw - 34, -38), (-lw / 2, -110), (-lw / 2, 40), (34, -110), (34, 40)):
+            rett = (px + dx, py + dy, px + dx + lw, py + dy + lh)
+            if not any(rett[0] < o[2] and rett[2] > o[0] and rett[1] < o[3] and rett[3] > o[1] for o in occupati):
+                break
+        occupati.append(rett)
+        lab = Image.new("RGBA", (lw + 20, 80), (0, 0, 0, 0))
+        ImageDraw.Draw(lab).text((0, 10), nome_c.upper(), font=f, fill=(*(ROSSO if rosso else GRIGIO), 255))
+        incolla(tavolo, lab, rett[0], rett[1])
     for k, r in enumerate(riprese):
         t = r["tipo"]
         if t in ("anno", "collegamenti"):
@@ -497,6 +506,14 @@ def gira(spec, cartella, uscita, crf=21):
         r = next((x for x in riprese if x["da"] <= t < x["a"]), riprese[-1])
         u = t - r["da"]
         tipo = r["tipo"]
+        prec = riprese[riprese.index(r) - 1] if riprese.index(r) > 0 else None
+        if prec is not None and prec["tipo"] == "numero" and u < 1.2:
+            # durante il passaggio il numero gia' contato resta sul tavolo
+            v = float(prec.get("valore", 0))
+            testo_p = f"{prec.get('prefisso', '')}{v:,.0f}{prec.get('suffisso', '')}".replace(",", ".")
+            sx, sy = sc(*prec["_centro"])
+            pp = testo_png(testo_p, F_TITOLO, max(20, int(220 * z / (OW / 2100))), BIANCO)
+            sovrapponi(frame, pp, sx - pp.shape[1] / 2, sy - pp.shape[0] / 2 - 40)
         if tipo in ("anno", "collegamenti"):
             pts = [sc(*p) for _, p in r["_punti"]]
             if r.get("_anno_png") is not None and r.get("anno"):
