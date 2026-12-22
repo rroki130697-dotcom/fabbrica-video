@@ -225,6 +225,7 @@ def main():
     proposte = scegli_momenti(copione, len(parole))
     voce_acc = lavoro / "voce.wav"
     ff("-i", str(base / "voce" / "voce_completa.mp3"), "-af", f"atempo={velocita}", "-ar", "48000", str(voce_acc))
+    fine_voce = durata(voce_acc)
     fatti = []
     for n, pr in enumerate(proposte, 1):
         iv = trova_intervallo(parole, pr.get("inizio", ""), pr.get("fine", ""), velocita)
@@ -232,6 +233,7 @@ def main():
             print(f"  proposta {n}: frasi non trovate nella voce, scartata")
             continue
         t0, t1, parole_short = iv
+        t1 = min(t1, fine_voce - 0.02)  # l'ultimo Short non puo' finire dopo la fine della voce (sarebbe un "buco")
         if not 15 <= t1 - t0 <= 75:
             print(f"  proposta {n}: durata {t1 - t0:.0f}s fuori misura, scartata")
             continue
