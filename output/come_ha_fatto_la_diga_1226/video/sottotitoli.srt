@@ -1,0 +1,676 @@
+1
+00:00:02,500 --> 00:00:04,420
+Cinquanta milioni di metri cubi d'acqua
+
+2
+00:00:04,420 --> 00:00:07,300
+sollevati di colpo verso il cielo, mentre
+
+3
+00:00:07,300 --> 00:00:09,580
+una montagna intera sprofonda nel lago a
+
+4
+00:00:09,610 --> 00:00:10,150
+valle.
+
+5
+00:00:10,540 --> 00:00:13,330
+La sera del nove ottobre millenovecentosessantatré,
+
+6
+00:00:13,390 --> 00:00:16,150
+alle ventidue e trentanove, duecentosettanta
+
+7
+00:00:16,150 --> 00:00:18,100
+milioni di metri cubi di roccia si staccano
+
+8
+00:00:18,100 --> 00:00:20,620
+dal Monte Toc e precipitano nel bacino.
+
+9
+00:00:21,280 --> 00:00:23,980
+Un colosso di terra e pietra che spinge
+
+10
+00:00:23,980 --> 00:00:26,110
+una muraglia liquida contro uno sbarramento
+
+11
+00:00:26,110 --> 00:00:29,080
+sottilissimo, all'epoca considerato la diga
+
+12
+00:00:29,080 --> 00:00:30,970
+a doppio arco più alta del mondo.
+
+13
+00:00:31,930 --> 00:00:34,720
+Eppure, dopo il boato e il passaggio dell'ondata
+
+14
+00:00:34,720 --> 00:00:37,840
+che ha cancellato interi paesi, la diga
+
+15
+00:00:37,930 --> 00:00:38,770
+è ancora lì.
+
+16
+00:00:39,340 --> 00:00:40,060
+In piedi.
+
+17
+00:00:40,720 --> 00:00:42,850
+Come ha fatto una struttura di calcestruzzo
+
+18
+00:00:42,850 --> 00:00:45,580
+costruita dall'uomo a sopportare una simile
+
+19
+00:00:45,580 --> 00:00:48,040
+catastrofe e a restare in piedi senza crollare?
+
+20
+00:00:48,753 --> 00:00:51,843
+Per decenni, molti hanno pensato che a Longarone
+
+21
+00:00:51,843 --> 00:00:53,973
+sia successo quello che accade nei peggiori
+
+22
+00:00:53,973 --> 00:00:56,793
+disastri idraulici: il crollo del muro.
+
+23
+00:00:57,453 --> 00:00:59,403
+La convinzione comune è che la diga abbia
+
+24
+00:00:59,403 --> 00:01:02,013
+ceduto di schianto sotto la pressione dell'acqua,
+
+25
+00:01:02,103 --> 00:01:04,353
+spaccandosi a metà come un guscio d'uovo
+
+26
+00:01:04,353 --> 00:01:06,543
+rotto da un difetto nei materiali o da un
+
+27
+00:01:06,543 --> 00:01:08,403
+errore di dosaggio del calcestruzzo.
+
+28
+00:01:09,183 --> 00:01:10,623
+Ma non è andata così.
+
+29
+00:01:11,103 --> 00:01:12,873
+Non c'è stata nessuna falla strutturale
+
+30
+00:01:12,873 --> 00:01:13,923
+nello sbarramento.
+
+31
+00:01:14,283 --> 00:01:16,233
+La diga progettata dall'ingegnere Carlo
+
+32
+00:01:16,233 --> 00:01:18,153
+Semenza non è mai crollata.
+
+33
+00:01:18,543 --> 00:01:21,033
+La tragedia non è nata da un errore di calcolo
+
+34
+00:01:21,033 --> 00:01:23,673
+sulla resistenza del muro, ma da qualcosa
+
+35
+00:01:23,673 --> 00:01:25,803
+che si nascondeva sui fianchi della montagna
+
+36
+00:01:25,803 --> 00:01:26,703
+circostante.
+
+37
+00:01:27,213 --> 00:01:29,253
+La struttura ha funzionato esattamente come
+
+38
+00:01:29,253 --> 00:01:30,813
+doveva funzionare sulla carta.
+
+39
+00:01:31,383 --> 00:01:45,760
+Il punto è: perché un arco di cemento così
+
+40
+00:01:45,760 --> 00:01:47,823
+esile ha retto a un urto che avrebbe dovuto
+
+41
+00:01:47,823 --> 00:01:48,663
+polverizzarlo?
+
+42
+00:01:49,504 --> 00:01:51,934
+Per capire perché non è andata in pezzi,
+
+43
+00:01:51,934 --> 00:01:53,944
+dobbiamo guardare la geometria dell'opera.
+
+44
+00:01:54,454 --> 00:01:57,484
+Tra il millenovecentocinquantotto e il millenovecentosessanta,
+
+45
+00:01:57,604 --> 00:01:59,794
+la SADE realizza una diga a volta, o meglio
+
+46
+00:01:59,794 --> 00:02:00,784
+a doppio arco.
+
+47
+00:02:01,324 --> 00:02:03,634
+Guarda la sua forma: è curvata sia in senso
+
+48
+00:02:03,634 --> 00:02:05,644
+orizzontale, da una sponda all'altra della
+
+49
+00:02:05,644 --> 00:02:08,224
+gola, sia in senso verticale, gonfiata verso
+
+50
+00:02:08,224 --> 00:02:08,824
+l'invaso.
+
+51
+00:02:09,874 --> 00:02:11,824
+Quando centocinquanta milioni di metri cubi
+
+52
+00:02:11,824 --> 00:02:14,494
+d'acqua riempiono il bacino, la spinta idrostatica
+
+53
+00:02:14,494 --> 00:02:17,074
+preme contro la faccia convessa del calcestruzzo.
+
+54
+00:02:17,884 --> 00:02:19,924
+In una diga a gravità tradizionale, è il
+
+55
+00:02:19,924 --> 00:02:22,264
+peso enorme della struttura a contrastare
+
+56
+00:02:22,264 --> 00:02:22,834
+l'acqua.
+
+57
+00:02:23,284 --> 00:02:25,624
+Qui invece accade l'opposto: il calcestruzzo
+
+58
+00:02:25,624 --> 00:02:27,184
+lavora a compressione pura.
+
+59
+00:02:28,054 --> 00:02:30,184
+Più l'acqua o la massa spinge contro la
+
+60
+00:02:30,184 --> 00:02:32,674
+volta, più i conci di calcestruzzo si serrano
+
+61
+00:02:32,674 --> 00:02:33,274
+tra loro.
+
+62
+00:02:33,634 --> 00:02:35,854
+La spinta non ribalta il muro: viene scaricata
+
+63
+00:02:35,854 --> 00:02:38,104
+lateralmente e verso il basso, trasferendosi
+
+64
+00:02:38,104 --> 00:02:39,934
+direttamente nelle pareti rocciose della
+
+65
+00:02:39,934 --> 00:02:40,444
+forra.
+
+66
+00:02:41,284 --> 00:02:42,424
+Ma qui c'è un problema.
+
+67
+00:02:43,114 --> 00:02:45,634
+Quel principio funziona a una sola condizione:
+
+68
+00:02:45,754 --> 00:02:48,124
+che la roccia su cui poggia l'arco sia immobile
+
+69
+00:02:48,124 --> 00:02:49,384
+e indistruttibile.
+
+70
+00:02:49,534 --> 00:02:51,634
+E nessuno volle vedere cosa c'era davvero
+
+71
+00:02:51,634 --> 00:02:52,744
+dentro il Monte Toc.
+
+72
+00:02:53,704 --> 00:02:56,074
+Sul fondo della montagna, strati inclinati
+
+73
+00:02:56,074 --> 00:02:58,114
+fino a cinquantacinque gradi poggiavano
+
+74
+00:02:58,114 --> 00:03:00,454
+su formazioni argillose sottomarine nate
+
+75
+00:03:00,454 --> 00:03:02,494
+centosessantacinque milioni di anni fa.
+
+76
+00:03:03,334 --> 00:03:04,834
+Quando l'acqua dell'invaso ha inzuppato
+
+77
+00:03:04,834 --> 00:03:07,054
+quelle argille, ha trasformato la base del
+
+78
+00:03:07,054 --> 00:03:09,364
+monte in un piano di scivolamento lubrificato.
+
+79
+00:03:10,384 --> 00:03:12,664
+La sera del nove ottobre, la frana è scivolata
+
+80
+00:03:12,664 --> 00:03:13,504
+tutta insieme.
+
+81
+00:03:14,224 --> 00:03:16,474
+Cinquanta milioni di metri cubi d'acqua
+
+82
+00:03:16,474 --> 00:03:19,174
+sono stati catapultati in aria e hanno scavalcato
+
+83
+00:03:19,174 --> 00:03:21,694
+il coronamento, precipitando a valle e distruggendo
+
+84
+00:03:21,694 --> 00:03:23,194
+Longarone e i paesi limitrofi.
+
+85
+00:03:24,244 --> 00:03:26,104
+La diga ha ricevuto una spinta laterale
+
+86
+00:03:26,104 --> 00:03:27,724
+e dinamica gigantesca.
+
+87
+00:03:28,084 --> 00:03:30,154
+Ma proprio perché la curvatura scaricava
+
+88
+00:03:30,154 --> 00:03:32,014
+ogni carico sulle spalle rocciose della
+
+89
+00:03:32,014 --> 00:03:34,444
+stretta gola del torrente, il muro ha retto.
+
+90
+00:03:35,133 --> 00:03:38,133
+Tutto questo poteva essere evitato?
+
+91
+00:03:38,643 --> 00:03:40,983
+I segnali c'erano tutti, fin dall'inizio.
+
+92
+00:03:41,733 --> 00:03:43,833
+Già nel millenovecentoventotto, il geologo
+
+93
+00:03:43,833 --> 00:03:46,023
+Giorgio Dal Piaz si era opposto a uno sbarramento
+
+94
+00:03:46,023 --> 00:03:47,943
+superiore a cinquanta metri al ponte di
+
+95
+00:03:47,943 --> 00:03:50,373
+Casso, ritenendo la roccia non adatta.
+
+96
+00:03:51,003 --> 00:03:53,343
+Poi le perizie cambiarono tono e tra il
+
+97
+00:03:53,343 --> 00:03:57,423
+1937 e il 1940 i progetti alzarono la quota
+
+98
+00:03:57,423 --> 00:04:00,003
+di massimo invaso fino a seicentosessantasette
+
+99
+00:04:00,003 --> 00:04:02,073
+metri sul livello del mare, al servizio
+
+100
+00:04:02,073 --> 00:04:04,473
+della centrale di Soverzene da duecentoventi
+
+101
+00:04:04,473 --> 00:04:06,873
+megawatt, all'epoca la più grande d'Europa.
+
+102
+00:04:08,223 --> 00:04:10,323
+Ma il vero scontro avvenne a cantieri aperti.
+
+103
+00:04:10,953 --> 00:04:13,593
+Il quattordici marzo millenovecentocinquantanove,
+
+104
+00:04:13,863 --> 00:04:15,963
+l'ingegnere capo del Genio Civile di Belluno,
+
+105
+00:04:15,963 --> 00:04:18,813
+Renzo Desidera, ha il coraggio di intervenire:
+
+106
+00:04:19,383 --> 00:04:21,363
+blocca formalmente i lavori della SADE per
+
+107
+00:04:21,363 --> 00:04:23,823
+la strada circumlacuale perché privi delle
+
+108
+00:04:23,823 --> 00:04:25,353
+necessarie autorizzazioni.
+
+109
+00:04:26,103 --> 00:04:28,773
+Desidera esige controlli rigorosi e pretende
+
+110
+00:04:28,773 --> 00:04:30,723
+che vengano chiariti i rischi geologici
+
+111
+00:04:30,723 --> 00:04:31,863
+prima di procedere.
+
+112
+00:04:33,033 --> 00:04:34,683
+La risposta delle istituzioni non tarda
+
+113
+00:04:34,683 --> 00:04:35,403
+ad arrivare.
+
+114
+00:04:36,183 --> 00:04:38,493
+Il sette ottobre millenovecentocinquantanove,
+
+115
+00:04:38,823 --> 00:04:40,593
+il Ministro dei Lavori Pubblici firma il
+
+116
+00:04:40,593 --> 00:04:42,933
+trasferimento d'ufficio di Renzo Desidera
+
+117
+00:04:42,933 --> 00:04:44,313
+da Belluno a Venezia.
+
+118
+00:04:44,523 --> 00:04:46,083
+Rimosso dal suo incarico.
+
+119
+00:04:47,313 --> 00:04:49,023
+Subito dopo, le segnalazioni interne di
+
+120
+00:04:49,023 --> 00:04:51,693
+tecnici come Beniamino Caruso, che documentano
+
+121
+00:04:51,693 --> 00:04:54,453
+profonde fessurazioni sul Monte Toc, vengono
+
+122
+00:04:54,453 --> 00:04:56,883
+ignorate dal nuovo vertice del Genio Civile.
+
+123
+00:04:57,573 --> 00:04:59,523
+La corsa a riempire il bacino non si ferma,
+
+124
+00:04:59,883 --> 00:05:02,373
+fino alla catastrofe che spazza via Longarone,
+
+125
+00:05:02,373 --> 00:05:04,443
+Erto, Casso e Castellavazzo.
+
+126
+00:05:05,202 --> 00:05:07,512
+Oggi la valle del Vajont è parte del territorio
+
+127
+00:05:07,512 --> 00:05:09,462
+protetto del Parco naturale delle Dolomiti
+
+128
+00:05:09,462 --> 00:05:13,452
+Friulane, un luogo di silenzio dove il muro
+
+129
+00:05:13,452 --> 00:05:15,522
+grigio è ancora incastonato tra le pareti
+
+130
+00:05:15,522 --> 00:05:16,212
+di roccia.
+
+131
+00:05:18,042 --> 00:05:20,292
+Cosa ha insegnato quell'opera all'ingegneria
+
+132
+00:05:20,292 --> 00:05:21,012
+italiana?
+
+133
+00:05:22,542 --> 00:05:24,282
+La tragedia ha cambiato radicalmente le
+
+134
+00:05:24,282 --> 00:05:26,412
+regole statali sul controllo degli sbarramenti
+
+135
+00:05:26,412 --> 00:05:27,162
+idraulici.
+
+136
+00:05:27,822 --> 00:05:30,132
+In Italia una struttura viene definita grande
+
+137
+00:05:30,132 --> 00:05:32,832
+diga quando supera i quindici metri di altezza
+
+138
+00:05:32,982 --> 00:05:35,562
+o quando crea un invaso con oltre un milione
+
+139
+00:05:35,562 --> 00:05:36,882
+di metri cubi di capienza.
+
+140
+00:05:37,722 --> 00:05:39,732
+Le normative, come il decreto ministeriale
+
+141
+00:05:39,732 --> 00:05:42,162
+del ventiquattro marzo millenovecentottantadue,
+
+142
+00:05:42,342 --> 00:05:44,682
+impongono che la scelta strutturale — ad
+
+143
+00:05:44,682 --> 00:05:47,157
+arco, a gravità o a materiali sciolti —
+
+144
+00:05:47,157 --> 00:05:49,182
+dipenda in modo vincolante dalla stabilità
+
+145
+00:05:49,182 --> 00:05:51,702
+dell'intero bacino e non solo dalla stretta
+
+146
+00:05:51,702 --> 00:05:53,982
+forra dove poggia il calcestruzzo.
+
+147
+00:05:56,052 --> 00:05:57,822
+Gli atti della Commissione parlamentare
+
+148
+00:05:57,822 --> 00:06:00,732
+d'inchiesta istituita nel millenovecentosessantaquattro,
+
+149
+00:06:00,732 --> 00:06:02,652
+conservati all'Archivio Storico del Senato,
+
+150
+00:06:02,742 --> 00:06:05,112
+restano ancora oggi consultabili per ricordare
+
+151
+00:06:05,112 --> 00:06:07,452
+che un'opera non è sicura solo perché il
+
+152
+00:06:07,452 --> 00:06:08,742
+suo muro non cade.
+
+153
+00:06:09,602 --> 00:06:11,552
+La diga del Vajont ha resistito a una prova
+
+154
+00:06:11,552 --> 00:06:14,222
+che nessun ingegnere aveva mai osato calcolare.
+
+155
+00:06:14,522 --> 00:06:16,442
+Ma il prezzo di quella resistenza strutturale
+
+156
+00:06:16,442 --> 00:06:18,662
+si misura in una cifra drammatica: circa
+
+157
+00:06:18,662 --> 00:06:21,362
+duemila vittime, tra cui cinquecento bambini.
+
+158
+00:06:21,812 --> 00:06:23,732
+Millequattrocentocinquanta vite spezzate
+
+159
+00:06:23,732 --> 00:06:25,802
+nella sola Longarone, centocinquantotto
+
+160
+00:06:25,802 --> 00:06:28,472
+tra Erto e Casso, centonove a Castellavazzo.
+
+161
+00:06:29,642 --> 00:06:31,052
+La struttura era perfetta.
+
+162
+00:06:31,472 --> 00:06:33,782
+Era il monte attorno a essere sbagliato.
+
+163
+00:06:34,592 --> 00:06:36,393
+Se vuoi capire dove l'ingegneria italiana
+
+164
+00:06:36,393 --> 00:06:38,582
+ha dovuto affrontare la sfida opposta, tentando
+
+165
+00:06:38,582 --> 00:06:40,262
+di domare le forze del terreno prima che
+
+166
+00:06:40,262 --> 00:06:42,122
+sia troppo tardi, iscriviti al canale e
+
+167
+00:06:42,122 --> 00:06:43,262
+attiva la campanella.
+
+168
+00:06:43,982 --> 00:06:46,142
+Quale opera monumentale nasconde il prossimo
+
+169
+00:06:46,142 --> 00:06:47,132
+enigma irrisolto?
+
