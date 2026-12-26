@@ -1,0 +1,313 @@
+{
+  "video": "come_ha_fatto_la_diga_1226",
+  "idea": "Come Ha Fatto la Diga del Vajont a Non Crollare? La Struttura Che Ha Retto l'Impossibile. Come ha fatto un muro spesso appena 3 metri in cima a reggere un'onda d'urto equivalente a due volte la potenza di una bomba atomica senza subire un solo danno strutturale?",
+  "sintesi": "La diga del Vajont, una diga a doppio arco considerata al tempo la più alta del mondo, venne progettata da Carlo Semenza e realizzata dalla SADE tra il 1958 e il 1960 per sopperire alla carenza di fonti energetiche del Nord Italia. Nonostante i precisi allarmi geologici sulla conformazione franosa del Monte Toc, le segnalazioni giornalistiche e il blocco dei lavori tentato dal Genio Civile, la sera del 9 ottobre 1963 una frana di 270 milioni di metri cubi precipitò nel bacino artificiale. L'impatto sollevò circa 50 milioni di metri cubi d'acqua che scavalcarono lo sbarramento senza distruggerlo, spazzando via Longarone e i paesi limitrofi e provocando circa 2.000 vittime.",
+  "cronologia": [
+    {
+      "quando": "1926",
+      "fatto": "L'ingegnere Carlo Semenza redige il primo progetto di massima per lo sfruttamento idroelettrico del Vajont con sbarramento al ponte di Casso.",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "quando": "1928",
+      "fatto": "Il geologo Giorgio Dal Piaz si oppone allo sbarramento presso il ponte di Casso, ritenendo la roccia d'imposta inadatta per dighe superiori a cinquanta metri.",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "quando": "1929",
+      "fatto": "Viene presentata la domanda di concessione per l'invaso a quota 656 m s.l.m. e Semenza formula per la prima volta l'idea di sistema unificato denominata 'Grande Vajont'.",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "quando": "1930",
+      "fatto": "Dal Piaz redige una relazione in cui sostiene l'assenza di franamenti importanti tra Pineda e il ponte di Casso.",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "quando": "1937",
+      "fatto": "Nuovo progetto con spostamento dell'asse di sbarramento a valle, presso il ponte del Colomber (massimo invaso a quota 660 m s.l.m.).",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "quando": "1940",
+      "fatto": "Presentazione della domanda per la realizzazione della diga al Colomber con quota di massimo invaso elevata a 667 m s.l.m.",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "quando": "1957",
+      "fatto": "Inizio dei lavori di scavo d'imposta della diga del Vajont.",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "quando": "14 marzo 1959",
+      "fatto": "L'ingegnere capo del Genio Civile di Belluno, Renzo Desidera, blocca i lavori della SADE per la strada circumlacuale perché privi di autorizzazione.",
+      "fonti": [
+        6
+      ]
+    },
+    {
+      "quando": "7 ottobre 1959",
+      "fatto": "Il Ministro dei Lavori Pubblici dispone il trasferimento di Renzo Desidera dal Genio Civile di Belluno a Venezia.",
+      "fonti": [
+        6
+      ]
+    },
+    {
+      "quando": "1958 - 1960",
+      "fatto": "Costruzione della diga del Vajont, una struttura a doppio arco che diventa la più alta del mondo.",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "quando": "9 ottobre 1963 (ore 22:39)",
+      "fatto": "Una frana di 270 milioni di metri cubi si stacca dal Monte Toc nel bacino; un'ondata di circa 50 milioni di metri cubi supera la diga e distrugge Longarone, Erto, Casso e Castellavazzo.",
+      "fonti": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "quando": "22 maggio 1964",
+      "fatto": "Viene istituita con apposita legge la Commissione Parlamentare d'Inchiesta sul Disastro del Vajont.",
+      "fonti": [
+        4,
+        6
+      ]
+    }
+  ],
+  "numeri": [
+    {
+      "dato": "220 MW: potenza della centrale principale di Soverzene, all'epoca la più grande d'Europa nel sistema idroelettrico integrato con il Vajont",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "dato": "150 milioni di metri cubi: volume d'acqua invasato nel bacino artificiale del Vajont che sommerse prati e gole",
+      "fonti": [
+        3
+      ]
+    },
+    {
+      "dato": "270 milioni di metri cubi: volume della colossale frana staccatasi dai pendii del Monte Toc",
+      "fonti": [
+        3
+      ]
+    },
+    {
+      "dato": "50 milioni di metri cubi: volume d'acqua scagliato in aria dalla caduta della frana nel lago",
+      "fonti": [
+        5
+      ]
+    },
+    {
+      "dato": "55°: inclinazione delle superfici di strato lungo le quali è scivolata la massa rocciosa del Toc",
+      "fonti": [
+        3
+      ]
+    },
+    {
+      "dato": "165 milioni di anni fa: era geologica in cui si formarono i depositi argillosi sottomarini che hanno fatto da piano di scivolamento lubrificato",
+      "fonti": [
+        3
+      ]
+    },
+    {
+      "dato": "Circa 2.000: persone decedute nel disastro, di cui circa 500 bambini (con 1.450 a Longarone, 158 a Erto e Casso, 109 a Castellavazzo)",
+      "fonti": [
+        5,
+        6
+      ]
+    },
+    {
+      "dato": "Oltre 15 metri di altezza o oltre 1 milione di metri cubi di capienza: soglia normativa italiana per definire un'opera 'grande diga' sotto controllo statale",
+      "fonti": [
+        2
+      ]
+    }
+  ],
+  "luogo_comune": {
+    "cosa_si_crede": "Che la catastrofe del Vajont sia stata un'imprevedibile fatalità naturale provocata dal cedimento o dal crollo del muro della diga.",
+    "verita": "La diga a doppio arco rimase in piedi e non subì cedimenti strutturali dovuti a difetti del calcestruzzo, mentre la tragedia fu provocata dal distacco annunciato del versante del Monte Toc nel bacino; il disastro era previsto e ampiamente documentato da perizie, articoli di denuncia e osservazioni di fessurazioni da parte dei tecnici sul posto.",
+    "fonti": [
+      1,
+      3,
+      5,
+      6
+    ]
+  },
+  "colpo_di_scena": {
+    "fatto": "Nel marzo 1959 l'ingegnere capo del Genio Civile di Belluno, Renzo Desidera, ebbe il coraggio di opporsi allo strapotere della SADE ordinando il blocco di un cantiere abusivo per la strada di gronda; pochi mesi dopo venne rimosso e trasferito d'ufficio dal Ministro dei Lavori Pubblici Giuseppe Togni. Successivamente, le segnalazioni del dipendente SADE Beniamino Caruso sulle profonde fenditure del monte vennero ignorate dal nuovo vertice del Genio Civile.",
+    "fonti": [
+      6
+    ]
+  },
+  "italia_oggi": [
+    {
+      "fatto": "La classificazione e la sicurezza delle grandi dighe in Italia sono regolate da norme statali (come il D.M. 24 marzo 1982) che distinguono le strutture ad arco, gravità o materiali sciolti in base alla geologia delle forre.",
+      "fonti": [
+        2
+      ]
+    },
+    {
+      "fatto": "L'area della valle del torrente Vajont fa parte del patrimonio ambientale protetto compreso nel Parco naturale delle Dolomiti Friulane.",
+      "fonti": [
+        3
+      ]
+    },
+    {
+      "fatto": "A oltre sessant'anni dalla tragedia, gli atti della Commissione parlamentare d'inchiesta conservati presso l'Archivio Storico del Senato continuano a essere consultabili quale testimonianza delle responsabilità civili e istituzionali dell'opera.",
+      "fonti": [
+        4,
+        6
+      ]
+    }
+  ],
+  "contraddizioni": [
+    {
+      "tema": "Valutazione geologica della stabilità della roccia da parte del geologo Dal Piaz",
+      "versioni": [
+        "Nel 1928 Giorgio Dal Piaz riteneva la roccia d'imposta inadatta a sostenere uno sbarramento superiore a 50 metri.",
+        "Nelle relazioni del 1930 e del 1937 lo stesso Dal Piaz dichiarò l'assenza di franamenti importanti, avallando progetti per quote di invaso ben superiori (660 m s.l.m.)."
+      ],
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "tema": "Altezza dell'ondata d'acqua che ha scavalcato la diga",
+      "versioni": [
+        "La cronaca giornalistica retrospettiva riporta un'onda alta fino a 700 metri scagliata verso il cielo prima di scavalcare lo sbarramento.",
+        "I dati geologici e d'invaso specificano che l'acqua invasata era a quote intorno ai 660-667 m s.l.m. e che l'altezza complessiva si riferiva probabilmente alla quota altimetrica raggiunta dallo spruzzo rispetto al fondovalle o al livello del mare piuttosto che all'altezza netta della sola cresta d'onda."
+      ],
+      "fonti": [
+        1,
+        5
+      ]
+    }
+  ],
+  "da_verificare": [
+    "Dato specifico sullo spessore del coronamento in cima pari esattamente a 3 metri (non specificato nel testo della voce Wikipedia fornita).",
+    "Calcolo energetico secondo cui l'onda d'urto della frana o dell'acqua equivalesse a 'due volte la potenza di una bomba atomica' (affermazione assente nelle fonti a disposizione).",
+    "Conferma ingegneristica dell'assenza totale di lesioni o danni al corpo diga dopo l'evento catastrofico (le fonti riportano la sopravvivenza della diga, ma non contengono la perizia strutturale post-impatto)."
+  ],
+  "immagini_archivio": [
+    "Wikimedia Commons: Schema geologico della scarpata sottomarina e delle superfici di strato inclinate del Monte Toc.",
+    "Wikimedia Commons: Fotografie storiche della diga a doppio arco del Vajont prima e dopo il passaggio dell'ondata del 9 ottobre 1963.",
+    "Wikimedia Commons: Mappe dell'Archivio Storico del Senato o rilievi cartografici del bacino idroelettrico 'Grande Vajont' collegato alla centrale di Soverzene.",
+    "Wikimedia Commons: Fotografie d'epoca del fondovalle di Longarone ridotto a distesa alluvionale bianca il 10 ottobre 1963."
+  ],
+  "fonti": [
+    {
+      "n": 1,
+      "titolo": "Wikipedia (it): Diga del Vajont",
+      "url": "https://it.wikipedia.org/wiki/Diga_del_Vajont",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 2,
+      "titolo": "Wikipedia (it): Diga",
+      "url": "https://it.wikipedia.org/wiki/Diga",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 3,
+      "titolo": "Wikipedia (it): Valle del Vajont",
+      "url": "https://it.wikipedia.org/wiki/Valle_del_Vajont",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 4,
+      "titolo": "Fonte originale: Lettera di trasmissione del Ministero dei lavori pubblici al presidente della Commissione Rubinacci di copie di document",
+      "url": "https://patrimonio.archivio.senato.it/inventario/scheda/vajont-iv-leg/IT-SEN-123-000259/lettera-trasmissione-del-ministero-lavori-pubblici-al-presidente-della-commissione-rubinacci-copie-documenti-inerenti-al",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 5,
+      "titolo": "Fonte originale: Vajont la valle scomparsa - la Repubblica.it",
+      "url": "https://web.archive.org/web/20131019215436/http://ricerca.repubblica.it/repubblica/archivio/repubblica/2003/10/08/vajont-la-valle-scomparsa.html",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 6,
+      "titolo": "Fonte originale: 20241009_Fine_Giornata-Vajont.pdf",
+      "url": "https://www.dirpubblica.it/public/allegati/4454/20241009_Fine_Giornata-Vajont.pdf",
+      "letta_dal_ricercatore": true
+    }
+  ],
+  "discussioni_reddit": [],
+  "approfondimenti_da_wikipedia": [
+    "http://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioDgr.aspx?id=287931",
+    "http://cinestore.cinetecadibologna.it/video/dettaglio/23214",
+    "http://datos.bne.es/resource/XX526478",
+    "http://en.structurae.de/structures/data/index.cfm?ID=20001119",
+    "http://id.loc.gov/authorities/subjects/sh85035582",
+    "http://temi.repubblica.it/corrierealpi-diga-del-vajont-1963-2013-il-cinquantenario/tutto-e-cambiato-ma-le-ferite-restano-aperte/",
+    "http://worldcat.org/issn/0019-7637&lang=it",
+    "http://www.longarone.net/page.php?pageid=SB2SX00P",
+    "http://www.openstreetmap.org/?mlat=46.267319&mlon=12.329261&zoom=5",
+    "http://www.parcodolomitifriulane.it/valcellina/",
+    "http://www.progettodighe.it/gallery/albums/userpics/10003/Libretto_Sade.pdf",
+    "http://www.progettodighe.it/gallery/albums/userpics/10003/Tavola_16.pdf",
+    "http://www.progettodighe.it/gallery/albums/userpics/10055/vajont10_6.pdf",
+    "http://www.progettodighe.it/gallery/albums/userpics/10055/vajont5_2_6.pdf",
+    "http://www.progettodighe.it/main/le-dighe/article/vajont",
+    "http://www.progettodighe.it/main/tecnica/article/gli-scarichi-della-diga",
+    "http://www.treccani.it/enciclopedia/diga_(Enciclopedia-Italiana)",
+    "https://acnpsearch.unibo.it/search?issn=0019-7637",
+    "https://catalogue.bnf.fr/ark:/12148/cb119470351",
+    "https://d-nb.info/gnd/4058956-0",
+    "https://data.bnf.fr/ark:/12148/cb119470351",
+    "https://datos.bne.es/resource/XX526478",
+    "https://id.ndl.go.jp/auth/ndlna/00561245",
+    "https://patrimonio.archivio.senato.it/inventario/scheda/vajont-iv-leg/IT-SEN-123-000259/lettera-trasmissione-del-ministero-lavori-pubblici-al-presidente-della-commissione-rubinacci-copie-documenti-inerenti-al",
+    "https://ricerca.repubblica.it/repubblica/archivio/repubblica/2003/10/08/vajont-la-valle-scomparsa.html",
+    "https://thes.bncf.firenze.sbn.it/termine.php?id=9752",
+    "https://web.archive.org/web/20040302003301/http://www.enel.it/PaesaggiElettriciHtml/PaesaggiElettricihtml/veneto/elettrificazione.asp",
+    "https://web.archive.org/web/20110526042458/http://www.longarone.net/page.php?pageid=SB2SX00P",
+    "https://web.archive.org/web/20131019215436/http://ricerca.repubblica.it/repubblica/archivio/repubblica/2003/10/08/vajont-la-valle-scomparsa.html",
+    "https://web.archive.org/web/20141006071752/http://temi.repubblica.it/corrierealpi-diga-del-vajont-1963-2013-il-cinquantenario/tutto-e-cambiato-ma-le-ferite-restano-aperte/"
+  ],
+  "pagine_lette": [
+    {
+      "titolo": "Wikipedia (it): Diga del Vajont",
+      "url": "https://it.wikipedia.org/wiki/Diga_del_Vajont"
+    },
+    {
+      "titolo": "Wikipedia (it): Diga",
+      "url": "https://it.wikipedia.org/wiki/Diga"
+    },
+    {
+      "titolo": "Wikipedia (it): Valle del Vajont",
+      "url": "https://it.wikipedia.org/wiki/Valle_del_Vajont"
+    },
+    {
+      "titolo": "Fonte originale: Lettera di trasmissione del Ministero dei lavori pubblici al presidente della Commissione Rubinacci di copie di document",
+      "url": "https://patrimonio.archivio.senato.it/inventario/scheda/vajont-iv-leg/IT-SEN-123-000259/lettera-trasmissione-del-ministero-lavori-pubblici-al-presidente-della-commissione-rubinacci-copie-documenti-inerenti-al"
+    },
+    {
+      "titolo": "Fonte originale: Vajont la valle scomparsa - la Repubblica.it",
+      "url": "https://web.archive.org/web/20131019215436/http://ricerca.repubblica.it/repubblica/archivio/repubblica/2003/10/08/vajont-la-valle-scomparsa.html"
+    },
+    {
+      "titolo": "Fonte originale: 20241009_Fine_Giornata-Vajont.pdf",
+      "url": "https://www.dirpubblica.it/public/allegati/4454/20241009_Fine_Giornata-Vajont.pdf"
+    }
+  ]
+}
