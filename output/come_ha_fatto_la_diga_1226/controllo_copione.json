@@ -1,0 +1,33 @@
+{
+  "video": "come_ha_fatto_la_diga_1226",
+  "tentativo": 1,
+  "esito": "approvato",
+  "voti": {
+    "gancio": 9,
+    "ritmo": 9,
+    "chiarezza": 9,
+    "accuratezza": 8
+  },
+  "giudizio": "Copione eccellente per ritmo narrativo e capacità di spiegare la parte ingegneristica rispondendo puntualmente alla promessa del titolo. Bastano poche limature su dettagli geografici e storici non attestati nella ricerca per raggiungere l'accuratezza totale.",
+  "correzioni_applicate": [
+    {
+      "dove": "01-gancio",
+      "vecchia": "Come ha fatto una struttura di calcestruzzo costruita dall'uomo a resistere all'impatto di una massa rocciosa quasi doppia rispetto all'intero lago, senza cedere nemmeno di un millimetro?",
+      "nuova": "Come ha fatto una struttura di calcestruzzo costruita dall'uomo a sopportare una simile catastrofe e a restare in piedi senza crollare?",
+      "motivo": "L'affermazione 'senza cedere nemmeno di un millimetro' è priva di riscontro nelle fonti fornite (la perizia sui danni o deformazioni millimetriche non è presente nella ricerca, che attesta solo che la diga rimase in piedi senza essere distrutta)."
+    },
+    {
+      "dove": "03-come-funziona",
+      "vecchia": "Cinquanta milioni di metri cubi d'acqua sono stati catapultati in aria e hanno scavalcato il coronamento, precipitando nella valle del Piave.",
+      "nuova": "Cinquanta milioni di metri cubi d'acqua sono stati catapultati in aria e hanno scavalcato il coronamento, precipitando a valle e distruggendo Longarone e i paesi limitrofi.",
+      "motivo": "Il toponimo 'valle del Piave' non compare nella ricerca, che indica espressamente Longarone, Erto, Casso e Castellavazzo."
+    },
+    {
+      "dove": "04-colpo-di-scena",
+      "vecchia": "Poi negli anni trenta le perizie cambiarono tono e i progetti alzarono la quota fino a seicentosessantasette metri sul livello del mare, al servizio della centrale di Soverzene da duecentoventi megawatt, all'epoca la più potente d'Europa.",
+      "nuova": "Poi le perizie cambiarono tono e tra il 1937 e il 1940 i progetti alzarono la quota di massimo invaso fino a seicentosessantasette metri sul livello del mare, al servizio della centrale di Soverzene da duecentoventi megawatt, all'epoca la più grande d'Europa.",
+      "motivo": "La quota di 667 m s.l.m. è stata richiesta nel 1940 (non negli anni trenta) e la ricerca definisce la centrale di Soverzene 'la più grande d'Europa'."
+    }
+  ],
+  "problemi_gravi": []
+}
