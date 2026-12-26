@@ -493,6 +493,15 @@ def linea_tempo(frame, anni, attuale, t):
     sovrapponi(frame, testo_png(str(int(round(attuale))), F_MONO, 34, ROSSO, ombra=False), xa - 46, y + 6)
 
 
+def dim_numero(r, z):
+    """Quanto rimpicciolire il numero perche' entri nello schermo (larghezza del valore finale, zoom compreso)."""
+    if "_larghezza" not in r:
+        finale = f"{r.get('prefisso', '')}{numero_it(float(r.get('valore', 0)), r.get('valore'))}{r.get('suffisso', '')}"
+        r["_larghezza"] = testo_png(finale, F_TITOLO, 220, BIANCO).shape[1]
+    sullo_schermo = r["_larghezza"] * z / (OW / 2100)
+    return min(1.0, OW * 0.86 / max(1, sullo_schermo))
+
+
 def numero_it(v, finale):
     """Numero all'italiana; tiene i decimali se il valore finale li ha (0,3 % non diventa 0 %)."""
     finale = float(finale or 0)
@@ -587,7 +596,7 @@ def gira(spec, cartella, uscita, crf=21):
             v = float(prec.get("valore", 0))
             testo_p = f"{prec.get('prefisso', '')}{numero_it(v, prec.get('valore'))}{prec.get('suffisso', '')}"
             sx, sy = sc(*prec["_centro"])
-            pp = testo_png(testo_p, F_TITOLO, max(20, int(220 * z / (OW / 2100))), BIANCO)
+            pp = testo_png(testo_p, F_TITOLO, max(20, int(220 * z / (OW / 2100) * dim_numero(prec, z))), BIANCO)
             sovrapponi(frame, pp, sx - pp.shape[1] / 2, sy - pp.shape[0] / 2 - 40)
         if tipo in ("anno", "collegamenti"):
             pts = [sc(*p) for _, p in r["_punti"]]
@@ -642,7 +651,7 @@ def gira(spec, cartella, uscita, crf=21):
             v = float(r.get("valore", 0)) * e
             testo = f"{r.get('prefisso', '')}{numero_it(v, r.get('valore'))}{r.get('suffisso', '')}"
             sx, sy = sc(*r["_centro"])
-            p = testo_png(testo, F_TITOLO, int(220 * z / (OW / 2100)), BIANCO)
+            p = testo_png(testo, F_TITOLO, int(220 * z / (OW / 2100) * dim_numero(r, z)), BIANCO)
             sovrapponi(frame, p, sx - p.shape[1] / 2, sy - p.shape[0] / 2 - 40)
             lab = testo_png((r.get("etichetta") or "").upper(), F_MONO, 56, ROSSO, ombra=False)
             sovrapponi(frame, lab, sx - lab.shape[1] / 2, sy + p.shape[0] / 2 - 30, min(1, e * 2))
