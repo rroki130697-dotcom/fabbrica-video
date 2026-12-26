@@ -1,0 +1,63 @@
+{
+ "video": "come_ha_fatto_la_diga_1226",
+ "consigliato": 1,
+ "shorts": [
+  {
+   "numero": 1,
+   "file": "short_1.mp4",
+   "copertina": "copertina_1.jpg",
+   "durata": 37.7,
+   "titolo": "La diga del Vajont non è MAI crollata",
+   "descrizione": "Scopri come ha fatto la diga a resistere all'onda nel video completo sul canale.\nGuarda l'analisi ingegneristica dettagliata!",
+   "hashtag": [
+    "#vajont",
+    "#storiaitaliana",
+    "#ingegneria",
+    "#disastro",
+    "#curiosita",
+    "#shorts"
+   ],
+   "voto": 9,
+   "perche": "L'impatto visivo iniziale e il paradosso tra la distruzione totale e la diga rimasta intatta bloccano subito lo scorrimento del feed.",
+   "da_secondo": 0.0
+  },
+  {
+   "numero": 2,
+   "file": "short_2.mp4",
+   "copertina": "copertina_2.jpg",
+   "durata": 39.2,
+   "titolo": "Il segreto fisico della diga del Vajont",
+   "descrizione": "Ecco la spiegazione scientifica del perché il muro ha retto al disastro del Vajont.\nTrovi la storia completa nel video sul canale.",
+   "hashtag": [
+    "#fisica",
+    "#ingegneriacivile",
+    "#vajont",
+    "#scienza",
+    "#costruzioni",
+    "#shorts"
+   ],
+   "voto": 8,
+   "perche": "Spiegazione scientifica chiara di un principio controintuitivo: la forza dell'urto ha compresso la struttura rendendola ancora più solida.",
+   "da_secondo": 118.8
+  },
+  {
+   "numero": 3,
+   "file": "short_3.mp4",
+   "copertina": "copertina_3.jpg",
+   "durata": 46.0,
+   "titolo": "L'ingegnere cacciato prima del Vajont",
+   "descrizione": "La storia dell'uomo che cercò di fermare il Vajont prima che fosse troppo tardi.\nApprofondisci tutto il retroscena nel video lungo!",
+   "hashtag": [
+    "#vajont",
+    "#storiaitaliana",
+    "#misteri",
+    "#scandalo",
+    "#cronaca",
+    "#shorts"
+   ],
+   "voto": 9,
+   "perche": "La componente umana e l'indignazione per il funzionario rimosso per aver detto la verità generano forte ritenzione e dibattito nei commenti.",
+   "da_secondo": 248.5
+  }
+ ]
+}
