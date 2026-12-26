@@ -18,7 +18,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from comune import chiedi_ai, estrai_json, leggi_json, scrivi_json  # noqa: E402
+from comune import chiedi_json, leggi_json, scrivi_json  # noqa: E402
 
 FONTI = ("pixabay_video", "pixabay_foto", "wikimedia", "ricostruzione", "grafica")
 UMORI = ("mistero", "tensione", "meraviglia", "epico", "calmo")
@@ -114,8 +114,7 @@ Formato:
 "prompt":null,"descrizione":"","da_frase":"","grafica":null,"motion":{{"tipo":"foto","etichette":[]}}}}]}}]}}
 Per le grafiche: "cerca" vuoto e "grafica" valorizzato.""" + ("""
 Stile tavolo: aggiungi in cima "luogo":{{"nome":"","lon":0,"lat":0}} e compila "motion" in ogni ripresa.""" if stile_motion() else "")
-    testo, _ = chiedi_ai(istruzioni_attive(), richiesta, max_token=16000)
-    return estrai_json(testo)
+    return chiedi_json(istruzioni_attive(), richiesta, max_token=16000)
 
 
 def normalizza(regia, copione, video):

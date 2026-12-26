@@ -184,6 +184,14 @@ def chiedi_ai(istruzioni, richiesta, ricerca_web=False, max_token=8000):
     return chiedi_gemini(istruzioni, richiesta, max_token=max_token), []
 
 
+def ripara_json(s):
+    """Aggiunge le virgole mancanti fra due valori e toglie quelle prima di ] o }."""
+    fine_valore = r'("(?:[^"\\]|\\.)*"|\d|true|false|null|\]|\})'
+    s = re.sub(fine_valore + r'(\s*\n\s*)(?=["{\[])', r"\1,\2", s)
+    s = re.sub(r'("(?:[^"\\]|\\.)*")|,(\s*[\]}])', lambda m: m.group(1) or m.group(2), s)
+    return s
+
+
 def estrai_json(testo):
     """Il primo oggetto JSON completo nella risposta."""
     blocco = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", testo, re.S)
@@ -191,9 +199,24 @@ def estrai_json(testo):
     try:
         return json.loads(candidato)
     except json.JSONDecodeError as e:
+        try:  # difetti tipici delle risposte lunghe: virgola mancante o in piu'
+            return json.loads(ripara_json(candidato))
+        except json.JSONDecodeError:
+            pass
         Path("output").mkdir(exist_ok=True)
         Path("output/_risposta_non_valida.txt").write_text(testo, encoding="utf-8")
         sys.exit(f"ERRORE: risposta non in JSON valido ({e}); salvata in output/_risposta_non_valida.txt")
+
+
+def chiedi_json(istruzioni, richiesta, max_token=8000, tentativi=3):
+    """Come chiedi_ai + estrai_json, ma se la risposta arriva in JSON rotto la richiede (capita con le risposte lunghe)."""
+    for k in range(tentativi):
+        testo, _ = chiedi_ai(istruzioni, richiesta, max_token=max_token)
+        try:
+            return estrai_json(testo)
+        except SystemExit as e:
+            print(f"  risposta JSON non valida (tentativo {k + 1} di {tentativi}): {str(e)[:100]}")
+    sys.exit(f"ERRORE: l'AI ha risposto {tentativi} volte con JSON non valido; ultima risposta in output/_risposta_non_valida.txt")
 
 
 def leggi_json(percorso):
