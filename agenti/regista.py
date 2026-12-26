@@ -61,6 +61,7 @@ scivola senza tagli tra gli elementi. OGNI ripresa ha "motion" con UNO di questi
 - {"tipo":"grafico","punti":[[1900,10],[1950,20]],"etichetta":"..."}: solo se la voce dice una crescita o un calo con numeri.
 Regole del tavolo: almeno meta' delle riprese sono foto; mai due tipi uguali di fila (le foto si', se soggetti diversi);
 coordinate reali in gradi decimali; anni e numeri devono comparire nel testo della scena (anche scritti in lettere).
+Nel JSON i numeri si scrivono senza punti delle migliaia e con il punto per i decimali (270000000, 46.27).
 Per i tipi diversi da "foto": "fonte":"grafica" e "cerca" vuoto.
 Regole di leggibilita' (fondamentali, stile documentario Netflix):
 1. Un'idea per frase della voce: ogni ripresa ha UN solo protagonista sullo schermo (una foto, un numero, un documento).

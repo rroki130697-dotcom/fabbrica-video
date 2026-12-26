@@ -185,10 +185,13 @@ def chiedi_ai(istruzioni, richiesta, ricerca_web=False, max_token=8000):
 
 
 def ripara_json(s):
-    """Aggiunge le virgole mancanti fra due valori e toglie quelle prima di ] o }."""
+    """Aggiunge le virgole mancanti fra due valori, toglie quelle prima di ] o }, toglie i punti delle migliaia."""
     fine_valore = r'("(?:[^"\\]|\\.)*"|\d|true|false|null|\]|\})'
     s = re.sub(fine_valore + r'(\s*\n\s*)(?=["{\[])', r"\1,\2", s)
     s = re.sub(r'("(?:[^"\\]|\\.)*")|,(\s*[\]}])', lambda m: m.group(1) or m.group(2), s)
+    # numeri all'italiana fuori dalle stringhe: 270.000.000 -> 270000000, 46,5 dopo "lat": resta un problema a parte
+    s = re.sub(r'("(?:[^"\\]|\\.)*")|(?<![\w.])(-?\d{1,3}(?:\.\d{3}){2,})(?![\w.])',
+               lambda m: m.group(1) or m.group(2).replace(".", ""), s)
     return s
 
 
@@ -205,6 +208,8 @@ def estrai_json(testo):
             pass
         Path("output").mkdir(exist_ok=True)
         Path("output/_risposta_non_valida.txt").write_text(testo, encoding="utf-8")
+        vicino = candidato[max(0, e.pos - 60): e.pos + 40].replace("\n", " ")
+        print(f"  punto rotto: ...{vicino}...")
         sys.exit(f"ERRORE: risposta non in JSON valido ({e}); salvata in output/_risposta_non_valida.txt")
 
 
