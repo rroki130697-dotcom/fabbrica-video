@@ -1,0 +1,1879 @@
+{
+  "video": "come_ha_fatto_la_diga_1226",
+  "stile": "motion",
+  "luogo": {
+    "nome": "Diga del Vajont",
+    "lon": 12.3275,
+    "lat": 46.2672
+  },
+  "nota": "Generata dal Regista. fonte: pixabay_video | pixabay_foto | wikimedia | grafica (le grafiche le disegna il Montatore, l'Archivista le salta).",
+  "titolo": "Come Ha Fatto la Diga del Vajont a Non Crollare?",
+  "scene": [
+    {
+      "id": "01-gancio",
+      "capitolo": "Il Mostro di Calcestruzzo",
+      "musica": "tensione",
+      "riprese": [
+        {
+          "id": "r001",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Numero grafico animato che rappresenta il volume d'acqua sollevato.",
+          "da_frase": "Cinquanta milioni di metri cubi",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "50.000.000 m³ d'acqua"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 50000000.0,
+            "prefisso": "",
+            "suffisso": " m³",
+            "etichetta": "acqua sollevata"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r002",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "mountain lake valley",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont valley landscape"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "alpine lake mountain"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica aerea della valle del Vajont prima della catastrofe.",
+          "da_frase": "mentre una montagna intera sprofonda",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Monte Toc"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r003",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Data storica sul tavolo che segna l'ora e il giorno dell'impatto.",
+          "da_frase": "La sera del nove ottobre",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "9 Ottobre 1963 - Ore 22:39"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1963",
+            "citta": [
+              {
+                "nome": "Vajont",
+                "lon": 12.3275,
+                "lat": 46.2672
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r004",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Volume di roccia precipitato confrontato in grafica.",
+          "da_frase": "duecentosettanta milioni di metri cubi",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "270.000.000 m³ roccia"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 270000000.0,
+            "prefisso": "",
+            "suffisso": " m³",
+            "etichetta": "roccia dal Monte Toc"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r005",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "concrete dam wall",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont Dam structure"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "massive concrete structure"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio ravvicinato della parete in calcestruzzo curvato.",
+          "da_frase": "Un colosso di terra e",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Diga a doppio arco"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r006",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Vajont Dam after disaster 1963",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont dam intact photo 1963"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "old dam destruction"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Foto d'epoca della diga rimasta intatta dopo il disastro.",
+          "da_frase": "Eppure, dopo il boato e",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Ottobre 1963"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r007",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "canyon dam high angle",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont gorge drone photo"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "tall dam canyon"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Vista aerea maestosa dello sbarramento tra le pareti di roccia.",
+          "da_frase": "la diga è ancora lì.",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Altezza 261 m"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r008",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Domanda secca a schermo sul mistero della resistenza.",
+          "da_frase": "Come ha fatto una struttura",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Come ha resistito la diga?"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Come ha fatto a resistere?"
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "02-luogo-comune",
+      "capitolo": "Il Falso Mito del Crollo",
+      "musica": "mistero",
+      "riprese": [
+        {
+          "id": "r009",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Longarone ruins 1963",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Longarone disaster photos"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "ruins destruction historical"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Fotografia d'epoca delle macerie di Longarone radata al suolo.",
+          "da_frase": "Per decenni, molti hanno pensato",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Longarone 1963"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r010",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Confronto grafico tra il mito del cedimento e la realtà dei fatti.",
+          "da_frase": "quello che accade nei peggiori",
+          "grafica": {
+            "tipo": "confronto",
+            "testo": "Mito: Muro crollato vs Realtà: Muro intatto"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Nessun cedimento della diga."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r011",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "cracked concrete wall",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Concrete crack texture"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "stone wall texture"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio ravvicinato di una crepa simulata sul cemento.",
+          "da_frase": "La convinzione comune è che",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Ipotesi crollo"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r012",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Vajont dam technical drawing",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Carlo Semenza blueprint Vajont"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "engineering blueprint plan"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Disegno tecnico originale del progetto dello sbarramento.",
+          "da_frase": "spaccandosi a metà come un",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Progetto SADE"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r013",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Scritta d'impatto che smentisce la teoria del cedimento.",
+          "da_frase": "Ma non è andata così.",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Nessun difetto di calcolo"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "La diga ha tenuto."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r014",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "smooth concrete surface",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont dam concrete face"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "dam wall close up"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Superficie di calcestruzzo perfettamente conservata.",
+          "da_frase": "Non c'è stata nessuna falla",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Resistenza perfetta"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r015",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Carlo Semenza engineer photo",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Carlo Semenza portrait"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "vintage engineer office"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Ritratto d'epoca dell'ingegner Carlo Semenza, progettista della diga.",
+          "da_frase": "La diga progettata dall'ingegnere Carlo",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Carlo Semenza"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r016",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "rocky mountain slope",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Monte Toc slope"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "mountain cliff geology"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica sui versanti rocciosi del Monte Toc.",
+          "da_frase": "La tragedia non è nata",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Monte Toc"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r017",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Schema teorico di funzionamento del muro di sbarramento.",
+          "da_frase": "La struttura ha funzionato esattamente",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Calcolo Statico: Corretto"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Funzionamento perfetto sulla carta."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r018",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "deep canyon river",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont gorge view"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "steep ravine gorge"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Inquadratura dall'alto della strettissima forra rocciosa.",
+          "da_frase": "Il punto è: perché un",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Forra del Vajont"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "03-come-funziona",
+      "capitolo": "Fisica della Volta",
+      "musica": "epico",
+      "riprese": [
+        {
+          "id": "r019",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "arch bridge structure",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Arch dam curvature model"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "stone arch curve"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio sulla doppia curvatura della volta di cemento.",
+          "da_frase": "Per capire perché non è",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Geometria a volta"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r020",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Anni di costruzione della diga evidenziati sulla mappa.",
+          "da_frase": "Tra il millenovecentocinquantotto e",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1958 - 1960: Costruzione SADE"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1958",
+            "citta": [
+              {
+                "nome": "Vajont",
+                "lon": 12.3275,
+                "lat": 46.2672
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r021",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Vajont Dam construction 1959",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont dam concrete pour photo"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "vintage dam construction"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Foto d'epoca dei lavori di getto del calcestruzzo nel 1959.",
+          "da_frase": "la SADE realizza una diga",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Cantiere 1959"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r022",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Schema 3D che mostra la doppia curvatura orizzontale e verticale.",
+          "da_frase": "Guarda la sua forma: è",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Doppio Arco: Curva Orizzontale + Verticale"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Geometria a doppio arco."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r023",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "dam reservoir water",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont lake water level"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "deep blue lake dam"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Acqua dell'invaso che preme sulla pareti del bacino.",
+          "da_frase": "sia in senso verticale, gonfiata",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Spinta idrostatica"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r024",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Volume di 150 milioni di m³ d'acqua mostrato in cifra.",
+          "da_frase": "Quando centocinquanta milioni di metri",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "150.000.000 m³"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 150000000.0,
+            "prefisso": "",
+            "suffisso": " m³",
+            "etichetta": "capienza invaso"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r025",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "water pushing dam wall",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Arch dam hydrodynamics"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "reservoir dam water line"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica della spinta dell'acqua contro il muro concavo.",
+          "da_frase": "la spinta idrostatica preme contro",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Faccia convessa"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r026",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Confronto tra diga a gravità e diga a volta ad arco.",
+          "da_frase": "In una diga a gravità",
+          "grafica": {
+            "tipo": "confronto",
+            "testo": "Diga a Gravità (Peso) vs Diga a Volta (Compression)"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Compressione pura del calcestruzzo."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r027",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "concrete blocks pattern",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Concrete dam blocks layout"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "stone wall compression"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "I conci di cemento incastrati saldamente tra loro.",
+          "da_frase": "Qui invece accade l'opposto: il",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Conci di calcestruzzo"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r028",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Vettori di forza che scaricano la pressione sulle spalle di roccia.",
+          "da_frase": "Più l'acqua o la massa",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Distribuzione Vettori di Forza"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Forza scaricata lateralmente."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r029",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "canyon rock face cliffs",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont canyon walls photo"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "steep limestone cliff"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Le imponenti pareti di roccia laterali della gola.",
+          "da_frase": "La spinta non ribalta il",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Pareti della forra"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r030",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Avviso grafico sul limite fondamentale della roccia.",
+          "da_frase": "Ma qui c'è un problema.",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Condizione Vincolante: Roccia Stabile"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "La roccia doveva essere immobile."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r031",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Monte Toc geological map",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont geology diagram"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "vintage geological map"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Mappa geologica d'epoca della struttura interna del Monte Toc.",
+          "da_frase": "Quel principio funziona a una",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Mappa Geologica"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r032",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Inclinazione degli strati di roccia a 55 gradi.",
+          "da_frase": "Sul fondo della montagna, strati",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "Inclinazione: 55°"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 55.0,
+            "prefisso": "Inclinazione ",
+            "suffisso": "°",
+            "etichetta": "strati rocciosi"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r033",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "wet clay mud texture",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Clay layer geology sample"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "mud sliding water"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio del sottile strato di argilla inzuppato d'acqua.",
+          "da_frase": "poggiavano su formazioni argillose sottomarine",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Strato argilloso"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r034",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "landslide mountain collapsed",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Monte Toc landslide scar photo"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "rockslide cliff collapse"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Vista panoramica del piano di scivolamento sul fianco del monte.",
+          "da_frase": "Quando l'acqua dell'invaso ha",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Piano di scivolamento"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r035",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Grafica della data esatta del collasso della montagna.",
+          "da_frase": "La sera del nove ottobre,",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "9 Ottobre 1963 - Crollo della Frana"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1963",
+            "citta": [
+              {
+                "nome": "Monte Toc",
+                "lon": 12.3333,
+                "lat": 46.2583
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r036",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Grafica del volume dell'ondata che scavalcò la diga.",
+          "da_frase": "Cinquanta milioni di metri cubi",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "50.000.000 m³ scavalcati"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 50000000.0,
+            "prefisso": "",
+            "suffisso": " m³",
+            "etichetta": "onda oltre la diga"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r037",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "dam crest concrete view",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont crest undamaged photo"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "concrete dam top edge"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio del coronamento superiore della diga scalfito ma in piedi.",
+          "da_frase": "La diga ha ricevuto una",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Coronamento intatto"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r038",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "aerial canyon landscape sunset",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont dam wide aerial view"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "gorge canyon drone panorama"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Inquadratura finale aerea dell'opera tra le pareti rocciose.",
+          "da_frase": "Ma proprio perché la curvatura",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Spalle rocciose"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "04-colpo-di-scena",
+      "capitolo": "Gli Avvertimenti Ignorati",
+      "musica": "mistero",
+      "riprese": [
+        {
+          "id": "r039",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Domanda chiave sulla prevedibilità della catastrofe.",
+          "da_frase": "Tutto questo poteva essere evitato?",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "La catastrofe era evitabile?"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "I segnali c'erano tutti."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r040",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Anno del primo parere negativo sulla stabilità della roccia.",
+          "da_frase": "Già nel millenovecentoventotto, il",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1928: Prima perizia di Giorgio Dal Piaz"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1928",
+            "citta": [
+              {
+                "nome": "Casso",
+                "lon": 12.3381,
+                "lat": 46.2719
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r041",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "wikimedia",
+          "cerca": "Giorgio Dal Piaz geologist",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Giorgio Dal Piaz portrait"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "geologist old document paper"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Foto e firma del geologo Giorgio Dal Piaz.",
+          "da_frase": "geologo Giorgio Dal Piaz si",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Giorgio Dal Piaz"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r042",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "mountain valley river misty",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Casso bridge Vajont photo"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "alpine valley gorge"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica del tratto vicino al ponte di Casso.",
+          "da_frase": "ritenendo la roccia non adatta.",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Ponte di Casso"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r043",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Quota massima dell'invaso portata a 667 metri sul livello del mare.",
+          "da_frase": "tra il 1937 e il",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "667 m s.l.m."
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 667.0,
+            "prefisso": "Quota invaso ",
+            "suffisso": " m s.l.m.",
+            "etichetta": "altezza invaso"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r044",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Soverzene hydroelectric power plant",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Soverzene power station 1950s"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "hydroelectric power plant vintage"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Foto storica della centrale idroelettrica di Soverzene.",
+          "da_frase": "al servizio della centrale di",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Centrale di Soverzene"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r045",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Vajont dam construction site 1958",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "SADE dam workers Vajont"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "vintage industrial construction site"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Immagine d'archivio dei lavori in corso nella gola.",
+          "da_frase": "Ma il vero scontro avvenne",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Cantiere SADE"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r046",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Documento ufficiale dell'ordine di blocco lavori del 14 marzo 1959.",
+          "da_frase": "Il quattordici marzo millenovecentocinquantanove, l'ingegnere",
+          "grafica": {
+            "tipo": "titolo",
+            "testo": "Documento ufficiale dell'ordine di blocco lavori del 14 marz"
+          },
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "Genio Civile di Belluno",
+            "titolo": "Ordine di blocco dei lavori",
+            "testo": "blocca formalmente i lavori della SADE per la strada circumlacuale perché privi delle necessarie autorizzazioni.",
+            "evidenzia": "blocca formalmente i lavori"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r047",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "vintage typewriter document paper",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Official Italian government letter 1959"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "old stamp paper detail"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio di un fascicolo di perizia geologica degli anni '50.",
+          "da_frase": "Desidera esige controlli rigorosi e",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Perizie Desidera"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r048",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Decreto ministeriale del 7 ottobre 1959 con il trasferimento d'ufficio.",
+          "da_frase": "Il sette ottobre millenovecentocinquantanove, il",
+          "grafica": {
+            "tipo": "titolo",
+            "testo": "Decreto ministeriale del 7 ottobre 1959 con il trasferimento"
+          },
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "Ministero Lavori Pubblici",
+            "titolo": "Trasferimento d'Ufficio Ingegner Desidera",
+            "testo": "Il Ministro dei Lavori Pubblici firma il trasferimento d'ufficio di Renzo Desidera da Belluno a Venezia.",
+            "evidenzia": "trasferimento d'ufficio"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r049",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Mappa con rotta di trasferimento da Belluno a Venezia.",
+          "da_frase": "Rimosso dal suo incarico.",
+          "grafica": {
+            "tipo": "mappa",
+            "testo": "Trasferimento Forzato: Belluno -> Venezia"
+          },
+          "motion": {
+            "tipo": "collegamenti",
+            "citta": [
+              {
+                "nome": "Belluno",
+                "lon": 12.2167,
+                "lat": 46.1333
+              },
+              {
+                "nome": "Venezia",
+                "lon": 12.335,
+                "lat": 45.437
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r050",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Monte Toc fissure photo 1960",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Monte Toc M-crevasse photo"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "crack ground earth fissure"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Foto storica della grande fenditura a 'M' comparsa sul Monte Toc.",
+          "da_frase": "Subito dopo, le segnalazioni interne",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Fenditura a M"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r051",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "mountain rock cracking slope",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont landslide creep measurement"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "broken rock ground"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio terreno roccioso con spaccature in movimento.",
+          "da_frase": "che documentano profonde fessurazioni sul",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Movimento frana"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r052",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "lake water rising level dam",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont reservoir full water level"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "reservoir lake high water"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica dell'invaso riempito fino alle quote critiche.",
+          "da_frase": "La corsa a riempire il",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Collaudo invaso"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r053",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Longarone mud destruction 1963",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Longarone after Vajont wave photo"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "mud flood damage old photo"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "La spianata desolata di Longarone ricoperta di fango il 10 ottobre.",
+          "da_frase": "fino alla catastrofe che spazza",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Longarone 10 Ottobre"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "05-italia",
+      "capitolo": "L'Eredità Normativa",
+      "musica": "calmo",
+      "riprese": [
+        {
+          "id": "r054",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "dolomites mountains forest aerial",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Dolomiti Friulane park panorama"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "green valley mountains quiet"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Veduta aerea serena del Parco naturale delle Dolomiti Friulane oggi.",
+          "da_frase": "Oggi la valle del Vajont",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Dolomiti Friulane"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r055",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "gray concrete dam wall empty",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont dam concrete close detail"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "old dam concrete rock texture"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Particolare del muro grigio incastrato nel canyon silenzioso.",
+          "da_frase": "un luogo di silenzio dove",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Muro del Vajont"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r056",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Titolo della svolta nella sicurezza delle grandi opere.",
+          "da_frase": "Cosa ha insegnato quell'opera all'ingegneria",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "La Lezione del Vajont: Sicurezza Globale"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Nuove regole per le dighe."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r057",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Registro Italiano Dighe logo archive",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Italian dam safety document vintage"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "law book legal code"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Foto di documenti normativi italiani sulla sicurezza idraulica.",
+          "da_frase": "La tragedia ha cambiato radicalmente",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Normative Statali"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r058",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Limite di 15 metri di altezza per definire una grande diga.",
+          "da_frase": "quando supera i quindici metri",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "Altezza > 15 metri"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 15.0,
+            "prefisso": "Altezza > ",
+            "suffisso": " m",
+            "etichetta": "soglia grande diga"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r059",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Limite di 1 milione di m³ per definire un grande invaso.",
+          "da_frase": "o quando crea un invaso",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "Invaso > 1.000.000 m³"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 1000000.0,
+            "prefisso": "Invaso > ",
+            "suffisso": " m³",
+            "etichetta": "capienza minima"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r060",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Anno di approvazione del Decreto Ministeriale di riforma.",
+          "da_frase": "Le normative, come il decreto",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "24 Marzo 1982 - Decreto Ministeriale"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1982",
+            "citta": [
+              {
+                "nome": "Roma",
+                "lon": 12.4964,
+                "lat": 41.9028
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r061",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Schema della valutazione di stabilità estesa all'intero bacino.",
+          "da_frase": "impongono che la scelta strutturale",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Valutazione: Muro + Stabilità dell'Invaso"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Controllo dell'intero bacino."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r062",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "rock formation geology canyon",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont dam foundation rock"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "stone cliff detail"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio delle rocce su cui appoggiano le fondamenta.",
+          "da_frase": "e non solo dalla stretta",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Roccia di fondazione"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r063",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Atti della Commissione Parlamentare d'Inchiesta del 1964.",
+          "da_frase": "Gli atti della Commissione parlamentare",
+          "grafica": {
+            "tipo": "titolo",
+            "testo": "Atti della Commissione Parlamentare d'Inchiesta del 1964."
+          },
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "Senato della Repubblica",
+            "titolo": "Commissione d'Inchiesta Vajont 1964",
+            "testo": "conservati all'Archivio Storico del Senato, restano ancora oggi consultabili per ricordare che un'opera non è sicura solo perché il suo muro non cade.",
+            "evidenzia": "Archivio Storico del Senato"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r064",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "aerial view empty dam structure",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont dam monument aerial"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "concrete structure canyon top"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Inquadratura finale solenne della diga muta nella gola.",
+          "da_frase": "restano ancora oggi consultabili per",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Memoria storica"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "06-finale",
+      "capitolo": "Il Prezzo Umano",
+      "musica": "epico",
+      "riprese": [
+        {
+          "id": "r065",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "vajont dam gorge aerial sunset",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont dam overall view"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "tallest arch dam view"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Imponente vista panoramica del muro di calcestruzzo tra le montagne.",
+          "da_frase": "La diga del Vajont ha resistito",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Resistenza record"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r066",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Cifra drammatica totale delle vittime del disastro.",
+          "da_frase": "Ma il prezzo di quella resistenza",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "2.000 Vittime"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 2000.0,
+            "prefisso": "circa ",
+            "suffisso": " vittime",
+            "etichetta": "vittime totali"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r067",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Conteggio delle vite spezzate a Longarone.",
+          "da_frase": "Millequattrocentocinquanta vite spezzate nella",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "1.450 a Longarone"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 1450.0,
+            "prefisso": "",
+            "suffisso": " a Longarone",
+            "etichetta": "vite a Longarone"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r068",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Epigrafe finale sulla differenza tra la struttura e la montagna.",
+          "da_frase": "La struttura era perfetta. Era",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "La diga era perfetta. Il monte era sbagliato."
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Era il monte a essere sbagliato."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r069",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "wikimedia",
+          "cerca": "Vajont memorial cemetery white crosses",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Longarone cemetery memorial photo"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "memorial monument stone"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio delle targhe commemorative al cimitero monumentale di Fortogna.",
+          "da_frase": "Se vuoi capire dove l'ingegneria",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Memoriale Fortogna"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r070",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Invito all'iscrizione al canale documentaristico.",
+          "da_frase": "iscriviti al canale e attiva",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Iscriviti e attiva la campanella"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Iscriviti al canale."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r071",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "mountain peak clouds sunset view",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vajont gorge sunset clouds"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "dramatic alpine sunset mountain"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Ultima inquadratura cinematografica sulle cime del Vajont al tramonto.",
+          "da_frase": "Quale opera monumentale nasconde il",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Prossimo Enigma"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    }
+  ]
+}
