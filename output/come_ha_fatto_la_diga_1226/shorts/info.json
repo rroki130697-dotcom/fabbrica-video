@@ -6,57 +6,57 @@
    "numero": 1,
    "file": "short_1.mp4",
    "copertina": "copertina_1.jpg",
-   "durata": 37.7,
-   "titolo": "La diga del Vajont non è MAI crollata",
-   "descrizione": "Scopri come ha fatto la diga a resistere all'onda nel video completo sul canale.\nGuarda l'analisi ingegneristica dettagliata!",
+   "durata": 45.7,
+   "titolo": "Come ha fatto il Vajont a NON crollare?",
+   "descrizione": "L'ondata ha spazzato via Longarone, ma il muro di cemento è rimasto intatto.\nGuarda l'analisi completa sul nostro canale per scoprire com'è stato possibile.",
    "hashtag": [
+    "#shorts",
     "#vajont",
-    "#storiaitaliana",
     "#ingegneria",
-    "#disastro",
-    "#curiosita",
-    "#shorts"
+    "#storiaitaliana",
+    "#longarone",
+    "#misteri"
    ],
    "voto": 9,
-   "perche": "L'impatto visivo iniziale e il paradosso tra la distruzione totale e la diga rimasta intatta bloccano subito lo scorrimento del feed.",
+   "perche": "Sfrutta un forte paradosso visivo e cognitivo: tutti associano la tragedia a un crollo della diga, quindi scoprire che è rimasta intatta blocca immediatamente lo scroll nei primi tre secondi.",
    "da_secondo": 0.0
   },
   {
    "numero": 2,
    "file": "short_2.mp4",
    "copertina": "copertina_2.jpg",
-   "durata": 39.2,
+   "durata": 43.0,
    "titolo": "Il segreto fisico della diga del Vajont",
-   "descrizione": "Ecco la spiegazione scientifica del perché il muro ha retto al disastro del Vajont.\nTrovi la storia completa nel video sul canale.",
+   "descrizione": "Ecco la fisica geniale che ha permesso al calcestruzzo di reggere un urto titanico.\nApprofondisci l'intera vicenda nel video completo sul nostro canale!",
    "hashtag": [
+    "#shorts",
+    "#scienza",
     "#fisica",
     "#ingegneriacivile",
     "#vajont",
-    "#scienza",
-    "#costruzioni",
-    "#shorts"
+    "#curiosita"
    ],
    "voto": 8,
-   "perche": "Spiegazione scientifica chiara di un principio controintuitivo: la forza dell'urto ha compresso la struttura rendendola ancora più solida.",
-   "da_secondo": 118.8
+   "perche": "Offre valore divulgativo immediato spiegando la fisica della compressione ad arco, per poi chiudersi con un cliffhanger narrativo perfetto sulle argille del Monte Toc.",
+   "da_secondo": 127.4
   },
   {
    "numero": 3,
    "file": "short_3.mp4",
    "copertina": "copertina_3.jpg",
-   "durata": 46.0,
-   "titolo": "L'ingegnere cacciato prima del Vajont",
-   "descrizione": "La storia dell'uomo che cercò di fermare il Vajont prima che fosse troppo tardi.\nApprofondisci tutto il retroscena nel video lungo!",
+   "durata": 53.6,
+   "titolo": "Aveva previsto il Vajont: lo cacciarono",
+   "descrizione": "L'ingegnere Renzo Desidera provò a fermare i lavori per pericolo di crollo, ma fu rimosso.\nTutti i retroscena documentati ti aspettano nel video lungo sul canale.",
    "hashtag": [
+    "#shorts",
+    "#storia",
     "#vajont",
-    "#storiaitaliana",
-    "#misteri",
-    "#scandalo",
-    "#cronaca",
-    "#shorts"
+    "#documentario",
+    "#denuncia",
+    "#italia"
    ],
    "voto": 9,
-   "perche": "La componente umana e l'indignazione per il funzionario rimosso per aver detto la verità generano forte ritenzione e dibattito nei commenti.",
+   "perche": "La figura del whistleblower rimosso dalle autorità genera un'immediata reazione di rabbia e indignazione, stimolando altissimi tassi di commenti e condivisioni.",
    "da_secondo": 248.5
   }
  ]

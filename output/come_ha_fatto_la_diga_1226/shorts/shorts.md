@@ -2,32 +2,32 @@
 
 Consigliato dall'agente: **Short 1**
 
-## Short 1 · 37.7 s · voto 9
-**Titolo:** La diga del Vajont non è MAI crollata
+## Short 1 · 45.7 s · voto 9
+**Titolo:** Come ha fatto il Vajont a NON crollare?
 
-**Descrizione:** Scopri come ha fatto la diga a resistere all'onda nel video completo sul canale.
-Guarda l'analisi ingegneristica dettagliata!
+**Descrizione:** L'ondata ha spazzato via Longarone, ma il muro di cemento è rimasto intatto.
+Guarda l'analisi completa sul nostro canale per scoprire com'è stato possibile.
 
-**Hashtag:** #vajont #storiaitaliana #ingegneria #disastro #curiosita #shorts
+**Hashtag:** #shorts #vajont #ingegneria #storiaitaliana #longarone #misteri
 
-*Perche':* L'impatto visivo iniziale e il paradosso tra la distruzione totale e la diga rimasta intatta bloccano subito lo scorrimento del feed.
+*Perche':* Sfrutta un forte paradosso visivo e cognitivo: tutti associano la tragedia a un crollo della diga, quindi scoprire che è rimasta intatta blocca immediatamente lo scroll nei primi tre secondi.
 
-## Short 2 · 39.2 s · voto 8
+## Short 2 · 43.0 s · voto 8
 **Titolo:** Il segreto fisico della diga del Vajont
 
-**Descrizione:** Ecco la spiegazione scientifica del perché il muro ha retto al disastro del Vajont.
-Trovi la storia completa nel video sul canale.
+**Descrizione:** Ecco la fisica geniale che ha permesso al calcestruzzo di reggere un urto titanico.
+Approfondisci l'intera vicenda nel video completo sul nostro canale!
 
-**Hashtag:** #fisica #ingegneriacivile #vajont #scienza #costruzioni #shorts
+**Hashtag:** #shorts #scienza #fisica #ingegneriacivile #vajont #curiosita
 
-*Perche':* Spiegazione scientifica chiara di un principio controintuitivo: la forza dell'urto ha compresso la struttura rendendola ancora più solida.
+*Perche':* Offre valore divulgativo immediato spiegando la fisica della compressione ad arco, per poi chiudersi con un cliffhanger narrativo perfetto sulle argille del Monte Toc.
 
-## Short 3 · 46.0 s · voto 9
-**Titolo:** L'ingegnere cacciato prima del Vajont
+## Short 3 · 53.6 s · voto 9
+**Titolo:** Aveva previsto il Vajont: lo cacciarono
 
-**Descrizione:** La storia dell'uomo che cercò di fermare il Vajont prima che fosse troppo tardi.
-Approfondisci tutto il retroscena nel video lungo!
+**Descrizione:** L'ingegnere Renzo Desidera provò a fermare i lavori per pericolo di crollo, ma fu rimosso.
+Tutti i retroscena documentati ti aspettano nel video lungo sul canale.
 
-**Hashtag:** #vajont #storiaitaliana #misteri #scandalo #cronaca #shorts
+**Hashtag:** #shorts #storia #vajont #documentario #denuncia #italia
 
-*Perche':* La componente umana e l'indignazione per il funzionario rimosso per aver detto la verità generano forte ritenzione e dibattito nei commenti.
+*Perche':* La figura del whistleblower rimosso dalle autorità genera un'immediata reazione di rabbia e indignazione, stimolando altissimi tassi di commenti e condivisioni.
