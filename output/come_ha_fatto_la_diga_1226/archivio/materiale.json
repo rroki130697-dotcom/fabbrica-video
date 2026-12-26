@@ -1,0 +1,1092 @@
+[
+ {
+  "id": "r001",
+  "scena": "01-gancio",
+  "descrizione": "Numero grafico animato che rappresenta il volume d'acqua sollevato.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r002",
+  "scena": "01-gancio",
+  "descrizione": "Panoramica aerea della valle del Vajont prima della catastrofe.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2026/08/19/371424_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 14,
+  "autore": "MAdrian78",
+  "pagina": "https://pixabay.com/videos/id-371424/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r002.mp4",
+  "alternative": [
+   {
+    "pagina": "https://www.flickr.com/photos/72213316@N00/3200123361",
+    "autore": "Alaskan Dude",
+    "licenza": "CC BY 2.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/236178",
+    "autore": "Andrew Joseph Russell",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/mountains-hills-sky-clouds-sunset-1761292/",
+    "autore": "12019",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r003",
+  "scena": "01-gancio",
+  "descrizione": "Data storica sul tavolo che segna l'ora e il giorno dell'impatto.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r004",
+  "scena": "01-gancio",
+  "descrizione": "Volume di roccia precipitato confrontato in grafica.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r005",
+  "scena": "01-gancio",
+  "descrizione": "Dettaglio ravvicinato della parete in calcestruzzo curvato.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g5e67900c1019faa9420ecab0b7cc84ebc6150048995b13142f3254dc7989eed26f91c5a4c4c2d358e11abbbe36e46508d35fc745293c868cef793752d6daf924_1280.jpg",
+  "larghezza": 6000,
+  "altezza": 4000,
+  "autore": "wallner",
+  "pagina": "https://pixabay.com/photos/dam-reservoir-water-power-water-5422929/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r005.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-89837/",
+    "autore": "Amirirani",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.europeana.eu/item/2048421/item_TMLGGUOYZARFVLHOMRJRRKGODWZLPQPS?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "autore": "Unbekannt (Fotograf)",
+    "licenza": "http://creativecommons.org/licenses/by/4.0/"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/dam-reservoir-water-power-water-5422929/",
+    "autore": "wallner",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r006",
+  "scena": "01-gancio",
+  "descrizione": "Foto d'epoca della diga rimasta intatta dopo il disastro.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Vajont_Dam_before_after.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 800,
+  "altezza": 278,
+  "autore": "unknown &amp; US Army",
+  "titolo": "Vajont Dam before after.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vajont_Dam_before_after.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r006.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.flickr.com/photos/46383895@N00/48877913307",
+    "autore": "Strocchi",
+    "licenza": "CC BY-SA 2.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Vajont_Dam_before_after.jpg",
+    "autore": "unknown &amp; US Army",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/198754",
+    "autore": "Keystone View Co.",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r007",
+  "scena": "01-gancio",
+  "descrizione": "Vista aerea maestosa dello sbarramento tra le pareti di roccia.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Glen_Canyon_Dam_-_generator_building.jpg/1920px-Glen_Canyon_Dam_-_generator_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 2600,
+  "altezza": 1885,
+  "autore": "High Contrast",
+  "titolo": "Glen Canyon Dam - generator building.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Glen_Canyon_Dam_-_generator_building.jpg",
+  "licenza": "CC BY 3.0 de",
+  "fonte": "Wikimedia Commons",
+  "file": "r007.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/84551",
+    "autore": "Ancient Greek",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://www.flickr.com/photos/9998127@N06/14684561303",
+    "autore": "wbaiv",
+    "licenza": "CC BY-SA 2.0"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:2018_High-flow_Release_-_Glen_Canyon_Dam_-_47396916152.jpg",
+    "autore": "Grand Canyon NPS",
+    "licenza": "CC BY 2.0"
+   }
+  ]
+ },
+ {
+  "id": "r008",
+  "scena": "01-gancio",
+  "descrizione": "Domanda secca a schermo sul mistero della resistenza.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r009",
+  "scena": "02-luogo-comune",
+  "descrizione": "Fotografia d'epoca delle macerie di Longarone radata al suolo.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r010",
+  "scena": "02-luogo-comune",
+  "descrizione": "Confronto grafico tra il mito del cedimento e la realtà dei fatti.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r011",
+  "scena": "02-luogo-comune",
+  "descrizione": "Dettaglio ravvicinato di una crepa simulata sul cemento.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Cracked_concrete_diff_8k_%28Dimitrios_Savva_via_Poly_Haven%29.png/1920px-Cracked_concrete_diff_8k_%28Dimitrios_Savva_via_Poly_Haven%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 8192,
+  "altezza": 8192,
+  "autore": "Dimitrios Savva",
+  "titolo": "Cracked concrete diff 8k (Dimitrios Savva via Poly Haven).png",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cracked_concrete_diff_8k_(Dimitrios_Savva_via_Poly_Haven).png",
+  "licenza": "CC0",
+  "fonte": "Wikimedia Commons",
+  "file": "r011.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cracked_concrete_arm_8k_(Dimitrios_Savva_via_Poly_Haven).png",
+    "autore": "Dimitrios Savva",
+    "licenza": "CC0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/57819",
+    "autore": "Jean Pierre Latz",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/ca1292/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   }
+  ]
+ },
+ {
+  "id": "r012",
+  "scena": "02-luogo-comune",
+  "descrizione": "Disegno tecnico originale del progetto dello sbarramento.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r013",
+  "scena": "02-luogo-comune",
+  "descrizione": "Scritta d'impatto che smentisce la teoria del cedimento.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r014",
+  "scena": "02-luogo-comune",
+  "descrizione": "Superficie di calcestruzzo perfettamente conservata.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g4962960918cbbc7a6e91d37d92b79e66ca4f3f413ca13f7301b6a98e4d9039fb3fde65629bfc47510d65b7ceda80a6a4d5e99bf539e5f94857582966083399c9_1280.jpg",
+  "larghezza": 3000,
+  "altezza": 2000,
+  "autore": "FervorStudio",
+  "pagina": "https://pixabay.com/photos/concrete-tools-smoothing-10606315/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r014.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.europeana.eu/item/91694/JM_object_JM41638?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "autore": "Berlinmuren",
+    "licenza": "http://creativecommons.org/licenses/by/4.0/"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/213",
+    "autore": "Ancestral Pueblo",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/construction-work-construction-2786286/",
+    "autore": "hakovk",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r015",
+  "scena": "02-luogo-comune",
+  "descrizione": "Ritratto d'epoca dell'ingegner Carlo Semenza, progettista della diga.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r016",
+  "scena": "02-luogo-comune",
+  "descrizione": "Panoramica sui versanti rocciosi del Monte Toc.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2022/01/04/103392-662525776_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 20,
+  "autore": "vistory",
+  "pagina": "https://pixabay.com/videos/id-103392/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r016.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-203681/",
+    "autore": "JoshuaWoroniecki",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://wellcomecollection.org/works/hyqjf3ef",
+    "autore": "Wellcome Collection",
+    "licenza": "Public Domain Mark"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/babusar-pass-babusar-top-1663543/",
+    "autore": "Tubbn",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r017",
+  "scena": "02-luogo-comune",
+  "descrizione": "Schema teorico di funzionamento del muro di sbarramento.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r018",
+  "scena": "02-luogo-comune",
+  "descrizione": "Inquadratura dall'alto della strettissima forra rocciosa.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:34500:34589/full/pct:25/0/default.jpg",
+  "larghezza": null,
+  "altezza": null,
+  "autore": "Library of Congress",
+  "titolo": "A portion of the deep Black Canyon of the Gunnison (River), near Montrose in Montrose County, Colorado",
+  "pagina": "https://www.loc.gov/item/2017685072/",
+  "licenza": "Library of Congress - no known restrictions",
+  "fonte": "Library of Congress",
+  "file": "r018.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/84088",
+    "autore": "James McNeill Whistler",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://www.europeana.eu/item/1380/BOTANYXWAGX1427197?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "autore": "Europeana",
+    "licenza": "http://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Deep_Discoverer_Guayanilla_Canyon_16_April_2015.png",
+    "autore": "NOAA Office of Ocean Exploration and Research, Océano Profundo 2015: Exploring Puerto Rico’s Seamounts, Trenches, and Troughs",
+    "licenza": "Public domain"
+   }
+  ]
+ },
+ {
+  "id": "r019",
+  "scena": "03-come-funziona",
+  "descrizione": "Dettaglio sulla doppia curvatura della volta di cemento.",
+  "fonte_richiesta": "pixabay_foto",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r020",
+  "scena": "03-come-funziona",
+  "descrizione": "Anni di costruzione della diga evidenziati sulla mappa.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r021",
+  "scena": "03-come-funziona",
+  "descrizione": "Foto d'epoca dei lavori di getto del calcestruzzo nel 1959.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r022",
+  "scena": "03-come-funziona",
+  "descrizione": "Schema 3D che mostra la doppia curvatura orizzontale e verticale.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r023",
+  "scena": "03-come-funziona",
+  "descrizione": "Acqua dell'invaso che preme sulla pareti del bacino.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2019/11/19/29237-374487170_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 24,
+  "autore": "Buzzimilian",
+  "pagina": "https://pixabay.com/videos/id-29237/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r023.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-29237/",
+    "autore": "Buzzimilian",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Idukki_Dam_Reservoir_Hillview_Pano_Kerala_Mar22_R16_05581-Pano.jpg",
+    "autore": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/oker-dam-reservoir-bridge-trees-5649893/",
+    "autore": "Thragor",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r024",
+  "scena": "03-come-funziona",
+  "descrizione": "Volume di 150 milioni di m³ d'acqua mostrato in cifra.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r025",
+  "scena": "03-come-funziona",
+  "descrizione": "Panoramica della spinta dell'acqua contro il muro concavo.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/New_Croton_Dam_NY1.jpg/1920px-New_Croton_Dam_NY1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 5100,
+  "altezza": 3900,
+  "autore": "Acroterion",
+  "titolo": "New Croton Dam NY1.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:New_Croton_Dam_NY1.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r025.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Idukki_Arch_Dam.jpg",
+    "autore": "Athulvis",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/5604",
+    "autore": "Ancient Roman",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:New_Croton_Dam_NY1.jpg",
+    "autore": "Acroterion",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "r026",
+  "scena": "03-come-funziona",
+  "descrizione": "Confronto tra diga a gravità e diga a volta ad arco.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r027",
+  "scena": "03-come-funziona",
+  "descrizione": "I conci di cemento incastrati saldamente tra loro.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g85f4bbae84649552af196312100a62252a1e8bb1d9e8f5c7f9bddbbb5c5da716bb898621096b0090c817049107e2958b66c8bc8d978b4c6aae216a4ff8cd1df9_1280.jpg",
+  "larghezza": 2448,
+  "altezza": 2448,
+  "autore": "richoz",
+  "pagina": "https://pixabay.com/photos/pavement-block-street-road-path-489250/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r027.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Concrete_pattern_blocks,_224-226_Portobello_Road_2024-06-05.jpg",
+    "autore": "Matt Brown",
+    "licenza": "CC BY 2.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/24645",
+    "autore": "Katsushika Hokusai",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/prefab-concrete-4082213/",
+    "autore": "11333328",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r028",
+  "scena": "03-come-funziona",
+  "descrizione": "Vettori di forza che scaricano la pressione sulle spalle di roccia.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r029",
+  "scena": "03-come-funziona",
+  "descrizione": "Le imponenti pareti di roccia laterali della gola.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2021/03/29/69351-531102004_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 41,
+  "autore": "doduoc2308",
+  "pagina": "https://pixabay.com/videos/id-69351/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r029.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/disney-world-gods-rocks-waterfall-63540/",
+    "autore": "sarawales",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/121767",
+    "autore": "Ancient Egyptian",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-236901/",
+    "autore": "videohive",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r030",
+  "scena": "03-come-funziona",
+  "descrizione": "Avviso grafico sul limite fondamentale della roccia.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r031",
+  "scena": "03-come-funziona",
+  "descrizione": "Mappa geologica d'epoca della struttura interna del Monte Toc.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r032",
+  "scena": "03-come-funziona",
+  "descrizione": "Inclinazione degli strati di roccia a 55 gradi.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r033",
+  "scena": "03-come-funziona",
+  "descrizione": "Dettaglio del sottile strato di argilla inzuppato d'acqua.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Fountain_Paintpots_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 960,
+  "altezza": 676,
+  "autore": "James St. John",
+  "titolo": "Fountain Paintpots 3.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Fountain_Paintpots_3.jpg",
+  "licenza": "CC BY 2.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r033.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/213",
+    "autore": "Ancestral Pueblo",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/potters-wheel-clay-sculpt-58557/",
+    "autore": "JamesDeMers",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Natural_Texture_in_Mud_(f4420e90-b757-4b6a-afdb-71398a608c3f).jpg",
+    "autore": "Andrew Cattoir (Lake Mead National Recreation Area)",
+    "licenza": "Public domain"
+   }
+  ]
+ },
+ {
+  "id": "r034",
+  "scena": "03-come-funziona",
+  "descrizione": "Vista panoramica del piano di scivolamento sul fianco del monte.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r035",
+  "scena": "03-come-funziona",
+  "descrizione": "Grafica della data esatta del collasso della montagna.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r036",
+  "scena": "03-come-funziona",
+  "descrizione": "Grafica del volume dell'ondata che scavalcò la diga.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r037",
+  "scena": "03-come-funziona",
+  "descrizione": "Dettaglio del coronamento superiore della diga scalfito ma in piedi.",
+  "fonte_richiesta": "pixabay_foto",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r038",
+  "scena": "03-come-funziona",
+  "descrizione": "Inquadratura finale aerea dell'opera tra le pareti rocciose.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2024/02/13/200444-912684375_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 22,
+  "autore": "Frabull",
+  "pagina": "https://pixabay.com/videos/id-200444/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r038.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/masada-national-park-masada-7427144/",
+    "autore": "samirsmier",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/64740",
+    "autore": "George Inness",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-200444/",
+    "autore": "Frabull",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r039",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Domanda chiave sulla prevedibilità della catastrofe.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r040",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Anno del primo parere negativo sulla stabilità della roccia.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r041",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Foto e firma del geologo Giorgio Dal Piaz.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Giorgio_Dal_Piaz_1902.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 1080,
+  "altezza": 1562,
+  "autore": "Unknown photographer",
+  "titolo": "Giorgio Dal Piaz 1902.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Giorgio_Dal_Piaz_1902.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r041.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Giorgio_Dal_Piaz_1902.jpg",
+    "autore": "Unknown photographer",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/21314",
+    "autore": "Giorgio Ghisi",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Giorgio_Dal_Piaz_al_cantiere_del_Vajont_(1959).jpg",
+    "autore": "Unknown photographer",
+    "licenza": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "r042",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Panoramica del tratto vicino al ponte di Casso.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://iiif.wellcomecollection.org/image/V0031049/full/1600,/0/default.jpg",
+  "larghezza": null,
+  "altezza": null,
+  "autore": "Wellcome Collection",
+  "titolo": "Tarasp, Lower Engadin Valley, Switzerland: view of the En river, the covered bridge, mountains and baths of the spa town. Photograph, 1880/1920?.",
+  "pagina": "https://wellcomecollection.org/works/knhdnxrt",
+  "licenza": "Public Domain Mark",
+  "fonte": "Wellcome Collection",
+  "file": "r042.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/canyon-mountains-river-kazakhstan-1740973/",
+    "autore": "Andy_Bay",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/883",
+    "autore": "Pierre Andrieu",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://wellcomecollection.org/works/knhdnxrt",
+    "autore": "Wellcome Collection",
+    "licenza": "Public Domain Mark"
+   }
+  ]
+ },
+ {
+  "id": "r043",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Quota massima dell'invaso portata a 667 metri sul livello del mare.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r044",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Foto storica della centrale idroelettrica di Soverzene.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r045",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Immagine d'archivio dei lavori in corso nella gola.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r046",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Documento ufficiale dell'ordine di blocco lavori del 14 marzo 1959.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r047",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Dettaglio di un fascicolo di perizia geologica degli anni '50.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/gf1e83cb9eb736bb1b014b5fa94ae9b4278194a25a10e6bd29c2a5b7e4fc12e037ac6eca5dc3bbfb6eaadcccb2d175a3049d9755888e1e087f7da310d779253bc_1280.jpg",
+  "larghezza": 3500,
+  "altezza": 2333,
+  "autore": "ha11ok",
+  "pagina": "https://pixabay.com/photos/typewriter-vintage-old-1248088/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r047.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/19336",
+    "autore": "Cecco del Caravaggio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Diga_del_Vajont_.jpg",
+    "autore": "VENET01",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/234781",
+    "autore": "Sebastiano del Piombo",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r048",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Decreto ministeriale del 7 ottobre 1959 con il trasferimento d'ufficio.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r049",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Mappa con rotta di trasferimento da Belluno a Venezia.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r050",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Foto storica della grande fenditura a 'M' comparsa sul Monte Toc.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r051",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Dettaglio terreno roccioso con spaccature in movimento.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Menifee_broken_egg_rock_1.jpg/1920px-Menifee_broken_egg_rock_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 4608,
+  "altezza": 3456,
+  "autore": "Seauton",
+  "titolo": "Menifee broken egg rock 1.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Menifee_broken_egg_rock_1.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r051.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/153",
+    "autore": "Randolph Rogers",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://clevelandart.org/art/1990.79",
+    "autore": "François Edouard Bertin (French, 1797–1871)",
+    "licenza": "CC0 (Cleveland Museum of Art)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg",
+    "autore": "Eugene A. CernanPhotomontage by User:Grunpfnul",
+    "licenza": "Public domain"
+   }
+  ]
+ },
+ {
+  "id": "r052",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Panoramica dell'invaso riempito fino alle quote critiche.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r053",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "La spianata desolata di Longarone ricoperta di fango il 10 ottobre.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r054",
+  "scena": "05-italia",
+  "descrizione": "Veduta aerea serena del Parco naturale delle Dolomiti Friulane oggi.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Val_de_Ombretta_-_Dolomites_-_2025.jpg/1920px-Val_de_Ombretta_-_Dolomites_-_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 6048,
+  "altezza": 4024,
+  "autore": "Dmitry Djouce",
+  "titolo": "Val de Ombretta - Dolomites - 2025.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Val_de_Ombretta_-_Dolomites_-_2025.jpg",
+  "licenza": "CC BY 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r054.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Diga_del_Vajont_vista_da_Erto.jpg",
+    "autore": "VENET01",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/234781",
+    "autore": "Sebastiano del Piombo",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Diga_del_Vajont_.jpg",
+    "autore": "VENET01",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "r055",
+  "scena": "05-italia",
+  "descrizione": "Particolare del muro grigio incastrato nel canyon silenzioso.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Diga_del_Vajont_vista_da_Erto.jpg/1920px-Diga_del_Vajont_vista_da_Erto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 3872,
+  "altezza": 2592,
+  "autore": "VENET01",
+  "titolo": "Diga del Vajont vista da Erto.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Diga_del_Vajont_vista_da_Erto.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r055.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Diga_del_Vajont_vista_da_Erto.jpg",
+    "autore": "VENET01",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/885",
+    "autore": "Jean Baptiste Édouard Detaille",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Diga_del_Vajont_.jpg",
+    "autore": "VENET01",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "r056",
+  "scena": "05-italia",
+  "descrizione": "Titolo della svolta nella sicurezza delle grandi opere.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r057",
+  "scena": "05-italia",
+  "descrizione": "Foto di documenti normativi italiani sulla sicurezza idraulica.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Diga_del_Vajont_.jpg/1920px-Diga_del_Vajont_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 2592,
+  "altezza": 3668,
+  "autore": "VENET01",
+  "titolo": "Diga del Vajont .jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Diga_del_Vajont_.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r057.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/19336",
+    "autore": "Cecco del Caravaggio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Diga_del_Vajont_-_panoramio.jpg",
+    "autore": "Stefano Petri",
+    "licenza": "CC BY 3.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/234781",
+    "autore": "Sebastiano del Piombo",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r058",
+  "scena": "05-italia",
+  "descrizione": "Limite di 15 metri di altezza per definire una grande diga.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r059",
+  "scena": "05-italia",
+  "descrizione": "Limite di 1 milione di m³ per definire un grande invaso.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r060",
+  "scena": "05-italia",
+  "descrizione": "Anno di approvazione del Decreto Ministeriale di riforma.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r061",
+  "scena": "05-italia",
+  "descrizione": "Schema della valutazione di stabilità estesa all'intero bacino.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r062",
+  "scena": "05-italia",
+  "descrizione": "Dettaglio delle rocce su cui appoggiano le fondamenta.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/ga9760f7e98c1dff056e0bf1846fabbf81f1d7e18059132378ddb2bc75919e5f35bad98e85d4b02d882e04b2c0bf0d52563114abe6a5bf9c2b05fa4e3f685fce7_1280.jpg",
+  "larghezza": 4167,
+  "altezza": 2541,
+  "autore": "PatternPictures",
+  "pagina": "https://pixabay.com/photos/antelope-canyon-sandstone-canyon-1128815/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r062.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-150875/",
+    "autore": "Jari-Lobo",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/antelope-canyon-sandstone-canyon-1128815/",
+    "autore": "PatternPictures",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rock_formation_at_Point_Lobos_04-072010.jpg",
+    "autore": "Brocken Inaglory",
+    "licenza": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "r063",
+  "scena": "05-italia",
+  "descrizione": "Atti della Commissione Parlamentare d'Inchiesta del 1964.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r064",
+  "scena": "05-italia",
+  "descrizione": "Inquadratura finale solenne della diga muta nella gola.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2021/09/27/89833-616463631_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 32,
+  "autore": "Amirirani",
+  "pagina": "https://pixabay.com/videos/id-89833/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r064.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-202749/",
+    "autore": "Matthias_Groeneveld",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Atchafalaya_River_3_(3911030249).jpg",
+    "autore": "Ken Lund from Reno, Nevada, USA",
+    "licenza": "CC BY-SA 2.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/874",
+    "autore": "Jean Charles Cazin",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r065",
+  "scena": "06-finale",
+  "descrizione": "Imponente vista panoramica del muro di calcestruzzo tra le montagne.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r066",
+  "scena": "06-finale",
+  "descrizione": "Cifra drammatica totale delle vittime del disastro.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r067",
+  "scena": "06-finale",
+  "descrizione": "Conteggio delle vite spezzate a Longarone.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r068",
+  "scena": "06-finale",
+  "descrizione": "Epigrafe finale sulla differenza tra la struttura e la montagna.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r069",
+  "scena": "06-finale",
+  "descrizione": "Dettaglio delle targhe commemorative al cimitero monumentale di Fortogna.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r070",
+  "scena": "06-finale",
+  "descrizione": "Invito all'iscrizione al canale documentaristico.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r071",
+  "scena": "06-finale",
+  "descrizione": "Ultima inquadratura cinematografica sulle cime del Vajont al tramonto.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ }
+]
