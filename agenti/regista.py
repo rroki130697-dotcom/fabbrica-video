@@ -115,7 +115,8 @@ Formato:
 "prompt":null,"descrizione":"","da_frase":"","grafica":null,"motion":{{"tipo":"foto","etichette":[]}}}}]}}]}}
 Per le grafiche: "cerca" vuoto e "grafica" valorizzato.""" + ("""
 Stile tavolo: aggiungi in cima "luogo":{{"nome":"","lon":0,"lat":0}} e compila "motion" in ogni ripresa.""" if stile_motion() else "")
-    return chiedi_json(istruzioni_attive(), richiesta, max_token=16000)
+    # copioni lunghi = molte riprese: con 16000 token (ragionamento compreso) la risposta veniva tagliata
+    return chiedi_json(istruzioni_attive(), richiesta, max_token=48000)
 
 
 def normalizza(regia, copione, video):

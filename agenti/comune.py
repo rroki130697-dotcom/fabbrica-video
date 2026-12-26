@@ -128,7 +128,11 @@ def chiedi_gemini(istruzioni, richiesta, max_token=8000, cerca_google=False, fon
                             fonti_trovate.append({"titolo": web.get("title", ""), "url": web["uri"]})
                     fonti_trovate.extend({"ricerca": q} for q in meta.get("webSearchQueries", []))
                 uso = dati.get("usageMetadata") or {}
-                print(f"  {modello}: {uso.get('promptTokenCount', 0)} token in, {uso.get('candidatesTokenCount', 0)} token out (piano gratuito)")
+                print(f"  {modello}: {uso.get('promptTokenCount', 0)} token in, {uso.get('candidatesTokenCount', 0)} token out"
+                      f" + {uso.get('thoughtsTokenCount', 0)} di ragionamento (piano gratuito)")
+                if candidati[0].get("finishReason") == "MAX_TOKENS":
+                    # il ragionamento conta nel limite: una risposta tagliata a meta' non e' JSON valido
+                    print(f"  ATTENZIONE: risposta tagliata, limite di {max_token} token raggiunto (serve un max_token piu' alto)")
                 return testo
             try:
                 ultimo = f"{modello} HTTP {r.status_code}: " + r.json()["error"]["message"][:160].replace("\n", " ")
@@ -180,7 +184,7 @@ def guarda_immagini(istruzioni, richiesta, immagini, max_token=3000):
 def chiedi_ai(istruzioni, richiesta, ricerca_web=False, max_token=8000):
     """Restituisce (testo, pagine_lette). Con Gemini gratuito niente ricerca web: le fonti le porta l'agente."""
     if FORNITORE == "anthropic":
-        return chiedi_claude(istruzioni, richiesta, ricerca_web=ricerca_web, max_token=max(max_token, 8000))
+        return chiedi_claude(istruzioni, richiesta, ricerca_web=ricerca_web, max_token=min(max(max_token, 8000), 16000))
     return chiedi_gemini(istruzioni, richiesta, max_token=max_token), []
 
 
