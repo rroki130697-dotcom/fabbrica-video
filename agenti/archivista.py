@@ -43,7 +43,7 @@ DURATA_MAX = 12  # secondi tenuti per ogni clip
 
 def get(url, params, tentativi=3):
     for i in range(tentativi):
-        r = requests.get(url, params=params, headers=UA, timeout=60)
+        r = requests.get(url, params=params, headers=UA, timeout=25)  # una biblioteca lenta non deve bloccare tutto
         if r.status_code == 200:
             return r.json()
         if r.status_code in (429, 500, 502, 503):
@@ -279,6 +279,9 @@ def cerca_nasa(testo):
     return out
 
 
+GUASTE = {}  # biblioteca -> errori di fila in questo lavoro
+
+
 def cerca_ovunque(chiave, testo, gia_usate):
     """Cerca la stessa cosa in tutte le biblioteche libere e mescola i risultati: poi gli occhi scelgono la migliore."""
     fonti = [("Wikimedia", lambda: cerca("wikimedia", chiave, testo, gia_usate)),
@@ -294,11 +297,17 @@ def cerca_ovunque(chiave, testo, gia_usate):
              ("NASA", lambda: cerca_nasa(testo) if re.search(r"spazi|space|luna|moon|mars|marte|nasa|apollo|razzo|rocket|satellit|terra vista|earth from", testo, re.I) else [])]
     gruppi = []
     for nome, funzione in fonti:
+        if GUASTE.get(nome, 0) >= 3:
+            continue  # biblioteca fuori servizio oggi: non si perde altro tempo
         try:
             trovati = [c for c in funzione() if c.get("pagina") not in gia_usate and c.get("url") not in gia_usate]
+            GUASTE[nome] = 0
         except Exception as e:
             print(f"    {nome}: errore ({str(e)[:60]})")
             trovati = []
+            GUASTE[nome] = GUASTE.get(nome, 0) + 1
+            if GUASTE[nome] == 3:
+                print(f"    {nome}: 3 errori di fila, la salto per il resto del lavoro")
         for c in trovati:
             c.pop("_testo", None)
         if trovati:

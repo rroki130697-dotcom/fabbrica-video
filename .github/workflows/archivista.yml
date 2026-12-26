@@ -25,7 +25,7 @@ permissions:
 jobs:
   archivista:
     runs-on: ubuntu-24.04  # ffmpeg 6.1: la stessa versione con cui proviamo in locale
-    timeout-minutes: 30
+    timeout-minutes: 60  # video lunghi = molte foto da cercare (repository pubblico: minuti gratuiti)
     steps:
       - uses: actions/checkout@v4
 
@@ -47,6 +47,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MODELLI_IMMAGINI: ${{ vars.MODELLI_IMMAGINI }}
+          PYTHONUNBUFFERED: "1"  # il log si vede mentre lavora
         run: |
           FILE="output/${{ inputs.video }}/regia.json"
           [ -f "$FILE" ] || FILE="regia/${{ inputs.video }}.json"
