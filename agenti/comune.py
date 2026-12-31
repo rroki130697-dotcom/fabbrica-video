@@ -196,7 +196,32 @@ def ripara_json(s):
     # numeri all'italiana fuori dalle stringhe: 270.000.000 -> 270000000, 46,5 dopo "lat": resta un problema a parte
     s = re.sub(r'("(?:[^"\\]|\\.)*")|(?<![\w.])(-?\d{1,3}(?:\.\d{3}){2,})(?![\w.])',
                lambda m: m.group(1) or m.group(2).replace(".", ""), s)
-    return s
+    return chiudi_parentesi(s)
+
+
+def chiudi_parentesi(s):
+    """Aggiunge la } o la ] dimenticata prima di una parentesi che chiude il livello sbagliato (es. '"..." ] }')."""
+    fuori, pila, in_stringa, escape = [], [], False, False
+    for c in s:
+        if in_stringa:
+            if escape:
+                escape = False
+            elif c == "\\":
+                escape = True
+            elif c == '"':
+                in_stringa = False
+        elif c == '"':
+            in_stringa = True
+        elif c in "{[":
+            pila.append(c)
+        elif c in "}]":
+            attesa = "{" if c == "}" else "["
+            while pila and pila[-1] != attesa and attesa in pila:
+                fuori.append("}" if pila.pop() == "{" else "]")
+            if pila and pila[-1] == attesa:
+                pila.pop()
+        fuori.append(c)
+    return "".join(fuori)
 
 
 def estrai_json(testo):

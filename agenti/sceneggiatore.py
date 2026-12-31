@@ -15,7 +15,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from comune import chiedi_ai, estrai_json, leggi_json, scrivi_json  # noqa: E402
+from comune import chiedi_json, leggi_json, scrivi_json  # noqa: E402
 
 VOCE_PREDEFINITA = {
     "voice_id": "vBBkmUl7lc8Vg5dwYUma",
@@ -75,8 +75,7 @@ Gli id delle scene: 01-gancio, 02-luogo-comune, 03-come-funziona, 04-colpo-di-sc
 
 ATTENZIONE: il Controllo qualità ha bocciato la versione precedente. Risolvi TUTTI questi problemi:
 {json.dumps(note, ensure_ascii=False)}"""
-    testo, _ = chiedi_ai(ISTRUZIONI, richiesta, max_token=16000)
-    return estrai_json(testo)
+    return chiedi_json(ISTRUZIONI, richiesta, max_token=16000)
 
 
 def controlla(copione, ricerca):

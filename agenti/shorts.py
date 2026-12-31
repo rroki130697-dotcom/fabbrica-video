@@ -23,7 +23,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, os.path.dirname(__file__))
-from comune import chiedi_ai, estrai_json  # noqa: E402
+from comune import chiedi_json  # noqa: E402
 from montatore import disegna_grafica, durata, effetto, ff  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
@@ -79,8 +79,7 @@ Per ognuno scrivi anche:
 - "voto": 1-10 quanto pensi possa diventare virale, e "perche'".
 Formato: {{"shorts":[{{"inizio":"","fine":"","titolo":"","testo_copertina":"","gancio_schermo":"","descrizione":"",
 "hashtag":[""],"voto":0,"perche":""}}]}}"""
-    risposta, _ = chiedi_ai(ISTRUZIONI, richiesta, max_token=12000)
-    return estrai_json(risposta).get("shorts", [])
+    return chiedi_json(ISTRUZIONI, richiesta, max_token=12000).get("shorts", [])
 
 
 def trova_intervallo(parole, inizio, fine, velocita):

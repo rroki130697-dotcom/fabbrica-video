@@ -18,7 +18,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from comune import chiedi_ai, estrai_json, leggi_json, scrivi_json  # noqa: E402
+from comune import chiedi_json, leggi_json, scrivi_json  # noqa: E402
 
 ISTRUZIONI = """Sei il Controllo qualità di YtB.Vid. -AI. Sei severo e preciso: un video con un fatto sbagliato
 danneggia il canale. Confronti il copione con la ricerca, che e' l'UNICA fonte valida.
@@ -51,8 +51,7 @@ Formato:
  "problemi_gravi":["problema che una correzione di frase non basta a risolvere (es. gancio debole, scena fuori tema)"],
  "voti":{{"gancio":0,"ritmo":0,"chiarezza":0,"accuratezza":0}},
  "giudizio":"due righe"}}"""
-    testo, _ = chiedi_ai(ISTRUZIONI, richiesta, max_token=12000)
-    return estrai_json(testo)
+    return chiedi_json(ISTRUZIONI, richiesta, max_token=12000)
 
 
 def applica(copione, correzioni):
