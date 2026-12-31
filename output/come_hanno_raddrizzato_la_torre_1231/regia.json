@@ -58,7 +58,7 @@
           },
           "motion": {
             "tipo": "numero",
-            "valore": 45.0,
+            "valore": 4.5,
             "prefisso": "",
             "suffisso": " m",
             "etichetta": "fuori piombo"
@@ -819,7 +819,7 @@
           },
           "motion": {
             "tipo": "numero",
-            "valore": 447.0,
+            "valore": 4.47,
             "prefisso": "",
             "suffisso": " metri",
             "etichetta": "fuori asse sommità"
@@ -1155,7 +1155,7 @@
           },
           "motion": {
             "tipo": "numero",
-            "valore": 397.0,
+            "valore": 3.97,
             "prefisso": "",
             "suffisso": "°",
             "etichetta": "inclinazione finale"
@@ -1932,7 +1932,7 @@
           },
           "motion": {
             "tipo": "numero",
-            "valore": 397.0,
+            "valore": 3.97,
             "prefisso": "",
             "suffisso": "°",
             "etichetta": "pendenza stabile"
