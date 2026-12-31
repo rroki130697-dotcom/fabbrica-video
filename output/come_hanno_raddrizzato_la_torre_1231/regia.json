@@ -1,0 +1,2022 @@
+{
+  "video": "come_hanno_raddrizzato_la_torre_1231",
+  "stile": "motion",
+  "luogo": {
+    "nome": "Piazza del Duomo, Pisa",
+    "lon": 10.3966,
+    "lat": 43.723
+  },
+  "nota": "Generata dal Regista. fonte: pixabay_video | pixabay_foto | wikimedia | grafica (le grafiche le disegna il Montatore, l'Archivista le salta).",
+  "titolo": "Come hanno salvato la Torre di Pisa dal crollo",
+  "scene": [
+    {
+      "id": "01-gancio",
+      "capitolo": "Il punto di rottura",
+      "musica": "tensione",
+      "riprese": [
+        {
+          "id": "r001",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "leaning tower pisa",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Leaning Tower of Pisa tilt"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "tower pisa dramatic"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Ripresa dal basso verso l'alto dello strapiombo imponente della Torre pendente.",
+          "da_frase": "Immagina quattordicimilaquattrocento tonnellate",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Torre di Pisa"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r002",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Misurazione grafica dello sbilanciamento della cima rispetto al basamento.",
+          "da_frase": "La cima della torre è sbilanciata",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "4.5 m"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 45.0,
+            "prefisso": "",
+            "suffisso": " m",
+            "etichetta": "fuori piombo"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r003",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "marble column texture",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Leaning Tower Pisa loggia columns"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "ancient marble pillar"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Particolare ravvicinato delle colonne e della curvatura marmorea della loggia.",
+          "da_frase": "Ben cinque gradi e mezzo",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Inclinazione 5.5°"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r004",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Anno di chiusura e di allarme rosso sul tavolo cartografico di Pisa.",
+          "da_frase": "Nel millenovecentonovanta, dopo oltre ottocento",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1990 Chiusura per rischio crollo"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1990",
+            "citta": [
+              {
+                "nome": "Pisa",
+                "lon": 10.3966,
+                "lat": 43.723
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r005",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Pisa tower closed 1990",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Torre di Pisa cantiere 1990"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "pisa fence tower"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Fotografia d'epoca del 1990 con i cancelli sbarrati e i cartelli di divieto d'accesso per pericolo.",
+          "da_frase": "gli ingegneri lanciano un verdetto",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Cantiere 1990"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r006",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Domanda secca della sfida ingegneristica proiettata al centro del tavolo.",
+          "da_frase": "Come fai a fermare e",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Come fermare il crollo?"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Come fermare il crollo?"
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "02-luogo-comune",
+      "capitolo": "L'incubo geotecnico",
+      "musica": "mistero",
+      "riprese": [
+        {
+          "id": "r007",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Piazza dei Miracoli engraving",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Pisa Campo dei Miracoli print"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "pisa cathedral vintage"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Antica incisione ottocentesca che ritrae la Torre e il Duomo in una visione idilliaca.",
+          "da_frase": "Per generazioni abbiamo sentito ripetere",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Mito romantico"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r008",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Medieval architecture blueprint",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Villard de Honnecourt sketchbook"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "ancient parchment manuscript"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Disegno architettonico medievale pergamena con proporzioni classiche.",
+          "da_frase": "Si diceva che gli architetti",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Disegno medievale"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r009",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Scritta fulminea sul tavolo che demolisce il mito.",
+          "da_frase": "È una favola. La realtà",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "È una favola"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "È una favola."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r010",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "La data d'inizio dell'eredità di Berta di Bernardo sulla mappa toscana.",
+          "da_frase": "Tutto comincia nel millecentosettantadue, quando",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1172 Lascito di Berta"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1172",
+            "citta": [
+              {
+                "nome": "Pisa",
+                "lon": 10.3966,
+                "lat": 43.723
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r011",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Medieval coins silver Lucca",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Denaro di Pisa medieval coin"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "ancient silver coins"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Monete d'argento medievali a testimoniare il lascito di sessanta soldi.",
+          "da_frase": "una nobildonna, Berta di Bernardo,",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "60 soldi"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r012",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Anno ufficiale di posa della prima pietra.",
+          "da_frase": "L'anno seguente, nel millecentosettantatré, iniziano",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1173 Inizio lavori"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1173",
+            "citta": [
+              {
+                "nome": "Pisa",
+                "lon": 10.3966,
+                "lat": 43.723
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r013",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Profondità ridicola delle fondamenta mostrata sul piano.",
+          "da_frase": "Ma i costruttori commettono una",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "3 m"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 3.0,
+            "prefisso": "",
+            "suffisso": " metri",
+            "etichetta": "profondità fondazioni"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r014",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "wet clay soil",
+          "alternative": [
+            {
+              "fonte": "pixabay_video",
+              "cerca": "mud ground texture"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Clay soil sample cross section"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio materico di argilla umida e fango instabile intriso d'acqua.",
+          "da_frase": "E sotto cosa c'è? Non",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Argilla e falda"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r015",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "L'anno del primo cedimento strutturale.",
+          "da_frase": "Già intorno al millecentosettantotto, quando",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1178 Primo cedimento"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1178",
+            "citta": [
+              {
+                "nome": "Pisa",
+                "lon": 10.3966,
+                "lat": 43.723
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r016",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Torre di Pisa base inclinazione",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Leaning tower foundation sinking"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "leaning tower marble base"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Foto storica dei primi tre ordini della torre che evidenzia lo sprofondamento a sud.",
+          "da_frase": "Il terreno cede sotto il",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Sprofondamento sud"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r017",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Epigrafe Bonanno Pisano torre",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Bonanno Pisano inscription Pisa"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Porta San Ranieri Bonanno Pisano"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Matrice in bronzo dell'epigrafe sepolta di Bonanno Pisano rinvenuta alla base.",
+          "da_frase": "Altro che genio: l'architetto originario,",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Firma abbandonata"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r018",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Medieval construction crane illumination",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Building Tower of Babel medieval"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "medieval manuscript builder"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Miniatura medievale raffigurante un cantiere edile interrotto bruscamente.",
+          "da_frase": "I lavori si fermano nel",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Cantiere fermo"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r019",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Il grande interrogativo sulla mancata catastrofe immediata.",
+          "da_frase": "Ma se il suolo stava",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Perché non è crollata?"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Perché non è crollata?"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r020",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "pisa cathedral square aerial",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Pisa Piazza dei Miracoli aerial"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "campo dei miracoli pisa"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Aerea su Campo dei Miracoli per mostrare l'isolamento del campanile.",
+          "da_frase": "all'istante?",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Campo dei Miracoli"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "03-come-funziona",
+      "capitolo": "La fisica del miracolo",
+      "musica": "meraviglia",
+      "riprese": [
+        {
+          "id": "r021",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Battaglia della Meloria dipinto",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Genoa Pisa naval battle medieval"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Spinello Aretino battle fresco"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dipinto storico di battaglie medievali pisane che bloccarono le risorse cittadine.",
+          "da_frase": "La prima salvezza della torre",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Guerre pisane"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r022",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "I collegamenti territoriali dei conflitti tra la Repubblica di Pisa e Genova.",
+          "da_frase": "I conflitti militari di Pisa",
+          "grafica": {
+            "tipo": "mappa",
+            "testo": "Rotte di scontro Pisa-Genova"
+          },
+          "motion": {
+            "tipo": "collegamenti",
+            "citta": [
+              {
+                "nome": "Pisa",
+                "lon": 10.3966,
+                "lat": 43.723
+              },
+              {
+                "nome": "Genova",
+                "lon": 8.9463,
+                "lat": 44.4056
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r023",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "soil compaction dry",
+          "alternative": [
+            {
+              "fonte": "pixabay_video",
+              "cerca": "cracked dry earth"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Geotechnical clay consolidation sample"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Strato di suolo argilloso pressato e compattato dal peso continuo.",
+          "da_frase": "In quel lungo periodo di",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Consolidamento suolo"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r024",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Camposanto Monumentale Giovanni di Simone",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Pisa Camposanto arcade Gothic"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "camposanto pisa cloister"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Le arcate del Camposanto progettato da Giovanni di Simone, artefice della ripresa dei lavori.",
+          "da_frase": "Quando i lavori riprendono negli",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Giovanni di Simone"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r025",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Documento che descrive il trucco visivo dei piani asimmetrici.",
+          "da_frase": "Gli ingegneri medievali cercano di",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Espediente dei piani asimmetrici"
+          },
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "Trucco Medievale",
+            "titolo": "Correzione Asimmetrica dei Piani",
+            "testo": "Costruiscono i tre nuovi piani realizzando un lato più alto dell'altro per bilanciare il vuoto.",
+            "evidenzia": "lato più alto"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r026",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "pisa leaning tower loggia curve",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Leaning Tower banana shape curve"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "tower of pisa tiers"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Vista telescopica del profilo che mostra l'incurvatura a banana dei piani intermedi.",
+          "da_frase": "Se guardi attentamente la sagoma",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Curva a banana"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r027",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Campanaria Torre di Pisa campane",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Leaning Tower Pisa belfry bells"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "bronze church bells"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "La cella campanaria con le storiche campane in bronzo completata nel Trecento.",
+          "da_frase": "La torre viene completata solo",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Cella campanaria"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r028",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "inclinometer measurement dial",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Inclinometer pendulum Pisa tower"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "precision dial indicator"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Strumenti di misurazione millimetrica e filo a piombo per il monitoraggio della pendenza.",
+          "da_frase": "La torre continua a muoversi,",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Monitoraggio"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r029",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "L'anno dell'emergenza massima nel 1990.",
+          "da_frase": "Nel millenovecentonovanta l'inclinazione tocca il",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1990 Picco inclinazione"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1990",
+            "citta": [
+              {
+                "nome": "Pisa",
+                "lon": 10.3966,
+                "lat": 43.723
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r030",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Numero esatto dello spostamento della sommità fuori asse.",
+          "da_frase": "La sommità è fuori asse",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "4.47 m"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 447.0,
+            "prefisso": "",
+            "suffisso": " metri",
+            "etichetta": "fuori asse sommità"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r031",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "marble masonry crack",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Torre di Pisa fessurazioni muratura"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "stone wall cracks"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Fessurazioni e micro-fratture nei blocchi marmorei alla base della torre.",
+          "da_frase": "Il rischio di un cedimento",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Muratura in tensione"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r032",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Chiusura torre pisa 1990 cartello",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Torre di Pisa chiusa al pubblico 1990"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "padlock iron gate"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Il cancello di ferro chiuso e lucchettato nel gennaio 1990.",
+          "da_frase": "Il sette gennaio del millenovecentonovanta",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Chiusura 7 Gennaio"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r033",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Michele Jamiolkowski",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Comitato Torre di Pisa Jamiolkowski"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "engineer blueprint desk"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Il professor Michele Jamiolkowski a capo del comitato internazionale di salvaguardia.",
+          "da_frase": "Viene istituito un Comitato internazionale",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Michele Jamiolkowski"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r034",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Documento che definisce il divieto di spinta meccanica sui conci di marmo.",
+          "da_frase": "L'obiettivo sembra impossibile: non si",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Divieto martinetti idraulici"
+          },
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "Vincolo Ingegneristico",
+            "titolo": "Rischio Frantumazione Muraria",
+            "testo": "Non si può spingere la torre con martinetti idraulici perché la muratura medievale si frantumerebbe.",
+            "evidenzia": "muratura medievale si frantumerebbe"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r035",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Torre di Pisa cerchiature acciaio 1992",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Steel cables leaning tower Pisa 1992"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "steel cables construction"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Cavi e cerchiature d'acciaio post-tese applicate al primo e secondo ordine nel 1992.",
+          "da_frase": "Nel giugno millenovecentonovantadue gli",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Cerchiature 1992"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r036",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "steel cable clamp",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Tendon anchor leaning tower"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "industrial steel wire"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio dei morsetti e tiranti d'acciaio di consolidamento.",
+          "da_frase": "per rinforzare i fusti in",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Tiranti d'acciaio"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r037",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Anno di avvio della fase di sottoescavazione geotecnica.",
+          "da_frase": "Tra il millenovecentonovantatré e",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1993 Inizio stabilizzazione"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1993",
+            "citta": [
+              {
+                "nome": "Pisa",
+                "lon": 10.3966,
+                "lat": 43.723
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r038",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Torre di Pisa contrappesi piombo",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Lead counterweights leaning tower"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "heavy lead weights"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "I massicci lingotti di piombo posizionati sul lato nord per controbilanciare il carico.",
+          "da_frase": "la squadra di Jamiolkowski mette",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Contrappesi di piombo"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r039",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Soil extraction drilling Leaning Tower",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Sottoescavazione Torre di Pisa cantiere"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "geotechnical drilling machine"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Tubi e trivelle di sottoescavazione per rimuovere millimetricamente il terreno a nord.",
+          "da_frase": "e consolidamento del sottosuolo, riuscendo",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Sottoescavazione"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r040",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Anno di conclusione dei lavori e riapertura.",
+          "da_frase": "alla fine del duemiluno,",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "2001 Salvezza raggiunta"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "2001",
+            "citta": [
+              {
+                "nome": "Pisa",
+                "lon": 10.3966,
+                "lat": 43.723
+              }
+            ]
+          },
+          "da_frase_trovata": false
+        },
+        {
+          "id": "r041",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Il grafico dell'inclinazione che scende fino al valore finale stabilizzato.",
+          "da_frase": "a riportare l'inclinazione a",
+          "grafica": {
+            "tipo": "grafico",
+            "testo": "Riduzione pendenza a 3.97°"
+          },
+          "motion": {
+            "tipo": "grafico",
+            "punti": [
+              [
+                1990,
+                5.5
+              ],
+              [
+                1995,
+                5.4
+              ],
+              [
+                1999,
+                4.8
+              ],
+              [
+                2001,
+                3.97
+              ]
+            ],
+            "etichetta": "Gradi di pendenza"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r042",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Il valore finale di 3.97 gradi stabilito dal comitato scientifico.",
+          "da_frase": "tre virgola novantasette gradi.",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "3.97°"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 397.0,
+            "prefisso": "",
+            "suffisso": "°",
+            "etichetta": "inclinazione finale"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r043",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Pisa Leaning tower 19th century photo",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Torre di Pisa Alinari vintage"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "antique pisa photography"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Foto d'epoca dei tentativi e ponteggi ottocenteschi.",
+          "da_frase": "Ma ogni volta che in",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "I vecchi restauri"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "04-colpo-di-scena",
+      "capitolo": "Il disastro del 1934",
+      "musica": "tensione",
+      "riprese": [
+        {
+          "id": "r044",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Catino torre di pisa gherardesca",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Alessandro Gherardesca scavi Pisa"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "ancient excavation ditch"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Il fossato del 'catino' scavato intorno al basamento nell'Ottocento dall'architetto Gherardesca.",
+          "da_frase": "Prima del trionfo degli anni",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Il Catino 1838"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r045",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Alessandro Gherardesca ritratto",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Gherardesca architetto Pisa"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "nineteenth century architect portrait"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Ritratto d'epoca di Alessandro Gherardesca, autore dello scavo disastroso.",
+          "da_frase": "Nell'Ottocento, l'architetto Alessandro Gherardesca",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Alessandro Gherardesca"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r046",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "water pump draining mud",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "water draining puddle"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "19th century industrial drainage pump"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Pompaggio d'acqua sotterranea con fango e terra che collassa.",
+          "da_frase": "Per farlo, aziona delle pompe",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Pompe idrauliche"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r047",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Documento esplicativo sul fenomeno della subsidenza causata dal prosciugamento.",
+          "da_frase": "Il risultato? L'acqua teneva in",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Cedimento per subsidenza"
+          },
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "Effetto Collaterale",
+            "titolo": "Perdita di Pressione Idrostatica",
+            "testo": "Prosciugando all'improvviso, il suolo sprofonda per subsidenza e la pendenza della torre aumenta bruscamente.",
+            "evidenzia": "sprofonda per subsidenza"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r048",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "La data del colpo di scena fascista sul tavolo.",
+          "da_frase": "Ma il vero colpo di",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1934 Intervento Mussolini"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1934",
+            "citta": [
+              {
+                "nome": "Pisa",
+                "lon": 10.3966,
+                "lat": 43.723
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r049",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Benito Mussolini 1934 portrait",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Mussolini speech vintage photo"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "historical portrait black and white"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Fotografia d'epoca di Mussolini nel 1934.",
+          "da_frase": "Benito Mussolini non sopporta l'idea",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Benito Mussolini"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r050",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "La dichiarazione sprezzante del dittatore.",
+          "da_frase": "Lo definisce senza mezzi termini",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Vergogna nazionale da eliminare"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Una vergogna nazionale."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r051",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Torre di Pisa cantiere 1934 cemento",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Pisa tower drilling 1934"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "vintage construction workers black white"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Operai e macchinari di perforazione alla base della torre nel cantiere del 1934.",
+          "da_frase": "Dà ordine tassativo di raddrizzarla",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Cantiere 1934"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r052",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "wet concrete pouring",
+          "alternative": [
+            {
+              "fonte": "pixabay_video",
+              "cerca": "liquid cement mixing"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Grouting injection drilling"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Colata di cemento liquido ad alta pressione.",
+          "da_frase": "I tecnici del regime decidono",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Iniezioni di cemento"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r053",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Documento che registra la catastrofica operazione di consolidamento forzato.",
+          "da_frase": "È una catastrofe ingegneristica. Il",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "Falda sconvolta dal cemento"
+          },
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "Rapporto Tecnico 1934",
+            "titolo": "Fallimento Iniezione Cemento",
+            "testo": "Il fango e il cemento sparati sotto pressione sconvolgono la falda e scuotono il fragile equilibrio.",
+            "evidenzia": "sconvolgono la falda"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r054",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "ancient pendulum plumb line",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Pendulum seismograph old"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "swinging plumb bob"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Oscillazione incontrollata di un filo a piombo e di strumenti sismografici.",
+          "da_frase": "La struttura comincia a ondeggiare",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Oscillazione nord-sud"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r055",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Piazza Miracoli 1930s postcard",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Leaning tower Pisa vintage 1930"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "vintage pisa photo"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Cartolina d'epoca fascista della piazza dopo il fallimentare intervento.",
+          "da_frase": "quando finalmente il terreno si",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Pendenza aggravata"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r056",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "La rotta di fuga politica tra Roma e Pisa per nascondere il fiasco.",
+          "da_frase": "si è inclinata ancora di",
+          "grafica": {
+            "tipo": "mappa",
+            "testo": "Pisa - Roma"
+          },
+          "motion": {
+            "tipo": "collegamenti",
+            "citta": [
+              {
+                "nome": "Pisa",
+                "lon": 10.3966,
+                "lat": 43.723
+              },
+              {
+                "nome": "Roma",
+                "lon": 12.4964,
+                "lat": 41.9028
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r057",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Giornale d'Italia 1934 fascismo",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Corriere della Sera 1934 archivio"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "vintage newspaper headline"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Prime pagine dei quotidiani dell'epoca che glissavano sull'insuccesso dell'operazione.",
+          "da_frase": "Il tentativo muscolare si trasformò",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Censura del fiasco"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r058",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Numero di anni che separano l'errore fascista dalla definitiva soluzione moderna.",
+          "da_frase": "avrebbe richiesto quasi sessant'anni per",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "60 anni"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 60.0,
+            "prefisso": "",
+            "suffisso": " anni",
+            "etichetta": "per rimediare"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r059",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "pisa tower cloudy sky",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Torre di Pisa nuvole drammatiche"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "leaning tower storm clouds"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Inquadratura della Torre solitaria sotto un cielo plumbeo e carico di tensione.",
+          "da_frase": "essere risolta.",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "In bilico"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "05-italia",
+      "capitolo": "Il trionfo del restauro",
+      "musica": "meraviglia",
+      "riprese": [
+        {
+          "id": "r060",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "pisa piazza dei miracoli aerial",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Piazza del Duomo Pisa aerial view"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "leaning tower green lawn"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Stupenda ripresa aerea dei prati verdi e del complesso monumentale di Piazza del Duomo.",
+          "da_frase": "Oggi la torre domina gli",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Piazza del Duomo"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r061",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "L'anno del riconoscimento UNESCO.",
+          "da_frase": "Patrimonio dell'Umanità dall'UNESCO già",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1987 Patrimonio UNESCO"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1987",
+            "citta": [
+              {
+                "nome": "Pisa",
+                "lon": 10.3966,
+                "lat": 43.723
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r062",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Opera della Primaziale Pisana stemma",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Palazzo dell'Opera della Primaziale Pisa"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "marble coat of arms italy"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Stemma e sede monumentale dell'Opera della Primaziale Pisana.",
+          "da_frase": "È gestita con rigore millimetrico",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Primaziale Pisana"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r063",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Il flusso oceanico di visitatori annui.",
+          "da_frase": "Nonostante le fatiche della sua",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "5000000"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 5000000.0,
+            "prefisso": "",
+            "suffisso": " visitatori",
+            "etichetta": "presenze annuali"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r064",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "spiral staircase steps marble",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Torre di Pisa scala a chiocciola gradini"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "ancient spiral stone steps"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "I gradini di marmo lucidi e consumati dal passaggio di milioni di pellegrini e turisti.",
+          "da_frase": "Persone da ogni angolo del",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Scala a chiocciola"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r065",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Anno di fusione della campana maggiore 'Assunta'.",
+          "da_frase": "compresa la più imponente fusa",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "1665 Campana Assunta"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "1665",
+            "citta": [
+              {
+                "nome": "Pisa",
+                "lon": 10.3966,
+                "lat": 43.723
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r066",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Campana Assunta Torre di Pisa",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Leaning tower bell Assunta 1665"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "church bronze bell relief"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "La monumentale campana d'Assunta fusa nel 1665 nella cella superiore.",
+          "da_frase": "nel milleseicentosessantacinque.",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Campana Assunta"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r067",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "L'anno dell'ottocentocinquantesimo anniversario della fondazione.",
+          "da_frase": "E la salute del monumento",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "2023 850 anni"
+          },
+          "motion": {
+            "tipo": "anno",
+            "anno": "2023",
+            "citta": [
+              {
+                "nome": "Pisa",
+                "lon": 10.3966,
+                "lat": 43.723
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r068",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "850 anni Torre di Pisa celebrazioni",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Primaziale 850 anniversario torre"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "night illumination cathedral tower"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Le speciali illuminazioni artistiche per gli 850 anni della torre nell'agosto 2023.",
+          "da_frase": "Una pietra angolare posata nel",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "850 anni di storia"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "06-finale",
+      "capitolo": "L'equilibrio ritrovato",
+      "musica": "calmo",
+      "riprese": [
+        {
+          "id": "r069",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_foto",
+          "cerca": "leaning tower pisa sunset",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Leaning Tower Pisa sunset golden hour"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "pisa sunset sky"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "La torre inondata dalla luce dorata del tramonto, perfettamente bilanciata.",
+          "da_frase": "Alla fine, la torre è",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Salvezza definitiva"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r070",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Il valore finale di inclinazione sicuro e duraturo.",
+          "da_frase": "Con un'inclinazione stabilizzata a",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "3.97°"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 397.0,
+            "prefisso": "",
+            "suffisso": "°",
+            "etichetta": "pendenza stabile"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r071",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_foto",
+          "cerca": "pisa tower column capitals",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Capitelli loggia Torre di Pisa"
+            },
+            {
+              "fonte": "pixabay_video",
+              "cerca": "ancient marble sculpture details"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio dei capitelli scolpiti del campanile salvati per i secoli futuri.",
+          "da_frase": "Un'opera d'arte salvata dalla",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Dettagli romanici"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r072",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Domanda aperta della sigla di chiusura sul tavolo.",
+          "da_frase": "Quale sarà la prossima grande",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "La prossima sfida geotecnica?"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "La prossima grande sfida?"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r073",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "leaning tower twilight blue hour",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Torre di Pisa notte illuminata"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "pisa night illuminated tower"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Suggestiva inquadratura notturna con la torre illuminata e spazio per call to action finale.",
+          "da_frase": "Iscriviti al canale per non",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Iscriviti al canale"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    }
+  ]
+}
