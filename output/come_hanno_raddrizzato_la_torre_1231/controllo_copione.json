@@ -1,0 +1,39 @@
+{
+  "video": "come_hanno_raddrizzato_la_torre_1231",
+  "tentativo": 1,
+  "esito": "approvato",
+  "voti": {
+    "gancio": 8,
+    "ritmo": 9,
+    "chiarezza": 9,
+    "accuratezza": 7
+  },
+  "giudizio": "Copione ben strutturato e incalzante, con un ottimo impiego del colpo di scena su Mussolini e della spiegazione storica. Necessita solo di ripulire le lievi allucinazioni su misure e stime temporali non presenti nella ricerca.",
+  "correzioni_applicate": [
+    {
+      "dove": "01-gancio",
+      "vecchia": "Quasi cinque metri e mezzo di puro sbandamento.",
+      "nuova": "Ben cinque gradi e mezzo di inclinazione massima.",
+      "motivo": "Confusione tra gradi e metri: lo sbandamento fuori piombo massimo è di 4,47 metri, mentre 5,5 sono i gradi d'inclinazione."
+    },
+    {
+      "dove": "03-come-funziona",
+      "vecchia": "Tra il millenovecentonovantatré e la fine del duemiluno, la squadra di Jamiolkowski mette in atto un piano straordinario di stabilizzazione e consolidamento del sottosuolo, riuscendo a riportare l'inclinazione a tre virgola novantasette gradi, arretrando l'inclinazione di quasi mezzo metro in totale sicurezza.",
+      "nuova": "Tra il millenovecentonovantatré e la fine del duemiluno, la squadra di Jamiolkowski mette in atto un piano straordinario di stabilizzazione e consolidamento del sottosuolo, riuscendo a riportare l'inclinazione a tre virgola novantasette gradi.",
+      "motivo": "L'arretramento di quasi mezzo metro (40 cm) non è attestato nella ricerca ed è espressamente indicato tra i dati non verificabili nelle fonti fornite."
+    },
+    {
+      "dove": "05-italia",
+      "vecchia": "Una pietra angolare posata nel dodicesimo secolo che ha resistito a terremoti, guerre ed errori umani madornali.",
+      "nuova": "Una pietra angolare posata nel dodicesimo secolo che ha resistito a guerre ed errori umani madornali.",
+      "motivo": "La ricerca attesta i conflitti bellici pisani e i disastri d'intervento umano, ma non cita la resistenza a terremoti."
+    },
+    {
+      "dove": "06-finale",
+      "vecchia": "Con un'inclinazione stabilizzata a tre virgola novantasette gradi, gli esperti hanno garantito che il campanile rimarrà in perfetto equilibrio per almeno altri due secoli.",
+      "nuova": "Con un'inclinazione stabilizzata a tre virgola novantasette gradi, il campanile è stato finalmente assicurato ed è tornato pienamente stabile.",
+      "motivo": "La previsione temporale dei 'due secoli' di stabilità futura non compare nella ricerca fornita."
+    }
+  ],
+  "problemi_gravi": []
+}

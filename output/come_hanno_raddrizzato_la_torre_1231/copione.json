@@ -25,7 +25,7 @@
     {
       "id": "01-gancio",
       "titolo": "Il punto di non ritorno",
-      "testo": "Immagina quattordicimilaquattrocento tonnellate di marmo massiccio sospese nel vuoto. La cima della torre è sbilanciata rispetto alla base di quattro metri e mezzo. Quasi cinque metri e mezzo di puro sbandamento.\n\nNel millenovecentonovanta, dopo oltre ottocento anni di agonia lenta e inesorabile, gli ingegneri lanciano un verdetto senza appello: la Torre di Pisa sta per spezzarsi e rovinare al suolo.\n\nCome fai a fermare e raddrizzare un colosso medievale di cinquantasette metri, senza spingerlo, senza farlo crollare in mille pezzi e senza cancellare la pendenza che lo rende unico al mondo?",
+      "testo": "Immagina quattordicimilaquattrocento tonnellate di marmo massiccio sospese nel vuoto. La cima della torre è sbilanciata rispetto alla base di quattro metri e mezzo. Ben cinque gradi e mezzo di inclinazione massima.\n\nNel millenovecentonovanta, dopo oltre ottocento anni di agonia lenta e inesorabile, gli ingegneri lanciano un verdetto senza appello: la Torre di Pisa sta per spezzarsi e rovinare al suolo.\n\nCome fai a fermare e raddrizzare un colosso medievale di cinquantasette metri, senza spingerlo, senza farlo crollare in mille pezzi e senza cancellare la pendenza che lo rende unico al mondo?",
       "immagini": [
         "Ricostruzione 3D della Torre di Pisa con asse verticale ed evidenziazione grafica del fuori piombo di 4,47 metri",
         "Foto d'archivio del 1990 con i cancelli sbarrati e i cartelli di divieto d'accesso",
@@ -45,7 +45,7 @@
     {
       "id": "03-come-funziona",
       "titolo": "Un trucco durato due secoli",
-      "testo": "La prima salvezza della torre è stata, paradossalmente, la guerra. I conflitti militari di Pisa bloccano il cantiere per quasi un secolo. In quel lungo periodo di fermo, il peso accumulato fino ad allora schiaccia lentamente l'argilla molle, facendola consolidare e stabilizzare quanto basta per reggere.\n\nQuando i lavori riprendono negli anni settanta del Duecento con Giovanni di Simone, l'inclinazione è ormai un dato di fatto. Gli ingegneri medievali cercano di rimediare con un espediente visivo: costruiscono i tre nuovi piani realizzando un lato più alto dell'altro. In pratica, piegano la struttura per bilanciare il vuoto. Se guardi attentamente la sagoma della torre, noterai che non è una linea retta: è incurvata come una banana.\n\nLa torre viene completata solo nel Trecento con l'aggiunta della cella campanaria e sette campane. Ma la fisica non si lascia ingannare. La torre continua a muoversi, millimetro dopo millimetro, per secoli.\n\nNel millenovecentonovanta l'inclinazione tocca il picco record di circa cinque gradi e mezzo. La sommità è fuori asse di ben quattro metri e quarantasette centimetri. Il rischio di un cedimento catastrofico della muratura, spessa alla base quasi due metri e mezzo, è imminente. Il sette gennaio del millenovecentonovanta il monumento viene chiuso al pubblico.\n\nViene istituito un Comitato internazionale guidato da Michele Jamiolkowski. L'obiettivo sembra impossibile: non si può spingere la torre con martinetti idraulici, perché la muratura medievale si frantumerebbe. E non si deve raddrizzarla del tutto, perché perderebbe il suo fascino.\n\nNel giugno millenovecentonovantadue gli ingegneri applicano subito delle cerchiature metalliche provvisorie ad alcuni piani per rinforzare i fusti in marmo e impedire esplosioni della pietra. Tra il millenovecentonovantatré e la fine del duemiluno, la squadra di Jamiolkowski mette in atto un piano straordinario di stabilizzazione e consolidamento del sottosuolo, riuscendo a riportare l'inclinazione a tre virgola novantasette gradi, arretrando l'inclinazione di quasi mezzo metro in totale sicurezza.\n\nMa ogni volta che in passato gli uomini avevano cercato di fare gli eroi con la torre, il risultato era stato tragicomico.",
+      "testo": "La prima salvezza della torre è stata, paradossalmente, la guerra. I conflitti militari di Pisa bloccano il cantiere per quasi un secolo. In quel lungo periodo di fermo, il peso accumulato fino ad allora schiaccia lentamente l'argilla molle, facendola consolidare e stabilizzare quanto basta per reggere.\n\nQuando i lavori riprendono negli anni settanta del Duecento con Giovanni di Simone, l'inclinazione è ormai un dato di fatto. Gli ingegneri medievali cercano di rimediare con un espediente visivo: costruiscono i tre nuovi piani realizzando un lato più alto dell'altro. In pratica, piegano la struttura per bilanciare il vuoto. Se guardi attentamente la sagoma della torre, noterai che non è una linea retta: è incurvata come una banana.\n\nLa torre viene completata solo nel Trecento con l'aggiunta della cella campanaria e sette campane. Ma la fisica non si lascia ingannare. La torre continua a muoversi, millimetro dopo millimetro, per secoli.\n\nNel millenovecentonovanta l'inclinazione tocca il picco record di circa cinque gradi e mezzo. La sommità è fuori asse di ben quattro metri e quarantasette centimetri. Il rischio di un cedimento catastrofico della muratura, spessa alla base quasi due metri e mezzo, è imminente. Il sette gennaio del millenovecentonovanta il monumento viene chiuso al pubblico.\n\nViene istituito un Comitato internazionale guidato da Michele Jamiolkowski. L'obiettivo sembra impossibile: non si può spingere la torre con martinetti idraulici, perché la muratura medievale si frantumerebbe. E non si deve raddrizzarla del tutto, perché perderebbe il suo fascino.\n\nNel giugno millenovecentonovantadue gli ingegneri applicano subito delle cerchiature metalliche provvisorie ad alcuni piani per rinforzare i fusti in marmo e impedire esplosioni della pietra. Tra il millenovecentonovantatré e la fine del duemiluno, la squadra di Jamiolkowski mette in atto un piano straordinario di stabilizzazione e consolidamento del sottosuolo, riuscendo a riportare l'inclinazione a tre virgola novantasette gradi.\n\nMa ogni volta che in passato gli uomini avevano cercato di fare gli eroi con la torre, il risultato era stato tragicomico.",
       "immagini": [
         "Schema animato della torre a forma di banana che evidenzia i piani con altezza asimmetrica",
         "Modello 3D che mostra le cerchiature d'acciaio installate nel giugno 1992 attorno alle logge",
@@ -65,7 +65,7 @@
     {
       "id": "05-italia",
       "titolo": "Il custode di marmo",
-      "testo": "Oggi la torre domina gli oltre otto ettari protetti di Piazza del Duomo, dichiarata Patrimonio dell'Umanità dall'UNESCO già nel millenovecentottantasette. È gestita con rigore millimetrico dall'Opera della Primaziale Pisana.\n\nNonostante le fatiche della sua storia, questo prodigio romanico accoglie oltre cinque milioni di visitatori all'anno. Persone da ogni angolo del pianeta che salgono i quasi trecento gradini consumati dal tempo per ammirare le sette campane storiche, intonate sulle note della scala musicale, compresa la più imponente fusa nel milleseicentosessantacinque.\n\nE la salute del monumento continua a stupire: il nove agosto del duemilaventitré l'Italia ha aperto ufficialmente le celebrazioni per gli ottocentocinquanta anni dalla posa delle prime fondamenta. Una pietra angolare posata nel dodicesimo secolo che ha resistito a terremoti, guerre ed errori umani madornali.",
+      "testo": "Oggi la torre domina gli oltre otto ettari protetti di Piazza del Duomo, dichiarata Patrimonio dell'Umanità dall'UNESCO già nel millenovecentottantasette. È gestita con rigore millimetrico dall'Opera della Primaziale Pisana.\n\nNonostante le fatiche della sua storia, questo prodigio romanico accoglie oltre cinque milioni di visitatori all'anno. Persone da ogni angolo del pianeta che salgono i quasi trecento gradini consumati dal tempo per ammirare le sette campane storiche, intonate sulle note della scala musicale, compresa la più imponente fusa nel milleseicentosessantacinque.\n\nE la salute del monumento continua a stupire: il nove agosto del duemilaventitré l'Italia ha aperto ufficialmente le celebrazioni per gli ottocentocinquanta anni dalla posa delle prime fondamenta. Una pietra angolare posata nel dodicesimo secolo che ha resistito a guerre ed errori umani madornali.",
       "immagini": [
         "Splendide riprese aeree su Piazza del Duomo a Pisa e i suoi 8,87 ettari di superficie protetta",
         "Dettaglio dei gradini medievali all'interno della scala a chiocciola e della cella campanaria con le sette campane",
@@ -75,7 +75,7 @@
     {
       "id": "06-finale",
       "titolo": "Tre virgola novantasette",
-      "testo": "Alla fine, la torre è stata messa in salvo togliendo tensione, non aggiungendo cemento. Con un'inclinazione stabilizzata a tre virgola novantasette gradi, gli esperti hanno garantito che il campanile rimarrà in perfetto equilibrio per almeno altri due secoli.\n\nUn'opera d'arte salvata dalla precisione scientifica di fronte all'abisso del crollo.\n\nQuale sarà la prossima grande sfida dell'ingegneria che rischia di piegarsi sotto il peso della terra? Iscriviti al canale per non perdere il prossimo mistero.",
+      "testo": "Alla fine, la torre è stata messa in salvo togliendo tensione, non aggiungendo cemento. Con un'inclinazione stabilizzata a tre virgola novantasette gradi, il campanile è stato finalmente assicurato ed è tornato pienamente stabile.\n\nUn'opera d'arte salvata dalla precisione scientifica di fronte all'abisso del crollo.\n\nQuale sarà la prossima grande sfida dell'ingegneria che rischia di piegarsi sotto il peso della terra? Iscriviti al canale per non perdere il prossimo mistero.",
       "immagini": [
         "Infografica conclusiva con il numero 3,97° evidenziato in grande a schermo",
         "Timelapse suggestivo del tramonto su Piazza dei Miracoli con la torre che si staglia contro il cielo",
@@ -195,9 +195,9 @@
     }
   ],
   "descrizione": "Quattordicimila tonnellate di marmo su appena tre metri di fondamenta: come ha fatto la Torre di Pisa a non crollare per oltre otto secoli? Dalle disastrose iniezioni di cemento volute da Mussolini nel 1934 fino alla complessa operazione del comitato internazionale negli anni novanta, scopriamo la vera battaglia ingegneristica per salvare il campanile più famoso del mondo.",
-  "parole": 1039,
-  "minuti": 8.3,
-  "caratteri": 7061,
+  "parole": 1024,
+  "minuti": 8.2,
+  "caratteri": 6955,
   "video": "come_hanno_raddrizzato_la_torre_1231",
   "fonti": [
     {
@@ -244,5 +244,15 @@
     }
   ],
   "controlli": [],
-  "approvato": false
+  "approvato": true,
+  "controllo_qualita": {
+    "esito": "approvato",
+    "voti": {
+      "gancio": 8,
+      "ritmo": 9,
+      "chiarezza": 9,
+      "accuratezza": 7
+    },
+    "correzioni_applicate": 4
+  }
 }
