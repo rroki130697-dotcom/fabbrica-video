@@ -1,7 +1,7 @@
 | Tempo | Voce | Protagonista sullo schermo | Testo a video |
 |---|---|---|---|
 | 0:00.0 | Immagina quattordicimilaquattrocento tonnellate di marmo massiccio sospese nel vuoto. | foto: 000.jpg | Torre di Pisa |
-| 0:05.7 | La cima della torre è sbilanciata rispetto alla base | numero che conta | 45.0 m fuori piombo |
+| 0:05.7 | La cima della torre è sbilanciata rispetto alla base | numero che conta | 4.5 m fuori piombo |
 | 0:09.9 | Ben cinque gradi e mezzo di inclinazione massima. | foto: 002.jpg (colpo a 11.4s) | Inclinazione 5.5° |
 | 0:13.9 | Nel millenovecentonovanta, dopo oltre ottocento anni di agonia lenta | mappa + anno | 1990 |
 | 0:18.5 | gli ingegneri lanciano un verdetto senza appello: la Torre | foto: 004.jpg | Cantiere 1990 |
@@ -25,7 +25,7 @@
 | 2:45.0 | La torre viene completata solo nel Trecento con l'aggiunta | foto: 026.jpg (colpo a 167.7s) | Cella campanaria |
 | 2:52.9 | La torre continua a muoversi, millimetro dopo millimetro, per | foto: 027.jpg | Monitoraggio |
 | 2:57.9 | Nel millenovecentonovanta l'inclinazione tocca il picco record di circa | mappa + anno | 1990 |
-| 3:03.4 | La sommità è fuori asse di ben quattro metri | numero che conta (colpo a 184.0s) | 447.0 metri fuori asse sommità |
+| 3:03.4 | La sommità è fuori asse di ben quattro metri | numero che conta (colpo a 184.0s) | 4.47 metri fuori asse sommità |
 | 3:07.6 | Il rischio di un cedimento catastrofico della muratura, spessa Il sette gennaio del millenovecentonovanta il monumento viene chiuso Viene istituito un Comitato internazionale guidato da Michele Jamiolkowski. | foto: 030.jpg (colpo a 189.4s) | Muratura in tensione |
 | 3:23.8 | L'obiettivo sembra impossibile: non si può spingere la torre | documento: Rischio Frantumazione Muraria (colpo a 209.3s) | Non si può spingere la torre con martinetti idraulici perché la muratura medievale si frantumerebbe. |
 | 3:36.0 | Nel giugno millenovecentonovantadue gli ingegneri applicano subito delle cerchiature | foto: 034.jpg (colpo a 220.3s) | Cerchiature 1992 |
@@ -34,7 +34,7 @@
 | 3:50.9 | la squadra di Jamiolkowski mette in atto un piano e consolidamento del sottosuolo, riuscendo a riportare l'inclinazione a | foto: 037.jpg | Contrappesi di piombo |
 | 3:56.9 | alla fine del duemiluno | mappa + anno | 2001 |
 | 3:58.4 | a riportare l'inclinazione a tre virgola novantasette gradi. | grafico |  |
-| 3:59.9 | tre virgola novantasette gradi. | numero che conta | 397.0° inclinazione finale |
+| 3:59.9 | tre virgola novantasette gradi. | numero che conta | 3.97° inclinazione finale |
 | 4:01.9 | Ma ogni volta che in passato gli uomini avevano Prima del trionfo degli anni novanta, la storia dei | foto: 042.jpg | I vecchi restauri |
 | 4:16.1 | Nell'Ottocento, l'architetto Alessandro Gherardesca decide di liberare la base | foto: 044.jpg (colpo a 257.8s) | Alessandro Gherardesca |
 | 4:23.3 | Per farlo, aziona delle pompe per aspirare grandi quantità | foto: 045.jpg (colpo a 264.5s) | Pompe idrauliche |
@@ -56,7 +56,7 @@
 | 6:05.5 | compresa la più imponente fusa nel milleseicentosessantacinque. nel milleseicentosessantacinque. | mappa + anno | 1665 |
 | 6:09.5 | E la salute del monumento continua a stupire: il Una pietra angolare posata nel dodicesimo secolo che ha | mappa + anno | 2023 |
 | 6:25.3 | Alla fine, la torre è stata messa in salvo | foto: 068.jpg | Salvezza definitiva |
-| 6:31.3 | Con un'inclinazione stabilizzata a tre virgola novantasette gradi, il | numero che conta (colpo a 392.3s) | 397.0° pendenza stabile |
+| 6:31.3 | Con un'inclinazione stabilizzata a tre virgola novantasette gradi, il | numero che conta (colpo a 392.3s) | 3.97° pendenza stabile |
 | 6:40.4 | Un'opera d'arte salvata dalla precisione scientifica di fronte all'abisso | foto: 070.jpg | Dettagli romanici |
 | 6:45.3 | Quale sarà la prossima grande sfida dell'ingegneria che rischia | frase a schermo | La prossima grande sfida? |
 | 6:51.0 | Iscriviti al canale per non perdere il prossimo mistero. | foto: 072.jpg (colpo a 411.0s) | Iscriviti al canale |
