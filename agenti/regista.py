@@ -74,6 +74,18 @@ Aggiungi in cima al JSON "luogo":{"nome":"...","lon":0,"lat":0} = il luogo princ
 TIPI_MOTION = ("foto", "anno", "collegamenti", "numero", "documento", "frase", "grafico")
 
 
+
+def numero_valore(v):
+    """4.5 resta 4.5 (prima diventava 45); "270.000.000" -> 270000000; "4,47" -> 4.47."""
+    if isinstance(v, bool):
+        raise ValueError("non e' un numero")
+    if isinstance(v, (int, float)):
+        return float(v)
+    t = str(v).strip().replace(" ", "")
+    if re.fullmatch(r"-?\d{1,3}(\.\d{3})+(,\d+)?", t):  # punti delle migliaia all'italiana
+        t = t.replace(".", "")
+    return float(t.replace(",", "."))
+
 def stile_motion():
     return leggi_json("config/canale.json").get("stile_video", "motion") == "motion"
 
@@ -168,7 +180,7 @@ def normalizza(regia, copione, video):
                     mo["citta"] = citta
             if mo["tipo"] == "numero":
                 try:
-                    mo["valore"] = float(str(mo.get("valore")).replace(".", "").replace(",", "."))
+                    mo["valore"] = numero_valore(mo.get("valore"))
                 except ValueError:
                     mo = {"tipo": "frase", "testo": mo.get("etichetta") or ""}
                 if mo.get("tipo") == "numero" and mo.get("valore") == 0:
