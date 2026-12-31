@@ -1,0 +1,1287 @@
+[
+ {
+  "id": "r001",
+  "scena": "01-gancio",
+  "descrizione": "Ripresa dal basso verso l'alto dello strapiombo imponente della Torre pendente.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g300a51a3910b08684e80041e499768085c22e0f5c20e038f763034f48a57e18323c01e6ffe14faa92d53c38090728fdffbed415c930bb1e4811ad306561da1dc_1280.jpg",
+  "larghezza": 2496,
+  "altezza": 1664,
+  "autore": "Pexels",
+  "pagina": "https://pixabay.com/photos/arches-leaning-tower-of-pisa-1851520/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r001.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.loc.gov/item/00650286/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://www.flickr.com/photos/87690240@N03/27016296423",
+    "autore": "Giuseppe Milo (www.pixael.com)",
+    "licenza": "CC BY 2.0"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/arches-leaning-tower-of-pisa-1851520/",
+    "autore": "Pexels",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r002",
+  "scena": "01-gancio",
+  "descrizione": "Misurazione grafica dello sbilanciamento della cima rispetto al basamento.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r003",
+  "scena": "01-gancio",
+  "descrizione": "Particolare ravvicinato delle colonne e della curvatura marmorea della loggia.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g7f5559c98c1104c845601e2de6ca24772f6fca57db27facc0eadcb5e02b305fc9b8f8f3ac7583b805230058c2809518a16a1464037fa57703040033a28027b4c_1280.jpg",
+  "larghezza": 1920,
+  "altezza": 1440,
+  "autore": "PublicDomainPictures",
+  "pagina": "https://pixabay.com/photos/pillar-architecture-column-design-315380/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r003.jpg",
+  "alternative": [
+   {
+    "pagina": "https://wellcomecollection.org/works/qqcq3pxq",
+    "autore": "Wellcome Collection",
+    "licenza": "Attribution 4.0 International (CC BY 4.0)"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/286",
+    "autore": "Ancient Roman",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/pillar-architecture-column-design-315380/",
+    "autore": "PublicDomainPictures",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r004",
+  "scena": "01-gancio",
+  "descrizione": "Anno di chiusura e di allarme rosso sul tavolo cartografico di Pisa.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r005",
+  "scena": "01-gancio",
+  "descrizione": "Fotografia d'epoca del 1990 con i cancelli sbarrati e i cartelli di divieto d'accesso per pericolo.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g2db6599f362bee9872f8230596d547e17a0836757dbc43557f62243a74fd4c0b3b3ee86ee9f20c0bf82f47d2dbd7afa0_1280.jpg",
+  "larghezza": 3072,
+  "altezza": 2048,
+  "autore": "stux",
+  "pagina": "https://pixabay.com/photos/pisa-dom-italy-architecture-66344/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r005.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/27150",
+    "autore": "Isaia da Pisa",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/pisa-leaning-tower-of-pisa-tower-1998120/",
+    "autore": "Walkerssk",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.flickr.com/photos/21186555@N07/29409772904",
+    "autore": "Ray in Manila",
+    "licenza": "CC BY 2.0"
+   }
+  ]
+ },
+ {
+  "id": "r006",
+  "scena": "01-gancio",
+  "descrizione": "Domanda secca della sfida ingegneristica proiettata al centro del tavolo.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r007",
+  "scena": "02-luogo-comune",
+  "descrizione": "Antica incisione ottocentesca che ritrae la Torre e il Duomo in una visione idilliaca.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r008",
+  "scena": "02-luogo-comune",
+  "descrizione": "Disegno architettonico medievale pergamena con proporzioni classiche.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://lib.is/IE2395700/stream?quality=LOW",
+  "larghezza": null,
+  "altezza": null,
+  "autore": "Villard de Honnecourt",
+  "titolo": "Villard de Honnecourt. Schetsboek Gotisch koor (Fol. 15r.)",
+  "pagina": "https://www.europeana.eu/item/2024903/photography_ProvidedCHO_KU_Leuven_9991237380101488?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+  "licenza": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "fonte": "Europeana (Catholic University of Leuven)",
+  "file": "r008.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/208200",
+    "autore": "Gustave Caillebotte",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Vue_de_Villard_en_juin_2013.JPG",
+    "autore": "CORLIN",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://www.europeana.eu/item/2024903/photography_ProvidedCHO_KU_Leuven_9991237380101488?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "autore": "Villard de Honnecourt",
+    "licenza": "http://creativecommons.org/publicdomain/mark/1.0/"
+   }
+  ]
+ },
+ {
+  "id": "r009",
+  "scena": "02-luogo-comune",
+  "descrizione": "Scritta fulminea sul tavolo che demolisce il mito.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r010",
+  "scena": "02-luogo-comune",
+  "descrizione": "La data d'inizio dell'eredità di Berta di Bernardo sulla mappa toscana.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r011",
+  "scena": "02-luogo-comune",
+  "descrizione": "Monete d'argento medievali a testimoniare il lascito di sessanta soldi.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Silver_denaro_of_Henry_III-V%2C_Lucca_republic%2C_1039%E2%80%931125._1987.41.112_%28Obverse_and_reverse%29.jpg/1920px-Silver_denaro_of_Henry_III-V%2C_Lucca_republic%2C_1039%E2%80%931125._1987.41.112_%28Obverse_and_reverse%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 5897,
+  "altezza": 2872,
+  "autore": "American Numismatic Society",
+  "titolo": "Silver denaro of Henry III-V, Lucca republic, 1039–1125. 1987.41.112 (Obverse and reverse).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Silver_denaro_of_Henry_III-V,_Lucca_republic,_1039%E2%80%931125._1987.41.112_(Obverse_and_reverse).jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r011.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/w/index.php?curid=55220190",
+    "autore": "Surrey County Council, John Naylor, 2014-06-05 16:51:00",
+    "licenza": "CC BY-SA 2.0"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/rpg-coins-larp-coins-token-coins-1146135/",
+    "autore": "fantasycoins",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/43784",
+    "autore": "Narcissa Thorne",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r012",
+  "scena": "02-luogo-comune",
+  "descrizione": "Anno ufficiale di posa della prima pietra.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r013",
+  "scena": "02-luogo-comune",
+  "descrizione": "Profondità ridicola delle fondamenta mostrata sul piano.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r014",
+  "scena": "02-luogo-comune",
+  "descrizione": "Dettaglio materico di argilla umida e fango instabile intriso d'acqua.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Red-clay-sticky-plastic-when-wet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 1229,
+  "altezza": 768,
+  "autore": "Cmoffroad",
+  "titolo": "Red-clay-sticky-plastic-when-wet.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Red-clay-sticky-plastic-when-wet.jpg",
+  "licenza": "CC0",
+  "fonte": "Wikimedia Commons",
+  "file": "r014.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.loc.gov/item/08012818/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Red-clay-sticky-plastic-when-wet.jpg",
+    "autore": "Cmoffroad",
+    "licenza": "CC0"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/construction-site-clay-3282062/",
+    "autore": "SatyaPrem",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r015",
+  "scena": "02-luogo-comune",
+  "descrizione": "L'anno del primo cedimento strutturale.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r016",
+  "scena": "02-luogo-comune",
+  "descrizione": "Foto storica dei primi tre ordini della torre che evidenzia lo sprofondamento a sud.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://farm4.staticflickr.com/3720/11009142495_02eedf1134_o.jpg",
+  "larghezza": null,
+  "altezza": null,
+  "autore": "Europeana",
+  "titolo": "Cathedral Square from \"Twenty Four Select Views in Italy: engraved by and under the direction of W. B. Cooke. With descriptions to each view [by T. L. Donaldson], etc\".",
+  "pagina": "https://www.europeana.eu/item/2059209/3720_11009142495_02eedf1134_o_jpg?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+  "licenza": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "fonte": "Europeana (The British Library)",
+  "file": "r016.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/pisa-leaning-tower-of-pisa-tower-1998120/",
+    "autore": "Walkerssk",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/19336",
+    "autore": "Cecco del Caravaggio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Torre_Pedente,_Piazza_del_Duomo,_Pisa,_Tuscany,_Italy_-_panoramio.jpg",
+    "autore": "trolvag",
+    "licenza": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "r017",
+  "scena": "02-luogo-comune",
+  "descrizione": "Matrice in bronzo dell'epigrafe sepolta di Bonanno Pisano rinvenuta alla base.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r018",
+  "scena": "02-luogo-comune",
+  "descrizione": "Miniatura medievale raffigurante un cantiere edile interrotto bruscamente.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Dagobert_visitant_le_chantier_de_la_construction_de_Saint-Denis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 1536,
+  "altezza": 1650,
+  "autore": "Robinet Testard",
+  "titolo": "Dagobert visitant le chantier de la construction de Saint-Denis.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dagobert_visitant_le_chantier_de_la_construction_de_Saint-Denis.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r018.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.loc.gov/item/09024461/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Kamal-ud-din_Bihzad_-_Construction_of_the_fort_of_Kharnaq.jpg",
+    "autore": "Kamāl ud-Dīn Behzād",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/10927",
+    "autore": "Martino di Bartolomeo di Biagio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r019",
+  "scena": "02-luogo-comune",
+  "descrizione": "Il grande interrogativo sulla mancata catastrofe immediata.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r020",
+  "scena": "02-luogo-comune",
+  "descrizione": "Aerea su Campo dei Miracoli per mostrare l'isolamento del campanile.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Piazza_dei_miracoli_-_aerial_panorama.jpg/1920px-Piazza_dei_miracoli_-_aerial_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 9363,
+  "altezza": 5267,
+  "autore": "Guglielmo Giambartolomei",
+  "titolo": "Piazza dei miracoli - aerial panorama.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Piazza_dei_miracoli_-_aerial_panorama.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r020.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/27150",
+    "autore": "Isaia da Pisa",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/pisa-leaning-tower-of-pisa-tower-1998120/",
+    "autore": "Walkerssk",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Piazza_dei_Miracoli_-_Aerial_picture_3.jpg",
+    "autore": "Guglielmo Giambartolomei",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "r021",
+  "scena": "03-come-funziona",
+  "descrizione": "Dipinto storico di battaglie medievali pisane che bloccarono le risorse cittadine.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Lodovico_Pogliaghi_-_The_naval_battle_of_Meloria_between_Genoa_and_Pisa%2C_1284.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 1689,
+  "altezza": 1197,
+  "autore": "Lodovico Pogliaghi",
+  "titolo": "Lodovico Pogliaghi - The naval battle of Meloria between Genoa and Pisa, 1284.png",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lodovico_Pogliaghi_-_The_naval_battle_of_Meloria_between_Genoa_and_Pisa,_1284.png",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r021.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Lodovico_Pogliaghi_-_The_naval_battle_of_Meloria_between_Genoa_and_Pisa,_1284.png",
+    "autore": "Lodovico Pogliaghi",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/43784",
+    "autore": "Narcissa Thorne",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/10927",
+    "autore": "Martino di Bartolomeo di Biagio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r022",
+  "scena": "03-come-funziona",
+  "descrizione": "I collegamenti territoriali dei conflitti tra la Repubblica di Pisa e Genova.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r023",
+  "scena": "03-come-funziona",
+  "descrizione": "Strato di suolo argilloso pressato e compattato dal peso continuo.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2021/09/26/89771-615423177_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 25,
+  "autore": "Amirirani",
+  "pagina": "https://pixabay.com/videos/id-89771/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r023.mp4",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/96775",
+    "autore": "Hilaire Germain Edgar Degas",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://clevelandart.org/art/1976.2",
+    "autore": "Caravaggio (Italian, 1571–1610)",
+    "licenza": "CC0 (Cleveland Museum of Art)"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-190466/",
+    "autore": "MAURICIO_BR",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r024",
+  "scena": "03-come-funziona",
+  "descrizione": "Le arcate del Camposanto progettato da Giovanni di Simone, artefice della ripresa dei lavori.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r025",
+  "scena": "03-come-funziona",
+  "descrizione": "Documento che descrive il trucco visivo dei piani asimmetrici.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r026",
+  "scena": "03-come-funziona",
+  "descrizione": "Vista telescopica del profilo che mostra l'incurvatura a banana dei piani intermedi.",
+  "fonte_richiesta": "pixabay_foto",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r027",
+  "scena": "03-come-funziona",
+  "descrizione": "La cella campanaria con le storiche campane in bronzo completata nel Trecento.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Bell_in_the_belfry_of_the_Leaning_Tower_of_Pisa%2C_Italy%2C_April_2026.jpg/1920px-Bell_in_the_belfry_of_the_Leaning_Tower_of_Pisa%2C_Italy%2C_April_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 5712,
+  "altezza": 4284,
+  "autore": "Mathieu Chollet",
+  "titolo": "Bell in the belfry of the Leaning Tower of Pisa, Italy, April 2026.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bell_in_the_belfry_of_the_Leaning_Tower_of_Pisa,_Italy,_April_2026.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r027.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/27150",
+    "autore": "Isaia da Pisa",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/eiffel-tower-pisa-tower-2906526/",
+    "autore": "ClickerHappy",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bell_in_the_belfry_of_the_Leaning_Tower_of_Pisa,_Italy,_April_2026.jpg",
+    "autore": "Mathieu Chollet",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "r028",
+  "scena": "03-come-funziona",
+  "descrizione": "Strumenti di misurazione millimetrica e filo a piombo per il monitoraggio della pendenza.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Clinometer_commonly_used_by_foresters.JPG/1920px-Clinometer_commonly_used_by_foresters.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 3264,
+  "altezza": 2448,
+  "autore": "Btomli2 (talk).\n\nOriginal uploader was Btomli2 at en.wikipedia",
+  "titolo": "Clinometer commonly used by foresters.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Clinometer_commonly_used_by_foresters.JPG",
+  "licenza": "CC BY-SA 3.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r028.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Clinometer_on_smartphone.jpg",
+    "autore": "Rufiyaa",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/58493",
+    "autore": "James McNeill Whistler",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Clinometerlow.jpg",
+    "autore": "Kamal Chid",
+    "licenza": "Public domain"
+   }
+  ]
+ },
+ {
+  "id": "r029",
+  "scena": "03-come-funziona",
+  "descrizione": "L'anno dell'emergenza massima nel 1990.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r030",
+  "scena": "03-come-funziona",
+  "descrizione": "Numero esatto dello spostamento della sommità fuori asse.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r031",
+  "scena": "03-come-funziona",
+  "descrizione": "Fessurazioni e micro-fratture nei blocchi marmorei alla base della torre.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Wall_painting_-_imitation_of_masonry_in_coloured_marble_-_Brescia_%28Capitolium%29_-_Brescia_MSG.jpg/1920px-Wall_painting_-_imitation_of_masonry_in_coloured_marble_-_Brescia_%28Capitolium%29_-_Brescia_MSG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 5089,
+  "altezza": 3265,
+  "autore": "ArchaiOptix",
+  "titolo": "Wall painting - imitation of masonry in coloured marble - Brescia (Capitolium) - Brescia MSG.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Wall_painting_-_imitation_of_masonry_in_coloured_marble_-_Brescia_(Capitolium)_-_Brescia_MSG.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r031.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Duomo_vecchio_e_duomo_nuovo_notturna_Brescia.jpg",
+    "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/49038010/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/19336",
+    "autore": "Cecco del Caravaggio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r032",
+  "scena": "03-come-funziona",
+  "descrizione": "Il cancello di ferro chiuso e lucchettato nel gennaio 1990.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r033",
+  "scena": "03-come-funziona",
+  "descrizione": "Il professor Michele Jamiolkowski a capo del comitato internazionale di salvaguardia.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r034",
+  "scena": "03-come-funziona",
+  "descrizione": "Documento che definisce il divieto di spinta meccanica sui conci di marmo.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r035",
+  "scena": "03-come-funziona",
+  "descrizione": "Cavi e cerchiature d'acciaio post-tese applicate al primo e secondo ordine nel 1992.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/The_Leaning_Tower_of_Pisa_SB.jpeg/1920px-The_Leaning_Tower_of_Pisa_SB.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 2544,
+  "altezza": 3875,
+  "autore": "Saffron Blaze",
+  "titolo": "The Leaning Tower of Pisa SB.jpeg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Leaning_Tower_of_Pisa_SB.jpeg",
+  "licenza": "CC BY-SA 3.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r035.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/pisa-leaning-tower-of-pisa-tower-1998120/",
+    "autore": "Walkerssk",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.europeana.eu/item/2058401/_providedCHO_aac11321_9fba_63b7_9c87_9f46280b7ea3?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "autore": "#agent_eb78d746-1e2b-4a1d-318a-5f35bdc8474f",
+    "licenza": "http://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/19336",
+    "autore": "Cecco del Caravaggio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r036",
+  "scena": "03-come-funziona",
+  "descrizione": "Dettaglio dei morsetti e tiranti d'acciaio di consolidamento.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Cape_Town_%28ZA%29%2C_Table_Mountain%2C_Seilbahn%2C_Bergstation_--_2024_--_2753.jpg/1920px-Cape_Town_%28ZA%29%2C_Table_Mountain%2C_Seilbahn%2C_Bergstation_--_2024_--_2753.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 4386,
+  "altezza": 6579,
+  "autore": "Dietmar Rabich",
+  "titolo": "Cape Town (ZA), Table Mountain, Seilbahn, Bergstation -- 2024 -- 2753.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cape_Town_(ZA),_Table_Mountain,_Seilbahn,_Bergstation_--_2024_--_2753.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r036.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Stahlseil_--_2020_--_7701.jpg",
+    "autore": "Dietmar Rabich",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/118551",
+    "autore": "Jörg T. Sorg, the Younger",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/co0922/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   }
+  ]
+ },
+ {
+  "id": "r037",
+  "scena": "03-come-funziona",
+  "descrizione": "Anno di avvio della fase di sottoescavazione geotecnica.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r038",
+  "scena": "03-come-funziona",
+  "descrizione": "I massicci lingotti di piombo posizionati sul lato nord per controbilanciare il carico.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pisa_schiefer_turm_gewichte_1998_01.jpg/1920px-Pisa_schiefer_turm_gewichte_1998_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 3379,
+  "altezza": 2223,
+  "autore": "Rolf Gebhardt",
+  "titolo": "Pisa schiefer turm gewichte 1998 01.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pisa_schiefer_turm_gewichte_1998_01.jpg",
+  "licenza": "CC BY-SA 3.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r038.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Post_Medieval_cast_lead_alloy_stamped_trade_weight_(FindID_548090).jpg",
+    "autore": "The Portable Antiquities Scheme, Alex Whitlock, 2013-03-05 09:08:49",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/65795",
+    "autore": "Art Institute of Chicago",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pisa_schiefer_turm_gewichte_1998_01.jpg",
+    "autore": "Rolf Gebhardt",
+    "licenza": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "r039",
+  "scena": "03-come-funziona",
+  "descrizione": "Tubi e trivelle di sottoescavazione per rimuovere millimetricamente il terreno a nord.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r040",
+  "scena": "03-come-funziona",
+  "descrizione": "Anno di conclusione dei lavori e riapertura.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r041",
+  "scena": "03-come-funziona",
+  "descrizione": "Il grafico dell'inclinazione che scende fino al valore finale stabilizzato.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r042",
+  "scena": "03-come-funziona",
+  "descrizione": "Il valore finale di 3.97 gradi stabilito dal comitato scientifico.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r043",
+  "scena": "03-come-funziona",
+  "descrizione": "Foto d'epoca dei tentativi e ponteggi ottocenteschi.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b09000/1b09300/1b09309v.jpg",
+  "larghezza": null,
+  "altezza": null,
+  "autore": "Library of Congress",
+  "titolo": "Pisa. Piazza del Duomo coi principali Monumenti",
+  "pagina": "https://www.loc.gov/item/2025712099/",
+  "licenza": "Library of Congress - no known restrictions",
+  "fonte": "Library of Congress",
+  "file": "r043.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.loc.gov/item/2025712082/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/27150",
+    "autore": "Isaia da Pisa",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://www.europeana.eu/item/90402/RP_P_1906_3766?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "autore": "Europeana",
+    "licenza": "http://creativecommons.org/publicdomain/mark/1.0/"
+   }
+  ]
+ },
+ {
+  "id": "r044",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Il fossato del 'catino' scavato intorno al basamento nell'Ottocento dall'architetto Gherardesca.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r045",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Ritratto d'epoca di Alessandro Gherardesca, autore dello scavo disastroso.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Monumento_funebre_dell%27architetto_Alessandro_Della_Gheradesca_%28m._1852%29_di_Emilio_Santarelli.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 1584,
+  "altezza": 3012,
+  "autore": "sailko",
+  "titolo": "Monumento funebre dell'architetto Alessandro Della Gheradesca (m. 1852) di Emilio Santarelli.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Monumento_funebre_dell%27architetto_Alessandro_Della_Gheradesca_(m._1852)_di_Emilio_Santarelli.JPG",
+  "licenza": "CC BY-SA 3.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r045.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/44741",
+    "autore": "Alessandro Vittoria",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Monumento_funebre_dell%27architetto_Alessandro_Della_Gheradesca_(m._1852)_di_Emilio_Santarelli.JPG",
+    "autore": "sailko",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/24684",
+    "autore": "Alessandro Allori",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r046",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Pompaggio d'acqua sotterranea con fango e terra che collassa.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Water_pump_in_Pwllheli_attempting_to_clear_the_tangle_in_the_town%27s_sewerage_drains_%281495941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 1673,
+  "altezza": 1250,
+  "autore": "Geoff Charles",
+  "titolo": "Water pump in Pwllheli attempting to clear the tangle in the town's sewerage drains (1495941).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Water_pump_in_Pwllheli_attempting_to_clear_the_tangle_in_the_town%27s_sewerage_drains_(1495941).jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r046.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Water-filled_drain,_south_of_the_pump_house_-_geograph.org.uk_-_3639585.jpg",
+    "autore": "Christine Johnstone",
+    "licenza": "CC BY-SA 2.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/16568",
+    "autore": "Claude Monet",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/afc2001001.24477/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   }
+  ]
+ },
+ {
+  "id": "r047",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Documento esplicativo sul fenomeno della subsidenza causata dal prosciugamento.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r048",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "La data del colpo di scena fascista sul tavolo.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r049",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Fotografia d'epoca di Mussolini nel 1934.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lausanne%2C_20-11-22%2C_h%C3%B4tel_Beau-Rivage%2C_Mussolini_%28au_centre%2C_avec_lord_Curzon_%C3%A0_g._et_Poincar%C3%A9_%C3%A0_d.%29_-_btv1b530945900.jpg/1920px-Lausanne%2C_20-11-22%2C_h%C3%B4tel_Beau-Rivage%2C_Mussolini_%28au_centre%2C_avec_lord_Curzon_%C3%A0_g._et_Poincar%C3%A9_%C3%A0_d.%29_-_btv1b530945900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 8457,
+  "altezza": 6090,
+  "autore": "Agence Rol",
+  "titolo": "Lausanne, 20-11-22, hôtel Beau-Rivage, Mussolini (au centre, avec lord Curzon à g. et Poincaré à d.) - btv1b530945900.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lausanne,_20-11-22,_h%C3%B4tel_Beau-Rivage,_Mussolini_(au_centre,_avec_lord_Curzon_%C3%A0_g._et_Poincar%C3%A9_%C3%A0_d.)_-_btv1b530945900.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r049.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.loc.gov/item/97507768/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Lausanne,_20-11-22_(de_g._%C3%A0_d.,_au_premier_plan)_Curzon,_Mussolini,_Poincar%C3%A9_-_btv1b53094591f.jpg",
+    "autore": "Agence Rol. Agence photographique (commanditaire)",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/81525",
+    "autore": "Albert Besnard",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r050",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "La dichiarazione sprezzante del dittatore.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r051",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Operai e macchinari di perforazione alla base della torre nel cantiere del 1934.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r052",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Colata di cemento liquido ad alta pressione.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g28fe28985d0cfd7e3f5ead3a0c68547939f361eb63bbd772c83bd98edd0738df556492929e5cb98c1dda779e2e0282f18967ca5add8e88954a2141af1942e9bd_1280.jpg",
+  "larghezza": 6016,
+  "altezza": 4016,
+  "autore": "agshotcreteservices",
+  "pagina": "https://pixabay.com/photos/construction-concrete-filling-6378558/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r052.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/66296",
+    "autore": "Alfred Stieglitz",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/afc1991023_ccc_013/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/construction-concrete-filling-6378558/",
+    "autore": "agshotcreteservices",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r053",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Documento che registra la catastrofica operazione di consolidamento forzato.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r054",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Oscillazione incontrollata di un filo a piombo e di strumenti sismografici.",
+  "fonte_richiesta": "pixabay_foto",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r055",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Cartolina d'epoca fascista della piazza dopo il fallimentare intervento.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b09000/1b09200/1b09292v.jpg",
+  "larghezza": null,
+  "altezza": null,
+  "autore": "Library of Congress",
+  "titolo": "Pisa. Panorama della Piazza del Duomo",
+  "pagina": "https://www.loc.gov/item/2025712082/",
+  "licenza": "Library of Congress - no known restrictions",
+  "fonte": "Library of Congress",
+  "file": "r055.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.loc.gov/item/2025712082/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/pisa-leaning-tower-of-pisa-tower-1998120/",
+    "autore": "Walkerssk",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.europeana.eu/item/90402/RP_P_1906_3766?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "autore": "Europeana",
+    "licenza": "http://creativecommons.org/publicdomain/mark/1.0/"
+   }
+  ]
+ },
+ {
+  "id": "r056",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "La rotta di fuga politica tra Roma e Pisa per nascondere il fiasco.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r057",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Prime pagine dei quotidiani dell'epoca che glissavano sull'insuccesso dell'operazione.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r058",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Numero di anni che separano l'errore fascista dalla definitiva soluzione moderna.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r059",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Inquadratura della Torre solitaria sotto un cielo plumbeo e carico di tensione.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/gf2819b463819d90e93a6ba075aeac97008802fd7d05e35617bc4595b44c5d99ac222532d73b7d7cfd1eef17c8bfc6931abe59f60ae68815513f1c8165ce11322_1280.jpg",
+  "larghezza": 3000,
+  "altezza": 1687,
+  "autore": "riccardolucchi_photo",
+  "pagina": "https://pixabay.com/photos/pisa-torre-architecture-duomo-3441834/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r059.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-114507/",
+    "autore": "AttilaPergel",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/pisa-torre-architecture-duomo-3441834/",
+    "autore": "riccardolucchi_photo",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/06008871/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   }
+  ]
+ },
+ {
+  "id": "r060",
+  "scena": "05-italia",
+  "descrizione": "Stupenda ripresa aerea dei prati verdi e del complesso monumentale di Piazza del Duomo.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Piazza_dei_Miracoli%2C_Tramonto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 1920,
+  "altezza": 3412,
+  "autore": "Koukoo 1991",
+  "titolo": "Piazza dei Miracoli, Tramonto.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Piazza_dei_Miracoli,_Tramonto.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r060.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aerial-perspective-of-the-piazza-del-duomo-created-from-laser-scan-data.jpg",
+    "autore": "CyArk, http://archive.cyark.org",
+    "licenza": "CC BY-SA 3.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/19336",
+    "autore": "Cecco del Caravaggio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/pisa-italy-leaning-tower-europe-1066678/",
+    "autore": "Michelle-Maria",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r061",
+  "scena": "05-italia",
+  "descrizione": "L'anno del riconoscimento UNESCO.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r062",
+  "scena": "05-italia",
+  "descrizione": "Stemma e sede monumentale dell'Opera della Primaziale Pisana.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Pisa%2C_Palazzo_della_Opera_della_Primaziale_Pisana%2C_stemma_medici.jpg/1920px-Pisa%2C_Palazzo_della_Opera_della_Primaziale_Pisana%2C_stemma_medici.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 3066,
+  "altezza": 4032,
+  "autore": "Francesco Bini",
+  "titolo": "Pisa, Palazzo della Opera della Primaziale Pisana, stemma medici.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pisa,_Palazzo_della_Opera_della_Primaziale_Pisana,_stemma_medici.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r062.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pisa,_Palazzo_della_Opera_della_Primaziale_Pisana,_stemma_medici.jpg",
+    "autore": "Francesco Bini",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/20705",
+    "autore": "Stefano della Bella",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Stemma_Opera.JPG",
+    "autore": "Lonewolf76",
+    "licenza": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "r063",
+  "scena": "05-italia",
+  "descrizione": "Il flusso oceanico di visitatori annui.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r064",
+  "scena": "05-italia",
+  "descrizione": "I gradini di marmo lucidi e consumati dal passaggio di milioni di pellegrini e turisti.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g8ca745160d3e7cbb03b99e0e370ceaf07b8a266c39dcd2e9c53a6de8c8f488e8a7ab8ce52f2119c57b61419c821050063bcd0c05c33b00fbd8f2d27787646470_1280.jpg",
+  "larghezza": 4352,
+  "altezza": 2448,
+  "autore": "Pexels",
+  "pagina": "https://pixabay.com/photos/stairs-architecture-indoors-1868378/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r064.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/pisa-leaning-tower-of-pisa-tower-1998120/",
+    "autore": "Walkerssk",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/19336",
+    "autore": "Cecco del Caravaggio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Piazza_del_Duomo_Pisa_7.jpg",
+    "autore": "kallerna",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "r065",
+  "scena": "05-italia",
+  "descrizione": "Anno di fusione della campana maggiore 'Assunta'.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r066",
+  "scena": "05-italia",
+  "descrizione": "La monumentale campana d'Assunta fusa nel 1665 nella cella superiore.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r067",
+  "scena": "05-italia",
+  "descrizione": "L'anno dell'ottocentocinquantesimo anniversario della fondazione.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r068",
+  "scena": "05-italia",
+  "descrizione": "Le speciali illuminazioni artistiche per gli 850 anni della torre nell'agosto 2023.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r069",
+  "scena": "06-finale",
+  "descrizione": "La torre inondata dalla luce dorata del tramonto, perfettamente bilanciata.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/The_Duomo_and_Tower_of_Pisa_at_sunrise.jpg/1920px-The_Duomo_and_Tower_of_Pisa_at_sunrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 4600,
+  "altezza": 2878,
+  "autore": "MHoser",
+  "titolo": "The Duomo and Tower of Pisa at sunrise.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Duomo_and_Tower_of_Pisa_at_sunrise.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r069.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/eiffel-tower-pisa-tower-2906526/",
+    "autore": "ClickerHappy",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:The_Duomo_and_Tower_of_Pisa_at_sunrise.jpg",
+    "autore": "MHoser",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-115324/",
+    "autore": "AttilaPergel",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r070",
+  "scena": "06-finale",
+  "descrizione": "Il valore finale di inclinazione sicuro e duraturo.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r071",
+  "scena": "06-finale",
+  "descrizione": "Dettaglio dei capitelli scolpiti del campanile salvati per i secoli futuri.",
+  "fonte_richiesta": "pixabay_foto",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Leaning_tower_of_Pisa_-_capital_of_column_at_the_top.jpg/1920px-Leaning_tower_of_Pisa_-_capital_of_column_at_the_top.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 2816,
+  "altezza": 2112,
+  "autore": "Tangopaso",
+  "titolo": "Leaning tower of Pisa - capital of column at the top.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Leaning_tower_of_Pisa_-_capital_of_column_at_the_top.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r071.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/44577",
+    "autore": "John Ruskin",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Leaning_tower_of_Pisa_-_capital_of_column_at_the_top.jpg",
+    "autore": "Tangopaso",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/torre-pisa-color-tuscany-tourism-3400709/",
+    "autore": "nicolagiordano",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r072",
+  "scena": "06-finale",
+  "descrizione": "Domanda aperta della sigla di chiusura sul tavolo.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r073",
+  "scena": "06-finale",
+  "descrizione": "Suggestiva inquadratura notturna con la torre illuminata e spazio per call to action finale.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Exterior_of_the_Leaning_Tower_%28Pisa%29_at_night.jpg/1920px-Exterior_of_the_Leaning_Tower_%28Pisa%29_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 4552,
+  "altezza": 7632,
+  "autore": "PaestumPaestum",
+  "titolo": "Exterior of the Leaning Tower (Pisa) at night.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Leaning_Tower_(Pisa)_at_night.jpg",
+  "licenza": "CC BY 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r073.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Leaning_Tower_(Pisa)_in_April_2024.jpg",
+    "autore": "PaestumPaestum",
+    "licenza": "CC BY 4.0"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/15025251/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/16298",
+    "autore": "Rogier van der Weyden",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ }
+]
