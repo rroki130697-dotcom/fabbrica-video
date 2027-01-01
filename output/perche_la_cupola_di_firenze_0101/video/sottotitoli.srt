@@ -1,0 +1,712 @@
+1
+00:00:02,500 --> 00:00:05,020
+Immagina di trovarti nel vuoto assoluto,
+
+2
+00:00:05,200 --> 00:00:07,600
+sospeso a cinquantacinque metri da terra.
+
+3
+00:00:08,170 --> 00:00:10,180
+Sotto i tuoi piedi non c'è un pavimento,
+
+4
+00:00:10,270 --> 00:00:12,640
+non c'è un'impalcatura e non c'è una singola
+
+5
+00:00:12,640 --> 00:00:14,200
+trave di legno a sostenerti.
+
+6
+00:00:15,040 --> 00:00:17,350
+Eppure, proprio lì, sopra la tua testa,
+
+7
+00:00:17,350 --> 00:00:19,870
+sta per sorgere un colosso in muratura con
+
+8
+00:00:19,870 --> 00:00:22,180
+un diametro interno di oltre quarantacinque
+
+9
+00:00:22,180 --> 00:00:22,690
+metri.
+
+10
+00:00:23,380 --> 00:00:26,140
+È il sette agosto del millequattrocentoventi.
+
+11
+00:00:26,650 --> 00:00:28,570
+A Firenze sta per iniziare una scommessa
+
+12
+00:00:28,570 --> 00:00:29,200
+folle.
+
+13
+00:00:29,710 --> 00:00:32,230
+Fino a quel giorno, qualsiasi arco o volta
+
+14
+00:00:32,230 --> 00:00:35,080
+del pianeta richiedeva una centina, un'enorme
+
+15
+00:00:35,080 --> 00:00:37,060
+gabbia di legno che reggesse i blocchi prima
+
+16
+00:00:37,060 --> 00:00:38,200
+della chiusura finale.
+
+17
+00:00:38,980 --> 00:00:41,260
+Ma qui l'apertura è troppo vasta e troppo
+
+18
+00:00:41,260 --> 00:00:41,830
+alta.
+
+19
+00:00:42,430 --> 00:00:44,290
+Se provi a costruire una cupola del genere
+
+20
+00:00:44,290 --> 00:00:46,780
+senza sostegni provvisori, ogni singolo
+
+21
+00:00:46,780 --> 00:00:49,510
+mattone posato dovrebbe scivolare e precipitare
+
+22
+00:00:49,510 --> 00:00:51,340
+dritto sul pavimento della cattedrale.
+
+23
+00:00:51,970 --> 00:00:53,920
+Com'è possibile che la più grande cupola
+
+24
+00:00:53,920 --> 00:00:56,230
+in muratura mai concepita sia rimasta in
+
+25
+00:00:56,230 --> 00:00:58,990
+piedi senza crollare verso l'interno mentre
+
+26
+00:00:58,990 --> 00:01:00,340
+la costruivano nel vuoto?
+
+27
+00:01:01,031 --> 00:01:03,161
+Se cerchi online una spiegazione, troverai
+
+28
+00:01:03,161 --> 00:01:05,141
+quasi subito una teoria affascinante.
+
+29
+00:01:05,261 --> 00:01:07,421
+Molti sostengono che il segreto della stabilità
+
+30
+00:01:07,421 --> 00:01:09,791
+sia nascosto in un codice matematico sacro:
+
+31
+00:01:09,911 --> 00:01:11,771
+la successione di Fibonacci.
+
+32
+00:01:12,401 --> 00:01:13,931
+E a prima vista i numeri sembrano darti
+
+33
+00:01:13,931 --> 00:01:14,501
+ragione.
+
+34
+00:01:14,681 --> 00:01:16,931
+L'altezza del tamburo è di tredici metri.
+
+35
+00:01:17,081 --> 00:01:19,001
+Quella della lanterna è di ventuno metri.
+
+36
+00:01:19,151 --> 00:01:21,281
+L'altezza media della cupola è di trentaquattro
+
+37
+00:01:21,281 --> 00:01:21,761
+metri.
+
+38
+00:01:21,821 --> 00:01:24,431
+E la base d'imposta poggia a circa cinquantacinque
+
+39
+00:01:24,431 --> 00:01:25,361
+metri dal suolo.
+
+40
+00:01:25,841 --> 00:01:29,531
+Tredici, ventuno, trentaquattro, cinquantacinque:
+
+41
+00:01:30,011 --> 00:01:32,321
+sono esattamente quattro numeri consecutivi
+
+42
+00:01:32,321 --> 00:01:34,241
+della celebre sequenza di Fibonacci.
+
+43
+00:01:34,511 --> 00:01:36,071
+Sembra una prova schiacciante, vero?
+
+44
+00:01:36,791 --> 00:01:38,831
+In realtà è una totale illusione.
+
+45
+00:01:39,191 --> 00:01:41,021
+C'è un dettaglio fondamentale che smonta
+
+46
+00:01:41,021 --> 00:01:43,601
+del tutto questa favola: nel Quattrocento
+
+47
+00:01:43,601 --> 00:01:46,001
+il sistema metrico decimale semplicemente
+
+48
+00:01:46,001 --> 00:01:47,141
+non esisteva.
+
+49
+00:01:47,561 --> 00:01:49,481
+Il cantiere dell'Opera del Duomo lavorava
+
+50
+00:01:49,481 --> 00:01:51,701
+esclusivamente con le braccia fiorentine.
+
+51
+00:01:52,061 --> 00:01:54,611
+Se converti tredici, ventuno o cinquantacinque
+
+52
+00:01:54,611 --> 00:01:56,981
+metri nell'unità di misura reale usata da
+
+53
+00:01:56,981 --> 00:01:59,711
+chi era sui ponteggi, quella sequenza svanisce
+
+54
+00:01:59,711 --> 00:02:00,911
+all'istante nel nulla.
+
+55
+00:02:01,031 --> 00:02:02,951
+È solo una coincidenza a posteriori.
+
+56
+00:02:03,581 --> 00:02:05,501
+E allora, se la magia numerica non c'entra
+
+57
+00:02:05,501 --> 00:02:08,021
+nulla, cosa impedisce davvero a queste pareti
+
+58
+00:02:08,021 --> 00:02:10,241
+titaniche di collassare su se stesse?
+
+59
+00:02:10,951 --> 00:02:13,381
+La vera risposta è scritta in un documento
+
+60
+00:02:13,381 --> 00:02:15,391
+ufficiale del millequattrocentoventi.
+
+61
+00:02:15,541 --> 00:02:18,061
+Un piano esecutivo rigidissimo articolato
+
+62
+00:02:18,061 --> 00:02:20,551
+in dodici punti programmatici, ideato da
+
+63
+00:02:20,551 --> 00:02:21,661
+Filippo Brunelleschi.
+
+64
+00:02:22,261 --> 00:02:23,821
+Guardiamo lo schema della struttura.
+
+65
+00:02:24,151 --> 00:02:26,401
+Brunelleschi capisce che una cupola massiccia
+
+66
+00:02:26,401 --> 00:02:28,591
+a calotta unica sarebbe stata troppo pesante
+
+67
+00:02:28,591 --> 00:02:30,181
+e ingovernabile senza centine.
+
+68
+00:02:30,601 --> 00:02:33,061
+Così prende una decisione rivoluzionaria:
+
+69
+00:02:33,271 --> 00:02:35,371
+non costruisce una cupola sola, ne costruisce
+
+70
+00:02:35,371 --> 00:02:37,561
+due, una dentro l'altra, impostate su una
+
+71
+00:02:37,561 --> 00:02:38,551
+pianta ottagonale.
+
+72
+00:02:39,031 --> 00:02:41,581
+La calotta interna, più spessa, ha un diametro
+
+73
+00:02:41,581 --> 00:02:43,321
+massimo di quarantacinque metri e mezzo
+
+74
+00:02:43,321 --> 00:02:44,791
+e fa da guscio portante.
+
+75
+00:02:45,181 --> 00:02:47,701
+La calotta esterna, con un diametro di cinquantaquattro
+
+76
+00:02:47,701 --> 00:02:50,191
+metri e otto, la protegge dalle intemperie
+
+77
+00:02:50,191 --> 00:02:52,081
+e ne slancia la sagoma verso l'alto.
+
+78
+00:02:52,711 --> 00:02:54,541
+Tra le due calotte c'è un'intercapedine
+
+79
+00:02:54,541 --> 00:02:57,211
+vuota di circa un metro e venti, all'interno
+
+80
+00:02:57,211 --> 00:02:58,921
+della quale corre la gradinata che sale
+
+81
+00:02:58,921 --> 00:02:59,701
+verso la cima.
+
+82
+00:03:00,211 --> 00:03:02,071
+Ma dividere la struttura non basta.
+
+83
+00:03:02,341 --> 00:03:04,411
+Perché i muri non si aprano verso l'esterno
+
+84
+00:03:04,411 --> 00:03:06,481
+sotto la spinta del proprio peso, Brunelleschi
+
+85
+00:03:06,481 --> 00:03:09,241
+inserisce un sistema di cerchiatura: ventiquattro
+
+86
+00:03:09,241 --> 00:03:10,951
+travi di legno massiccio, collegate tra
+
+87
+00:03:10,951 --> 00:03:13,171
+loro da robuste staffe e perni di ferro.
+
+88
+00:03:13,771 --> 00:03:15,631
+Questa catena stringe l'ottagono come un
+
+89
+00:03:15,631 --> 00:03:17,911
+cerchio metallico attorno a una botte.
+
+90
+00:03:18,661 --> 00:03:20,821
+I dodici punti del dispositivo regolano
+
+91
+00:03:20,821 --> 00:03:23,221
+ogni singolo passo del cantiere, permettendo
+
+92
+00:03:23,221 --> 00:03:25,681
+alla muratura di autosostenersi anello dopo
+
+93
+00:03:25,681 --> 00:03:27,811
+anello mentre sale verso il cielo, senza
+
+94
+00:03:27,811 --> 00:03:29,911
+aver mai bisogno di un solo tronco di legno
+
+95
+00:03:29,911 --> 00:03:32,041
+piantato a terra a reggerne il centro.
+
+96
+00:03:32,851 --> 00:03:34,861
+Eppure, mentre questo capolavoro prendeva
+
+97
+00:03:34,861 --> 00:03:37,381
+forma millimetro dopo millimetro, scoppiò
+
+98
+00:03:37,381 --> 00:03:39,601
+una guerra feroce che rischiò di distruggere
+
+99
+00:03:39,601 --> 00:03:41,041
+tutto prima del traguardo.
+
+100
+00:03:41,742 --> 00:03:43,632
+Tutti ricordano Brunelleschi come l'eroe
+
+101
+00:03:43,632 --> 00:03:45,162
+solitario dell'impresa.
+
+102
+00:03:45,552 --> 00:03:47,382
+Ma la storia ufficiale dell'Opera del Duomo
+
+103
+00:03:47,382 --> 00:03:49,422
+racconta una realtà molto più amara.
+
+104
+00:03:49,752 --> 00:03:51,552
+Nel millequattrocentodiciotto, quando viene
+
+105
+00:03:51,552 --> 00:03:53,442
+bandito il concorso pubblico per risolvere
+
+106
+00:03:53,442 --> 00:03:55,752
+il problema della cupola, la direzione dei
+
+107
+00:03:55,752 --> 00:03:57,882
+lavori non viene affidata solo a lui.
+
+108
+00:03:58,062 --> 00:04:00,552
+L'Opera nomina due capomastri a pari merito:
+
+109
+00:04:00,642 --> 00:04:02,922
+Filippo Brunelleschi e il suo più acerrimo
+
+110
+00:04:02,922 --> 00:04:04,662
+rivale, Lorenzo Ghiberti.
+
+111
+00:04:05,202 --> 00:04:07,032
+L'idea di condividere la gloria scatena
+
+112
+00:04:07,032 --> 00:04:09,522
+fin da subito attriti devastanti sul cantiere.
+
+113
+00:04:10,362 --> 00:04:12,372
+Brunelleschi non tollera intromissioni.
+
+114
+00:04:12,492 --> 00:04:14,502
+La rivalità diventa così feroce che, stando
+
+115
+00:04:14,502 --> 00:04:16,902
+alle cronache, tra il millequattrocentoventitré
+
+116
+00:04:16,902 --> 00:04:18,762
+e il millequattrocentoventicinque Ghiberti
+
+117
+00:04:18,762 --> 00:04:20,652
+viene progressivamente messo all'angolo
+
+118
+00:04:20,652 --> 00:04:22,662
+ed estromesso dalla guida della fabbrica.
+
+119
+00:04:23,082 --> 00:04:25,662
+Da quel momento, Brunelleschi regna da solo.
+
+120
+00:04:26,442 --> 00:04:28,722
+Nell'agosto del millequattrocentotrentasei,
+
+121
+00:04:28,782 --> 00:04:31,452
+esattamente il primo o il trenta del mese
+
+122
+00:04:31,452 --> 00:04:33,792
+secondo i resoconti discordanti dell'epoca,
+
+123
+00:04:34,122 --> 00:04:36,492
+la muratura della cupola è finalmente chiusa
+
+124
+00:04:36,492 --> 00:04:38,022
+fino alla base del serraglio.
+
+125
+00:04:38,952 --> 00:04:41,622
+Papa Eugenio IV benedice l'opera solennemente,
+
+126
+00:04:41,682 --> 00:04:43,722
+mentre nella cattedrale risuonano le note
+
+127
+00:04:43,722 --> 00:04:45,462
+del mottetto di Guillaume Dufay.
+
+128
+00:04:46,242 --> 00:04:47,922
+La sfida sembra vinta.
+
+129
+00:04:48,492 --> 00:04:50,292
+Ma qui c'è il colpo di scena.
+
+130
+00:04:50,622 --> 00:04:53,082
+Manca ancora la lanterna terminale, la pietra
+
+131
+00:04:53,082 --> 00:04:55,152
+di chiusura alta ben ventuno metri.
+
+132
+00:04:55,722 --> 00:04:57,762
+Nel millequattrocentoquarantasei Brunelleschi
+
+133
+00:04:57,762 --> 00:04:59,952
+vince anche il concorso per la lanterna
+
+134
+00:04:59,982 --> 00:05:01,032
+e avvia il cantiere.
+
+135
+00:05:01,392 --> 00:05:03,552
+Ma non vedrà mai la sua opera completata.
+
+136
+00:05:04,002 --> 00:05:06,522
+Pochi mesi dopo l'inizio dei lavori, Brunelleschi
+
+137
+00:05:06,522 --> 00:05:07,062
+muore.
+
+138
+00:05:07,512 --> 00:05:10,002
+La direzione passa a Michelozzo, e toccherà
+
+139
+00:05:10,002 --> 00:05:12,342
+ad Antonio Manetti, solo il ventitré aprile
+
+140
+00:05:12,342 --> 00:05:14,862
+del millequattrocentosessantuno, portare
+
+141
+00:05:14,862 --> 00:05:16,452
+a termine l'opera definitiva.
+
+142
+00:05:17,158 --> 00:05:19,528
+A oltre sei secoli di distanza, l'opera
+
+143
+00:05:19,528 --> 00:05:21,568
+di Firenze mantiene un primato intatto:
+
+144
+00:05:21,718 --> 00:05:23,608
+resta ancora oggi la più grande cupola in
+
+145
+00:05:23,608 --> 00:05:25,618
+muratura mai costruita al mondo.
+
+146
+00:05:25,948 --> 00:05:27,688
+Il monumento domina il centro storico di
+
+147
+00:05:27,688 --> 00:05:29,878
+Firenze, inserito nel patrimonio mondiale
+
+148
+00:05:29,878 --> 00:05:32,548
+dell'umanità UNESCO fin dal millenovecentottantadue.
+
+149
+00:05:33,058 --> 00:05:35,158
+Ma non è solo una meraviglia per gli occhi:
+
+150
+00:05:35,578 --> 00:05:37,978
+è un colosso che resiste contro forze naturali
+
+151
+00:05:37,978 --> 00:05:38,818
+invisibili.
+
+152
+00:05:39,238 --> 00:05:41,668
+Firenze è infatti classificata come territorio
+
+153
+00:05:41,668 --> 00:05:44,518
+a sismicità medio-alta, inserita ufficialmente
+
+154
+00:05:44,518 --> 00:05:45,838
+in zona sismica due.
+
+155
+00:05:46,468 --> 00:05:49,108
+Per secoli, terremoti e scosse hanno attraversato
+
+156
+00:05:49,108 --> 00:05:50,188
+la pianura dell'Arno.
+
+157
+00:05:50,548 --> 00:05:52,978
+Eppure, la doppia struttura ottagonale ideata
+
+158
+00:05:52,978 --> 00:05:55,078
+nel Quattrocento, con il suo sistema di
+
+159
+00:05:55,078 --> 00:05:57,808
+contrappesi e cerchiature, continua a sopportare
+
+160
+00:05:57,808 --> 00:06:00,448
+le sollecitazioni senza cedere di un millimetro,
+
+161
+00:06:00,538 --> 00:06:02,998
+confermandosi tra i vertici assoluti dell'ingegneria
+
+162
+00:06:02,998 --> 00:06:04,168
+europea post-romana.
+
+163
+00:06:04,874 --> 00:06:06,944
+Comprendendo la croce e la palla dorata
+
+164
+00:06:06,944 --> 00:06:09,194
+che svettano sulla lanterna, l'elevazione
+
+165
+00:06:09,194 --> 00:06:12,194
+totale dell'intera struttura raggiunge centosedici
+
+166
+00:06:12,194 --> 00:06:14,714
+metri e mezzo, indicata in altre descrizioni
+
+167
+00:06:14,714 --> 00:06:16,394
+generali in centosedici metri.
+
+168
+00:06:16,934 --> 00:06:19,844
+Centosedici metri di muratura autoportante,
+
+169
+00:06:19,874 --> 00:06:21,974
+nati da un'intuizione che nessuno aveva
+
+170
+00:06:21,974 --> 00:06:24,674
+mai osato sperimentare prima e che nessuno
+
+171
+00:06:24,674 --> 00:06:26,984
+ha mai più replicato con queste proporzioni.
+
+172
+00:06:27,554 --> 00:06:29,264
+Se questa titanica prova d'ingegno ti ha
+
+173
+00:06:29,264 --> 00:06:31,604
+colpito, iscriviti al canale per non perdere
+
+174
+00:06:31,604 --> 00:06:33,104
+la prossima grande opera.
+
+175
+00:06:33,434 --> 00:06:35,474
+Nel prossimo video esploreremo un altro
+
+176
+00:06:35,474 --> 00:06:37,785
+enigma storico: quale cantiere medievale
+
+177
+00:06:37,785 --> 00:06:39,764
+ha rischiato di crollare per un singolo
+
+178
+00:06:39,764 --> 00:06:41,534
+errore di calcolo nelle fondazioni?
+

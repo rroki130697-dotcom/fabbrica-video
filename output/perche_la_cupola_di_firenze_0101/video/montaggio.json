@@ -1,0 +1,483 @@
+{
+ "video": "perche_la_cupola_di_firenze_0101",
+ "impronta": "d540bd810988",
+ "velocita_voce": 1.0,
+ "stile": "motion",
+ "durata": 413.226,
+ "intro": 2.5,
+ "immagini_simili": [],
+ "segmenti": [
+  {
+   "ripresa": "r001",
+   "scena": "01-gancio",
+   "da": 0.0,
+   "a": 5.67,
+   "tipo": "foto",
+   "file": "r001.jpg"
+  },
+  {
+   "ripresa": "r002",
+   "scena": "01-gancio",
+   "da": 5.67,
+   "a": 12.54,
+   "tipo": "foto",
+   "file": "r002.mp4"
+  },
+  {
+   "ripresa": "r003",
+   "scena": "01-gancio",
+   "da": 12.54,
+   "a": 20.88,
+   "tipo": "numero",
+   "file": null
+  },
+  {
+   "ripresa": "r004",
+   "scena": "01-gancio",
+   "da": 20.88,
+   "a": 27.21,
+   "tipo": "anno",
+   "file": null
+  },
+  {
+   "ripresa": "r005",
+   "scena": "01-gancio",
+   "da": 27.21,
+   "a": 36.48,
+   "tipo": "foto",
+   "file": "r005.jpg"
+  },
+  {
+   "ripresa": "r006",
+   "scena": "01-gancio",
+   "da": 36.48,
+   "a": 39.93,
+   "tipo": "foto",
+   "file": "r006.jpg"
+  },
+  {
+   "ripresa": "r007",
+   "scena": "01-gancio",
+   "da": 39.93,
+   "a": 46.41,
+   "tipo": "foto",
+   "file": "r007.jpg"
+  },
+  {
+   "ripresa": "r008",
+   "scena": "01-gancio",
+   "da": 46.41,
+   "a": 49.47,
+   "tipo": "foto",
+   "file": "r008.jpg"
+  },
+  {
+   "ripresa": "r009",
+   "scena": "01-gancio",
+   "da": 49.47,
+   "a": 56.16,
+   "tipo": "frase",
+   "file": null
+  },
+  {
+   "ripresa": "r011",
+   "scena": "01-gancio",
+   "da": 56.16,
+   "a": 58.531,
+   "tipo": "foto",
+   "file": "r011.jpg"
+  },
+  {
+   "ripresa": "r012",
+   "scena": "02-luogo-comune",
+   "da": 58.531,
+   "a": 69.901,
+   "tipo": "foto",
+   "file": "r012.jpg"
+  },
+  {
+   "ripresa": "r014",
+   "scena": "02-luogo-comune",
+   "da": 69.901,
+   "a": 74.581,
+   "tipo": "numero",
+   "file": null
+  },
+  {
+   "ripresa": "r015",
+   "scena": "02-luogo-comune",
+   "da": 74.581,
+   "a": 76.651,
+   "tipo": "numero",
+   "file": null
+  },
+  {
+   "ripresa": "r016",
+   "scena": "02-luogo-comune",
+   "da": 76.651,
+   "a": 79.321,
+   "tipo": "numero",
+   "file": null
+  },
+  {
+   "ripresa": "r017",
+   "scena": "02-luogo-comune",
+   "da": 79.321,
+   "a": 83.341,
+   "tipo": "numero",
+   "file": null
+  },
+  {
+   "ripresa": "r018",
+   "scena": "02-luogo-comune",
+   "da": 83.341,
+   "a": 94.291,
+   "tipo": "foto",
+   "file": "r018.jpg"
+  },
+  {
+   "ripresa": "r019",
+   "scena": "02-luogo-comune",
+   "da": 94.291,
+   "a": 105.061,
+   "tipo": "frase",
+   "file": null
+  },
+  {
+   "ripresa": "r021",
+   "scena": "02-luogo-comune",
+   "da": 105.061,
+   "a": 109.561,
+   "tipo": "foto",
+   "file": "r021.jpg"
+  },
+  {
+   "ripresa": "r022",
+   "scena": "02-luogo-comune",
+   "da": 109.561,
+   "a": 115.801,
+   "tipo": "documento",
+   "file": null
+  },
+  {
+   "ripresa": "r023",
+   "scena": "02-luogo-comune",
+   "da": 115.801,
+   "a": 121.081,
+   "tipo": "foto",
+   "file": "r023.jpg"
+  },
+  {
+   "ripresa": "r024",
+   "scena": "02-luogo-comune",
+   "da": 121.081,
+   "a": 128.451,
+   "tipo": "foto",
+   "file": "r024.jpg"
+  },
+  {
+   "ripresa": "r025",
+   "scena": "03-come-funziona",
+   "da": 128.451,
+   "a": 137.301,
+   "tipo": "documento",
+   "file": null
+  },
+  {
+   "ripresa": "r026",
+   "scena": "03-come-funziona",
+   "da": 137.301,
+   "a": 139.761,
+   "tipo": "foto",
+   "file": "r026.jpg"
+  },
+  {
+   "ripresa": "r027",
+   "scena": "03-come-funziona",
+   "da": 139.761,
+   "a": 148.101,
+   "tipo": "frase",
+   "file": null
+  },
+  {
+   "ripresa": "r029",
+   "scena": "03-come-funziona",
+   "da": 148.101,
+   "a": 156.531,
+   "tipo": "foto",
+   "file": "r029.jpg"
+  },
+  {
+   "ripresa": "r030",
+   "scena": "03-come-funziona",
+   "da": 156.531,
+   "a": 162.681,
+   "tipo": "numero",
+   "file": null
+  },
+  {
+   "ripresa": "r031",
+   "scena": "03-come-funziona",
+   "da": 162.681,
+   "a": 170.211,
+   "tipo": "numero",
+   "file": null
+  },
+  {
+   "ripresa": "r032",
+   "scena": "03-come-funziona",
+   "da": 170.211,
+   "a": 177.711,
+   "tipo": "numero",
+   "file": null
+  },
+  {
+   "ripresa": "r033",
+   "scena": "03-come-funziona",
+   "da": 177.711,
+   "a": 183.351,
+   "tipo": "frase",
+   "file": null
+  },
+  {
+   "ripresa": "r034",
+   "scena": "03-come-funziona",
+   "da": 183.351,
+   "a": 187.851,
+   "tipo": "numero",
+   "file": null
+  },
+  {
+   "ripresa": "r035",
+   "scena": "03-come-funziona",
+   "da": 187.851,
+   "a": 191.271,
+   "tipo": "foto",
+   "file": "r035.jpg"
+  },
+  {
+   "ripresa": "r036",
+   "scena": "03-come-funziona",
+   "da": 191.271,
+   "a": 196.161,
+   "tipo": "foto",
+   "file": "r036.jpg"
+  },
+  {
+   "ripresa": "r037",
+   "scena": "03-come-funziona",
+   "da": 196.161,
+   "a": 200.271,
+   "tipo": "documento",
+   "file": null
+  },
+  {
+   "ripresa": "r038",
+   "scena": "03-come-funziona",
+   "da": 200.271,
+   "a": 203.571,
+   "tipo": "foto",
+   "file": "r038.jpg"
+  },
+  {
+   "ripresa": "r039",
+   "scena": "03-come-funziona",
+   "da": 203.571,
+   "a": 214.491,
+   "tipo": "foto",
+   "file": "r039.jpg"
+  },
+  {
+   "ripresa": "r042",
+   "scena": "03-come-funziona",
+   "da": 214.491,
+   "a": 219.242,
+   "tipo": "foto",
+   "file": "r042.jpg"
+  },
+  {
+   "ripresa": "r043",
+   "scena": "04-colpo-di-scena",
+   "da": 219.242,
+   "a": 223.052,
+   "tipo": "foto",
+   "file": "r043.jpg"
+  },
+  {
+   "ripresa": "r044",
+   "scena": "04-colpo-di-scena",
+   "da": 223.052,
+   "a": 235.562,
+   "tipo": "anno",
+   "file": null
+  },
+  {
+   "ripresa": "r046",
+   "scena": "04-colpo-di-scena",
+   "da": 235.562,
+   "a": 247.862,
+   "tipo": "frase",
+   "file": null
+  },
+  {
+   "ripresa": "r048",
+   "scena": "04-colpo-di-scena",
+   "da": 247.862,
+   "a": 260.582,
+   "tipo": "anno",
+   "file": null
+  },
+  {
+   "ripresa": "r049",
+   "scena": "04-colpo-di-scena",
+   "da": 260.582,
+   "a": 263.942,
+   "tipo": "foto",
+   "file": "r049.jpg"
+  },
+  {
+   "ripresa": "r050",
+   "scena": "04-colpo-di-scena",
+   "da": 263.942,
+   "a": 279.182,
+   "tipo": "anno",
+   "file": null
+  },
+  {
+   "ripresa": "r052",
+   "scena": "04-colpo-di-scena",
+   "da": 279.182,
+   "a": 285.992,
+   "tipo": "foto",
+   "file": "r052.jpg"
+  },
+  {
+   "ripresa": "r053",
+   "scena": "04-colpo-di-scena",
+   "da": 285.992,
+   "a": 288.122,
+   "tipo": "frase",
+   "file": null
+  },
+  {
+   "ripresa": "r054",
+   "scena": "04-colpo-di-scena",
+   "da": 288.122,
+   "a": 293.222,
+   "tipo": "numero",
+   "file": null
+  },
+  {
+   "ripresa": "r055",
+   "scena": "04-colpo-di-scena",
+   "da": 293.222,
+   "a": 306.992,
+   "tipo": "anno",
+   "file": null
+  },
+  {
+   "ripresa": "r057",
+   "scena": "04-colpo-di-scena",
+   "da": 306.992,
+   "a": 308.522,
+   "tipo": "foto",
+   "file": "r057.jpg"
+  },
+  {
+   "ripresa": "r058",
+   "scena": "04-colpo-di-scena",
+   "da": 308.522,
+   "a": 323.448,
+   "tipo": "anno",
+   "file": null
+  },
+  {
+   "ripresa": "r060",
+   "scena": "05-italia",
+   "da": 323.448,
+   "a": 336.738,
+   "tipo": "anno",
+   "file": null
+  },
+  {
+   "ripresa": "r061",
+   "scena": "05-italia",
+   "da": 336.738,
+   "a": 343.968,
+   "tipo": "collegamenti",
+   "file": null
+  },
+  {
+   "ripresa": "r062",
+   "scena": "05-italia",
+   "da": 343.968,
+   "a": 351.588,
+   "tipo": "foto",
+   "file": "r062.jpg"
+  },
+  {
+   "ripresa": "r065",
+   "scena": "05-italia",
+   "da": 351.588,
+   "a": 354.258,
+   "tipo": "foto",
+   "file": "r065.jpg"
+  },
+  {
+   "ripresa": "r066",
+   "scena": "05-italia",
+   "da": 354.258,
+   "a": 358.038,
+   "tipo": "foto",
+   "file": "r066.mp4"
+  },
+  {
+   "ripresa": "r067",
+   "scena": "05-italia",
+   "da": 358.038,
+   "a": 366.094,
+   "tipo": "foto",
+   "file": "r067.jpg"
+  },
+  {
+   "ripresa": "r069",
+   "scena": "06-finale",
+   "da": 366.094,
+   "a": 374.434,
+   "tipo": "numero",
+   "file": null
+  },
+  {
+   "ripresa": "r070",
+   "scena": "06-finale",
+   "da": 374.434,
+   "a": 377.374,
+   "tipo": "foto",
+   "file": "r070.jpg"
+  },
+  {
+   "ripresa": "r071",
+   "scena": "06-finale",
+   "da": 377.374,
+   "a": 385.054,
+   "tipo": "foto",
+   "file": "r071.jpg"
+  },
+  {
+   "ripresa": "r072",
+   "scena": "06-finale",
+   "da": 385.054,
+   "a": 396.454,
+   "tipo": "foto",
+   "file": "r072.jpg"
+  },
+  {
+   "ripresa": "r074",
+   "scena": "06-finale",
+   "da": 396.454,
+   "a": 398.919,
+   "tipo": "frase",
+   "file": null
+  }
+ ]
+}
