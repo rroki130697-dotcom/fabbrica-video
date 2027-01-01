@@ -1,0 +1,1285 @@
+[
+ {
+  "id": "r001",
+  "scena": "01-gancio",
+  "descrizione": "Panoramica aerea mozzafiato del Duomo di Firenze dall'alto.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g3cec802d1021a568148af2962ffaea828bbc66b80a155aa4572df3fe63c2553ccb296879308dd70ee0810379cb0ea0e94e17e0f2c2b73e2686477f0b9ea74baf_1280.jpg",
+  "larghezza": 2729,
+  "altezza": 1772,
+  "autore": "Maatkare",
+  "pagina": "https://pixabay.com/photos/florence-city-italy-il-duomo-duomo-2147625/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r001.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/dome-cathedral-building-church-5518343/",
+    "autore": "ramblingbard",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Dome_of_Florence_Cathedral_viewed_from_top_of_bell_tower_(2014).jpg",
+    "autore": "birasuegi from Errenteria, Basque Country",
+    "licenza": "CC BY-SA 2.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/181720",
+    "autore": "Florence Elizabeth Marvin",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r002",
+  "scena": "01-gancio",
+  "descrizione": "Dettaglio ravvicinato della muratura interna in mattoni.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2016/04/28/2907-164600373_large.mp4",
+  "larghezza": 1920,
+  "altezza": 1080,
+  "durata": 24,
+  "autore": "jLasWilson",
+  "pagina": "https://pixabay.com/videos/id-2907/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r002.mp4",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/213",
+    "autore": "Ancestral Pueblo",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/2017764402/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://pixabay.com/videos/id-20466/",
+    "autore": "Matthias_Groeneveld",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r003",
+  "scena": "01-gancio",
+  "descrizione": "Numero dinamico del diametro interno di 45 metri.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r004",
+  "scena": "01-gancio",
+  "descrizione": "Dipinto rinascimentale con il panorama di Firenze dell'epoca.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r005",
+  "scena": "01-gancio",
+  "descrizione": "Dettaglio di giunzioni e travi in legno di un'impalcatura.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g7165960708375cbea6744237d47ff2fb6bde9972ce67bf7e8638e199887b4fc2de76eab3c916472797cc5b0d3d4a5629ce27780a412d163a9b718ca4268f7327_1280.jpg",
+  "larghezza": 4608,
+  "altezza": 3456,
+  "autore": "Maddl",
+  "pagina": "https://pixabay.com/photos/old-and-new-balcony-railing-wood-101643/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r005.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.europeana.eu/item/936/Culturalia_4d0a796e_b998_4e8a_a359_db108367d2bf?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "autore": "Ana Diț",
+    "licenza": "http://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/old-and-new-balcony-railing-wood-101643/",
+    "autore": "Maddl",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/24645",
+    "autore": "Katsushika Hokusai",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r006",
+  "scena": "01-gancio",
+  "descrizione": "Incisione storica di una volta classica costruita con centine.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Pantheon%2C_section_%28recto%29_Pantheon%2C_capital%2C_elevation%3B_capital%2C_details_MET_DP258596.jpg/1920px-Pantheon%2C_section_%28recto%29_Pantheon%2C_capital%2C_elevation%3B_capital%2C_details_MET_DP258596.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 3826,
+  "altezza": 2884,
+  "autore": "AnonymousUnknown author",
+  "titolo": "Pantheon, section (recto) Pantheon, capital, elevation; capital, details MET DP258596.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pantheon,_section_(recto)_Pantheon,_capital,_elevation;_capital,_details_MET_DP258596.jpg",
+  "licenza": "CC0",
+  "fonte": "Wikimedia Commons",
+  "file": "r006.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.loc.gov/item/2017660214/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://wellcomecollection.org/works/z42pdbdm",
+    "autore": "Wellcome Collection",
+    "licenza": "Public Domain Mark"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pantheon,_section_(recto)_Pantheon,_capital,_elevation;_capital,_details_MET_DP247618.jpg",
+    "autore": "AnonymousUnknown author",
+    "licenza": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "r007",
+  "scena": "01-gancio",
+  "descrizione": "Inquadratura da vicino su un singolo mattone in bilico.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Taunton%2C_red_brick_and_polychromatic_stone_-_geograph.org.uk_-_6207855.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 819,
+  "altezza": 1024,
+  "autore": "John Sutton",
+  "titolo": "Taunton, red brick and polychromatic stone - geograph.org.uk - 6207855.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Taunton,_red_brick_and_polychromatic_stone_-_geograph.org.uk_-_6207855.jpg",
+  "licenza": "CC BY-SA 2.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r007.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/cathedral-of-florence-2976626/",
+    "autore": "A_Different_Perspective",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/22309",
+    "autore": "Imitator of Francesco Guardi",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/19336",
+    "autore": "Cecco del Caravaggio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r008",
+  "scena": "01-gancio",
+  "descrizione": "Panoramica dell'interno della cattedrale verso il pavimento.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Firenze_-_Florence_-_Cattedrale_Santa_Maria_del_Fiore_-_View_East_from_the_Central_Nave.jpg/1920px-Firenze_-_Florence_-_Cattedrale_Santa_Maria_del_Fiore_-_View_East_from_the_Central_Nave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 2016,
+  "altezza": 3024,
+  "autore": "Txllxt TxllxT",
+  "titolo": "Firenze - Florence - Cattedrale Santa Maria del Fiore - View East from the Central Nave.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Firenze_-_Florence_-_Cattedrale_Santa_Maria_del_Fiore_-_View_East_from_the_Central_Nave.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r008.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Firenze_-_Florence_-_Cattedrale_Santa_Maria_del_Fiore_-_View_East_from_the_Central_Nave.jpg",
+    "autore": "Txllxt TxllxT",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/florence-cathedral-cathedral-night-4069756/",
+    "autore": "acconsulenze",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.europeana.eu/item/2024903/photography_ProvidedCHO_KU_Leuven_9992112288301488?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "autore": "Arnolfo di Cambio",
+    "licenza": "http://creativecommons.org/publicdomain/mark/1.0/"
+   }
+  ]
+ },
+ {
+  "id": "r009",
+  "scena": "01-gancio",
+  "descrizione": "Domanda chiave a schermo sul mistero della costruzione nel vuoto.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r010",
+  "scena": "01-gancio",
+  "descrizione": "Disegno architettonico d'epoca della sezione della cupola.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r011",
+  "scena": "01-gancio",
+  "descrizione": "Panoramica della cupola al tramonto che svetta sulla città.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g13bbeebb82b1c7a01edd17a9dccb3b85541efb8d3c70448549ad95092180bcec50f5aefe13c86a7539f1b0b67f6daffde6946e37e7593ccd476ea8ae63fc7242_1280.jpg",
+  "larghezza": 3761,
+  "altezza": 2116,
+  "autore": "MustangJoe",
+  "pagina": "https://pixabay.com/photos/florence-skyline-sunset-cityscape-1289364/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r011.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/181720",
+    "autore": "Florence Elizabeth Marvin",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:FlorenceSkyline.jpg",
+    "autore": "Infrogmation",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/italy-sunset-arno-river-florence-5080894/",
+    "autore": "Lostangelino",
+    "licenza": "Pixabay Content License"
+   }
+  ]
+ },
+ {
+  "id": "r012",
+  "scena": "02-luogo-comune",
+  "descrizione": "Panoramica concettuale su flussi di dati e ricerche digitali.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g16d820a558ddd6ffaa637cbf9d47a82df8b54959d5c41edc6ff610a500692e1b6a7a0c09729ccd6209a2e51a84e0b1cd591fa1fe8e730a3c2079f4ba95a30fcd_1280.jpg",
+  "larghezza": 3543,
+  "altezza": 2365,
+  "autore": "Pexels",
+  "pagina": "https://pixabay.com/photos/code-coding-computer-data-1839406/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r012.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-27706/",
+    "autore": "Ceos_Stock",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/127643",
+    "autore": "Tosa Mitsuoki",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/ak0486/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   }
+  ]
+ },
+ {
+  "id": "r013",
+  "scena": "02-luogo-comune",
+  "descrizione": "Pagina del manoscritto medievale Liber Abaci di Fibonacci.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r014",
+  "scena": "02-luogo-comune",
+  "descrizione": "Numero 13 sovrapposto al tamburo della cattedrale.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r015",
+  "scena": "02-luogo-comune",
+  "descrizione": "Dettaglio ravvicinato della lanterna in cima alla cupola.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r016",
+  "scena": "02-luogo-comune",
+  "descrizione": "Movimento verticale lungo il corpo principale della cupola.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r017",
+  "scena": "02-luogo-comune",
+  "descrizione": "Linea del tempo dei quattro numeri consecutivi 13, 21, 34, 55.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r018",
+  "scena": "02-luogo-comune",
+  "descrizione": "Diagramma geometrico storico della spirale aurea di Fibonacci.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g62c40934a90dc684a8e02bae4715f22f6e45982f4b844aa20344f7593f4cf349644058de5aa65a830b29a7fbd1f49ede1f1b5e58e0a08cb97e929f24afe6fed4_1280.jpg",
+  "larghezza": 6000,
+  "altezza": 4000,
+  "autore": "geralt",
+  "pagina": "https://pixabay.com/photos/fibonacci-spiral-science-board-3210943/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r018.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/fibonacci-spiral-science-board-3210943/",
+    "autore": "geralt",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/184325",
+    "autore": "Ancient Greek",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/64921",
+    "autore": "Ancient Greek",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r019",
+  "scena": "02-luogo-comune",
+  "descrizione": "Grafica che smentisce la teoria del codice Fibonacci.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r020",
+  "scena": "02-luogo-comune",
+  "descrizione": "Incisione d'epoca che mostra lo strumento di misura del braccio fiorentino.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r021",
+  "scena": "02-luogo-comune",
+  "descrizione": "Dettaglio di uno strumento di misurazione antico in legno su pietra.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g71a064a5d8d0c2b99826240ad157e63572e098e0aeb6530842f00c86208737c3a2bf5a35eb597f8bfd3ed9c6076679f1_1280.jpg",
+  "larghezza": 4728,
+  "altezza": 3116,
+  "autore": "weinstock",
+  "pagina": "https://pixabay.com/photos/number-digit-folding-rule-92412/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r021.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/cathedral-of-florence-2976626/",
+    "autore": "A_Different_Perspective",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/10927",
+    "autore": "Martino di Bartolomeo di Biagio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_Florenz_M%C3%A4rz_2014.jpg",
+    "autore": "Felix König",
+    "licenza": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "r022",
+  "scena": "02-luogo-comune",
+  "descrizione": "Confronto metrico tra metri moderni e braccia fiorentine.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r023",
+  "scena": "02-luogo-comune",
+  "descrizione": "Schizzo architetturale del Quattrocento privo di conversioni decimali.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Study_for_the_Cupola_of_Milan_Cathedral_by_Leonardo_da_Vinci.jpg/1920px-Study_for_the_Cupola_of_Milan_Cathedral_by_Leonardo_da_Vinci.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 2896,
+  "altezza": 3452,
+  "autore": "Leonardo da Vinci",
+  "titolo": "Study for the Cupola of Milan Cathedral by Leonardo da Vinci.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Study_for_the_Cupola_of_Milan_Cathedral_by_Leonardo_da_Vinci.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r023.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/113762",
+    "autore": "Pierre Antoine Mongin",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Study_for_the_Cupola_of_Milan_Cathedral_by_Leonardo_da_Vinci.jpg",
+    "autore": "Leonardo da Vinci",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/156538",
+    "autore": "Adler & Sullivan, Architects",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r024",
+  "scena": "02-luogo-comune",
+  "descrizione": "Panoramica delle imponenti pareti esterne della cattedrale.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/gf743f5ec7bbd6f6b4e4cd903c644b423c8bd2e0555315d52a67a8ac40f1cec918439d9270dcebb5245c8b4b283193c04cb04bbdf9c7b8102bb3340ac45ce5057_1280.jpg",
+  "larghezza": 6000,
+  "altezza": 4000,
+  "autore": "KaiPilger",
+  "pagina": "https://pixabay.com/photos/cathedral-santa-maria-del-fiore-3413230/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r024.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/181720",
+    "autore": "Florence Elizabeth Marvin",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/cathedral-building-architecture-1066314/",
+    "autore": "Michelle-Maria",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Florence_Triumphant_over_Pisa_by_Giambologna-Bargello.jpg",
+    "autore": "Yair Haklai",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "r025",
+  "scena": "03-come-funziona",
+  "descrizione": "Documento originale con i dodici punti del piano del 1420.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r026",
+  "scena": "03-come-funziona",
+  "descrizione": "Ritratto o statua di Filippo Brunelleschi mentre contempla il Duomo.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Statue_Filippo_Brunelleschi_Palais_Canonici_-_Florence_%28IT52%29_-_2022-08-31_-_2.jpg/1920px-Statue_Filippo_Brunelleschi_Palais_Canonici_-_Florence_%28IT52%29_-_2022-08-31_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 3024,
+  "altezza": 4032,
+  "autore": "Chabe01",
+  "titolo": "Statue Filippo Brunelleschi Palais Canonici - Florence (IT52) - 2022-08-31 - 2.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Statue_Filippo_Brunelleschi_Palais_Canonici_-_Florence_(IT52)_-_2022-08-31_-_2.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r026.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Luigi_Pampaloni-Statue_of_Filippo_Brunelleschi-Palazzo_dei_Canonici-Florence.jpg",
+    "autore": "Yair Haklai",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://wellcomecollection.org/works/ca56jeq5",
+    "autore": "Wellcome Collection",
+    "licenza": "Public Domain Mark"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/20401",
+    "autore": "Filippo Juvara",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r027",
+  "scena": "03-come-funziona",
+  "descrizione": "Schema della pianta ottagonale della cattedrale.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r028",
+  "scena": "03-come-funziona",
+  "descrizione": "Dettaglio della muratura a spina di pesce usata da Brunelleschi.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r029",
+  "scena": "03-come-funziona",
+  "descrizione": "Panoramica che mostra l'effetto concettuale delle due calotte.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/gb65d9fc210d1dbf4e243071ee95b08cfbc5ad6786e7b5382452e350ef058a71bfa8000e0d654d944fbeb5bd681895033d7ccb6011bf0d74da4387faf76e10daa_1280.jpg",
+  "larghezza": 3872,
+  "altezza": 2592,
+  "autore": "vrolanas",
+  "pagina": "https://pixabay.com/photos/italy-florence-church-tuscany-4256017/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r029.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_(Florence).jpg",
+    "autore": "Livioandronico2013",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://www.europeana.eu/item/2024903/photography_ProvidedCHO_KU_Leuven_9989177760101488?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "autore": "Luca Della Robbia",
+    "licenza": "http://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/10927",
+    "autore": "Martino di Bartolomeo di Biagio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r030",
+  "scena": "03-come-funziona",
+  "descrizione": "Disegno tecnico della calotta interna portante.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r031",
+  "scena": "03-come-funziona",
+  "descrizione": "Panoramica della calotta esterna coperta dalle tegole rosse.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r032",
+  "scena": "03-come-funziona",
+  "descrizione": "Dettaglio del passaggio stretto nell'intercapedine tra le due calotte.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r033",
+  "scena": "03-come-funziona",
+  "descrizione": "Schema delle forze di spinta verso l'esterno contenute dalle catene.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r034",
+  "scena": "03-come-funziona",
+  "descrizione": "Disegno storico della catena lignea di cerchiatura con 24 travi.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r035",
+  "scena": "03-come-funziona",
+  "descrizione": "Dettaglio ravvicinato delle staffe e dei perni di ferro battuto.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/ga513c35338e983d01f9cd24d839e4176dc00eaddb14f0509daeb9f669b3f9ca859fae04adcd1e88b1c492f2c91f72c0b8cd75d16f9b06e5b49217c902bda1886_1280.jpg",
+  "larghezza": 3648,
+  "altezza": 2736,
+  "autore": "uhu_bild",
+  "pagina": "https://pixabay.com/photos/clamp-iron-bolt-connection-old-iron-140597/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r035.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/10927",
+    "autore": "Martino di Bartolomeo di Biagio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_(Florence).jpg",
+    "autore": "Livioandronico2013",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/22309",
+    "autore": "Imitator of Francesco Guardi",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r036",
+  "scena": "03-come-funziona",
+  "descrizione": "Panoramica analogica di una botte cerchiata da anelli metallici.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g4098763521e09beab3ddb393139982143ffe20a79179a67bb2425987aad3278336c8a77576f27bddb57cecb1b06905ed_1280.jpg",
+  "larghezza": 1800,
+  "altezza": 1350,
+  "autore": "ArtTower",
+  "pagina": "https://pixabay.com/photos/barrels-kegs-casks-wine-containers-52934/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r036.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/barrels-kegs-casks-wine-containers-52934/",
+    "autore": "ArtTower",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.europeana.eu/item/91607/SMVK_EM_delobjekt_1226187?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "autore": "Europeana",
+    "licenza": "http://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/co0922/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   }
+  ]
+ },
+ {
+  "id": "r037",
+  "scena": "03-come-funziona",
+  "descrizione": "Schema dei 12 punti di regolazione della muratura ad anelli.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r038",
+  "scena": "03-come-funziona",
+  "descrizione": "Dettaglio di mattoni posati anello dopo anello in elevazione.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g247f54f311f2c8bad3caa54e2a92946ba41b8213a222addb35cfa74a4d7e6a86799654ea314e2e3bf989263655a46f07c819b2f354fdf76d38c7fa52b7e439d8_1280.jpg",
+  "larghezza": 2896,
+  "altezza": 1944,
+  "autore": "reksik004",
+  "pagina": "https://pixabay.com/photos/mason-building-bucket-work-2376323/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r038.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/10927",
+    "autore": "Martino di Bartolomeo di Biagio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/cathedral-of-florence-2976626/",
+    "autore": "A_Different_Perspective",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Florence-_The_Cathedral_seen_from_the_dome_of_the_Cappella_de%27Principi_in_S._Lorenzo,_No._10191_(SM_stf1154).png",
+    "autore": "Giacomo Brogi",
+    "licenza": "PDM-owner"
+   }
+  ]
+ },
+ {
+  "id": "r039",
+  "scena": "03-come-funziona",
+  "descrizione": "Inquadratura dal basso verso il cielo sopra il tamburo.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g2b375e610d7c1776397dc8df26eee4d64c0f74a0e6e1d33b1a5d9168744c5fee4aeb0dbb4374b15a62a46cf5eb26e5dbe9da7450364edd879ef8ce28a4fb4326_1280.jpg",
+  "larghezza": 6016,
+  "altezza": 4016,
+  "autore": "ramblingbard",
+  "pagina": "https://pixabay.com/photos/dome-cathedral-building-church-5518343/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r039.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.artic.edu/artworks/9",
+    "autore": "David Dalhoff Neal",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Florence_from_the_Duomo_terrace_(61408p).jpg",
+    "autore": "Rhododendrites",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/12025601/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   }
+  ]
+ },
+ {
+  "id": "r040",
+  "scena": "03-come-funziona",
+  "descrizione": "Disegno tecnico delle macchine di sollevamento di Brunelleschi.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r041",
+  "scena": "03-come-funziona",
+  "descrizione": "Dettaglio della lavorazione millimetrica della pietra.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r042",
+  "scena": "03-come-funziona",
+  "descrizione": "Dipinto rinascimentale raffigurante i conflitti dell'epoca a Firenze.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Paolo_Uccello_023.jpg/1920px-Paolo_Uccello_023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 4096,
+  "altezza": 2365,
+  "autore": "Paolo Uccello",
+  "titolo": "Paolo Uccello 023.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Paolo_Uccello_023.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r042.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.loc.gov/item/08037338/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/105719",
+    "autore": "Unknown artist",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Paolo_Uccello_023.jpg",
+    "autore": "Paolo Uccello",
+    "licenza": "Public domain"
+   }
+  ]
+ },
+ {
+  "id": "r043",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Ritratto solenne di Brunelleschi celebrato come eroe solitario.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Giovanni_bandini%2C%2C_busto_di_filippo_brunelleschi%2C_seconda_met%C3%A0_XVI_sec..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 1398,
+  "altezza": 2004,
+  "autore": "sailko",
+  "titolo": "Giovanni bandini,, busto di filippo brunelleschi, seconda metà XVI sec..JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Giovanni_bandini,,_busto_di_filippo_brunelleschi,_seconda_met%C3%A0_XVI_sec..JPG",
+  "licenza": "CC BY 2.5",
+  "fonte": "Wikimedia Commons",
+  "file": "r043.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Florence,_Italy,_Brunelleschi%27s_Dome_of_Florence_Cathedral.jpg",
+    "autore": "Vyacheslav Argenberg",
+    "licenza": "CC BY 4.0"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/dome-duomo-cathedral-brunelleschi-541170/",
+    "autore": "pcdazero",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/885",
+    "autore": "Jean Baptiste Édouard Detaille",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r044",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Documento d'archivio dell'Opera del Duomo datato 1418.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r045",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Autoritratto bronzeo di Lorenzo Ghiberti dalle Porte del Paradiso.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r046",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Confronto dei nomi dei due capomastri a pari merito.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r047",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Dettaglio di scultura espressiva a simboleggiare lo scontro umano.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r048",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Registro dei pagamenti del cantiere tra il 1423 e il 1425.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r049",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Panoramica della sommità della cupola sotto la guida unica di Brunelleschi.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Dome_of_Florence_Cathedral_viewed_from_top_of_bell_tower_%282014%29.jpg/1920px-Dome_of_Florence_Cathedral_viewed_from_top_of_bell_tower_%282014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 3456,
+  "altezza": 5184,
+  "autore": "birasuegi from Errenteria, Basque Country",
+  "titolo": "Dome of Florence Cathedral viewed from top of bell tower (2014).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dome_of_Florence_Cathedral_viewed_from_top_of_bell_tower_(2014).jpg",
+  "licenza": "CC BY-SA 2.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r049.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/italy-tuscany-florence-heaven-748398/",
+    "autore": "schaerfsystem",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Dome_of_Florence_Cathedral_viewed_from_top_of_bell_tower_(2014).jpg",
+    "autore": "birasuegi from Errenteria, Basque Country",
+    "licenza": "CC BY-SA 2.0"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/49038010/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   }
+  ]
+ },
+ {
+  "id": "r050",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Dipinto della solenne consacrazione della cattedrale nell'agosto 1436.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r051",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Ritratto d'epoca di Papa Eugenio IV.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r052",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Manoscritto musicale con lo spartito del mottetto di Guillaume Dufay.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Dufay_Nuper_rosarum_flores.jpg/1920px-Dufay_Nuper_rosarum_flores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 1974,
+  "altezza": 945,
+  "autore": "Guillaume Dufay",
+  "titolo": "Dufay Nuper rosarum flores.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dufay_Nuper_rosarum_flores.jpg",
+  "licenza": "Public domain",
+  "fonte": "Wikimedia Commons",
+  "file": "r052.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Dufay_Nuper_rosarum_flores.jpg",
+    "autore": "Guillaume Dufay",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/246",
+    "autore": "Mattinata Painter",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/158",
+    "autore": "Ancient Greek",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r053",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Colpo di scena grafico prima della costruzione della lanterna.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r054",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Dettaglio architettonico della lanterna terminale in marmo bianco.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r055",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Lapide della tomba di Filippo Brunelleschi nella cripta del Duomo.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r056",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Ritratto o opera dell'architetto Michelozzo.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r057",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Ritratto o documento attribuito ad Antonio Manetti.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Cinque_maestri_del_rinascimento_fiorentino%2C_XVI_sec%2C_antonio_manetti.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "larghezza": 1350,
+  "altezza": 1561,
+  "autore": "Paolo Uccello",
+  "titolo": "Cinque maestri del rinascimento fiorentino, XVI sec, antonio manetti.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cinque_maestri_del_rinascimento_fiorentino,_XVI_sec,_antonio_manetti.JPG",
+  "licenza": "CC BY 2.5",
+  "fonte": "Wikimedia Commons",
+  "file": "r057.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Five_Famous_Men_of_the_Florentine_Renaissance,_Manetti_(cropped).jpg",
+    "autore": "Possibly Paolo Uccello / Florentine School",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/15705",
+    "autore": "Antonio Mancini",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cinque_maestri_del_rinascimento_fiorentino,_XVI_sec,_antonio_manetti.JPG",
+    "autore": "Paolo Uccello",
+    "licenza": "CC BY 2.5"
+   }
+  ]
+ },
+ {
+  "id": "r058",
+  "scena": "04-colpo-di-scena",
+  "descrizione": "Panoramica completa della cattedrale terminata nell'aprile 1461.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r059",
+  "scena": "05-italia",
+  "descrizione": "Ampia panoramica aerea della cattedrale nel tessuto urbano di Firenze.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r060",
+  "scena": "05-italia",
+  "descrizione": "Mappa del centro storico di Firenze patrimonio UNESCO.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r061",
+  "scena": "05-italia",
+  "descrizione": "Mappa sismica d'Italia con evidenziata la Zona Sismica 2 a Firenze.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r062",
+  "scena": "05-italia",
+  "descrizione": "Dettaglio dell'acqua del fiume Arno che scorre attraverso la città.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/gbce1526b545e6d6655b13d1ef9f5cfcb7671929d46fb5f9bcc569ad822d0320bebeb1133481d28c9751c28dd49ffb8341bf49ce60d277a6ca81502e662e6646f_1280.jpg",
+  "larghezza": 6747,
+  "altezza": 3589,
+  "autore": "Michelle-Maria",
+  "pagina": "https://pixabay.com/photos/arno-river-bridge-buildings-1066307/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r062.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-29731/",
+    "autore": "BreakDownPictures",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.loc.gov/item/49038010/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://wellcomecollection.org/works/u59t2sjm",
+    "autore": "Wellcome Collection",
+    "licenza": "Public Domain Mark"
+   }
+  ]
+ },
+ {
+  "id": "r063",
+  "scena": "05-italia",
+  "descrizione": "Stampa d'epoca sui terremoti storici che hanno colpito la Toscana.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r064",
+  "scena": "05-italia",
+  "descrizione": "Dettaglio dei costoloni in marmo bianco che assorbono le sollecitazioni.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r065",
+  "scena": "05-italia",
+  "descrizione": "Panoramica dal basso verso l'alto della maestosa facciata.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/g5a83b36176281e7f9e906f27b2fbea7ded063ebef347eb02471965bed333c91d55361bf86ccf35d41d665f677d1e45c5ec53514f5e1a9e86b44d392b465b3c8d_1280.jpg",
+  "larghezza": 3264,
+  "altezza": 2448,
+  "autore": "meggziey",
+  "pagina": "https://pixabay.com/photos/florence-cathedral-italy-church-378070/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r065.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/cathedral-building-architecture-1066314/",
+    "autore": "Michelle-Maria",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/9",
+    "autore": "David Dalhoff Neal",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Florence_Cathedral_seen_from_Piazzale_Michelangelo_night_dllu.jpg",
+    "autore": "Dllu",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "r066",
+  "scena": "05-italia",
+  "descrizione": "Dettaglio ravvicinato della base in muratura solida e intatta.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "video",
+  "url": "https://cdn.pixabay.com/video/2022/12/16/143178-781991206_large.mp4",
+  "larghezza": 3840,
+  "altezza": 2160,
+  "durata": 16,
+  "autore": "AttilaPergel",
+  "pagina": "https://pixabay.com/videos/id-143178/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r066.mp4",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/videos/id-143178/",
+    "autore": "AttilaPergel",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/landscape-roman-bridge-river-8487906/",
+    "autore": "ELG21",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Grand_Heritage_of_the_Varanasi_Riverfront.jpg",
+    "autore": "Srijitdutta.10",
+    "licenza": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "r067",
+  "scena": "05-italia",
+  "descrizione": "Incisione storica celebrativa dell'ingegneria rinascimentale europea.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://www.loc.gov/static/collections/architecture-design-and-engineering-drawings/500_500.jpg",
+  "larghezza": null,
+  "altezza": null,
+  "autore": "Library of Congress",
+  "titolo": "Architecture, Design & Engineering Drawings",
+  "pagina": "https://www.loc.gov/collections/architecture-design-and-engineering-drawings/about-this-collection/",
+  "licenza": "Library of Congress - no known restrictions",
+  "fonte": "Library of Congress",
+  "file": "r067.jpg",
+  "alternative": [
+   {
+    "pagina": "https://pixabay.com/photos/cathedral-of-florence-2976626/",
+    "autore": "A_Different_Perspective",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Firenze._Cattedrale_di_Santa_Maria_del_Fiore._Porta_della_mandorla,_GD008828.jpg",
+    "autore": "Donatello (Italian sculptor, ca. 1386-1466) (artist)",
+    "licenza": "Public domain"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/22309",
+    "autore": "Imitator of Francesco Guardi",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r068",
+  "scena": "06-finale",
+  "descrizione": "Dettaglio della sfera dorata e della croce in cima alla lanterna.",
+  "fonte_richiesta": "pixabay_video",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r069",
+  "scena": "06-finale",
+  "descrizione": "Grafica verticale che misurante l'elevazione totale di 116.5 metri.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ },
+ {
+  "id": "r070",
+  "scena": "06-finale",
+  "descrizione": "Inquadratura mozzafiato verso l'alto per mostrare tutti i 116 metri.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_%28Florence%29.jpg/1920px-Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_%28Florence%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "larghezza": 4516,
+  "altezza": 3310,
+  "autore": "Livioandronico2013",
+  "titolo": "Dome of Cattedrale di Santa Maria del Fiore (Florence).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_(Florence).jpg",
+  "licenza": "CC BY-SA 4.0",
+  "fonte": "Wikimedia Commons",
+  "file": "r070.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.loc.gov/item/38024572/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_(Florence).jpg",
+    "autore": "Livioandronico2013",
+    "licenza": "CC BY-SA 4.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/196375",
+    "autore": "Daniel Hudson Burnham",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r071",
+  "scena": "06-finale",
+  "descrizione": "Modello ligneo originale di Brunelleschi esposto al museo.",
+  "fonte_richiesta": "wikimedia",
+  "tipo": "foto",
+  "url": "https://lib.is/IE2415615/stream?quality=LOW",
+  "larghezza": null,
+  "altezza": null,
+  "autore": "http://data.europeana.eu/agent/60907",
+  "titolo": "Filippo Brunelleschi. Model of the lantern of the dome of the Basilica di Santa Maria del Fiore",
+  "pagina": "https://www.europeana.eu/item/2024903/photography_ProvidedCHO_KU_Leuven_9992112273701488?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+  "licenza": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "fonte": "Europeana (Catholic University of Leuven)",
+  "file": "r071.jpg",
+  "alternative": [
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Florence,_Italy,_Brunelleschi%27s_Dome_of_Florence_Cathedral.jpg",
+    "autore": "Vyacheslav Argenberg",
+    "licenza": "CC BY 4.0"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/19336",
+    "autore": "Cecco del Caravaggio",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   },
+   {
+    "pagina": "https://commons.wikimedia.org/wiki/File:Interior_of_Brunelleschi%27s_Dome,_Florence,_Italy.jpg",
+    "autore": "Julian Lupyan",
+    "licenza": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "r072",
+  "scena": "06-finale",
+  "descrizione": "Panoramica aerea finale della città al crepuscolo.",
+  "fonte_richiesta": "pixabay_video",
+  "tipo": "foto",
+  "url": "https://pixabay.com/get/ged984503455b89509b92ba2ba77acfd175b5142577dfd8fded2719f0ad1847317b9b01c812df32b05d88ff79c1ccf175d6e4e71edd5aae0d43cfb634538cd1fa_1280.jpg",
+  "larghezza": 5970,
+  "altezza": 2607,
+  "autore": "JLB1988",
+  "pagina": "https://pixabay.com/photos/europe-italy-florence-firenze-1803501/",
+  "licenza": "Pixabay Content License",
+  "fonte": "Pixabay",
+  "file": "r072.jpg",
+  "alternative": [
+   {
+    "pagina": "https://www.loc.gov/item/06008871/",
+    "autore": "Library of Congress",
+    "licenza": "Library of Congress - no known restrictions"
+   },
+   {
+    "pagina": "https://pixabay.com/photos/europe-italy-florence-firenze-1803501/",
+    "autore": "JLB1988",
+    "licenza": "Pixabay Content License"
+   },
+   {
+    "pagina": "https://www.artic.edu/artworks/64001",
+    "autore": "Henri Matisse",
+    "licenza": "CC0 (Art Institute of Chicago)"
+   }
+  ]
+ },
+ {
+  "id": "r073",
+  "scena": "06-finale",
+  "descrizione": "Incisione d'epoca di una cattedrale medievale danneggiata.",
+  "fonte_richiesta": "wikimedia",
+  "fonte": "da trovare"
+ },
+ {
+  "id": "r074",
+  "scena": "06-finale",
+  "descrizione": "Schermata finale con invito all'iscrizione e anteprima del canale.",
+  "fonte_richiesta": "grafica",
+  "fonte": "grafica"
+ }
+]
