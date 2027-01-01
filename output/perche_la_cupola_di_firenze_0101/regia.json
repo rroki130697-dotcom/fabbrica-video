@@ -1,0 +1,2051 @@
+{
+  "video": "perche_la_cupola_di_firenze_0101",
+  "stile": "motion",
+  "luogo": {
+    "nome": "Cattedrale di Santa Maria del Fiore, Firenze",
+    "lon": 11.256,
+    "lat": 43.773
+  },
+  "nota": "Generata dal Regista. fonte: pixabay_video | pixabay_foto | wikimedia | grafica (le grafiche le disegna il Montatore, l'Archivista le salta).",
+  "titolo": "Il segreto della Cupola di Firenze",
+  "scene": [
+    {
+      "id": "01-gancio",
+      "capitolo": "Il Vuoto Assoluto",
+      "musica": "mistero",
+      "riprese": [
+        {
+          "id": "r001",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "florence cathedral drone",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Florence Cathedral aerial view"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence dome top"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica aerea mozzafiato del Duomo di Firenze dall'alto.",
+          "da_frase": "Immagina di trovarti nel vuoto",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Altezza: 55 m"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r002",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "brick wall texture",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "masonry detail"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Brunelleschi dome masonry detail"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio ravvicinato della muratura interna in mattoni.",
+          "da_frase": "Sotto i tuoi piedi non",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": []
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r003",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Numero dinamico del diametro interno di 45 metri.",
+          "da_frase": "Eppure, proprio lì, sopra la",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "45 METRI DIAMETRO"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 45.0,
+            "prefisso": "",
+            "suffisso": "m",
+            "etichetta": "diametro interno"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r004",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Codice Rustici Florence cathedral"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Map of Florence 1490"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dipinto rinascimentale con il panorama di Firenze dell'epoca.",
+          "da_frase": "È il sette agosto del",
+          "grafica": null,
+          "motion": {
+            "tipo": "anno",
+            "anno": "1420",
+            "citta": [
+              {
+                "nome": "Firenze",
+                "lon": 11.256,
+                "lat": 43.773
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r005",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "carpenter wood beams",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "wooden timber structure"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Centina legno ponteggio"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio di giunzioni e travi in legno di un'impalcatura.",
+          "da_frase": "Fino a quel giorno, qualsiasi",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Centina tradizionale"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r006",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Pantheon Rome section drawing",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Hagia Sophia architecture drawing"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Roman vault construction centering"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Incisione storica di una volta classica costruita con centine.",
+          "da_frase": "Ma qui l'apertura è troppo",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Strutture tradizionali"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r007",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "falling brick slow motion",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "red brick stone"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Rinascimento mattoni cantiere"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Inquadratura da vicino su un singolo mattone in bilico.",
+          "da_frase": "Se provi a costruire una",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": []
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r008",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "florence cathedral interior floor",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Santa Maria del Fiore nave interior"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence duomo inside"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica dell'interno della cattedrale verso il pavimento.",
+          "da_frase": "precipitare dritto sul pavimento della",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Pavimento Cattedrale"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r009",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Domanda chiave a schermo sul mistero della costruzione nel vuoto.",
+          "da_frase": "Com'è possibile che la più",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "IL MISTERO DEL VUOTO"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Come è stato possibile?"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r010",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Brunelleschi dome section drawing",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Giolli Cupola Santa Maria del Fiore"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Nelli section dome Florence"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Disegno architettonico d'epoca della sezione della cupola.",
+          "da_frase": "più grande cupola in muratura",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Sezione Cupola"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r011",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "florence skyline sunset",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence cathedral sunset"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Florence panorama sunset"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica della cupola al tramonto che svetta sulla città.",
+          "da_frase": "mentre la costruivano nel vuoto",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": []
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "02-luogo-comune",
+      "capitolo": "Il Mito dei Numeri",
+      "musica": "tensione",
+      "riprese": [
+        {
+          "id": "r012",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "computer code screen",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "internet search matrix"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Fibonacci portrait"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica concettuale su flussi di dati e ricerche digitali.",
+          "da_frase": "Se cerchi online una spiegazione",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Teoria online"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r013",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Liber Abaci Fibonacci manuscript",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Fibonacci Liber Abaci page"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Leonardo Fibonacci drawing"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Pagina del manoscritto medievale Liber Abaci di Fibonacci.",
+          "da_frase": "Molti sostengono che il segreto",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Liber Abaci"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r014",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Numero 13 sovrapposto al tamburo della cattedrale.",
+          "da_frase": "E a prima vista i",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "13 METRI TAMBURO"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 13.0,
+            "prefisso": "",
+            "suffisso": "m",
+            "etichetta": "altezza tamburo"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r015",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence duomo lantern"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Florence Cathedral lantern detail"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio ravvicinato della lanterna in cima alla cupola.",
+          "da_frase": "Quella della lanterna è di",
+          "grafica": null,
+          "motion": {
+            "tipo": "numero",
+            "valore": 21.0,
+            "prefisso": "",
+            "suffisso": "m",
+            "etichetta": "altezza lanterna"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r016",
+          "inquadratura": "PANORAMICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Santa Maria del Fiore facade vertical"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "duomo firenze angle"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Movimento verticale lungo il corpo principale della cupola.",
+          "da_frase": "L'altezza media della cupola è",
+          "grafica": null,
+          "motion": {
+            "tipo": "numero",
+            "valore": 34.0,
+            "prefisso": "",
+            "suffisso": "m",
+            "etichetta": "altezza cupola"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r017",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Linea del tempo dei quattro numeri consecutivi 13, 21, 34, 55.",
+          "da_frase": "E la base d'imposta poggia",
+          "grafica": {
+            "tipo": "linea_tempo",
+            "testo": "13 -> 21 -> 34 -> 55"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 55.0,
+            "prefisso": "",
+            "suffisso": "m",
+            "etichetta": "base imposta"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r018",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Fibonacci sequence golden spiral",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Fibonacci spiral diagram"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Golden ratio architecture diagram"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Diagramma geometrico storico della spirale aurea di Fibonacci.",
+          "da_frase": "Tredici, ventuno, trentaquattro, cinquantacinque",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Sequenza Fibonacci"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r019",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Grafica che smentisce la teoria del codice Fibonacci.",
+          "da_frase": "In realtà è una totale",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "FALSO MITO"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "È una totale illusione."
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r020",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Braccio fiorentino misura",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Misure fiorentine antiche"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Ruler ancient measurement Italy"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Incisione d'epoca che mostra lo strumento di misura del braccio fiorentino.",
+          "da_frase": "C'è un dettaglio fondamentale che",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Braccio fiorentino"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r021",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "stone mason measuring wood",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "old ruler wood tool"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Opera del Duomo construction tools"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio di uno strumento di misurazione antico in legno su pietra.",
+          "da_frase": "Il cantiere dell'Opera del",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": []
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r022",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Confronto metrico tra metri moderni e braccia fiorentine.",
+          "da_frase": "Se converti tredici, ventuno o",
+          "grafica": {
+            "tipo": "confronto",
+            "testo": "METRO MODERN vs BRACCIO FIORENTINO"
+          },
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "MISURE REALI",
+            "titolo": "Conversione Unità",
+            "testo": "Nel Quattrocento si usava esclusivamente il braccio fiorentino.",
+            "evidenzia": "braccio fiorentino"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r023",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Brunelleschi sketch dome structural",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Codex Atlanticus architectural drawing"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Taccola architectural drawing"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Schizzo architetturale del Quattrocento privo di conversioni decimali.",
+          "da_frase": "quella sequenza svanisce all'istante",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Disegno del 1400"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r024",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "florence duomo walls tilt",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence marble facade"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Santa Maria del Fiore exterior walls"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica delle imponenti pareti esterne della cattedrale.",
+          "da_frase": "E allora, se la magia",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": []
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "03-come-funziona",
+      "capitolo": "L'Ingegno di Filippo",
+      "musica": "meraviglia",
+      "riprese": [
+        {
+          "id": "r025",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Opera del Duomo Firenze archivio 1420"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Brunelleschi portrait Vasari"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Documento originale con i dodici punti del piano del 1420.",
+          "da_frase": "La vera risposta è scritta",
+          "grafica": null,
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "PROGRAMMA 1420",
+            "titolo": "Piano Esecutivo",
+            "testo": "Piano esecutivo rigidissimo articolato in dodici punti programmatici.",
+            "evidenzia": "dodici punti programmatici"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r026",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Filippo Brunelleschi statue Florence",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Filippo Brunelleschi portrait"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Bust of Filippo Brunelleschi"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Ritratto o statua di Filippo Brunelleschi mentre contempla il Duomo.",
+          "da_frase": "ideato da Filippo Brunelleschi",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Filippo Brunelleschi"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r027",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Schema della pianta ottagonale della cattedrale.",
+          "da_frase": "Guardiamo lo schema della struttura",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "PIANTA OTTAGONALE"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "PIANTA OTTAGONALE"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r028",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "brick layer herringbone",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "herringbone brick pattern"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Spina di pesce Brunelleschi masonry"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio della muratura a spina di pesce usata da Brunelleschi.",
+          "da_frase": "Brunelleschi capisce che una cupola",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Spina di pesce"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r029",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "florence dome double shell view",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Brunelleschi dome cutaway diagram"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence cathedral roof view"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica che mostra l'effetto concettuale delle due calotte.",
+          "da_frase": "Così prende una decisione rivoluzionaria",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Doppia Calotta"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r030",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "San Lorenzo Sagrestia Vecchia dome"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Nelli section Santa Maria del Fiore"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Disegno tecnico della calotta interna portante.",
+          "da_frase": "La calotta interna, più spessa",
+          "grafica": null,
+          "motion": {
+            "tipo": "numero",
+            "valore": 45.5,
+            "prefisso": "",
+            "suffisso": "m",
+            "etichetta": "calotta interna"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r031",
+          "inquadratura": "PANORAMICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "red roof tiles florence"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Santa Maria del Fiore outer dome tiles"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica della calotta esterna coperta dalle tegole rosse.",
+          "da_frase": "La calotta esterna, con un",
+          "grafica": null,
+          "motion": {
+            "tipo": "numero",
+            "valore": 54.8,
+            "prefisso": "",
+            "suffisso": "m",
+            "etichetta": "calotta esterna"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r032",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence dome stairwell"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Intercapedine cupola Brunelleschi stairs"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio del passaggio stretto nell'intercapedine tra le due calotte.",
+          "da_frase": "Tra le due calotte c'è",
+          "grafica": null,
+          "motion": {
+            "tipo": "numero",
+            "valore": 1.2,
+            "prefisso": "",
+            "suffisso": "m",
+            "etichetta": "intercapedine"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r033",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Schema delle forze di spinta verso l'esterno contenute dalle catene.",
+          "da_frase": "Ma dividere la struttura non",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "CONTENIMENTO SPINTE"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "CONTENIMENTO SPINTE"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r034",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Catena lignea Brunelleschi drawing"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Oak beam construction renaissance"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Disegno storico della catena lignea di cerchiatura con 24 travi.",
+          "da_frase": "Brunelleschi inserisce un sistema di",
+          "grafica": null,
+          "motion": {
+            "tipo": "numero",
+            "valore": 24.0,
+            "prefisso": "",
+            "suffisso": "",
+            "etichetta": "travi di legno"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r035",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "iron clamp joint old timber",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "forge iron tie beam"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Renaissance iron clamp construction"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio ravvicinato delle staffe e dei perni di ferro battuto.",
+          "da_frase": "collegate tra loro da robuste",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Staffe di ferro"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r036",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "wooden barrel metal rings",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "wine barrel metal hoop"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Wooden barrel construction hoop"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica analogica di una botte cerchiata da anelli metallici.",
+          "da_frase": "Questa catena stringe l'ottagono",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Principio della botte"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r037",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Schema dei 12 punti di regolazione della muratura ad anelli.",
+          "da_frase": "I dodici punti del dispositivo",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "12 PUNTI DI REGOLAZIONE"
+          },
+          "motion": {
+            "tipo": "documento",
+            "intestazione": "DISPOSITIVO",
+            "titolo": "Regolamento Cantiere",
+            "testo": "I dodici punti del dispositivo regolano ogni singolo passo del cantiere.",
+            "evidenzia": "dodici punti del dispositivo"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r038",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "brick layer trowel mortar",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "mason laying red bricks"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Renaissance masonry techniques"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio di mattoni posati anello dopo anello in elevazione.",
+          "da_frase": "permettendo alla muratura di autosostenersi",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": []
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r039",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "florence sky view dome",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence clouds duomo"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Florence clouds cathedral view"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Inquadratura dal basso verso il cielo sopra il tamburo.",
+          "da_frase": "mentre sale verso il cielo",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": []
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r040",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Brunelleschi hoist machine drawing",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Brunelleschi crane drawing Taccola"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Macchine di Brunelleschi disegno"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Disegno tecnico delle macchine di sollevamento di Brunelleschi.",
+          "da_frase": "senza aver mai bisogno di",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Macchina da sollevamento"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r041",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "chiseling marble stone detail",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "stone carving detail"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Carving marble florence cathedral"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio della lavorazione millimetrica della pietra.",
+          "da_frase": "Eppure, mentre questo capolavoro prendeva",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": []
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r042",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Battle of San Romano Uccello",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Florence warfare 15th century painting"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Machiavelli Florence history painting"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dipinto rinascimentale raffigurante i conflitti dell'epoca a Firenze.",
+          "da_frase": "scoppiò una guerra feroce che",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Rivalità interne"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "04-colpo-di-scena",
+      "capitolo": "La Rivalità con Ghiberti",
+      "musica": "epico",
+      "riprese": [
+        {
+          "id": "r043",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Brunelleschi monument Florence detail",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Filippo Brunelleschi statue portrait"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vasari portrait Brunelleschi"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Ritratto solenne di Brunelleschi celebrato come eroe solitario.",
+          "da_frase": "Tutti ricordano Brunelleschi come l'eroe",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Filippo Brunelleschi"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r044",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Registro Opera di Santa Maria del Fiore"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "1418 competition document Florence"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Documento d'archivio dell'Opera del Duomo datato 1418.",
+          "da_frase": "Ma la storia ufficiale dell'Opera",
+          "grafica": null,
+          "motion": {
+            "tipo": "anno",
+            "anno": "1418",
+            "citta": [
+              {
+                "nome": "Firenze",
+                "lon": 11.256,
+                "lat": 43.773
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r045",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Lorenzo Ghiberti self portrait",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Lorenzo Ghiberti Gates of Paradise detail"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Ghiberti portrait renaissance"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Autoritratto bronzeo di Lorenzo Ghiberti dalle Porte del Paradiso.",
+          "da_frase": "Nel millequattrocentodiciotto, quando viene bandito",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Lorenzo Ghiberti"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r046",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Confronto dei nomi dei due capomastri a pari merito.",
+          "da_frase": "L'Opera nomina due capomastri a",
+          "grafica": {
+            "tipo": "confronto",
+            "testo": "BRUNELLESCHI vs GHIBERTI"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "BRUNELLESCHI vs GHIBERTI"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r047",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "clashed hands sculpture detail",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "marble dispute sculpture"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Ghiberti vs Brunelleschi competition panels"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio di scultura espressiva a simboleggiare lo scontro umano.",
+          "da_frase": "L'idea di condividere la gloria",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": []
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r048",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Brunelleschi Ghiberti document 1425"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Opera del Duomo pay ledger"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Registro dei pagamenti del cantiere tra il 1423 e il 1425.",
+          "da_frase": "Brunelleschi non tollera intromissioni. La",
+          "grafica": null,
+          "motion": {
+            "tipo": "anno",
+            "anno": "1423",
+            "citta": [
+              {
+                "nome": "Firenze",
+                "lon": 11.256,
+                "lat": 43.773
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r049",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "florence dome top view clouds",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "duomo firenze top angle"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Santa Maria del Fiore roof panorama"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica della sommità della cupola sotto la guida unica di Brunelleschi.",
+          "da_frase": "Da quel momento, Brunelleschi regna",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Guida unica"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r050",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Pope Eugene IV portrait"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Consecration Santa Maria del Fiore painting"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dipinto della solenne consacrazione della cattedrale nell'agosto 1436.",
+          "da_frase": "Nell'agosto del millequattrocentotrentasei, esattamente",
+          "grafica": null,
+          "motion": {
+            "tipo": "anno",
+            "anno": "1436",
+            "citta": [
+              {
+                "nome": "Firenze",
+                "lon": 11.256,
+                "lat": 43.773
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r051",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Pope Eugene IV portrait Cristofano dell Altissimo",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Eugene IV fresco"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Pope Eugene IV medal"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Ritratto d'epoca di Papa Eugenio IV.",
+          "da_frase": "Papa Eugenio IV benedice l'opera",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Papa Eugenio IV"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r052",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Guillaume Dufay Nuper rosarum flores sheet music",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Nuper rosarum flores manuscript"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Guillaume Dufay portrait"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Manoscritto musicale con lo spartito del mottetto di Guillaume Dufay.",
+          "da_frase": "mentre nella cattedrale risuonano le",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Guillaume Dufay"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r053",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Colpo di scena grafico prima della costruzione della lanterna.",
+          "da_frase": "Ma qui c'è il colpo",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "IL COLPO DI SCENA"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Manca ancora la lanterna!"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r054",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence duomo lantern marble"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Florence dome lantern drawing"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio architettonico della lanterna terminale in marmo bianco.",
+          "da_frase": "Manca ancora la lanterna terminale",
+          "grafica": null,
+          "motion": {
+            "tipo": "numero",
+            "valore": 21.0,
+            "prefisso": "",
+            "suffisso": "m",
+            "etichetta": "altezza lanterna"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r055",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Brunelleschi death record 1446"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Bust of Brunelleschi crypt Florence"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Lapide della tomba di Filippo Brunelleschi nella cripta del Duomo.",
+          "da_frase": "Nel millequattrocentoquarantasei Brunelleschi vince anche",
+          "grafica": null,
+          "motion": {
+            "tipo": "anno",
+            "anno": "1446",
+            "citta": [
+              {
+                "nome": "Firenze",
+                "lon": 11.256,
+                "lat": 43.773
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r056",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Michelozzo di Bartolomeo portrait sculpture",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Michelozzo Palazzo Medici architecture"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Michelozzo portrait"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Ritratto o opera dell'architetto Michelozzo.",
+          "da_frase": "La direzione passa a Michelozzo",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Michelozzo"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r057",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Antonio Manetti portrait drawing",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Vita di Brunelleschi Manetti manuscript"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Antonio Manetti Cattedrale Firenze document"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Ritratto o documento attribuito ad Antonio Manetti.",
+          "da_frase": "e toccherà ad Antonio Manetti",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Antonio Manetti"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r058",
+          "inquadratura": "PANORAMICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence view blue sky"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Florence Cathedral lantern completed view"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica completa della cattedrale terminata nell'aprile 1461.",
+          "da_frase": "solo il ventitré aprile del",
+          "grafica": null,
+          "motion": {
+            "tipo": "anno",
+            "anno": "1461",
+            "citta": [
+              {
+                "nome": "Firenze",
+                "lon": 11.256,
+                "lat": 43.773
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "05-italia",
+      "capitolo": "Il Primato Mondiale",
+      "musica": "epico",
+      "riprese": [
+        {
+          "id": "r059",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "florence aerial panorama drone",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence skyline high angle"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Florence aerial view from Piazzale Michelangelo"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Ampia panoramica aerea della cattedrale nel tessuto urbano di Firenze.",
+          "da_frase": "A oltre sei secoli di",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Primato Intatto"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r060",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Historic Centre of Florence map UNESCO"
+            },
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence historic center"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Mappa del centro storico di Firenze patrimonio UNESCO.",
+          "da_frase": "Il monumento domina il centro",
+          "grafica": null,
+          "motion": {
+            "tipo": "anno",
+            "anno": "1982",
+            "citta": [
+              {
+                "nome": "Firenze UNESCO",
+                "lon": 11.256,
+                "lat": 43.773
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r061",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Mappa sismica d'Italia con evidenziata la Zona Sismica 2 a Firenze.",
+          "da_frase": "Firenze è infatti classificata come",
+          "grafica": {
+            "tipo": "mappa",
+            "testo": "ZONA SISMICA 2 - TOSCANA"
+          },
+          "motion": {
+            "tipo": "collegamenti",
+            "citta": [
+              {
+                "nome": "Firenze",
+                "lon": 11.256,
+                "lat": 43.773
+              },
+              {
+                "nome": "Appennino Settentrionale",
+                "lon": 11.6,
+                "lat": 44.1
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r062",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "river arno florence flow",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "arno river florence bridge"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Arno river Florence view"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio dell'acqua del fiume Arno che scorre attraverso la città.",
+          "da_frase": "Per secoli, terremoti e scosse",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Pianura dell'Arno"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r063",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "1895 Florence earthquake damage drawing",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Earthquake Italy historic map"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Florence historical earthquake record"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Stampa d'epoca sui terremoti storici che hanno colpito la Toscana.",
+          "da_frase": "hanno attraversato la pianura dell'Arno",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": []
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r064",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "marble rib florence dome",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence marble ribs"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Costoloni marmo cupola Brunelleschi"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio dei costoloni in marmo bianco che assorbono le sollecitazioni.",
+          "da_frase": "Eppure, la doppia struttura ottagonale",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Costoloni portanti"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r065",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "florence cathedral facade sunny",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence cathedral facade close"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Santa Maria del Fiore facade full"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica dal basso verso l'alto della maestosa facciata.",
+          "da_frase": "con il suo sistema di",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": []
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r066",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "stone wall solid foundation",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "ancient stone masonry background"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Basamento Santa Maria del Fiore marble"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio ravvicinato della base in muratura solida e intatta.",
+          "da_frase": "continua a sopportare le sollecitazioni",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": []
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r067",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "European architecture history engineering",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Renaissance engineering drawing"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Brunelleschi dome section Nelli"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Incisione storica celebrativa dell'ingegneria rinascimentale europea.",
+          "da_frase": "confermandosi tra i vertici assoluti",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Ingegneria Europea"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    },
+    {
+      "id": "06-finale",
+      "capitolo": "Il Colosso Eterno",
+      "musica": "calmo",
+      "riprese": [
+        {
+          "id": "r068",
+          "inquadratura": "DETTAGLIO",
+          "fonte": "pixabay_video",
+          "cerca": "golden ball florence dome",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence golden sphere top"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Verrocchio copper ball Florence Cathedral"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Dettaglio della sfera dorata e della croce in cima alla lanterna.",
+          "da_frase": "Comprendendo la croce e la",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Palla Dorata"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r069",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Grafica verticale che misurante l'elevazione totale di 116.5 metri.",
+          "da_frase": "l'elevazione totale dell'intera struttura",
+          "grafica": {
+            "tipo": "numero",
+            "testo": "116.5 METRI ALTEZZA"
+          },
+          "motion": {
+            "tipo": "numero",
+            "valore": 116.5,
+            "prefisso": "",
+            "suffisso": "m",
+            "etichetta": "elevazione totale"
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r070",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "florence dome tilt upward",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence cathedral low angle"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Santa Maria del Fiore looking up"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Inquadratura mozzafiato verso l'alto per mostrare tutti i 116 metri.",
+          "da_frase": "Centosedici metri di muratura autoportante",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Muratura autoportante"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r071",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Brunelleschi dome model Opera del Duomo",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Wood model Brunelleschi dome"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Brunelleschi drawing plan"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Modello ligneo originale di Brunelleschi esposto al museo.",
+          "da_frase": "nati da un'intuizione che nessuno",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Modello Ligneo"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r072",
+          "inquadratura": "PANORAMICA",
+          "fonte": "pixabay_video",
+          "cerca": "florence sunset panorama aerial",
+          "alternative": [
+            {
+              "fonte": "pixabay_foto",
+              "cerca": "florence city twilight"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Florence twilight panorama aerial"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Panoramica aerea finale della città al crepuscolo.",
+          "da_frase": "Se questa titanica prova d'ingegno",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": []
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r073",
+          "inquadratura": "ARCHIVIO",
+          "fonte": "wikimedia",
+          "cerca": "Beauvais Cathedral choir collapse drawing",
+          "alternative": [
+            {
+              "fonte": "wikimedia",
+              "cerca": "Medieval cathedral construction collapse"
+            },
+            {
+              "fonte": "wikimedia",
+              "cerca": "Pisa leaning tower historical drawing"
+            }
+          ],
+          "prompt": null,
+          "descrizione": "Incisione d'epoca di una cattedrale medievale danneggiata.",
+          "da_frase": "Nel prossimo video esploreremo un",
+          "grafica": null,
+          "motion": {
+            "tipo": "foto",
+            "etichette": [
+              {
+                "testo": "Prossimo Episodio"
+              }
+            ]
+          },
+          "da_frase_trovata": true
+        },
+        {
+          "id": "r074",
+          "inquadratura": "GRAFICA",
+          "fonte": "grafica",
+          "cerca": "",
+          "alternative": [],
+          "prompt": null,
+          "descrizione": "Schermata finale con invito all'iscrizione e anteprima del canale.",
+          "da_frase": "per un singolo errore di calcolo",
+          "grafica": {
+            "tipo": "schema",
+            "testo": "ISCRIVITI AL CANALE"
+          },
+          "motion": {
+            "tipo": "frase",
+            "testo": "Iscriviti al Canale!"
+          },
+          "da_frase_trovata": true
+        }
+      ]
+    }
+  ]
+}
