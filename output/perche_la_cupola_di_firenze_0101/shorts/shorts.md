@@ -2,32 +2,32 @@
 
 Consigliato dall'agente: **Short 1**
 
-## Short 1 · 49.0 s · voto 9
-**Titolo:** Come fa questa cupola a non crollare?
+## Short 1 · 48.4 s · voto 9
+**Titolo:** Il falso segreto della Cupola di Firenze
 
-**Descrizione:** Costruire 45 metri di cupola senza sostegni sembrava una follia.
-Guarda il video completo per scoprire come ci sono riusciti!
+**Descrizione:** Credi ancora alla leggenda dei numeri magici di Brunelleschi?
+Guarda il video completo per scoprire la vera tecnica!
 
-**Hashtag:** #shorts #firenze #architettura #storia #brunelleschi #curiosità
+**Hashtag:** #firenze #brunelleschi #architettura #storia #curiosita #shorts
 
-*Perche':* Crea una forte sensazione di vertigine nel primo secondo ed espone un enigma ingegneristico apparentemente impossibile che trattiene l'utente fino alla fine.
+*Perche':* Smonta una celebre teoria complottista/new-age con una prova storica schiacciante e comprensibile in pochi secondi. Il debunking suscita sempre reazioni forti e dibattito nei commenti.
 
-## Short 2 · 46.2 s · voto 9
-**Titolo:** La bugia su Fibonacci e la Cupola
+## Short 2 · 37.1 s · voto 9
+**Titolo:** Come hanno costruito la Cupola nel vuoto?
 
-**Descrizione:** I numeri sembrano perfetti, ma è solo un'illusione moderna.
-Scopri il vero segreto di Brunelleschi nel video completo!
+**Descrizione:** Costruire la cupola più grande del mondo senza impalcature?
+Scopri nel video completo l'incredibile soluzione!
 
-**Hashtag:** #shorts #fibonacci #matematica #storia #curiosità #firenze
+**Hashtag:** #brunelleschi #duomodifirenze #ingegneria #mistero #rinascimento #shorts
 
-*Perche':* Smonta un popolarissimo mito del web: prima aggancia lo spettatore con dati che sembrano inconfutabili, poi ribalta tutto con una rivelazione storica fulminea.
+*Perche':* Visualizza un problema fisico drammatico: mattoni che sfidano la gravità a 55 metri d'altezza. Il paradosso visivo blocca lo scroll e rimanda naturalmente alla soluzione nel video lungo.
 
 ## Short 3 · 44.0 s · voto 8
-**Titolo:** La guerra segreta per la Cupola di Firenze
+**Titolo:** La guerra segreta dietro la Cupola di Firenze
 
-**Descrizione:** Brunelleschi non era l'unico a guidare il cantiere del Duomo.
-Guarda il video completo per scoprire lo scontro con Ghiberti!
+**Descrizione:** Brunelleschi non era l'unico capo del cantiere più celebre d'Italia.
+Scopri lo scontro con Lorenzo Ghiberti nel video completo!
 
-**Hashtag:** #shorts #storia #rinascimento #brunelleschi #firenze #curiositàstoriche
+**Hashtag:** #brunelleschi #ghiberti #firenze #storiaitaliana #dietrolequinte #shorts
 
-*Perche':* Sfrutta il contrasto drammatico e il conflitto umano tra due geni rivali, ribaltando il mito dell'eroe solitario con una storia di potere e rivalità.
+*Perche':* Attacca la narrazione classica del genio solitario svelando un retroscena di rivalità e sabotaggi politici sul cantiere, un tema narrativo che genera forte identificazione e curiosità.
