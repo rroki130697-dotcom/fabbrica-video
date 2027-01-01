@@ -12,5 +12,12 @@
   "titolo": "Come Hanno Raddrizzato la Torre di Pisa Senza Toccarla?",
   "punteggio": 10,
   "analisi": "trend_2026-12-31.json"
+ },
+ {
+  "data": "2027-01-01",
+  "nome": "perche_la_cupola_di_firenze_0101",
+  "titolo": "Perché la Cupola di Firenze non crolla verso l'interno? (Il trucco di Brunelleschi)",
+  "punteggio": 9,
+  "analisi": "trend_2027-01-01.json"
  }
 ]

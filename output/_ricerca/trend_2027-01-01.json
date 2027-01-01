@@ -1,0 +1,438 @@
+{
+  "data": "2027-01-01",
+  "parametri": {
+    "ricerche_trend": [
+      "come è stato costruito",
+      "ingegneria documentario",
+      "grandi opere italiane",
+      "fallimento ingegneristico",
+      "come funziona davvero",
+      "la più grande del mondo"
+    ],
+    "giorni_trend": 60,
+    "minimo_visualizzazioni": 20000,
+    "soglia_anomalia": 3
+  },
+  "video_analizzati": 114,
+  "video_anomali": [
+    {
+      "id": "dUM2E3hXmW0",
+      "url": "https://www.youtube.com/watch?v=dUM2E3hXmW0",
+      "titolo": "हिमालय का सबसे बड़ा चमत्कार — अटल टनल कैसे बनी? | हर एक इंजीनियरिंग सीक्रेट 3D में समझिए!",
+      "canale": "Rochak Kisse Hindi",
+      "pubblicato": "2026-12-15",
+      "durata_min": 12.6,
+      "visualizzazioni": 3444507,
+      "like": 7712,
+      "commenti": 149,
+      "iscritti_canale": 2500,
+      "anomalia": 1377.8,
+      "lingua": "hi"
+    },
+    {
+      "id": "rVrggJ9vO-w",
+      "url": "https://www.youtube.com/watch?v=rVrggJ9vO-w",
+      "titolo": "The Balls Don't Fit. So How Did They Get Inside the Ball Bearing?",
+      "canale": "The Impossible Craft",
+      "pubblicato": "2026-12-26",
+      "durata_min": 8.1,
+      "visualizzazioni": 653580,
+      "like": 2308,
+      "commenti": 118,
+      "iscritti_canale": 3330,
+      "anomalia": 196.3,
+      "lingua": "en"
+    },
+    {
+      "id": "hzhGRpyCPds",
+      "url": "https://www.youtube.com/watch?v=hzhGRpyCPds",
+      "titolo": "17 Часов Без Посадки: Как Живёт Самый Большой Самолёт В Мире",
+      "canale": "След простыл",
+      "pubblicato": "2026-12-10",
+      "durata_min": 19.5,
+      "visualizzazioni": 252770,
+      "like": 545,
+      "commenti": 25,
+      "iscritti_canale": 1520,
+      "anomalia": 166.3,
+      "lingua": "ru"
+    },
+    {
+      "id": "fbCqWXyDrro",
+      "url": "https://www.youtube.com/watch?v=fbCqWXyDrro",
+      "titolo": "Why Don't Balconies Fall? Cantilever Beam Explained",
+      "canale": "innotutorial",
+      "pubblicato": "2026-12-16",
+      "durata_min": 6.4,
+      "visualizzazioni": 1569117,
+      "like": 4698,
+      "commenti": 200,
+      "iscritti_canale": 9660,
+      "anomalia": 162.4,
+      "lingua": "en-US"
+    },
+    {
+      "id": "Ide-Ju3WoaU",
+      "url": "https://www.youtube.com/watch?v=Ide-Ju3WoaU",
+      "titolo": "Chuveiro, Bar e até 853 Assentos. Como É a Vida a Bordo do Maior Avião do Mundo?",
+      "canale": "O Mundo Surpreende",
+      "pubblicato": "2026-12-20",
+      "durata_min": 18.9,
+      "visualizzazioni": 2080096,
+      "like": 7369,
+      "commenti": 107,
+      "iscritti_canale": 17000,
+      "anomalia": 122.4,
+      "lingua": "pt"
+    },
+    {
+      "id": "TA9_OxpWlco",
+      "url": "https://www.youtube.com/watch?v=TA9_OxpWlco",
+      "titolo": "How Britain Built 200-Foot Brick Chimneys Before Modern Cranes",
+      "canale": "Beyond the Swab",
+      "pubblicato": "2026-12-15",
+      "durata_min": 17.1,
+      "visualizzazioni": 116356,
+      "like": 617,
+      "commenti": 37,
+      "iscritti_canale": 1290,
+      "anomalia": 90.2,
+      "lingua": "en"
+    },
+    {
+      "id": "tO1PBH0tblw",
+      "url": "https://www.youtube.com/watch?v=tO1PBH0tblw",
+      "titolo": "L'albero Più Grande Del Mondo È Molto Più Grande Di Quanto Immagini - DOCUMENTARIO",
+      "canale": "Mr Curious TV",
+      "pubblicato": "2026-12-26",
+      "durata_min": 18.0,
+      "visualizzazioni": 334966,
+      "like": 1136,
+      "commenti": 15,
+      "iscritti_canale": 7610,
+      "anomalia": 44.0,
+      "lingua": "it"
+    },
+    {
+      "id": "un0Xoy0vYj8",
+      "url": "https://www.youtube.com/watch?v=un0Xoy0vYj8",
+      "titolo": "Flatbush Avenue Redesign: I Tested New Bus Lanes",
+      "canale": "Urban Life NYC",
+      "pubblicato": "2026-11-28",
+      "durata_min": 6.6,
+      "visualizzazioni": 577999,
+      "like": 4499,
+      "commenti": 987,
+      "iscritti_canale": 16000,
+      "anomalia": 36.1,
+      "lingua": "en-US"
+    },
+    {
+      "id": "qWklw1eL5h4",
+      "url": "https://www.youtube.com/watch?v=qWklw1eL5h4",
+      "titolo": "How an IMAX Projector Stops Giant 70mm Film 24 Times a Second",
+      "canale": "Trestle",
+      "pubblicato": "2026-12-10",
+      "durata_min": 9.6,
+      "visualizzazioni": 197653,
+      "like": 1565,
+      "commenti": 104,
+      "iscritti_canale": 8500,
+      "anomalia": 23.3,
+      "lingua": "en-US"
+    },
+    {
+      "id": "45hEPwguddw",
+      "url": "https://www.youtube.com/watch?v=45hEPwguddw",
+      "titolo": "How to Win Krillion Every Time",
+      "canale": "Way Too Simple",
+      "pubblicato": "2026-11-26",
+      "durata_min": 5.4,
+      "visualizzazioni": 729495,
+      "like": 8342,
+      "commenti": 284,
+      "iscritti_canale": 36300,
+      "anomalia": 20.1,
+      "lingua": "en-GB"
+    },
+    {
+      "id": "BDCFpb_lXWE",
+      "url": "https://www.youtube.com/watch?v=BDCFpb_lXWE",
+      "titolo": "COMO ESTÃO CONSTRUINDO O SENNA TOWER, O ARRANHA-CÉU DE 500 METROS DO BRASIL",
+      "canale": "Brasil Construido ",
+      "pubblicato": "2026-11-08",
+      "durata_min": 19.6,
+      "visualizzazioni": 335509,
+      "like": 2293,
+      "commenti": 34,
+      "iscritti_canale": 17600,
+      "anomalia": 19.1,
+      "lingua": "pt-BR"
+    },
+    {
+      "id": "rMnwg7vwxKA",
+      "url": "https://www.youtube.com/watch?v=rMnwg7vwxKA",
+      "titolo": "How the Internet Actually Works (3D Animation)",
+      "canale": "Exploded Works",
+      "pubblicato": "2026-11-13",
+      "durata_min": 16.8,
+      "visualizzazioni": 889874,
+      "like": 7913,
+      "commenti": 333,
+      "iscritti_canale": 62900,
+      "anomalia": 14.1,
+      "lingua": "en"
+    },
+    {
+      "id": "69uSbupdGZE",
+      "url": "https://www.youtube.com/watch?v=69uSbupdGZE",
+      "titolo": "La nuova cucina cinese funziona senza gas: ecco quanto costa davvero!",
+      "canale": "MondoFuturo",
+      "pubblicato": "2026-12-23",
+      "durata_min": 7.5,
+      "visualizzazioni": 31661,
+      "like": 153,
+      "commenti": 16,
+      "iscritti_canale": 2300,
+      "anomalia": 13.8,
+      "lingua": "it"
+    },
+    {
+      "id": "1FT8NM82f0g",
+      "url": "https://www.youtube.com/watch?v=1FT8NM82f0g",
+      "titolo": "What’s Replacing the World’s Biggest Plane?",
+      "canale": "stef747",
+      "pubblicato": "2026-11-14",
+      "durata_min": 19.2,
+      "visualizzazioni": 383769,
+      "like": 2389,
+      "commenti": 306,
+      "iscritti_canale": 30600,
+      "anomalia": 12.5,
+      "lingua": "en-US"
+    },
+    {
+      "id": "YzPgz7kxFWM",
+      "url": "https://www.youtube.com/watch?v=YzPgz7kxFWM",
+      "titolo": "Et si tu étais le plus RICHE du MONDE, mais que tu jouais l'ÉTUDIANT NORMAL ?",
+      "canale": "À ta place",
+      "pubblicato": "2026-12-30",
+      "durata_min": 18.5,
+      "visualizzazioni": 1064215,
+      "like": 6171,
+      "commenti": 68,
+      "iscritti_canale": 86700,
+      "anomalia": 12.3,
+      "lingua": "fr"
+    },
+    {
+      "id": "idtqmntM6Kk",
+      "url": "https://www.youtube.com/watch?v=idtqmntM6Kk",
+      "titolo": "Il metodo più noioso per imparare una lingua. Ma funziona davvero",
+      "canale": "Mikel parla Italiano",
+      "pubblicato": "2026-12-19",
+      "durata_min": 5.2,
+      "visualizzazioni": 27751,
+      "like": 295,
+      "commenti": 17,
+      "iscritti_canale": 2280,
+      "anomalia": 12.2,
+      "lingua": "it"
+    },
+    {
+      "id": "sB5owheOBHQ",
+      "url": "https://www.youtube.com/watch?v=sB5owheOBHQ",
+      "titolo": "Dentro il più GRANDE mercato di Rolex FALSI al mondo",
+      "canale": "Oltre Il Logo",
+      "pubblicato": "2026-12-25",
+      "durata_min": 16.6,
+      "visualizzazioni": 70687,
+      "like": 354,
+      "commenti": 23,
+      "iscritti_canale": 6300,
+      "anomalia": 11.2,
+      "lingua": "it"
+    },
+    {
+      "id": "YR_rSos0J1s",
+      "url": "https://www.youtube.com/watch?v=YR_rSos0J1s",
+      "titolo": "130,000-Ton CN Tower Is Aging From The Inside—And Nobody Can Tear It Down",
+      "canale": "Vertical Truth",
+      "pubblicato": "2026-12-30",
+      "durata_min": 15.8,
+      "visualizzazioni": 38049,
+      "like": 206,
+      "commenti": 24,
+      "iscritti_canale": 4230,
+      "anomalia": 9.0,
+      "lingua": "en"
+    },
+    {
+      "id": "Vd8dWqsNXDo",
+      "url": "https://www.youtube.com/watch?v=Vd8dWqsNXDo",
+      "titolo": "How the T58 Really Works: The Revolver Tank",
+      "canale": "Machines of War",
+      "pubblicato": "2026-11-20",
+      "durata_min": 7.8,
+      "visualizzazioni": 213375,
+      "like": 2324,
+      "commenti": 92,
+      "iscritti_canale": 26700,
+      "anomalia": 8.0,
+      "lingua": "en"
+    },
+    {
+      "id": "0uZf5BnIQGM",
+      "url": "https://www.youtube.com/watch?v=0uZf5BnIQGM",
+      "titolo": "Spegnere i TERMOSIFONI di notte fa risparmiare davvero? (c’è un problema)",
+      "canale": "WOW Ingegneria",
+      "pubblicato": "2026-12-06",
+      "durata_min": 13.8,
+      "visualizzazioni": 301737,
+      "like": 1795,
+      "commenti": 194,
+      "iscritti_canale": 41600,
+      "anomalia": 7.3,
+      "lingua": "it"
+    },
+    {
+      "id": "1aL-EJ-yR8A",
+      "url": "https://www.youtube.com/watch?v=1aL-EJ-yR8A",
+      "titolo": "GTA 6 SU PC FUNZIONA DAVVERO? 130.000 DOWNLOAD IN UN GIORNO",
+      "canale": "Guach a Mole",
+      "pubblicato": "2026-11-28",
+      "durata_min": 4.6,
+      "visualizzazioni": 52898,
+      "like": 430,
+      "commenti": 191,
+      "iscritti_canale": 9390,
+      "anomalia": 5.6,
+      "lingua": "it"
+    },
+    {
+      "id": "kzm0U0Z81eI",
+      "url": "https://www.youtube.com/watch?v=kzm0U0Z81eI",
+      "titolo": "How They Built a Shortcut Between Two Oceans | The Panama Canal",
+      "canale": "Xverse Atlas",
+      "pubblicato": "2026-11-13",
+      "durata_min": 16.3,
+      "visualizzazioni": 268865,
+      "like": 606,
+      "commenti": 35,
+      "iscritti_canale": 81000,
+      "anomalia": 3.3,
+      "lingua": "en"
+    }
+  ],
+  "discussioni_reddit": [],
+  "schemi": [
+    {
+      "nome": "Il Paradosso Fisico Quotidiano",
+      "spiegazione": "Prende un oggetto o una struttura visibile tutti i giorni ed evidenzia una contraddizione fisica apparentemente assurda (es. qualcosa che dovrebbe ribaltarsi o rompersi, o pezzi che non dovrebbero entrare). Smonta l'intuizione comune per spiegare un principio strutturale o meccanico con schemi 2D/3D.",
+      "esempi": [
+        "fbCqWXyDrro",
+        "rVrggJ9vO-w"
+      ]
+    },
+    {
+      "nome": "L'Impossibile Prima delle Macchine Moderne",
+      "spiegazione": "Racconta come opere mastodontiche o estreme siano state realizzate senza la tecnologia contemporanea (senza gru pesanti, senza TBM computerizzate o senza sensori digitali), concentrandosi sui trucchi geometrici, sui rischi mortali e sui fallimenti durante la costruzione.",
+      "esempi": [
+        "TA9_OxpWlco",
+        "dUM2E3hXmW0"
+      ]
+    },
+    {
+      "nome": "L'Ecosistema Nascosto del Gigante",
+      "spiegazione": "Porta lo spettatore all'interno di una mega-struttura o di un veicolo enorme mostrando come funziona la vita e la logistica interna, oppure come la struttura stia deteriorandosi dall'interno senza che nessuno da fuori possa intervenire o demolirla.",
+      "esempi": [
+        "hzhGRpyCPds",
+        "Ide-Ju3WoaU",
+        "YR_rSos0J1s"
+      ]
+    },
+    {
+      "nome": "Il Meccanismo Meccanico Estremo ad Alta Velocità",
+      "spiegazione": "Scompone un'azione meccanica ciclica e violentissima che avviene in frazioni di secondo (ad esempio fermare una pellicola 24 volte al secondo o resistere a forze idrauliche d'impatto), svelando le forze cinematiche in gioco con diagrammi a spaccato.",
+      "esempi": [
+        "qWklw1eL5h4",
+        "Vd8dWqsNXDo"
+      ]
+    }
+  ],
+  "idee": [
+    {
+      "titolo_lavoro": "Perché la Cupola di Firenze non crolla verso l'interno? (Il trucco di Brunelleschi)",
+      "serie": "Giganti italiani",
+      "domanda_gancio": "Come fai a sospendere nel vuoto 37.000 tonnellate di mattoni a 55 metri d'altezza senza usare un solo tronco di legno per sostenerli mentre costruisci?",
+      "perche_funziona": "Applica il paradosso dell'impossibilità tecnica antica. Tutti conoscono la Cupola del Duomo di Firenze, ma pochissimi sanno come i vettori di carico a spina di pesce impedissero ai mattoni di scivolare prima della chiusura dell'anello.",
+      "schema": "L'Impossibile Prima delle Macchine Moderne",
+      "ispirato_da": [
+        "TA9_OxpWlco",
+        "fbCqWXyDrro"
+      ],
+      "legame_italia": "La più grande cupola in muratura mai costruita al mondo, capolavoro assoluto dell'ingegneria rinascimentale italiana.",
+      "reddit_ispirazione": "Domanda ciclica su r/engineering e r/AskHistorians su come fosse possibile murare archi senza centine in legno a quelle altezze.",
+      "rischio": "Tema storico noto: serve puntare tutto sul calcolo delle forze orizzontali, sull'errore che avrebbe provocato il collasso e sull'animazione grafica del sistema a spina di pesce.",
+      "punteggio": 9
+    },
+    {
+      "titolo_lavoro": "Come fa il MOSE a non ribaltarsi? (Il segreto delle paratoie galleggianti)",
+      "serie": "Funziona davvero?",
+      "domanda_gancio": "Come possono 78 scatole di metallo cave e piene d'aria trattenere la furia di 150 milioni di tonnellate d'acqua marina senza venire strappate dai fondali?",
+      "perche_funziona": "Sfrutta un tema caldissimo spesso ridotto a polemica politica, spiegando invece la fisica idraulica pura: il principio del bilanciamento di galleggiamento e le cerniere giganti progettate per ruotare sotto carichi mostruosi.",
+      "schema": "Il Paradosso Fisico Quotidiano",
+      "ispirato_da": [
+        "fbCqWXyDrro",
+        "rVrggJ9vO-w"
+      ],
+      "legame_italia": "L'opera di difesa idraulica più complessa della storia italiana, a salvaguardia della laguna di Venezia.",
+      "reddit_ispirazione": "Su r/worldnews e r/mildlyinteresting spesso si chiedono se il MOSE sia una diga fissa o come faccia a sollevarsi solo soffiando aria compressa.",
+      "rischio": "Rischio di commenti polarizzati su scandali e corruzione; la narrazione deve restare ancorata a numeri, fisica delle cerniere e problema della corrosione salina.",
+      "punteggio": 9
+    },
+    {
+      "titolo_lavoro": "Il giorno in cui hanno bucato un lago sotterraneo: Il traforo del Gran Sasso",
+      "serie": "Fallimenti ingegneristici",
+      "domanda_gancio": "Cosa fai quando scavi la galleria autostradale più lunga d'Italia e all'improvviso una parete cede sparando 20.000 litri d'acqua al secondo a 50 atmosfere di pressione?",
+      "perche_funziona": "Combina la tensione narrativa dell'incidente catastrofico con la complessità dello scavo in galleria in condizioni geologiche estreme, culminando con la trasformazione in un laboratorio scientifico sotterraneo unico al mondo.",
+      "schema": "L'Impossibile Prima delle Macchine Moderne",
+      "ispirato_da": [
+        "dUM2E3hXmW0"
+      ],
+      "legame_italia": "Traforo del Gran Sasso (A24) e Laboratori Nazionali dell'INFN, un'infrastruttura strategica interamente italiana scavata nel cuore dell'Appennino.",
+      "reddit_ispirazione": "Discussioni geologiche su r/CatastrophicFailure relative a sfondamenti di falde acquifere artesiane durante scavi minerari e di tunnel.",
+      "rischio": "Filmati originali dell'incidente del 1969 limitati negli archivi aperti; necessaria forte ricostruzione con mappe geologiche e sezioni 3D.",
+      "punteggio": 8
+    },
+    {
+      "titolo_lavoro": "Perché le navi da crociera giganti non si ribaltano? (Il segreto dei cantieri italiani)",
+      "serie": "Funziona davvero?",
+      "domanda_gancio": "Un condominio galleggiante di 18 piani alto 70 metri sopra il mare con un pescaggio di soli 8 metri: perché la prima raffica di vento non lo rovescia in mezzo secondo?",
+      "perche_funziona": "Tocca un'esperienza comune e visiva incredibile: le navi da crociera sembrano sfidare ogni legge di gravità. La spiegazione del metacentro, del fondo piatto e dei ballast dinamici risolve un dubbio intuitivo universale.",
+      "schema": "Il Paradosso Fisico Quotidiano",
+      "ispirato_da": [
+        "fbCqWXyDrro",
+        "Ide-Ju3WoaU"
+      ],
+      "legame_italia": "Fincantieri (Monfalcone, Marghera, Genova) è il leader mondiale assoluto nella progettazione e costruzione di queste mega-navi.",
+      "reddit_ispirazione": "Thread costanti su r/explainlikeimfive: 'How do modern cruise ships not tip over in heavy waves?'",
+      "rischio": "Argomento trattato in modo generico all'estero; per renderlo unico per il canale occorre focalizzarsi sulla prefabbricazione a blocchi e sulla compartimentazione ideata nei cantieri italiani.",
+      "punteggio": 8
+    },
+    {
+      "titolo_lavoro": "Perché non possiamo demolire i grattacieli in cemento armato precompresso?",
+      "serie": "Perché non lo fanno?",
+      "domanda_gancio": "Cosa succede quando tendi cavi d'acciaio a migliaia di tonnellate dentro il calcestruzzo e, dopo 60 anni, provi a farlo brillare con la dinamite?",
+      "perche_funziona": "Ispirato al filone dell'opera colossale impossibile da smontare. Rivela il lato oscuro dell'ingegneria del secondo Novecento: opere progettate per durare per sempre che oggi pongono problemi insormontabili di demolizione e riciclo.",
+      "schema": "L'Ecosistema Nascosto del Gigante",
+      "ispirato_da": [
+        "YR_rSos0J1s"
+      ],
+      "legame_italia": "L'eredità di Pier Luigi Nervi e le grandi strutture italiane in calcestruzzo precompresso (come il Grattacielo Pirelli e i viadotti anni '60) al centro del dibattito su restauro strutturale vs demolizione.",
+      "reddit_ispirazione": "Discussioni accese su r/civilengineering su come smantellare in sicurezza strutture con trefoli post-tesi senza rischiare rilasci elastici esplosivi mortali.",
+      "rischio": "Concetto tecnico di pretensione/post-tensione complesso da spiegare a un pubblico generalista; richiede analogie visive semplici (es. elastici tesi sotto tensione).",
+      "punteggio": 7
+    }
+  ]
+}
