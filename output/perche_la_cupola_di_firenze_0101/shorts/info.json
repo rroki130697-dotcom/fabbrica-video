@@ -1,0 +1,63 @@
+{
+ "video": "perche_la_cupola_di_firenze_0101",
+ "consigliato": 1,
+ "shorts": [
+  {
+   "numero": 1,
+   "file": "short_1.mp4",
+   "copertina": "copertina_1.jpg",
+   "durata": 49.0,
+   "titolo": "Come fa questa cupola a non crollare?",
+   "descrizione": "Costruire 45 metri di cupola senza sostegni sembrava una follia.\nGuarda il video completo per scoprire come ci sono riusciti!",
+   "hashtag": [
+    "#shorts",
+    "#firenze",
+    "#architettura",
+    "#storia",
+    "#brunelleschi",
+    "#curiosità"
+   ],
+   "voto": 9,
+   "perche": "Crea una forte sensazione di vertigine nel primo secondo ed espone un enigma ingegneristico apparentemente impossibile che trattiene l'utente fino alla fine.",
+   "da_secondo": 0.0
+  },
+  {
+   "numero": 2,
+   "file": "short_2.mp4",
+   "copertina": "copertina_2.jpg",
+   "durata": 46.2,
+   "titolo": "La bugia su Fibonacci e la Cupola",
+   "descrizione": "I numeri sembrano perfetti, ma è solo un'illusione moderna.\nScopri il vero segreto di Brunelleschi nel video completo!",
+   "hashtag": [
+    "#shorts",
+    "#fibonacci",
+    "#matematica",
+    "#storia",
+    "#curiosità",
+    "#firenze"
+   ],
+   "voto": 9,
+   "perche": "Smonta un popolarissimo mito del web: prima aggancia lo spettatore con dati che sembrano inconfutabili, poi ribalta tutto con una rivelazione storica fulminea.",
+   "da_secondo": 58.5
+  },
+  {
+   "numero": 3,
+   "file": "short_3.mp4",
+   "copertina": "copertina_3.jpg",
+   "durata": 44.0,
+   "titolo": "La guerra segreta per la Cupola di Firenze",
+   "descrizione": "Brunelleschi non era l'unico a guidare il cantiere del Duomo.\nGuarda il video completo per scoprire lo scontro con Ghiberti!",
+   "hashtag": [
+    "#shorts",
+    "#storia",
+    "#rinascimento",
+    "#brunelleschi",
+    "#firenze",
+    "#curiositàstoriche"
+   ],
+   "voto": 8,
+   "perche": "Sfrutta il contrasto drammatico e il conflitto umano tra due geni rivali, ribaltando il mito dell'eroe solitario con una storia di potere e rivalità.",
+   "da_secondo": 219.2
+  }
+ ]
+}
