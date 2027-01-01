@@ -513,8 +513,19 @@ def crediti(materiale):
             continue
         if m["fonte"] == "Wikimedia Commons":
             righe.append(f"- {m.get('titolo', '')} - {m['autore']}, {m['licenza']}, via Wikimedia Commons: {m['pagina']}")
-        else:
+        elif m["fonte"] == "Pixabay":
             righe.append(f"- {m['autore']} su Pixabay: {m['pagina']}")
+        else:
+            # Pexels, Openverse, Europeana, musei, Library of Congress, NASA...: fonte e licenza vere
+            # (prima tutto finiva come "su Pixabay", crediti sbagliati nella descrizione YouTube)
+            autore = str(m.get("autore") or "").strip()
+            if not autore or autore.startswith("http"):
+                autore = "Autore sconosciuto"
+            titolo = str(m.get("titolo") or "").strip()
+            fonte = m["fonte"]
+            lic = str(m.get("licenza") or "").strip()
+            pezzi = [x for x in (titolo, autore if autore != fonte else "", lic) if x]
+            righe.append(f"- {' - '.join(pezzi) + ', ' if pezzi else ''}via {fonte}: {m['pagina']}")
     return "\n".join(righe) + "\n"
 
 
