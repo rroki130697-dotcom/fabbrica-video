@@ -1,0 +1,290 @@
+{
+  "video": "perche_la_cupola_di_firenze_0101",
+  "idea": "Perché la Cupola di Firenze non crolla verso l'interno? (Il trucco di Brunelleschi). Come fai a sospendere nel vuoto 37.000 tonnellate di mattoni a 55 metri d'altezza senza usare un solo tronco di legno per sostenerli mentre costruisci?",
+  "sintesi": "La cupola di Santa Maria del Fiore a Firenze, progettata da Filippo Brunelleschi e iniziata nel 1420, è la più grande cupola in muratura mai costruita. Venne realizzata senza l'ausilio delle tradizionali centine lignee di sostegno grazie a una struttura a doppia calotta su tamburo ottagonale, regolata da un dettagliato 'dispositivo' esecutivo in dodici punti.",
+  "cronologia": [
+    {
+      "quando": "1355 circa / 1365-1367 circa",
+      "fatto": "Andrea Bonaiuti realizza l'affresco nel Cappellone degli Spagnoli (Santa Maria Novella) raffigurante una cattedrale ispirata al progetto di Santa Maria del Fiore con cupola a tutto sesto priva di tamburo",
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "quando": "1418",
+      "fatto": "L'Opera del Duomo bandisce il concorso pubblico per la cupola; Filippo Brunelleschi e Lorenzo Ghiberti vengono nominati capomastri",
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "quando": "1420",
+      "fatto": "Viene redatto il 'dispositivo' in dodici punti attribuito a Brunelleschi con le istruzioni esecutive per la costruzione",
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "quando": "7 agosto 1420",
+      "fatto": "Inizio ufficiale dei lavori di costruzione della cupola",
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "quando": "1423 / 1425",
+      "fatto": "Lorenzo Ghiberti viene estromesso dalla direzione dei lavori a seguito di rivalità, lasciando l'incarico unicamente a Brunelleschi",
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "quando": "Agosto 1436 (1º o 30 agosto)",
+      "fatto": "Completamento della fabbrica della cupola fino alla base della lanterna (serraglio); solenne benedizione di papa Eugenio IV ed esecuzione del mottetto Nuper rosarum flores di Guillaume Dufay",
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "quando": "1446",
+      "fatto": "Brunelleschi vince il concorso per la lanterna e iniziano i lavori pochi mesi prima della sua morte; la direzione passa a Michelozzo",
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "quando": "23 aprile 1461",
+      "fatto": "Antonio Manetti porta a compimento la lanterna della cupola",
+      "fonti": [
+        1,
+        3
+      ]
+    }
+  ],
+  "numeri": [
+    {
+      "dato": "45,5 metri: diametro massimo della cupola interna",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "dato": "54,8 metri: diametro massimo della cupola esterna",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "dato": "116 metri (o 116,50 metri compresa croce e palla dorata): elevazione totale dell'intera struttura",
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "dato": "55 metri circa: altezza della base d'imposta della cupola dal suolo",
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "dato": "34 metri: altezza media della cupola",
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "dato": "21 metri: altezza della lanterna",
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "dato": "13 metri: altezza del tamburo",
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "dato": "1,20 metri circa: spazio d'intercapedine tra le due calotte percorso dalla gradinata",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "dato": "24: travi di legno collegate da staffe e perni di ferro formanti la catena lignea di cerchiatura",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "dato": "12: punti programmatici ed esecutivi redatti nel 'dispositivo' del 1420",
+      "fonti": [
+        1,
+        3
+      ]
+    }
+  ],
+  "luogo_comune": {
+    "cosa_si_crede": "Si ritiene spesso che le misure delle varie parti della cupola (tamburo di 13 metri, lanterna di 21 metri, altezza di 34 metri, imposta a 55 metri) siano state concepite intenzionalmente secondo i numeri della successione di Fibonacci.",
+    "verita": "Le misure originali del cantiere furono calcolate in braccia fiorentine e non secondo il sistema metrico decimale; qualsiasi corrispondenza con i numeri di Fibonacci espressi in metri è priva di senso ed erronea.",
+    "fonti": [
+      3
+    ]
+  },
+  "colpo_di_scena": {
+    "fatto": "Nonostante la nomina congiunta a capomastro nel concorso del 1418, l'accesa rivalità interna portò all'estromissione di Lorenzo Ghiberti dal cantiere negli anni Venti del Quattrocento, lasciando la gestione unicamente a Brunelleschi; quest'ultimo morì nel 1446, pochi mesi dopo l'avvio della lanterna, completata solo nel 1461 da Antonio Manetti.",
+    "fonti": [
+      1,
+      3
+    ]
+  },
+  "italia_oggi": [
+    {
+      "fatto": "La struttura rimane tuttora la più grande cupola in muratura mai costruita al mondo ed è considerata tra le massime opere dell'architettura europea post-romana",
+      "fonti": [
+        1
+      ]
+    },
+    {
+      "fatto": "Il monumento sorge nel centro storico di Firenze, riconosciuto patrimonio dell'umanità UNESCO dal 1982 e situato in un territorio classificato a sismicità medio-alta (zona sismica 2)",
+      "fonti": [
+        2
+      ]
+    }
+  ],
+  "contraddizioni": [
+    {
+      "tema": "Datazione dell'affresco di Andrea Bonaiuti nel Cappellone degli Spagnoli",
+      "versioni": [
+        "1365-1367 circa",
+        "1355 circa"
+      ],
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "tema": "Anno di estromissione di Lorenzo Ghiberti dal cantiere",
+      "versioni": [
+        "1423",
+        "1425"
+      ],
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "tema": "Giorno di completamento della cupola fino alla base della lanterna nell'agosto 1436",
+      "versioni": [
+        "30 agosto 1436",
+        "1º agosto 1436"
+      ],
+      "fonti": [
+        1,
+        3
+      ]
+    },
+    {
+      "tema": "Altezza totale dell'opera",
+      "versioni": [
+        "116 metri indicati nella descrizione generale",
+        "116,50 metri specificati includendo palla dorata e croce"
+      ],
+      "fonti": [
+        1,
+        3
+      ]
+    }
+  ],
+  "da_verificare": [
+    "Il dato sul peso complessivo stimato in 37.000 tonnellate di mattoni (non menzionato nei testi forniti)",
+    "I dettagli tecnici specifici sulla tessitura muraria a spina di pesce che impedisce ai conci di scivolare verso l'interno durante la posa (i testi citano l'assenza di centine, la doppia calotta e la cerchiatura, ma non la tecnica della spina di pesce)"
+  ],
+  "immagini_archivio": [
+    "Affresco di Andrea Bonaiuti nel Cappellone degli Spagnoli (Basilica di Santa Maria Novella)",
+    "Ritratto storico o busto di Filippo Brunelleschi",
+    "Disegni storici, rilievi o sezioni architettoniche che mostrano l'intercapedine tra la calotta interna ed esterna della cupola",
+    "Fotografie storiche della Cattedrale di Santa Maria del Fiore e del profilo della lanterna"
+  ],
+  "fonti": [
+    {
+      "n": 1,
+      "titolo": "Cupola del Brunelleschi",
+      "url": "https://it.wikipedia.org/wiki/Cupola_del_Brunelleschi",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 2,
+      "titolo": "Firenze",
+      "url": "https://it.wikipedia.org/wiki/Firenze",
+      "letta_dal_ricercatore": true
+    },
+    {
+      "n": 3,
+      "titolo": "La Cupola del Brunelleschi | Prezi",
+      "url": "https://prezi.com/y9v41esghcco/la-cupola-del-brunelleschi/",
+      "letta_dal_ricercatore": true
+    }
+  ],
+  "discussioni_reddit": [],
+  "approfondimenti_da_wikipedia": [
+    "http://brunelleschi.imss.fi.it/genscheda.asp?appl=LIR&xsl=filmato&chiave=100986",
+    "http://clima.meteoam.it/web_clima_sysman/Clino6190/CLINO170.txt",
+    "http://id.loc.gov/authorities/names/n79027120",
+    "http://news.comune.fi.it/protezionecivile/wp-content/uploads/2011/06/Tabella_nevicate_significative.pdf",
+    "http://www.accademia-schermistica-fiorentina.it/",
+    "http://www.beedizioni.it/",
+    "http://www.bytemuse.com/post/interactive-equivalent-latitude-map/",
+    "http://www.comune.fi.it/export/sites/retecivica/comune_firenze/relazioni_internazionali_cooperazione/gemellaggi.html",
+    "http://www.firenze-online.com/visitare/informazioni-firenze.php?id=108",
+    "http://www.firenzedautore.it/paesi/firenze-16.aspx",
+    "http://www.firenzetoday.it/cronaca/chiusura-city-firenze.html",
+    "http://www.firenzetoday.it/cronaca/giornale-leggo-chiude-firenze-redattori-rischio.html",
+    "http://www.goldworld.it/29204/arts/la-nuova-concezione-di-un-ostacolo/",
+    "http://www.lanazione.it/firenze/cronaca/2012/05/14/712724-nuovo-corriere-chiusura.shtml",
+    "http://www.lanazione.it/firenze/nome-firenze-crusca-1.2076216",
+    "http://www.liberliber.it/mediateca/libri/s/savonarola/trattato_sul_governo_di_firenze/pdf/tratta_p.pdf",
+    "http://www.pontecorboli.com/",
+    "http://www.quirinale.it/elementi/DettaglioOnorificenze.aspx?decorato=3636",
+    "http://www.raggetti.it/",
+    "http://www.storiacontinua.com/libri/la-nuova-concezione-di-un-ostacolo-un-romanzo-finanziato-dal-pubblico/",
+    "http://www.storiadifirenze.org/?temadelmese=ottobre-1929-uno-nessuno-e-centomila-gli-aeroporti-di-firenze",
+    "https://archive.org/stream/ilfiorentinois4647cava/ilfiorentinois4647cava_djvu.txt",
+    "https://books.google.it/books/about/Ricordanze.html?id=g4oocgAACAAJ&redir_esc=y",
+    "https://brunelleschi.imss.fi.it/itinerari/luogo/CupolaSantaMariaFiore.html",
+    "https://catalogue.bnf.fr/ark:/12148/cb11931414h",
+    "https://d-nb.info/gnd/4017581-9",
+    "https://data.bnf.fr/ark:/12148/cb11931414h",
+    "https://disegnarecon.univaq.it/ojs/index.php/disegnarecon/article/download/24/19",
+    "https://duomo.firenze.it/it/opera-magazine/post/4459/una-lanterna-per-la-cupola-del-duomo-di-firenze",
+    "https://duomo.firenze.it/it/opera-magazine/post/4649/il-30-agosto-1436-si-concludevano-i-lavori-della-cupola-di-brunelleschi"
+  ],
+  "pagine_lette": [
+    {
+      "titolo": "Wikipedia (it): Cupola del Brunelleschi",
+      "url": "https://it.wikipedia.org/wiki/Cupola_del_Brunelleschi"
+    },
+    {
+      "titolo": "Wikipedia (it): Firenze",
+      "url": "https://it.wikipedia.org/wiki/Firenze"
+    },
+    {
+      "titolo": "Fonte originale: La Cupola del Brunelleschi | Prezi",
+      "url": "https://prezi.com/y9v41esghcco/la-cupola-del-brunelleschi/"
+    }
+  ]
+}
