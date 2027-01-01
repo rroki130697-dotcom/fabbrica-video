@@ -1,0 +1,21 @@
+{
+  "video": "perche_la_cupola_di_firenze_0101",
+  "tentativo": 1,
+  "esito": "approvato",
+  "voti": {
+    "gancio": 9,
+    "ritmo": 9,
+    "chiarezza": 9,
+    "accuratezza": 9
+  },
+  "giudizio": "Copione eccellente e rigorosamente fedele alle fonti fornite, privo di invenzioni sulla tecnica costruttiva non presenti nella ricerca. L'unica minima correzione riguarda la menzione della palla dorata e dell'elevazione totale nel finale.",
+  "correzioni_applicate": [
+    {
+      "dove": "06-finale",
+      "vecchia": "Dalla base delle fondamenta fino alla croce dorata che svetta sulla lanterna, l'intera struttura raggiunge l'incredibile altezza di centosedici metri e mezzo, indicata in alcune cronache in centosedici metri tondi.",
+      "nuova": "Comprendendo la croce e la palla dorata che svettano sulla lanterna, l'elevazione totale dell'intera struttura raggiunge centosedici metri e mezzo, indicata in altre descrizioni generali in centosedici metri.",
+      "motivo": "La ricerca specifica 'compresa croce e palla dorata' e parla di elevazione totale della struttura, senza fare riferimento alla base delle fondamenta."
+    }
+  ],
+  "problemi_gravi": []
+}

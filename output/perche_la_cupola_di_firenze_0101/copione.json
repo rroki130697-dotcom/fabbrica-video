@@ -75,7 +75,7 @@
     {
       "id": "06-finale",
       "titolo": "Centosedici metri nel cielo",
-      "testo": "Dalla base delle fondamenta fino alla croce dorata che svetta sulla lanterna, l'intera struttura raggiunge l'incredibile altezza di centosedici metri e mezzo, indicata in alcune cronache in centosedici metri tondi.\n\nCentosedici metri di muratura autoportante, nati da un'intuizione che nessuno aveva mai osato sperimentare prima e che nessuno ha mai più replicato con queste proporzioni.\n\nSe questa titanica prova d'ingegno ti ha colpito, iscriviti al canale per non perdere la prossima grande opera. Nel prossimo video esploreremo un altro enigma storico: quale cantiere medievale ha rischiato di crollare per un singolo errore di calcolo nelle fondazioni?",
+      "testo": "Comprendendo la croce e la palla dorata che svettano sulla lanterna, l'elevazione totale dell'intera struttura raggiunge centosedici metri e mezzo, indicata in altre descrizioni generali in centosedici metri.\n\nCentosedici metri di muratura autoportante, nati da un'intuizione che nessuno aveva mai osato sperimentare prima e che nessuno ha mai più replicato con queste proporzioni.\n\nSe questa titanica prova d'ingegno ti ha colpito, iscriviti al canale per non perdere la prossima grande opera. Nel prossimo video esploreremo un altro enigma storico: quale cantiere medievale ha rischiato di crollare per un singolo errore di calcolo nelle fondazioni?",
       "immagini": [
         "Grafica verticale che misura l'elevazione totale da terra: freccia metrica che sale fino a 116,50 metri alla punta della croce dorata.",
         "Inquadratura mozzafiato verso il cielo che inquadra la palla dorata e la lanterna.",
@@ -222,9 +222,9 @@
     }
   ],
   "descrizione": "Come ha fatto Filippo Brunelleschi a costruire la cupola in muratura più grande del mondo senza impalcature di sostegno a terra? Tra rivalità spietate con Ghiberti e miti da sfatare come la serie di Fibonacci, scopriamo i segreti ingegneristici di Santa Maria del Fiore a Firenze. Un colosso di 116 metri che sfida terremoti e gravità da oltre seicento anni.",
-  "parole": 1021,
+  "parole": 1019,
   "minuti": 8.2,
-  "caratteri": 6943,
+  "caratteri": 6937,
   "video": "perche_la_cupola_di_firenze_0101",
   "fonti": [
     {
@@ -247,5 +247,15 @@
     }
   ],
   "controlli": [],
-  "approvato": false
+  "approvato": true,
+  "controllo_qualita": {
+    "esito": "approvato",
+    "voti": {
+      "gancio": 9,
+      "ritmo": 9,
+      "chiarezza": 9,
+      "accuratezza": 9
+    },
+    "correzioni_applicate": 1
+  }
 }
