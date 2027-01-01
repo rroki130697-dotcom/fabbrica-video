@@ -292,10 +292,46 @@ def etichetta_png(testo, dim=52):
 
 
 # ---------- impaginazione del tavolo ----------
+def unisci_citta_vicine(riprese, soglia_km=3.0):
+    """Lo stesso posto con due nomi ('Firenze' e 'Firenze UNESCO') dava due pallini sovrapposti e scritte
+    accavallate ('FIRENZE UNESCO (o) FIRENZE'): i punti a meno di soglia_km prendono un nome solo (il piu' corto)."""
+    gruppi = []  # [nome scelto, lon, lat]
+    for r in riprese:
+        for c in r.get("citta", []) or []:
+            if not c.get("nome"):
+                continue
+            for g in gruppi:
+                dx = (c["lon"] - g[1]) * 111.32 * math.cos(math.radians(c["lat"]))
+                dy = (c["lat"] - g[2]) * 111.32
+                if math.hypot(dx, dy) < soglia_km:
+                    if len(c["nome"]) < len(g[0]):
+                        g[0] = c["nome"]
+                    break
+            else:
+                gruppi.append([c["nome"], c["lon"], c["lat"]])
+    for r in riprese:
+        visti = set()
+        nuove = []
+        for c in r.get("citta", []) or []:
+            if c.get("nome"):
+                for g in gruppi:
+                    dx = (c["lon"] - g[1]) * 111.32 * math.cos(math.radians(c["lat"]))
+                    if math.hypot(dx, (c["lat"] - g[2]) * 111.32) < soglia_km:
+                        c["nome"], c["lon"], c["lat"] = g[0], g[1], g[2]
+                        break
+                if c["nome"] in visti:
+                    continue
+                visti.add(c["nome"])
+            nuove.append(c)
+        if "citta" in r:
+            r["citta"] = nuove
+
+
 def impagina(spec, cartella):
     cartella = Path(cartella)
     riprese = spec["riprese"]
     luogo = dict(spec.get("luogo") or {"lon": 12.3, "lat": 45.4})
+    unisci_citta_vicine(riprese)
     if not luogo.get("km"):
         # scala scelta dalle citta' usate: abbastanza vicina da separarle, abbastanza larga da dare contesto
         citta = [c for r in riprese for c in r.get("citta", [])] or [luogo]
