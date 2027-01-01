@@ -1,0 +1,5143 @@
+{
+ "video": "perche_la_cupola_di_firenze_0101",
+ "scene": [
+  {
+   "id": "01-gancio",
+   "da": 0.0,
+   "a": 57.731,
+   "parole": [
+    {
+     "parola": "Immagina",
+     "da": 0.0,
+     "a": 0.6
+    },
+    {
+     "parola": "di",
+     "da": 0.6,
+     "a": 0.69
+    },
+    {
+     "parola": "trovarti",
+     "da": 0.69,
+     "a": 1.14
+    },
+    {
+     "parola": "nel",
+     "da": 1.14,
+     "a": 1.29
+    },
+    {
+     "parola": "vuoto",
+     "da": 1.29,
+     "a": 1.71
+    },
+    {
+     "parola": "assoluto,",
+     "da": 1.71,
+     "a": 2.37
+    },
+    {
+     "parola": "sospeso",
+     "da": 2.7,
+     "a": 3.15
+    },
+    {
+     "parola": "a",
+     "da": 3.15,
+     "a": 3.21
+    },
+    {
+     "parola": "cinquantacinque",
+     "da": 3.21,
+     "a": 4.23
+    },
+    {
+     "parola": "metri",
+     "da": 4.23,
+     "a": 4.5
+    },
+    {
+     "parola": "da",
+     "da": 4.5,
+     "a": 4.59
+    },
+    {
+     "parola": "terra.",
+     "da": 4.59,
+     "a": 4.95
+    },
+    {
+     "parola": "Sotto",
+     "da": 5.67,
+     "a": 5.94
+    },
+    {
+     "parola": "i",
+     "da": 5.94,
+     "a": 5.97
+    },
+    {
+     "parola": "tuoi",
+     "da": 5.97,
+     "a": 6.15
+    },
+    {
+     "parola": "piedi",
+     "da": 6.15,
+     "a": 6.48
+    },
+    {
+     "parola": "non",
+     "da": 6.48,
+     "a": 6.66
+    },
+    {
+     "parola": "c'è",
+     "da": 6.66,
+     "a": 6.78
+    },
+    {
+     "parola": "un",
+     "da": 6.78,
+     "a": 6.84
+    },
+    {
+     "parola": "pavimento,",
+     "da": 6.84,
+     "a": 7.53
+    },
+    {
+     "parola": "non",
+     "da": 7.77,
+     "a": 7.92
+    },
+    {
+     "parola": "c'è",
+     "da": 7.92,
+     "a": 8.04
+    },
+    {
+     "parola": "un'impalcatura",
+     "da": 8.04,
+     "a": 9.0
+    },
+    {
+     "parola": "e",
+     "da": 9.0,
+     "a": 9.06
+    },
+    {
+     "parola": "non",
+     "da": 9.06,
+     "a": 9.24
+    },
+    {
+     "parola": "c'è",
+     "da": 9.24,
+     "a": 9.39
+    },
+    {
+     "parola": "una",
+     "da": 9.39,
+     "a": 9.54
+    },
+    {
+     "parola": "singola",
+     "da": 9.54,
+     "a": 10.14
+    },
+    {
+     "parola": "trave",
+     "da": 10.14,
+     "a": 10.41
+    },
+    {
+     "parola": "di",
+     "da": 10.41,
+     "a": 10.5
+    },
+    {
+     "parola": "legno",
+     "da": 10.5,
+     "a": 10.82
+    },
+    {
+     "parola": "a",
+     "da": 10.82,
+     "a": 10.83
+    },
+    {
+     "parola": "sostenerti.",
+     "da": 10.83,
+     "a": 11.55
+    },
+    {
+     "parola": "Eppure,",
+     "da": 12.54,
+     "a": 12.901
+    },
+    {
+     "parola": "proprio",
+     "da": 12.93,
+     "a": 13.35
+    },
+    {
+     "parola": "lì,",
+     "da": 13.35,
+     "a": 13.53
+    },
+    {
+     "parola": "sopra",
+     "da": 13.86,
+     "a": 14.22
+    },
+    {
+     "parola": "la",
+     "da": 14.22,
+     "a": 14.31
+    },
+    {
+     "parola": "tua",
+     "da": 14.31,
+     "a": 14.46
+    },
+    {
+     "parola": "testa,",
+     "da": 14.46,
+     "a": 14.85
+    },
+    {
+     "parola": "sta",
+     "da": 14.85,
+     "a": 15.0
+    },
+    {
+     "parola": "per",
+     "da": 15.0,
+     "a": 15.15
+    },
+    {
+     "parola": "sorgere",
+     "da": 15.15,
+     "a": 15.57
+    },
+    {
+     "parola": "un",
+     "da": 15.57,
+     "a": 15.69
+    },
+    {
+     "parola": "colosso",
+     "da": 15.69,
+     "a": 16.29
+    },
+    {
+     "parola": "in",
+     "da": 16.29,
+     "a": 16.38
+    },
+    {
+     "parola": "muratura",
+     "da": 16.38,
+     "a": 16.98
+    },
+    {
+     "parola": "con",
+     "da": 17.22,
+     "a": 17.37
+    },
+    {
+     "parola": "un",
+     "da": 17.37,
+     "a": 17.52
+    },
+    {
+     "parola": "diametro",
+     "da": 17.52,
+     "a": 18.09
+    },
+    {
+     "parola": "interno",
+     "da": 18.09,
+     "a": 18.6
+    },
+    {
+     "parola": "di",
+     "da": 18.6,
+     "a": 18.69
+    },
+    {
+     "parola": "oltre",
+     "da": 18.69,
+     "a": 18.93
+    },
+    {
+     "parola": "quarantacinque",
+     "da": 18.93,
+     "a": 19.68
+    },
+    {
+     "parola": "metri.",
+     "da": 19.68,
+     "a": 20.04
+    },
+    {
+     "parola": "È",
+     "da": 20.88,
+     "a": 20.97
+    },
+    {
+     "parola": "il",
+     "da": 20.974,
+     "a": 21.12
+    },
+    {
+     "parola": "sette",
+     "da": 21.12,
+     "a": 21.54
+    },
+    {
+     "parola": "agosto",
+     "da": 21.54,
+     "a": 21.96
+    },
+    {
+     "parola": "del",
+     "da": 21.96,
+     "a": 22.14
+    },
+    {
+     "parola": "millequattrocentoventi.",
+     "da": 22.14,
+     "a": 23.49
+    },
+    {
+     "parola": "A",
+     "da": 24.15,
+     "a": 24.24
+    },
+    {
+     "parola": "Firenze",
+     "da": 24.24,
+     "a": 24.75
+    },
+    {
+     "parola": "sta",
+     "da": 24.75,
+     "a": 24.9
+    },
+    {
+     "parola": "per",
+     "da": 24.9,
+     "a": 25.05
+    },
+    {
+     "parola": "iniziare",
+     "da": 25.05,
+     "a": 25.47
+    },
+    {
+     "parola": "una",
+     "da": 25.47,
+     "a": 25.62
+    },
+    {
+     "parola": "scommessa",
+     "da": 25.62,
+     "a": 26.07
+    },
+    {
+     "parola": "folle.",
+     "da": 26.07,
+     "a": 26.55
+    },
+    {
+     "parola": "Fino",
+     "da": 27.21,
+     "a": 27.45
+    },
+    {
+     "parola": "a",
+     "da": 27.45,
+     "a": 27.51
+    },
+    {
+     "parola": "quel",
+     "da": 27.51,
+     "a": 27.66
+    },
+    {
+     "parola": "giorno,",
+     "da": 27.66,
+     "a": 27.99
+    },
+    {
+     "parola": "qualsiasi",
+     "da": 27.99,
+     "a": 28.74
+    },
+    {
+     "parola": "arco",
+     "da": 28.74,
+     "a": 29.34
+    },
+    {
+     "parola": "o",
+     "da": 29.34,
+     "a": 29.35
+    },
+    {
+     "parola": "volta",
+     "da": 29.34,
+     "a": 29.73
+    },
+    {
+     "parola": "del",
+     "da": 29.73,
+     "a": 29.88
+    },
+    {
+     "parola": "pianeta",
+     "da": 29.88,
+     "a": 30.3
+    },
+    {
+     "parola": "richiedeva",
+     "da": 30.33,
+     "a": 30.75
+    },
+    {
+     "parola": "una",
+     "da": 30.75,
+     "a": 30.96
+    },
+    {
+     "parola": "centina,",
+     "da": 30.96,
+     "a": 31.65
+    },
+    {
+     "parola": "un'enorme",
+     "da": 32.1,
+     "a": 32.57
+    },
+    {
+     "parola": "gabbia",
+     "da": 32.58,
+     "a": 32.91
+    },
+    {
+     "parola": "di",
+     "da": 32.91,
+     "a": 33.03
+    },
+    {
+     "parola": "legno",
+     "da": 33.03,
+     "a": 33.33
+    },
+    {
+     "parola": "che",
+     "da": 33.33,
+     "a": 33.45
+    },
+    {
+     "parola": "reggesse",
+     "da": 33.45,
+     "a": 33.897
+    },
+    {
+     "parola": "i",
+     "da": 33.897,
+     "a": 33.93
+    },
+    {
+     "parola": "blocchi",
+     "da": 33.93,
+     "a": 34.26
+    },
+    {
+     "parola": "prima",
+     "da": 34.26,
+     "a": 34.56
+    },
+    {
+     "parola": "della",
+     "da": 34.56,
+     "a": 34.8
+    },
+    {
+     "parola": "chiusura",
+     "da": 34.8,
+     "a": 35.13
+    },
+    {
+     "parola": "finale.",
+     "da": 35.13,
+     "a": 35.55
+    },
+    {
+     "parola": "Ma",
+     "da": 36.48,
+     "a": 36.6
+    },
+    {
+     "parola": "qui",
+     "da": 36.6,
+     "a": 36.84
+    },
+    {
+     "parola": "l'apertura",
+     "da": 36.9,
+     "a": 37.41
+    },
+    {
+     "parola": "è",
+     "da": 37.41,
+     "a": 37.47
+    },
+    {
+     "parola": "troppo",
+     "da": 37.47,
+     "a": 37.95
+    },
+    {
+     "parola": "vasta",
+     "da": 37.95,
+     "a": 38.28
+    },
+    {
+     "parola": "e",
+     "da": 38.28,
+     "a": 38.34
+    },
+    {
+     "parola": "troppo",
+     "da": 38.34,
+     "a": 38.76
+    },
+    {
+     "parola": "alta.",
+     "da": 38.76,
+     "a": 39.18
+    },
+    {
+     "parola": "Se",
+     "da": 39.93,
+     "a": 40.11
+    },
+    {
+     "parola": "provi",
+     "da": 40.11,
+     "a": 40.32
+    },
+    {
+     "parola": "a",
+     "da": 40.32,
+     "a": 40.38
+    },
+    {
+     "parola": "costruire",
+     "da": 40.38,
+     "a": 40.83
+    },
+    {
+     "parola": "una",
+     "da": 40.83,
+     "a": 41.01
+    },
+    {
+     "parola": "cupola",
+     "da": 41.01,
+     "a": 41.31
+    },
+    {
+     "parola": "del",
+     "da": 41.31,
+     "a": 41.43
+    },
+    {
+     "parola": "genere",
+     "da": 41.43,
+     "a": 41.79
+    },
+    {
+     "parola": "senza",
+     "da": 41.79,
+     "a": 42.12
+    },
+    {
+     "parola": "sostegni",
+     "da": 42.12,
+     "a": 42.54
+    },
+    {
+     "parola": "provvisori,",
+     "da": 42.54,
+     "a": 43.17
+    },
+    {
+     "parola": "ogni",
+     "da": 43.35,
+     "a": 43.68
+    },
+    {
+     "parola": "singolo",
+     "da": 43.68,
+     "a": 44.28
+    },
+    {
+     "parola": "mattone",
+     "da": 44.28,
+     "a": 44.76
+    },
+    {
+     "parola": "posato",
+     "da": 44.76,
+     "a": 45.24
+    },
+    {
+     "parola": "dovrebbe",
+     "da": 45.24,
+     "a": 45.57
+    },
+    {
+     "parola": "scivolare",
+     "da": 45.57,
+     "a": 46.26
+    },
+    {
+     "parola": "e",
+     "da": 46.32,
+     "a": 46.41
+    },
+    {
+     "parola": "precipitare",
+     "da": 46.41,
+     "a": 47.01
+    },
+    {
+     "parola": "dritto",
+     "da": 47.01,
+     "a": 47.34
+    },
+    {
+     "parola": "sul",
+     "da": 47.34,
+     "a": 47.49
+    },
+    {
+     "parola": "pavimento",
+     "da": 47.49,
+     "a": 47.94
+    },
+    {
+     "parola": "della",
+     "da": 47.94,
+     "a": 48.15
+    },
+    {
+     "parola": "cattedrale.",
+     "da": 48.15,
+     "a": 48.69
+    },
+    {
+     "parola": "Com'è",
+     "da": 49.47,
+     "a": 49.68
+    },
+    {
+     "parola": "possibile",
+     "da": 49.68,
+     "a": 50.22
+    },
+    {
+     "parola": "che",
+     "da": 50.22,
+     "a": 50.34
+    },
+    {
+     "parola": "la",
+     "da": 50.34,
+     "a": 50.4
+    },
+    {
+     "parola": "più",
+     "da": 50.4,
+     "a": 50.58
+    },
+    {
+     "parola": "grande",
+     "da": 50.58,
+     "a": 51.06
+    },
+    {
+     "parola": "cupola",
+     "da": 51.06,
+     "a": 51.42
+    },
+    {
+     "parola": "in",
+     "da": 51.42,
+     "a": 51.54
+    },
+    {
+     "parola": "muratura",
+     "da": 51.54,
+     "a": 52.11
+    },
+    {
+     "parola": "mai",
+     "da": 52.14,
+     "a": 52.44
+    },
+    {
+     "parola": "concepita",
+     "da": 52.44,
+     "a": 53.13
+    },
+    {
+     "parola": "sia",
+     "da": 53.13,
+     "a": 53.28
+    },
+    {
+     "parola": "rimasta",
+     "da": 53.28,
+     "a": 53.64
+    },
+    {
+     "parola": "in",
+     "da": 53.64,
+     "a": 53.73
+    },
+    {
+     "parola": "piedi",
+     "da": 53.73,
+     "a": 54.15
+    },
+    {
+     "parola": "senza",
+     "da": 54.36,
+     "a": 54.78
+    },
+    {
+     "parola": "crollare",
+     "da": 54.78,
+     "a": 55.2
+    },
+    {
+     "parola": "verso",
+     "da": 55.2,
+     "a": 55.47
+    },
+    {
+     "parola": "l'interno",
+     "da": 55.47,
+     "a": 56.07
+    },
+    {
+     "parola": "mentre",
+     "da": 56.16,
+     "a": 56.49
+    },
+    {
+     "parola": "la",
+     "da": 56.49,
+     "a": 56.58
+    },
+    {
+     "parola": "costruivano",
+     "da": 56.58,
+     "a": 57.18
+    },
+    {
+     "parola": "nel",
+     "da": 57.18,
+     "a": 57.33
+    },
+    {
+     "parola": "vuoto?",
+     "da": 57.33,
+     "a": 57.69
+    }
+   ]
+  },
+  {
+   "id": "02-luogo-comune",
+   "da": 58.531,
+   "a": 127.651,
+   "parole": [
+    {
+     "parola": "Se",
+     "da": 58.531,
+     "a": 58.711
+    },
+    {
+     "parola": "cerchi",
+     "da": 58.711,
+     "a": 58.981
+    },
+    {
+     "parola": "online",
+     "da": 58.981,
+     "a": 59.311
+    },
+    {
+     "parola": "una",
+     "da": 59.311,
+     "a": 59.461
+    },
+    {
+     "parola": "spiegazione,",
+     "da": 59.461,
+     "a": 60.211
+    },
+    {
+     "parola": "troverai",
+     "da": 60.241,
+     "a": 60.661
+    },
+    {
+     "parola": "quasi",
+     "da": 60.661,
+     "a": 60.901
+    },
+    {
+     "parola": "subito",
+     "da": 60.901,
+     "a": 61.231
+    },
+    {
+     "parola": "una",
+     "da": 61.231,
+     "a": 61.381
+    },
+    {
+     "parola": "teoria",
+     "da": 61.381,
+     "a": 61.651
+    },
+    {
+     "parola": "affascinante.",
+     "da": 61.651,
+     "a": 62.491
+    },
+    {
+     "parola": "Molti",
+     "da": 62.761,
+     "a": 63.121
+    },
+    {
+     "parola": "sostengono",
+     "da": 63.121,
+     "a": 63.631
+    },
+    {
+     "parola": "che",
+     "da": 63.631,
+     "a": 63.751
+    },
+    {
+     "parola": "il",
+     "da": 63.751,
+     "a": 63.811
+    },
+    {
+     "parola": "segreto",
+     "da": 63.811,
+     "a": 64.231
+    },
+    {
+     "parola": "della",
+     "da": 64.231,
+     "a": 64.441
+    },
+    {
+     "parola": "stabilità",
+     "da": 64.441,
+     "a": 64.921
+    },
+    {
+     "parola": "sia",
+     "da": 64.921,
+     "a": 65.071
+    },
+    {
+     "parola": "nascosto",
+     "da": 65.071,
+     "a": 65.521
+    },
+    {
+     "parola": "in",
+     "da": 65.521,
+     "a": 65.611
+    },
+    {
+     "parola": "un",
+     "da": 65.611,
+     "a": 65.731
+    },
+    {
+     "parola": "codice",
+     "da": 65.731,
+     "a": 66.151
+    },
+    {
+     "parola": "matematico",
+     "da": 66.151,
+     "a": 66.721
+    },
+    {
+     "parola": "sacro:",
+     "da": 66.721,
+     "a": 67.141
+    },
+    {
+     "parola": "la",
+     "da": 67.411,
+     "a": 67.621
+    },
+    {
+     "parola": "successione",
+     "da": 67.621,
+     "a": 68.371
+    },
+    {
+     "parola": "di",
+     "da": 68.371,
+     "a": 68.461
+    },
+    {
+     "parola": "Fibonacci.",
+     "da": 68.461,
+     "a": 69.121
+    },
+    {
+     "parola": "E",
+     "da": 69.901,
+     "a": 69.991
+    },
+    {
+     "parola": "a",
+     "da": 69.991,
+     "a": 70.021
+    },
+    {
+     "parola": "prima",
+     "da": 70.021,
+     "a": 70.261
+    },
+    {
+     "parola": "vista",
+     "da": 70.261,
+     "a": 70.501
+    },
+    {
+     "parola": "i",
+     "da": 70.501,
+     "a": 70.531
+    },
+    {
+     "parola": "numeri",
+     "da": 70.531,
+     "a": 70.801
+    },
+    {
+     "parola": "sembrano",
+     "da": 70.801,
+     "a": 71.161
+    },
+    {
+     "parola": "darti",
+     "da": 71.161,
+     "a": 71.431
+    },
+    {
+     "parola": "ragione.",
+     "da": 71.431,
+     "a": 71.851
+    },
+    {
+     "parola": "L'altezza",
+     "da": 72.181,
+     "a": 72.661
+    },
+    {
+     "parola": "del",
+     "da": 72.661,
+     "a": 72.781
+    },
+    {
+     "parola": "tamburo",
+     "da": 72.781,
+     "a": 73.291
+    },
+    {
+     "parola": "è",
+     "da": 73.321,
+     "a": 73.411
+    },
+    {
+     "parola": "di",
+     "da": 73.411,
+     "a": 73.531
+    },
+    {
+     "parola": "tredici",
+     "da": 73.531,
+     "a": 73.921
+    },
+    {
+     "parola": "metri.",
+     "da": 73.921,
+     "a": 74.281
+    },
+    {
+     "parola": "Quella",
+     "da": 74.581,
+     "a": 74.821
+    },
+    {
+     "parola": "della",
+     "da": 74.821,
+     "a": 75.031
+    },
+    {
+     "parola": "lanterna",
+     "da": 75.031,
+     "a": 75.481
+    },
+    {
+     "parola": "è",
+     "da": 75.481,
+     "a": 75.541
+    },
+    {
+     "parola": "di",
+     "da": 75.541,
+     "a": 75.631
+    },
+    {
+     "parola": "ventuno",
+     "da": 75.631,
+     "a": 75.991
+    },
+    {
+     "parola": "metri.",
+     "da": 75.991,
+     "a": 76.351
+    },
+    {
+     "parola": "L'altezza",
+     "da": 76.651,
+     "a": 77.131
+    },
+    {
+     "parola": "media",
+     "da": 77.131,
+     "a": 77.431
+    },
+    {
+     "parola": "della",
+     "da": 77.431,
+     "a": 77.611
+    },
+    {
+     "parola": "cupola",
+     "da": 77.611,
+     "a": 77.971
+    },
+    {
+     "parola": "è",
+     "da": 77.971,
+     "a": 78.031
+    },
+    {
+     "parola": "di",
+     "da": 78.031,
+     "a": 78.121
+    },
+    {
+     "parola": "trentaquattro",
+     "da": 78.121,
+     "a": 78.691
+    },
+    {
+     "parola": "metri.",
+     "da": 78.781,
+     "a": 79.111
+    },
+    {
+     "parola": "E",
+     "da": 79.321,
+     "a": 79.411
+    },
+    {
+     "parola": "la",
+     "da": 79.411,
+     "a": 79.501
+    },
+    {
+     "parola": "base",
+     "da": 79.501,
+     "a": 79.741
+    },
+    {
+     "parola": "d'imposta",
+     "da": 79.741,
+     "a": 80.311
+    },
+    {
+     "parola": "poggia",
+     "da": 80.371,
+     "a": 80.761
+    },
+    {
+     "parola": "a",
+     "da": 80.761,
+     "a": 80.771
+    },
+    {
+     "parola": "circa",
+     "da": 80.761,
+     "a": 81.121
+    },
+    {
+     "parola": "cinquantacinque",
+     "da": 81.121,
+     "a": 81.931
+    },
+    {
+     "parola": "metri",
+     "da": 81.931,
+     "a": 82.171
+    },
+    {
+     "parola": "dal",
+     "da": 82.171,
+     "a": 82.321
+    },
+    {
+     "parola": "suolo.",
+     "da": 82.321,
+     "a": 82.711
+    },
+    {
+     "parola": "Tredici,",
+     "da": 83.341,
+     "a": 83.911
+    },
+    {
+     "parola": "ventuno,",
+     "da": 84.091,
+     "a": 84.751
+    },
+    {
+     "parola": "trentaquattro,",
+     "da": 85.051,
+     "a": 85.831
+    },
+    {
+     "parola": "cinquantacinque:",
+     "da": 85.981,
+     "a": 86.881
+    },
+    {
+     "parola": "sono",
+     "da": 87.511,
+     "a": 87.751
+    },
+    {
+     "parola": "esattamente",
+     "da": 87.751,
+     "a": 88.441
+    },
+    {
+     "parola": "quattro",
+     "da": 88.441,
+     "a": 88.861
+    },
+    {
+     "parola": "numeri",
+     "da": 88.861,
+     "a": 89.161
+    },
+    {
+     "parola": "consecutivi",
+     "da": 89.161,
+     "a": 89.821
+    },
+    {
+     "parola": "della",
+     "da": 89.821,
+     "a": 90.031
+    },
+    {
+     "parola": "celebre",
+     "da": 90.031,
+     "a": 90.481
+    },
+    {
+     "parola": "sequenza",
+     "da": 90.481,
+     "a": 90.931
+    },
+    {
+     "parola": "di",
+     "da": 90.931,
+     "a": 91.021
+    },
+    {
+     "parola": "Fibonacci.",
+     "da": 91.021,
+     "a": 91.591
+    },
+    {
+     "parola": "Sembra",
+     "da": 92.011,
+     "a": 92.311
+    },
+    {
+     "parola": "una",
+     "da": 92.311,
+     "a": 92.431
+    },
+    {
+     "parola": "prova",
+     "da": 92.431,
+     "a": 92.641
+    },
+    {
+     "parola": "schiacciante,",
+     "da": 92.641,
+     "a": 93.151
+    },
+    {
+     "parola": "vero?",
+     "da": 93.151,
+     "a": 93.421
+    },
+    {
+     "parola": "In",
+     "da": 94.291,
+     "a": 94.411
+    },
+    {
+     "parola": "realtà",
+     "da": 94.411,
+     "a": 94.771
+    },
+    {
+     "parola": "è",
+     "da": 95.011,
+     "a": 95.131
+    },
+    {
+     "parola": "una",
+     "da": 95.131,
+     "a": 95.311
+    },
+    {
+     "parola": "totale",
+     "da": 95.311,
+     "a": 95.671
+    },
+    {
+     "parola": "illusione.",
+     "da": 95.671,
+     "a": 96.181
+    },
+    {
+     "parola": "C'è",
+     "da": 96.691,
+     "a": 96.841
+    },
+    {
+     "parola": "un",
+     "da": 96.841,
+     "a": 96.901
+    },
+    {
+     "parola": "dettaglio",
+     "da": 96.901,
+     "a": 97.381
+    },
+    {
+     "parola": "fondamentale",
+     "da": 97.381,
+     "a": 98.041
+    },
+    {
+     "parola": "che",
+     "da": 98.041,
+     "a": 98.131
+    },
+    {
+     "parola": "smonta",
+     "da": 98.131,
+     "a": 98.491
+    },
+    {
+     "parola": "del",
+     "da": 98.521,
+     "a": 98.731
+    },
+    {
+     "parola": "tutto",
+     "da": 98.731,
+     "a": 99.121
+    },
+    {
+     "parola": "questa",
+     "da": 99.121,
+     "a": 99.391
+    },
+    {
+     "parola": "favola:",
+     "da": 99.391,
+     "a": 99.811
+    },
+    {
+     "parola": "nel",
+     "da": 100.261,
+     "a": 100.441
+    },
+    {
+     "parola": "Quattrocento",
+     "da": 100.441,
+     "a": 101.101
+    },
+    {
+     "parola": "il",
+     "da": 101.101,
+     "a": 101.191
+    },
+    {
+     "parola": "sistema",
+     "da": 101.191,
+     "a": 101.551
+    },
+    {
+     "parola": "metrico",
+     "da": 101.551,
+     "a": 101.911
+    },
+    {
+     "parola": "decimale",
+     "da": 101.911,
+     "a": 102.361
+    },
+    {
+     "parola": "semplicemente",
+     "da": 102.361,
+     "a": 103.441
+    },
+    {
+     "parola": "non",
+     "da": 103.501,
+     "a": 103.861
+    },
+    {
+     "parola": "esisteva.",
+     "da": 103.861,
+     "a": 104.491
+    },
+    {
+     "parola": "Il",
+     "da": 105.061,
+     "a": 105.181
+    },
+    {
+     "parola": "cantiere",
+     "da": 105.181,
+     "a": 105.571
+    },
+    {
+     "parola": "dell'Opera",
+     "da": 105.571,
+     "a": 106.051
+    },
+    {
+     "parola": "del",
+     "da": 106.051,
+     "a": 106.201
+    },
+    {
+     "parola": "Duomo",
+     "da": 106.201,
+     "a": 106.531
+    },
+    {
+     "parola": "lavorava",
+     "da": 106.561,
+     "a": 106.981
+    },
+    {
+     "parola": "esclusivamente",
+     "da": 106.981,
+     "a": 107.821
+    },
+    {
+     "parola": "con",
+     "da": 107.821,
+     "a": 107.971
+    },
+    {
+     "parola": "le",
+     "da": 107.971,
+     "a": 108.091
+    },
+    {
+     "parola": "braccia",
+     "da": 108.091,
+     "a": 108.451
+    },
+    {
+     "parola": "fiorentine.",
+     "da": 108.451,
+     "a": 109.051
+    },
+    {
+     "parola": "Se",
+     "da": 109.561,
+     "a": 109.741
+    },
+    {
+     "parola": "converti",
+     "da": 109.741,
+     "a": 110.218
+    },
+    {
+     "parola": "tredici,",
+     "da": 110.218,
+     "a": 110.761
+    },
+    {
+     "parola": "ventuno",
+     "da": 110.791,
+     "a": 111.301
+    },
+    {
+     "parola": "o",
+     "da": 111.301,
+     "a": 111.311
+    },
+    {
+     "parola": "cinquantacinque",
+     "da": 111.301,
+     "a": 112.111
+    },
+    {
+     "parola": "metri",
+     "da": 112.111,
+     "a": 112.441
+    },
+    {
+     "parola": "nell'unità",
+     "da": 112.441,
+     "a": 112.921
+    },
+    {
+     "parola": "di",
+     "da": 112.921,
+     "a": 113.041
+    },
+    {
+     "parola": "misura",
+     "da": 113.041,
+     "a": 113.371
+    },
+    {
+     "parola": "reale",
+     "da": 113.371,
+     "a": 113.941
+    },
+    {
+     "parola": "usata",
+     "da": 114.001,
+     "a": 114.361
+    },
+    {
+     "parola": "da",
+     "da": 114.361,
+     "a": 114.451
+    },
+    {
+     "parola": "chi",
+     "da": 114.481,
+     "a": 114.601
+    },
+    {
+     "parola": "era",
+     "da": 114.601,
+     "a": 114.721
+    },
+    {
+     "parola": "sui",
+     "da": 114.721,
+     "a": 114.871
+    },
+    {
+     "parola": "ponteggi,",
+     "da": 114.871,
+     "a": 115.381
+    },
+    {
+     "parola": "quella",
+     "da": 115.801,
+     "a": 116.041
+    },
+    {
+     "parola": "sequenza",
+     "da": 116.041,
+     "a": 116.611
+    },
+    {
+     "parola": "svanisce",
+     "da": 116.701,
+     "a": 117.211
+    },
+    {
+     "parola": "all'istante",
+     "da": 117.211,
+     "a": 117.781
+    },
+    {
+     "parola": "nel",
+     "da": 117.781,
+     "a": 117.931
+    },
+    {
+     "parola": "nulla.",
+     "da": 117.931,
+     "a": 118.261
+    },
+    {
+     "parola": "È",
+     "da": 118.531,
+     "a": 118.621
+    },
+    {
+     "parola": "solo",
+     "da": 118.621,
+     "a": 118.861
+    },
+    {
+     "parola": "una",
+     "da": 118.861,
+     "a": 119.041
+    },
+    {
+     "parola": "coincidenza",
+     "da": 119.041,
+     "a": 119.671
+    },
+    {
+     "parola": "a",
+     "da": 119.671,
+     "a": 119.681
+    },
+    {
+     "parola": "posteriori.",
+     "da": 119.671,
+     "a": 120.301
+    },
+    {
+     "parola": "E",
+     "da": 121.081,
+     "a": 121.171
+    },
+    {
+     "parola": "allora,",
+     "da": 121.171,
+     "a": 121.561
+    },
+    {
+     "parola": "se",
+     "da": 121.711,
+     "a": 121.861
+    },
+    {
+     "parola": "la",
+     "da": 121.861,
+     "a": 121.951
+    },
+    {
+     "parola": "magia",
+     "da": 121.951,
+     "a": 122.191
+    },
+    {
+     "parola": "numerica",
+     "da": 122.191,
+     "a": 122.581
+    },
+    {
+     "parola": "non",
+     "da": 122.581,
+     "a": 122.701
+    },
+    {
+     "parola": "c'entra",
+     "da": 122.701,
+     "a": 123.001
+    },
+    {
+     "parola": "nulla,",
+     "da": 123.001,
+     "a": 123.331
+    },
+    {
+     "parola": "cosa",
+     "da": 123.631,
+     "a": 123.901
+    },
+    {
+     "parola": "impedisce",
+     "da": 123.901,
+     "a": 124.351
+    },
+    {
+     "parola": "davvero",
+     "da": 124.351,
+     "a": 124.861
+    },
+    {
+     "parola": "a",
+     "da": 124.861,
+     "a": 124.891
+    },
+    {
+     "parola": "queste",
+     "da": 124.891,
+     "a": 125.191
+    },
+    {
+     "parola": "pareti",
+     "da": 125.191,
+     "a": 125.521
+    },
+    {
+     "parola": "titaniche",
+     "da": 125.521,
+     "a": 126.091
+    },
+    {
+     "parola": "di",
+     "da": 126.091,
+     "a": 126.211
+    },
+    {
+     "parola": "collassare",
+     "da": 126.211,
+     "a": 126.901
+    },
+    {
+     "parola": "su",
+     "da": 126.901,
+     "a": 127.051
+    },
+    {
+     "parola": "se",
+     "da": 127.051,
+     "a": 127.171
+    },
+    {
+     "parola": "stesse?",
+     "da": 127.171,
+     "a": 127.591
+    }
+   ]
+  },
+  {
+   "id": "03-come-funziona",
+   "da": 128.451,
+   "a": 218.442,
+   "parole": [
+    {
+     "parola": "La",
+     "da": 128.451,
+     "a": 128.661
+    },
+    {
+     "parola": "vera",
+     "da": 128.661,
+     "a": 128.961
+    },
+    {
+     "parola": "risposta",
+     "da": 128.961,
+     "a": 129.651
+    },
+    {
+     "parola": "è",
+     "da": 129.681,
+     "a": 129.801
+    },
+    {
+     "parola": "scritta",
+     "da": 129.801,
+     "a": 130.221
+    },
+    {
+     "parola": "in",
+     "da": 130.221,
+     "a": 130.311
+    },
+    {
+     "parola": "un",
+     "da": 130.311,
+     "a": 130.401
+    },
+    {
+     "parola": "documento",
+     "da": 130.401,
+     "a": 130.881
+    },
+    {
+     "parola": "ufficiale",
+     "da": 130.881,
+     "a": 131.331
+    },
+    {
+     "parola": "del",
+     "da": 131.331,
+     "a": 131.481
+    },
+    {
+     "parola": "millequattrocentoventi.",
+     "da": 131.481,
+     "a": 132.741
+    },
+    {
+     "parola": "Un",
+     "da": 133.041,
+     "a": 133.221
+    },
+    {
+     "parola": "piano",
+     "da": 133.221,
+     "a": 133.521
+    },
+    {
+     "parola": "esecutivo",
+     "da": 133.521,
+     "a": 134.061
+    },
+    {
+     "parola": "rigidissimo",
+     "da": 134.061,
+     "a": 134.991
+    },
+    {
+     "parola": "articolato",
+     "da": 135.021,
+     "a": 135.561
+    },
+    {
+     "parola": "in",
+     "da": 135.561,
+     "a": 135.651
+    },
+    {
+     "parola": "dodici",
+     "da": 135.651,
+     "a": 136.101
+    },
+    {
+     "parola": "punti",
+     "da": 136.101,
+     "a": 136.431
+    },
+    {
+     "parola": "programmatici,",
+     "da": 136.431,
+     "a": 137.241
+    },
+    {
+     "parola": "ideato",
+     "da": 137.301,
+     "a": 137.841
+    },
+    {
+     "parola": "da",
+     "da": 137.901,
+     "a": 138.051
+    },
+    {
+     "parola": "Filippo",
+     "da": 138.051,
+     "a": 138.351
+    },
+    {
+     "parola": "Brunelleschi.",
+     "da": 138.351,
+     "a": 139.011
+    },
+    {
+     "parola": "Guardiamo",
+     "da": 139.761,
+     "a": 140.181
+    },
+    {
+     "parola": "lo",
+     "da": 140.181,
+     "a": 140.271
+    },
+    {
+     "parola": "schema",
+     "da": 140.271,
+     "a": 140.511
+    },
+    {
+     "parola": "della",
+     "da": 140.511,
+     "a": 140.691
+    },
+    {
+     "parola": "struttura.",
+     "da": 140.691,
+     "a": 141.171
+    },
+    {
+     "parola": "Brunelleschi",
+     "da": 141.651,
+     "a": 142.251
+    },
+    {
+     "parola": "capisce",
+     "da": 142.251,
+     "a": 142.641
+    },
+    {
+     "parola": "che",
+     "da": 142.641,
+     "a": 142.731
+    },
+    {
+     "parola": "una",
+     "da": 142.731,
+     "a": 142.851
+    },
+    {
+     "parola": "cupola",
+     "da": 142.851,
+     "a": 143.151
+    },
+    {
+     "parola": "massiccia",
+     "da": 143.151,
+     "a": 143.901
+    },
+    {
+     "parola": "a",
+     "da": 143.901,
+     "a": 143.911
+    },
+    {
+     "parola": "calotta",
+     "da": 143.901,
+     "a": 144.291
+    },
+    {
+     "parola": "unica",
+     "da": 144.291,
+     "a": 144.681
+    },
+    {
+     "parola": "sarebbe",
+     "da": 144.711,
+     "a": 145.041
+    },
+    {
+     "parola": "stata",
+     "da": 145.041,
+     "a": 145.281
+    },
+    {
+     "parola": "troppo",
+     "da": 145.281,
+     "a": 145.641
+    },
+    {
+     "parola": "pesante",
+     "da": 145.641,
+     "a": 146.091
+    },
+    {
+     "parola": "e",
+     "da": 146.091,
+     "a": 146.101
+    },
+    {
+     "parola": "ingovernabile",
+     "da": 146.091,
+     "a": 146.781
+    },
+    {
+     "parola": "senza",
+     "da": 146.781,
+     "a": 147.021
+    },
+    {
+     "parola": "centine.",
+     "da": 147.021,
+     "a": 147.531
+    },
+    {
+     "parola": "Così",
+     "da": 148.101,
+     "a": 148.341
+    },
+    {
+     "parola": "prende",
+     "da": 148.341,
+     "a": 148.521
+    },
+    {
+     "parola": "una",
+     "da": 148.701,
+     "a": 148.821
+    },
+    {
+     "parola": "decisione",
+     "da": 148.821,
+     "a": 149.331
+    },
+    {
+     "parola": "rivoluzionaria:",
+     "da": 149.391,
+     "a": 150.411
+    },
+    {
+     "parola": "non",
+     "da": 150.771,
+     "a": 150.951
+    },
+    {
+     "parola": "costruisce",
+     "da": 150.951,
+     "a": 151.461
+    },
+    {
+     "parola": "una",
+     "da": 151.461,
+     "a": 151.611
+    },
+    {
+     "parola": "cupola",
+     "da": 151.611,
+     "a": 151.911
+    },
+    {
+     "parola": "sola,",
+     "da": 151.911,
+     "a": 152.211
+    },
+    {
+     "parola": "ne",
+     "da": 152.391,
+     "a": 152.631
+    },
+    {
+     "parola": "costruisce",
+     "da": 152.631,
+     "a": 152.871
+    },
+    {
+     "parola": "due,",
+     "da": 152.871,
+     "a": 153.141
+    },
+    {
+     "parola": "una",
+     "da": 153.351,
+     "a": 153.591
+    },
+    {
+     "parola": "dentro",
+     "da": 153.591,
+     "a": 153.861
+    },
+    {
+     "parola": "l'altra,",
+     "da": 153.861,
+     "a": 154.221
+    },
+    {
+     "parola": "impostate",
+     "da": 154.341,
+     "a": 154.851
+    },
+    {
+     "parola": "su",
+     "da": 154.851,
+     "a": 154.971
+    },
+    {
+     "parola": "una",
+     "da": 154.971,
+     "a": 155.061
+    },
+    {
+     "parola": "pianta",
+     "da": 155.061,
+     "a": 155.331
+    },
+    {
+     "parola": "ottagonale.",
+     "da": 155.331,
+     "a": 155.901
+    },
+    {
+     "parola": "La",
+     "da": 156.531,
+     "a": 156.681
+    },
+    {
+     "parola": "calotta",
+     "da": 156.771,
+     "a": 156.981
+    },
+    {
+     "parola": "interna,",
+     "da": 156.981,
+     "a": 157.461
+    },
+    {
+     "parola": "più",
+     "da": 157.521,
+     "a": 157.701
+    },
+    {
+     "parola": "spessa,",
+     "da": 157.701,
+     "a": 158.271
+    },
+    {
+     "parola": "ha",
+     "da": 158.421,
+     "a": 158.541
+    },
+    {
+     "parola": "un",
+     "da": 158.541,
+     "a": 158.661
+    },
+    {
+     "parola": "diametro",
+     "da": 158.661,
+     "a": 159.081
+    },
+    {
+     "parola": "massimo",
+     "da": 159.081,
+     "a": 159.441
+    },
+    {
+     "parola": "di",
+     "da": 159.441,
+     "a": 159.531
+    },
+    {
+     "parola": "quarantacinque",
+     "da": 159.531,
+     "a": 160.101
+    },
+    {
+     "parola": "metri",
+     "da": 160.101,
+     "a": 160.341
+    },
+    {
+     "parola": "e",
+     "da": 160.341,
+     "a": 160.371
+    },
+    {
+     "parola": "mezzo",
+     "da": 160.371,
+     "a": 160.761
+    },
+    {
+     "parola": "e",
+     "da": 160.821,
+     "a": 160.911
+    },
+    {
+     "parola": "fa",
+     "da": 160.911,
+     "a": 161.091
+    },
+    {
+     "parola": "da",
+     "da": 161.091,
+     "a": 161.181
+    },
+    {
+     "parola": "guscio",
+     "da": 161.181,
+     "a": 161.541
+    },
+    {
+     "parola": "portante.",
+     "da": 161.541,
+     "a": 162.141
+    },
+    {
+     "parola": "La",
+     "da": 162.681,
+     "a": 162.801
+    },
+    {
+     "parola": "calotta",
+     "da": 162.801,
+     "a": 163.131
+    },
+    {
+     "parola": "esterna,",
+     "da": 163.131,
+     "a": 163.611
+    },
+    {
+     "parola": "con",
+     "da": 163.611,
+     "a": 163.761
+    },
+    {
+     "parola": "un",
+     "da": 163.761,
+     "a": 163.851
+    },
+    {
+     "parola": "diametro",
+     "da": 163.851,
+     "a": 164.241
+    },
+    {
+     "parola": "di",
+     "da": 164.241,
+     "a": 164.361
+    },
+    {
+     "parola": "cinquantaquattro",
+     "da": 164.361,
+     "a": 165.201
+    },
+    {
+     "parola": "metri",
+     "da": 165.201,
+     "a": 165.471
+    },
+    {
+     "parola": "e",
+     "da": 165.471,
+     "a": 165.481
+    },
+    {
+     "parola": "otto,",
+     "da": 165.481,
+     "a": 165.891
+    },
+    {
+     "parola": "la",
+     "da": 166.131,
+     "a": 166.281
+    },
+    {
+     "parola": "protegge",
+     "da": 166.281,
+     "a": 166.761
+    },
+    {
+     "parola": "dalle",
+     "da": 166.761,
+     "a": 166.971
+    },
+    {
+     "parola": "intemperie",
+     "da": 166.971,
+     "a": 167.631
+    },
+    {
+     "parola": "e",
+     "da": 167.691,
+     "a": 167.778
+    },
+    {
+     "parola": "ne",
+     "da": 167.778,
+     "a": 168.065
+    },
+    {
+     "parola": "slancia",
+     "da": 168.065,
+     "a": 168.351
+    },
+    {
+     "parola": "la",
+     "da": 168.351,
+     "a": 168.441
+    },
+    {
+     "parola": "sagoma",
+     "da": 168.441,
+     "a": 168.771
+    },
+    {
+     "parola": "verso",
+     "da": 168.801,
+     "a": 169.071
+    },
+    {
+     "parola": "l'alto.",
+     "da": 169.071,
+     "a": 169.431
+    },
+    {
+     "parola": "Tra",
+     "da": 170.211,
+     "a": 170.421
+    },
+    {
+     "parola": "le",
+     "da": 170.421,
+     "a": 170.511
+    },
+    {
+     "parola": "due",
+     "da": 170.511,
+     "a": 170.661
+    },
+    {
+     "parola": "calotte",
+     "da": 170.661,
+     "a": 171.021
+    },
+    {
+     "parola": "c'è",
+     "da": 171.021,
+     "a": 171.171
+    },
+    {
+     "parola": "un'intercapedine",
+     "da": 171.171,
+     "a": 172.041
+    },
+    {
+     "parola": "vuota",
+     "da": 172.041,
+     "a": 172.461
+    },
+    {
+     "parola": "di",
+     "da": 172.641,
+     "a": 172.911
+    },
+    {
+     "parola": "circa",
+     "da": 172.911,
+     "a": 173.241
+    },
+    {
+     "parola": "un",
+     "da": 173.241,
+     "a": 173.301
+    },
+    {
+     "parola": "metro",
+     "da": 173.301,
+     "a": 173.481
+    },
+    {
+     "parola": "e",
+     "da": 173.481,
+     "a": 173.511
+    },
+    {
+     "parola": "venti,",
+     "da": 173.511,
+     "a": 173.931
+    },
+    {
+     "parola": "all'interno",
+     "da": 174.201,
+     "a": 174.711
+    },
+    {
+     "parola": "della",
+     "da": 174.711,
+     "a": 174.891
+    },
+    {
+     "parola": "quale",
+     "da": 174.891,
+     "a": 175.131
+    },
+    {
+     "parola": "corre",
+     "da": 175.131,
+     "a": 175.326
+    },
+    {
+     "parola": "la",
+     "da": 175.326,
+     "a": 175.521
+    },
+    {
+     "parola": "gradinata",
+     "da": 175.521,
+     "a": 176.061
+    },
+    {
+     "parola": "che",
+     "da": 176.061,
+     "a": 176.181
+    },
+    {
+     "parola": "sale",
+     "da": 176.181,
+     "a": 176.421
+    },
+    {
+     "parola": "verso",
+     "da": 176.421,
+     "a": 176.661
+    },
+    {
+     "parola": "la",
+     "da": 176.661,
+     "a": 176.751
+    },
+    {
+     "parola": "cima.",
+     "da": 176.751,
+     "a": 177.051
+    },
+    {
+     "parola": "Ma",
+     "da": 177.711,
+     "a": 177.891
+    },
+    {
+     "parola": "dividere",
+     "da": 177.891,
+     "a": 178.311
+    },
+    {
+     "parola": "la",
+     "da": 178.311,
+     "a": 178.431
+    },
+    {
+     "parola": "struttura",
+     "da": 178.431,
+     "a": 178.851
+    },
+    {
+     "parola": "non",
+     "da": 178.851,
+     "a": 179.001
+    },
+    {
+     "parola": "basta.",
+     "da": 179.001,
+     "a": 179.421
+    },
+    {
+     "parola": "Perché",
+     "da": 179.841,
+     "a": 180.111
+    },
+    {
+     "parola": "i",
+     "da": 180.111,
+     "a": 180.171
+    },
+    {
+     "parola": "muri",
+     "da": 180.171,
+     "a": 180.411
+    },
+    {
+     "parola": "non",
+     "da": 180.411,
+     "a": 180.591
+    },
+    {
+     "parola": "si",
+     "da": 180.591,
+     "a": 180.831
+    },
+    {
+     "parola": "aprano",
+     "da": 180.831,
+     "a": 181.251
+    },
+    {
+     "parola": "verso",
+     "da": 181.251,
+     "a": 181.521
+    },
+    {
+     "parola": "l'esterno",
+     "da": 181.521,
+     "a": 181.911
+    },
+    {
+     "parola": "sotto",
+     "da": 181.911,
+     "a": 182.121
+    },
+    {
+     "parola": "la",
+     "da": 182.121,
+     "a": 182.211
+    },
+    {
+     "parola": "spinta",
+     "da": 182.211,
+     "a": 182.511
+    },
+    {
+     "parola": "del",
+     "da": 182.511,
+     "a": 182.631
+    },
+    {
+     "parola": "proprio",
+     "da": 182.631,
+     "a": 182.961
+    },
+    {
+     "parola": "peso,",
+     "da": 182.961,
+     "a": 183.321
+    },
+    {
+     "parola": "Brunelleschi",
+     "da": 183.351,
+     "a": 183.981
+    },
+    {
+     "parola": "inserisce",
+     "da": 183.981,
+     "a": 184.431
+    },
+    {
+     "parola": "un",
+     "da": 184.431,
+     "a": 184.521
+    },
+    {
+     "parola": "sistema",
+     "da": 184.521,
+     "a": 184.851
+    },
+    {
+     "parola": "di",
+     "da": 184.851,
+     "a": 184.971
+    },
+    {
+     "parola": "cerchiatura:",
+     "da": 184.971,
+     "a": 185.661
+    },
+    {
+     "parola": "ventiquattro",
+     "da": 186.111,
+     "a": 186.741
+    },
+    {
+     "parola": "travi",
+     "da": 186.741,
+     "a": 187.011
+    },
+    {
+     "parola": "di",
+     "da": 187.011,
+     "a": 187.101
+    },
+    {
+     "parola": "legno",
+     "da": 187.101,
+     "a": 187.341
+    },
+    {
+     "parola": "massiccio,",
+     "da": 187.341,
+     "a": 187.851
+    },
+    {
+     "parola": "collegate",
+     "da": 187.851,
+     "a": 188.301
+    },
+    {
+     "parola": "tra",
+     "da": 188.301,
+     "a": 188.451
+    },
+    {
+     "parola": "loro",
+     "da": 188.451,
+     "a": 188.661
+    },
+    {
+     "parola": "da",
+     "da": 188.661,
+     "a": 188.751
+    },
+    {
+     "parola": "robuste",
+     "da": 188.751,
+     "a": 189.141
+    },
+    {
+     "parola": "staffe",
+     "da": 189.141,
+     "a": 189.561
+    },
+    {
+     "parola": "e",
+     "da": 189.621,
+     "a": 189.711
+    },
+    {
+     "parola": "perni",
+     "da": 189.711,
+     "a": 190.041
+    },
+    {
+     "parola": "di",
+     "da": 190.041,
+     "a": 190.131
+    },
+    {
+     "parola": "ferro.",
+     "da": 190.161,
+     "a": 190.521
+    },
+    {
+     "parola": "Questa",
+     "da": 191.271,
+     "a": 191.511
+    },
+    {
+     "parola": "catena",
+     "da": 191.511,
+     "a": 191.841
+    },
+    {
+     "parola": "stringe",
+     "da": 191.841,
+     "a": 192.261
+    },
+    {
+     "parola": "l'ottagono",
+     "da": 192.261,
+     "a": 192.831
+    },
+    {
+     "parola": "come",
+     "da": 192.831,
+     "a": 193.011
+    },
+    {
+     "parola": "un",
+     "da": 193.011,
+     "a": 193.131
+    },
+    {
+     "parola": "cerchio",
+     "da": 193.131,
+     "a": 193.641
+    },
+    {
+     "parola": "metallico",
+     "da": 193.641,
+     "a": 194.211
+    },
+    {
+     "parola": "attorno",
+     "da": 194.211,
+     "a": 194.631
+    },
+    {
+     "parola": "a",
+     "da": 194.631,
+     "a": 194.661
+    },
+    {
+     "parola": "una",
+     "da": 194.661,
+     "a": 194.841
+    },
+    {
+     "parola": "botte.",
+     "da": 194.841,
+     "a": 195.261
+    },
+    {
+     "parola": "I",
+     "da": 196.161,
+     "a": 196.251
+    },
+    {
+     "parola": "dodici",
+     "da": 196.251,
+     "a": 196.611
+    },
+    {
+     "parola": "punti",
+     "da": 196.611,
+     "a": 196.941
+    },
+    {
+     "parola": "del",
+     "da": 196.941,
+     "a": 197.091
+    },
+    {
+     "parola": "dispositivo",
+     "da": 197.091,
+     "a": 197.751
+    },
+    {
+     "parola": "regolano",
+     "da": 197.781,
+     "a": 198.291
+    },
+    {
+     "parola": "ogni",
+     "da": 198.321,
+     "a": 198.651
+    },
+    {
+     "parola": "singolo",
+     "da": 198.651,
+     "a": 199.041
+    },
+    {
+     "parola": "passo",
+     "da": 199.041,
+     "a": 199.281
+    },
+    {
+     "parola": "del",
+     "da": 199.281,
+     "a": 199.431
+    },
+    {
+     "parola": "cantiere,",
+     "da": 199.431,
+     "a": 199.941
+    },
+    {
+     "parola": "permettendo",
+     "da": 200.271,
+     "a": 200.721
+    },
+    {
+     "parola": "alla",
+     "da": 200.721,
+     "a": 200.871
+    },
+    {
+     "parola": "muratura",
+     "da": 200.871,
+     "a": 201.261
+    },
+    {
+     "parola": "di",
+     "da": 201.261,
+     "a": 201.411
+    },
+    {
+     "parola": "autosostenersi",
+     "da": 201.411,
+     "a": 202.431
+    },
+    {
+     "parola": "anello",
+     "da": 202.491,
+     "a": 202.941
+    },
+    {
+     "parola": "dopo",
+     "da": 202.941,
+     "a": 203.181
+    },
+    {
+     "parola": "anello",
+     "da": 203.181,
+     "a": 203.571
+    },
+    {
+     "parola": "mentre",
+     "da": 203.571,
+     "a": 203.841
+    },
+    {
+     "parola": "sale",
+     "da": 203.841,
+     "a": 204.051
+    },
+    {
+     "parola": "verso",
+     "da": 204.051,
+     "a": 204.291
+    },
+    {
+     "parola": "il",
+     "da": 204.291,
+     "a": 204.351
+    },
+    {
+     "parola": "cielo,",
+     "da": 204.351,
+     "a": 204.681
+    },
+    {
+     "parola": "senza",
+     "da": 205.041,
+     "a": 205.311
+    },
+    {
+     "parola": "aver",
+     "da": 205.311,
+     "a": 205.491
+    },
+    {
+     "parola": "mai",
+     "da": 205.491,
+     "a": 205.701
+    },
+    {
+     "parola": "bisogno",
+     "da": 205.701,
+     "a": 206.121
+    },
+    {
+     "parola": "di",
+     "da": 206.121,
+     "a": 206.211
+    },
+    {
+     "parola": "un",
+     "da": 206.211,
+     "a": 206.361
+    },
+    {
+     "parola": "solo",
+     "da": 206.361,
+     "a": 206.691
+    },
+    {
+     "parola": "tronco",
+     "da": 206.691,
+     "a": 207.021
+    },
+    {
+     "parola": "di",
+     "da": 207.021,
+     "a": 207.141
+    },
+    {
+     "parola": "legno",
+     "da": 207.141,
+     "a": 207.411
+    },
+    {
+     "parola": "piantato",
+     "da": 207.411,
+     "a": 207.891
+    },
+    {
+     "parola": "a",
+     "da": 207.891,
+     "a": 207.921
+    },
+    {
+     "parola": "terra",
+     "da": 207.921,
+     "a": 208.281
+    },
+    {
+     "parola": "a",
+     "da": 208.341,
+     "a": 208.431
+    },
+    {
+     "parola": "reggerne",
+     "da": 208.434,
+     "a": 208.912
+    },
+    {
+     "parola": "il",
+     "da": 208.912,
+     "a": 208.97
+    },
+    {
+     "parola": "centro.",
+     "da": 208.97,
+     "a": 209.391
+    },
+    {
+     "parola": "Eppure,",
+     "da": 210.351,
+     "a": 210.801
+    },
+    {
+     "parola": "mentre",
+     "da": 210.831,
+     "a": 211.131
+    },
+    {
+     "parola": "questo",
+     "da": 211.131,
+     "a": 211.371
+    },
+    {
+     "parola": "capolavoro",
+     "da": 211.371,
+     "a": 212.031
+    },
+    {
+     "parola": "prendeva",
+     "da": 212.031,
+     "a": 212.361
+    },
+    {
+     "parola": "forma",
+     "da": 212.361,
+     "a": 212.661
+    },
+    {
+     "parola": "millimetro",
+     "da": 212.661,
+     "a": 213.411
+    },
+    {
+     "parola": "dopo",
+     "da": 213.411,
+     "a": 213.621
+    },
+    {
+     "parola": "millimetro,",
+     "da": 213.621,
+     "a": 214.221
+    },
+    {
+     "parola": "scoppiò",
+     "da": 214.491,
+     "a": 214.881
+    },
+    {
+     "parola": "una",
+     "da": 214.881,
+     "a": 215.061
+    },
+    {
+     "parola": "guerra",
+     "da": 215.061,
+     "a": 215.331
+    },
+    {
+     "parola": "feroce",
+     "da": 215.331,
+     "a": 215.931
+    },
+    {
+     "parola": "che",
+     "da": 216.021,
+     "a": 216.141
+    },
+    {
+     "parola": "rischiò",
+     "da": 216.141,
+     "a": 216.441
+    },
+    {
+     "parola": "di",
+     "da": 216.471,
+     "a": 216.561
+    },
+    {
+     "parola": "distruggere",
+     "da": 216.561,
+     "a": 217.101
+    },
+    {
+     "parola": "tutto",
+     "da": 217.101,
+     "a": 217.431
+    },
+    {
+     "parola": "prima",
+     "da": 217.431,
+     "a": 217.761
+    },
+    {
+     "parola": "del",
+     "da": 217.761,
+     "a": 217.911
+    },
+    {
+     "parola": "traguardo.",
+     "da": 217.911,
+     "a": 218.391
+    }
+   ]
+  },
+  {
+   "id": "04-colpo-di-scena",
+   "da": 219.242,
+   "a": 313.858,
+   "parole": [
+    {
+     "parola": "Tutti",
+     "da": 219.242,
+     "a": 219.512
+    },
+    {
+     "parola": "ricordano",
+     "da": 219.512,
+     "a": 220.022
+    },
+    {
+     "parola": "Brunelleschi",
+     "da": 220.022,
+     "a": 220.622
+    },
+    {
+     "parola": "come",
+     "da": 220.622,
+     "a": 220.832
+    },
+    {
+     "parola": "l'eroe",
+     "da": 220.832,
+     "a": 221.102
+    },
+    {
+     "parola": "solitario",
+     "da": 221.132,
+     "a": 221.792
+    },
+    {
+     "parola": "dell'impresa.",
+     "da": 221.792,
+     "a": 222.512
+    },
+    {
+     "parola": "Ma",
+     "da": 223.052,
+     "a": 223.172
+    },
+    {
+     "parola": "la",
+     "da": 223.197,
+     "a": 223.292
+    },
+    {
+     "parola": "storia",
+     "da": 223.292,
+     "a": 223.592
+    },
+    {
+     "parola": "ufficiale",
+     "da": 223.592,
+     "a": 224.102
+    },
+    {
+     "parola": "dell'Opera",
+     "da": 224.102,
+     "a": 224.462
+    },
+    {
+     "parola": "del",
+     "da": 224.462,
+     "a": 224.612
+    },
+    {
+     "parola": "Duomo",
+     "da": 224.612,
+     "a": 224.882
+    },
+    {
+     "parola": "racconta",
+     "da": 224.882,
+     "a": 225.272
+    },
+    {
+     "parola": "una",
+     "da": 225.272,
+     "a": 225.422
+    },
+    {
+     "parola": "realtà",
+     "da": 225.422,
+     "a": 225.692
+    },
+    {
+     "parola": "molto",
+     "da": 225.692,
+     "a": 226.202
+    },
+    {
+     "parola": "più",
+     "da": 226.202,
+     "a": 226.322
+    },
+    {
+     "parola": "amara.",
+     "da": 226.322,
+     "a": 226.772
+    },
+    {
+     "parola": "Nel",
+     "da": 227.252,
+     "a": 227.432
+    },
+    {
+     "parola": "millequattrocentodiciotto,",
+     "da": 227.432,
+     "a": 228.632
+    },
+    {
+     "parola": "quando",
+     "da": 228.632,
+     "a": 228.842
+    },
+    {
+     "parola": "viene",
+     "da": 228.842,
+     "a": 229.052
+    },
+    {
+     "parola": "bandito",
+     "da": 229.052,
+     "a": 229.442
+    },
+    {
+     "parola": "il",
+     "da": 229.442,
+     "a": 229.502
+    },
+    {
+     "parola": "concorso",
+     "da": 229.502,
+     "a": 229.922
+    },
+    {
+     "parola": "pubblico",
+     "da": 229.922,
+     "a": 230.342
+    },
+    {
+     "parola": "per",
+     "da": 230.342,
+     "a": 230.462
+    },
+    {
+     "parola": "risolvere",
+     "da": 230.462,
+     "a": 230.942
+    },
+    {
+     "parola": "il",
+     "da": 230.942,
+     "a": 231.002
+    },
+    {
+     "parola": "problema",
+     "da": 231.002,
+     "a": 231.392
+    },
+    {
+     "parola": "della",
+     "da": 231.392,
+     "a": 231.572
+    },
+    {
+     "parola": "cupola,",
+     "da": 231.572,
+     "a": 231.992
+    },
+    {
+     "parola": "la",
+     "da": 232.472,
+     "a": 232.622
+    },
+    {
+     "parola": "direzione",
+     "da": 232.622,
+     "a": 233.102
+    },
+    {
+     "parola": "dei",
+     "da": 233.102,
+     "a": 233.252
+    },
+    {
+     "parola": "lavori",
+     "da": 233.252,
+     "a": 233.552
+    },
+    {
+     "parola": "non",
+     "da": 233.552,
+     "a": 233.702
+    },
+    {
+     "parola": "viene",
+     "da": 233.702,
+     "a": 234.032
+    },
+    {
+     "parola": "affidata",
+     "da": 234.032,
+     "a": 234.474
+    },
+    {
+     "parola": "solo",
+     "da": 234.482,
+     "a": 234.842
+    },
+    {
+     "parola": "a",
+     "da": 234.842,
+     "a": 234.902
+    },
+    {
+     "parola": "lui.",
+     "da": 234.902,
+     "a": 235.232
+    },
+    {
+     "parola": "L'Opera",
+     "da": 235.562,
+     "a": 235.952
+    },
+    {
+     "parola": "nomina",
+     "da": 235.952,
+     "a": 236.252
+    },
+    {
+     "parola": "due",
+     "da": 236.258,
+     "a": 236.582
+    },
+    {
+     "parola": "capomastri",
+     "da": 236.582,
+     "a": 237.182
+    },
+    {
+     "parola": "a",
+     "da": 237.184,
+     "a": 237.242
+    },
+    {
+     "parola": "pari",
+     "da": 237.242,
+     "a": 237.452
+    },
+    {
+     "parola": "merito:",
+     "da": 237.452,
+     "a": 237.902
+    },
+    {
+     "parola": "Filippo",
+     "da": 238.142,
+     "a": 238.562
+    },
+    {
+     "parola": "Brunelleschi",
+     "da": 238.562,
+     "a": 239.222
+    },
+    {
+     "parola": "e",
+     "da": 239.282,
+     "a": 239.372
+    },
+    {
+     "parola": "il",
+     "da": 239.372,
+     "a": 239.402
+    },
+    {
+     "parola": "suo",
+     "da": 239.432,
+     "a": 239.582
+    },
+    {
+     "parola": "più",
+     "da": 239.612,
+     "a": 239.942
+    },
+    {
+     "parola": "acerrimo",
+     "da": 239.942,
+     "a": 240.422
+    },
+    {
+     "parola": "rivale,",
+     "da": 240.422,
+     "a": 240.842
+    },
+    {
+     "parola": "Lorenzo",
+     "da": 241.022,
+     "a": 241.502
+    },
+    {
+     "parola": "Ghiberti.",
+     "da": 241.502,
+     "a": 242.012
+    },
+    {
+     "parola": "L'idea",
+     "da": 242.702,
+     "a": 243.002
+    },
+    {
+     "parola": "di",
+     "da": 243.002,
+     "a": 243.092
+    },
+    {
+     "parola": "condividere",
+     "da": 243.092,
+     "a": 243.722
+    },
+    {
+     "parola": "la",
+     "da": 243.722,
+     "a": 243.812
+    },
+    {
+     "parola": "gloria",
+     "da": 243.812,
+     "a": 244.172
+    },
+    {
+     "parola": "scatena",
+     "da": 244.172,
+     "a": 244.532
+    },
+    {
+     "parola": "fin",
+     "da": 244.532,
+     "a": 244.712
+    },
+    {
+     "parola": "da",
+     "da": 244.712,
+     "a": 244.832
+    },
+    {
+     "parola": "subito",
+     "da": 244.832,
+     "a": 245.132
+    },
+    {
+     "parola": "attriti",
+     "da": 245.132,
+     "a": 245.462
+    },
+    {
+     "parola": "devastanti",
+     "da": 245.492,
+     "a": 246.212
+    },
+    {
+     "parola": "sul",
+     "da": 246.212,
+     "a": 246.392
+    },
+    {
+     "parola": "cantiere.",
+     "da": 246.392,
+     "a": 246.872
+    },
+    {
+     "parola": "Brunelleschi",
+     "da": 247.862,
+     "a": 248.462
+    },
+    {
+     "parola": "non",
+     "da": 248.462,
+     "a": 248.642
+    },
+    {
+     "parola": "tollera",
+     "da": 248.642,
+     "a": 249.032
+    },
+    {
+     "parola": "intromissioni.",
+     "da": 249.032,
+     "a": 249.722
+    },
+    {
+     "parola": "La",
+     "da": 249.992,
+     "a": 250.112
+    },
+    {
+     "parola": "rivalità",
+     "da": 250.112,
+     "a": 250.472
+    },
+    {
+     "parola": "diventa",
+     "da": 250.472,
+     "a": 250.772
+    },
+    {
+     "parola": "così",
+     "da": 250.772,
+     "a": 251.012
+    },
+    {
+     "parola": "feroce",
+     "da": 251.012,
+     "a": 251.522
+    },
+    {
+     "parola": "che,",
+     "da": 251.522,
+     "a": 251.702
+    },
+    {
+     "parola": "stando",
+     "da": 251.732,
+     "a": 252.002
+    },
+    {
+     "parola": "alle",
+     "da": 252.002,
+     "a": 252.152
+    },
+    {
+     "parola": "cronache,",
+     "da": 252.152,
+     "a": 252.602
+    },
+    {
+     "parola": "tra",
+     "da": 252.842,
+     "a": 253.022
+    },
+    {
+     "parola": "il",
+     "da": 253.022,
+     "a": 253.082
+    },
+    {
+     "parola": "millequattrocentoventitré",
+     "da": 253.082,
+     "a": 254.342
+    },
+    {
+     "parola": "e",
+     "da": 254.402,
+     "a": 254.483
+    },
+    {
+     "parola": "il",
+     "da": 254.483,
+     "a": 254.552
+    },
+    {
+     "parola": "millequattrocentoventicinque",
+     "da": 254.552,
+     "a": 255.868
+    },
+    {
+     "parola": "Ghiberti",
+     "da": 255.872,
+     "a": 256.262
+    },
+    {
+     "parola": "viene",
+     "da": 256.262,
+     "a": 256.502
+    },
+    {
+     "parola": "progressivamente",
+     "da": 256.502,
+     "a": 257.342
+    },
+    {
+     "parola": "messo",
+     "da": 257.342,
+     "a": 257.642
+    },
+    {
+     "parola": "all'angolo",
+     "da": 257.642,
+     "a": 258.152
+    },
+    {
+     "parola": "ed",
+     "da": 258.152,
+     "a": 258.272
+    },
+    {
+     "parola": "estromesso",
+     "da": 258.272,
+     "a": 258.932
+    },
+    {
+     "parola": "dalla",
+     "da": 258.932,
+     "a": 259.142
+    },
+    {
+     "parola": "guida",
+     "da": 259.142,
+     "a": 259.382
+    },
+    {
+     "parola": "della",
+     "da": 259.382,
+     "a": 259.562
+    },
+    {
+     "parola": "fabbrica.",
+     "da": 259.562,
+     "a": 260.012
+    },
+    {
+     "parola": "Da",
+     "da": 260.582,
+     "a": 260.702
+    },
+    {
+     "parola": "quel",
+     "da": 260.702,
+     "a": 260.852
+    },
+    {
+     "parola": "momento,",
+     "da": 260.852,
+     "a": 261.272
+    },
+    {
+     "parola": "Brunelleschi",
+     "da": 261.272,
+     "a": 261.962
+    },
+    {
+     "parola": "regna",
+     "da": 262.022,
+     "a": 262.442
+    },
+    {
+     "parola": "da",
+     "da": 262.472,
+     "a": 262.622
+    },
+    {
+     "parola": "solo.",
+     "da": 262.622,
+     "a": 263.012
+    },
+    {
+     "parola": "Nell'agosto",
+     "da": 263.942,
+     "a": 264.542
+    },
+    {
+     "parola": "del",
+     "da": 264.542,
+     "a": 264.662
+    },
+    {
+     "parola": "millequattrocentotrentasei,",
+     "da": 264.662,
+     "a": 266.072
+    },
+    {
+     "parola": "esattamente",
+     "da": 266.282,
+     "a": 266.882
+    },
+    {
+     "parola": "il",
+     "da": 266.942,
+     "a": 267.122
+    },
+    {
+     "parola": "primo",
+     "da": 267.122,
+     "a": 267.602
+    },
+    {
+     "parola": "o",
+     "da": 267.722,
+     "a": 267.902
+    },
+    {
+     "parola": "il",
+     "da": 267.902,
+     "a": 268.052
+    },
+    {
+     "parola": "trenta",
+     "da": 268.082,
+     "a": 268.442
+    },
+    {
+     "parola": "del",
+     "da": 268.442,
+     "a": 268.622
+    },
+    {
+     "parola": "mese",
+     "da": 268.622,
+     "a": 268.952
+    },
+    {
+     "parola": "secondo",
+     "da": 268.952,
+     "a": 269.342
+    },
+    {
+     "parola": "i",
+     "da": 269.342,
+     "a": 269.372
+    },
+    {
+     "parola": "resoconti",
+     "da": 269.372,
+     "a": 269.912
+    },
+    {
+     "parola": "discordanti",
+     "da": 269.912,
+     "a": 270.572
+    },
+    {
+     "parola": "dell'epoca,",
+     "da": 270.572,
+     "a": 271.142
+    },
+    {
+     "parola": "la",
+     "da": 271.622,
+     "a": 271.772
+    },
+    {
+     "parola": "muratura",
+     "da": 271.772,
+     "a": 272.222
+    },
+    {
+     "parola": "della",
+     "da": 272.222,
+     "a": 272.432
+    },
+    {
+     "parola": "cupola",
+     "da": 272.432,
+     "a": 272.852
+    },
+    {
+     "parola": "è",
+     "da": 272.882,
+     "a": 272.972
+    },
+    {
+     "parola": "finalmente",
+     "da": 272.972,
+     "a": 273.662
+    },
+    {
+     "parola": "chiusa",
+     "da": 273.662,
+     "a": 273.992
+    },
+    {
+     "parola": "fino",
+     "da": 273.992,
+     "a": 274.232
+    },
+    {
+     "parola": "alla",
+     "da": 274.232,
+     "a": 274.382
+    },
+    {
+     "parola": "base",
+     "da": 274.382,
+     "a": 274.622
+    },
+    {
+     "parola": "del",
+     "da": 274.622,
+     "a": 274.772
+    },
+    {
+     "parola": "serraglio.",
+     "da": 274.772,
+     "a": 275.372
+    },
+    {
+     "parola": "Papa",
+     "da": 276.452,
+     "a": 276.752
+    },
+    {
+     "parola": "Eugenio",
+     "da": 276.752,
+     "a": 277.112
+    },
+    {
+     "parola": "IV",
+     "da": 277.112,
+     "a": 277.502
+    },
+    {
+     "parola": "benedice",
+     "da": 277.502,
+     "a": 277.982
+    },
+    {
+     "parola": "l'opera",
+     "da": 277.982,
+     "a": 278.252
+    },
+    {
+     "parola": "solennemente,",
+     "da": 278.252,
+     "a": 278.972
+    },
+    {
+     "parola": "mentre",
+     "da": 279.182,
+     "a": 279.512
+    },
+    {
+     "parola": "nella",
+     "da": 279.512,
+     "a": 279.722
+    },
+    {
+     "parola": "cattedrale",
+     "da": 279.722,
+     "a": 280.322
+    },
+    {
+     "parola": "risuonano",
+     "da": 280.322,
+     "a": 280.862
+    },
+    {
+     "parola": "le",
+     "da": 280.862,
+     "a": 280.952
+    },
+    {
+     "parola": "note",
+     "da": 280.952,
+     "a": 281.222
+    },
+    {
+     "parola": "del",
+     "da": 281.222,
+     "a": 281.372
+    },
+    {
+     "parola": "mottetto",
+     "da": 281.372,
+     "a": 281.852
+    },
+    {
+     "parola": "di",
+     "da": 281.852,
+     "a": 281.972
+    },
+    {
+     "parola": "Guillaume",
+     "da": 282.122,
+     "a": 282.467
+    },
+    {
+     "parola": "Dufay.",
+     "da": 282.467,
+     "a": 282.812
+    },
+    {
+     "parola": "La",
+     "da": 283.742,
+     "a": 283.862
+    },
+    {
+     "parola": "sfida",
+     "da": 283.862,
+     "a": 284.252
+    },
+    {
+     "parola": "sembra",
+     "da": 284.612,
+     "a": 284.942
+    },
+    {
+     "parola": "vinta.",
+     "da": 284.942,
+     "a": 285.272
+    },
+    {
+     "parola": "Ma",
+     "da": 285.992,
+     "a": 286.202
+    },
+    {
+     "parola": "qui",
+     "da": 286.202,
+     "a": 286.532
+    },
+    {
+     "parola": "c'è",
+     "da": 286.652,
+     "a": 286.802
+    },
+    {
+     "parola": "il",
+     "da": 286.802,
+     "a": 286.862
+    },
+    {
+     "parola": "colpo",
+     "da": 286.862,
+     "a": 287.192
+    },
+    {
+     "parola": "di",
+     "da": 287.192,
+     "a": 287.282
+    },
+    {
+     "parola": "scena.",
+     "da": 287.282,
+     "a": 287.642
+    },
+    {
+     "parola": "Manca",
+     "da": 288.122,
+     "a": 288.482
+    },
+    {
+     "parola": "ancora",
+     "da": 288.482,
+     "a": 288.812
+    },
+    {
+     "parola": "la",
+     "da": 288.812,
+     "a": 288.932
+    },
+    {
+     "parola": "lanterna",
+     "da": 288.932,
+     "a": 289.412
+    },
+    {
+     "parola": "terminale,",
+     "da": 289.412,
+     "a": 290.072
+    },
+    {
+     "parola": "la",
+     "da": 290.192,
+     "a": 290.312
+    },
+    {
+     "parola": "pietra",
+     "da": 290.312,
+     "a": 290.582
+    },
+    {
+     "parola": "di",
+     "da": 290.582,
+     "a": 290.702
+    },
+    {
+     "parola": "chiusura",
+     "da": 290.732,
+     "a": 291.242
+    },
+    {
+     "parola": "alta",
+     "da": 291.302,
+     "a": 291.572
+    },
+    {
+     "parola": "ben",
+     "da": 291.572,
+     "a": 291.752
+    },
+    {
+     "parola": "ventuno",
+     "da": 291.752,
+     "a": 292.112
+    },
+    {
+     "parola": "metri.",
+     "da": 292.112,
+     "a": 292.502
+    },
+    {
+     "parola": "Nel",
+     "da": 293.222,
+     "a": 293.432
+    },
+    {
+     "parola": "millequattrocentoquarantasei",
+     "da": 293.432,
+     "a": 294.662
+    },
+    {
+     "parola": "Brunelleschi",
+     "da": 294.662,
+     "a": 295.262
+    },
+    {
+     "parola": "vince",
+     "da": 295.262,
+     "a": 295.562
+    },
+    {
+     "parola": "anche",
+     "da": 295.592,
+     "a": 295.952
+    },
+    {
+     "parola": "il",
+     "da": 295.952,
+     "a": 295.967
+    },
+    {
+     "parola": "concorso",
+     "da": 295.982,
+     "a": 296.492
+    },
+    {
+     "parola": "per",
+     "da": 296.492,
+     "a": 296.612
+    },
+    {
+     "parola": "la",
+     "da": 296.612,
+     "a": 296.762
+    },
+    {
+     "parola": "lanterna",
+     "da": 296.762,
+     "a": 297.302
+    },
+    {
+     "parola": "e",
+     "da": 297.482,
+     "a": 297.581
+    },
+    {
+     "parola": "avvia",
+     "da": 297.581,
+     "a": 297.812
+    },
+    {
+     "parola": "il",
+     "da": 297.812,
+     "a": 297.872
+    },
+    {
+     "parola": "cantiere.",
+     "da": 297.872,
+     "a": 298.382
+    },
+    {
+     "parola": "Ma",
+     "da": 298.892,
+     "a": 299.072
+    },
+    {
+     "parola": "non",
+     "da": 299.072,
+     "a": 299.192
+    },
+    {
+     "parola": "vedrà",
+     "da": 299.192,
+     "a": 299.462
+    },
+    {
+     "parola": "mai",
+     "da": 299.462,
+     "a": 299.822
+    },
+    {
+     "parola": "la",
+     "da": 299.822,
+     "a": 299.912
+    },
+    {
+     "parola": "sua",
+     "da": 299.912,
+     "a": 300.092
+    },
+    {
+     "parola": "opera",
+     "da": 300.092,
+     "a": 300.272
+    },
+    {
+     "parola": "completata.",
+     "da": 300.272,
+     "a": 300.902
+    },
+    {
+     "parola": "Pochi",
+     "da": 301.502,
+     "a": 301.772
+    },
+    {
+     "parola": "mesi",
+     "da": 301.772,
+     "a": 302.012
+    },
+    {
+     "parola": "dopo",
+     "da": 302.012,
+     "a": 302.222
+    },
+    {
+     "parola": "l'inizio",
+     "da": 302.222,
+     "a": 302.612
+    },
+    {
+     "parola": "dei",
+     "da": 302.612,
+     "a": 302.732
+    },
+    {
+     "parola": "lavori,",
+     "da": 302.732,
+     "a": 303.092
+    },
+    {
+     "parola": "Brunelleschi",
+     "da": 303.392,
+     "a": 304.022
+    },
+    {
+     "parola": "muore.",
+     "da": 304.022,
+     "a": 304.412
+    },
+    {
+     "parola": "La",
+     "da": 305.012,
+     "a": 305.192
+    },
+    {
+     "parola": "direzione",
+     "da": 305.192,
+     "a": 305.612
+    },
+    {
+     "parola": "passa",
+     "da": 305.612,
+     "a": 305.912
+    },
+    {
+     "parola": "a",
+     "da": 305.912,
+     "a": 305.922
+    },
+    {
+     "parola": "Michelozzo,",
+     "da": 305.912,
+     "a": 306.542
+    },
+    {
+     "parola": "e",
+     "da": 306.992,
+     "a": 307.082
+    },
+    {
+     "parola": "toccherà",
+     "da": 307.082,
+     "a": 307.493
+    },
+    {
+     "parola": "ad",
+     "da": 307.502,
+     "a": 307.742
+    },
+    {
+     "parola": "Antonio",
+     "da": 307.742,
+     "a": 307.982
+    },
+    {
+     "parola": "Manetti,",
+     "da": 307.982,
+     "a": 308.492
+    },
+    {
+     "parola": "solo",
+     "da": 308.522,
+     "a": 308.822
+    },
+    {
+     "parola": "il",
+     "da": 308.822,
+     "a": 308.912
+    },
+    {
+     "parola": "ventitré",
+     "da": 308.912,
+     "a": 309.452
+    },
+    {
+     "parola": "aprile",
+     "da": 309.452,
+     "a": 309.842
+    },
+    {
+     "parola": "del",
+     "da": 309.842,
+     "a": 309.992
+    },
+    {
+     "parola": "millequattrocentosessantuno,",
+     "da": 309.992,
+     "a": 311.612
+    },
+    {
+     "parola": "portare",
+     "da": 311.882,
+     "a": 312.362
+    },
+    {
+     "parola": "a",
+     "da": 312.362,
+     "a": 312.422
+    },
+    {
+     "parola": "termine",
+     "da": 312.422,
+     "a": 312.932
+    },
+    {
+     "parola": "l'opera",
+     "da": 312.932,
+     "a": 313.262
+    },
+    {
+     "parola": "definitiva.",
+     "da": 313.262,
+     "a": 313.802
+    }
+   ]
+  },
+  {
+   "id": "05-italia",
+   "da": 314.658,
+   "a": 361.574,
+   "parole": [
+    {
+     "parola": "A",
+     "da": 314.658,
+     "a": 314.716
+    },
+    {
+     "parola": "oltre",
+     "da": 314.716,
+     "a": 315.048
+    },
+    {
+     "parola": "sei",
+     "da": 315.048,
+     "a": 315.288
+    },
+    {
+     "parola": "secoli",
+     "da": 315.288,
+     "a": 315.768
+    },
+    {
+     "parola": "di",
+     "da": 315.768,
+     "a": 315.888
+    },
+    {
+     "parola": "distanza,",
+     "da": 315.888,
+     "a": 316.548
+    },
+    {
+     "parola": "l'opera",
+     "da": 316.698,
+     "a": 317.028
+    },
+    {
+     "parola": "di",
+     "da": 317.028,
+     "a": 317.118
+    },
+    {
+     "parola": "Firenze",
+     "da": 317.118,
+     "a": 317.508
+    },
+    {
+     "parola": "mantiene",
+     "da": 317.508,
+     "a": 317.868
+    },
+    {
+     "parola": "un",
+     "da": 317.868,
+     "a": 317.928
+    },
+    {
+     "parola": "primato",
+     "da": 317.928,
+     "a": 318.318
+    },
+    {
+     "parola": "intatto:",
+     "da": 318.318,
+     "a": 318.918
+    },
+    {
+     "parola": "resta",
+     "da": 319.218,
+     "a": 319.518
+    },
+    {
+     "parola": "ancora",
+     "da": 319.518,
+     "a": 319.818
+    },
+    {
+     "parola": "oggi",
+     "da": 319.818,
+     "a": 320.058
+    },
+    {
+     "parola": "la",
+     "da": 320.058,
+     "a": 320.148
+    },
+    {
+     "parola": "più",
+     "da": 320.148,
+     "a": 320.268
+    },
+    {
+     "parola": "grande",
+     "da": 320.268,
+     "a": 320.628
+    },
+    {
+     "parola": "cupola",
+     "da": 320.628,
+     "a": 321.048
+    },
+    {
+     "parola": "in",
+     "da": 321.048,
+     "a": 321.108
+    },
+    {
+     "parola": "muratura",
+     "da": 321.108,
+     "a": 321.588
+    },
+    {
+     "parola": "mai",
+     "da": 321.618,
+     "a": 321.888
+    },
+    {
+     "parola": "costruita",
+     "da": 321.888,
+     "a": 322.458
+    },
+    {
+     "parola": "al",
+     "da": 322.458,
+     "a": 322.548
+    },
+    {
+     "parola": "mondo.",
+     "da": 322.548,
+     "a": 322.968
+    },
+    {
+     "parola": "Il",
+     "da": 323.448,
+     "a": 323.568
+    },
+    {
+     "parola": "monumento",
+     "da": 323.568,
+     "a": 324.018
+    },
+    {
+     "parola": "domina",
+     "da": 324.018,
+     "a": 324.348
+    },
+    {
+     "parola": "il",
+     "da": 324.348,
+     "a": 324.408
+    },
+    {
+     "parola": "centro",
+     "da": 324.408,
+     "a": 324.738
+    },
+    {
+     "parola": "storico",
+     "da": 324.738,
+     "a": 325.098
+    },
+    {
+     "parola": "di",
+     "da": 325.098,
+     "a": 325.188
+    },
+    {
+     "parola": "Firenze,",
+     "da": 325.188,
+     "a": 325.728
+    },
+    {
+     "parola": "inserito",
+     "da": 325.908,
+     "a": 326.358
+    },
+    {
+     "parola": "nel",
+     "da": 326.358,
+     "a": 326.508
+    },
+    {
+     "parola": "patrimonio",
+     "da": 326.508,
+     "a": 326.988
+    },
+    {
+     "parola": "mondiale",
+     "da": 326.988,
+     "a": 327.378
+    },
+    {
+     "parola": "dell'umanità",
+     "da": 327.378,
+     "a": 327.888
+    },
+    {
+     "parola": "UNESCO",
+     "da": 327.888,
+     "a": 328.278
+    },
+    {
+     "parola": "fin",
+     "da": 328.278,
+     "a": 328.458
+    },
+    {
+     "parola": "dal",
+     "da": 328.458,
+     "a": 328.608
+    },
+    {
+     "parola": "millenovecentottantadue.",
+     "da": 328.608,
+     "a": 329.898
+    },
+    {
+     "parola": "Ma",
+     "da": 330.558,
+     "a": 330.798
+    },
+    {
+     "parola": "non",
+     "da": 330.798,
+     "a": 330.978
+    },
+    {
+     "parola": "è",
+     "da": 330.978,
+     "a": 331.068
+    },
+    {
+     "parola": "solo",
+     "da": 331.068,
+     "a": 331.338
+    },
+    {
+     "parola": "una",
+     "da": 331.338,
+     "a": 331.488
+    },
+    {
+     "parola": "meraviglia",
+     "da": 331.488,
+     "a": 331.938
+    },
+    {
+     "parola": "per",
+     "da": 331.938,
+     "a": 332.028
+    },
+    {
+     "parola": "gli",
+     "da": 332.028,
+     "a": 332.148
+    },
+    {
+     "parola": "occhi:",
+     "da": 332.148,
+     "a": 332.508
+    },
+    {
+     "parola": "è",
+     "da": 333.078,
+     "a": 333.168
+    },
+    {
+     "parola": "un",
+     "da": 333.168,
+     "a": 333.288
+    },
+    {
+     "parola": "colosso",
+     "da": 333.288,
+     "a": 333.798
+    },
+    {
+     "parola": "che",
+     "da": 333.798,
+     "a": 333.918
+    },
+    {
+     "parola": "resiste",
+     "da": 333.918,
+     "a": 334.338
+    },
+    {
+     "parola": "contro",
+     "da": 334.338,
+     "a": 334.668
+    },
+    {
+     "parola": "forze",
+     "da": 334.668,
+     "a": 334.848
+    },
+    {
+     "parola": "naturali",
+     "da": 335.028,
+     "a": 335.478
+    },
+    {
+     "parola": "invisibili.",
+     "da": 335.478,
+     "a": 336.168
+    },
+    {
+     "parola": "Firenze",
+     "da": 336.738,
+     "a": 337.218
+    },
+    {
+     "parola": "è",
+     "da": 337.338,
+     "a": 337.548
+    },
+    {
+     "parola": "infatti",
+     "da": 337.548,
+     "a": 337.758
+    },
+    {
+     "parola": "classificata",
+     "da": 337.758,
+     "a": 338.418
+    },
+    {
+     "parola": "come",
+     "da": 338.418,
+     "a": 338.628
+    },
+    {
+     "parola": "territorio",
+     "da": 338.628,
+     "a": 339.168
+    },
+    {
+     "parola": "a",
+     "da": 339.168,
+     "a": 339.228
+    },
+    {
+     "parola": "sismicità",
+     "da": 339.228,
+     "a": 339.798
+    },
+    {
+     "parola": "medio-alta,",
+     "da": 339.798,
+     "a": 340.518
+    },
+    {
+     "parola": "inserita",
+     "da": 340.938,
+     "a": 341.388
+    },
+    {
+     "parola": "ufficialmente",
+     "da": 341.388,
+     "a": 342.018
+    },
+    {
+     "parola": "in",
+     "da": 342.018,
+     "a": 342.138
+    },
+    {
+     "parola": "zona",
+     "da": 342.138,
+     "a": 342.408
+    },
+    {
+     "parola": "sismica",
+     "da": 342.408,
+     "a": 342.888
+    },
+    {
+     "parola": "due.",
+     "da": 342.888,
+     "a": 343.188
+    },
+    {
+     "parola": "Per",
+     "da": 343.968,
+     "a": 344.118
+    },
+    {
+     "parola": "secoli,",
+     "da": 344.118,
+     "a": 344.598
+    },
+    {
+     "parola": "terremoti",
+     "da": 344.658,
+     "a": 345.228
+    },
+    {
+     "parola": "e",
+     "da": 345.228,
+     "a": 345.288
+    },
+    {
+     "parola": "scosse",
+     "da": 345.288,
+     "a": 345.708
+    },
+    {
+     "parola": "hanno",
+     "da": 345.708,
+     "a": 345.948
+    },
+    {
+     "parola": "attraversato",
+     "da": 345.948,
+     "a": 346.608
+    },
+    {
+     "parola": "la",
+     "da": 346.608,
+     "a": 346.698
+    },
+    {
+     "parola": "pianura",
+     "da": 346.698,
+     "a": 346.998
+    },
+    {
+     "parola": "dell'Arno.",
+     "da": 346.998,
+     "a": 347.538
+    },
+    {
+     "parola": "Eppure,",
+     "da": 348.048,
+     "a": 348.468
+    },
+    {
+     "parola": "la",
+     "da": 348.558,
+     "a": 348.768
+    },
+    {
+     "parola": "doppia",
+     "da": 348.768,
+     "a": 349.038
+    },
+    {
+     "parola": "struttura",
+     "da": 349.038,
+     "a": 349.518
+    },
+    {
+     "parola": "ottagonale",
+     "da": 349.518,
+     "a": 350.148
+    },
+    {
+     "parola": "ideata",
+     "da": 350.148,
+     "a": 350.478
+    },
+    {
+     "parola": "nel",
+     "da": 350.478,
+     "a": 350.628
+    },
+    {
+     "parola": "Quattrocento,",
+     "da": 350.628,
+     "a": 351.378
+    },
+    {
+     "parola": "con",
+     "da": 351.588,
+     "a": 351.768
+    },
+    {
+     "parola": "il",
+     "da": 351.768,
+     "a": 351.858
+    },
+    {
+     "parola": "suo",
+     "da": 351.858,
+     "a": 352.008
+    },
+    {
+     "parola": "sistema",
+     "da": 352.008,
+     "a": 352.428
+    },
+    {
+     "parola": "di",
+     "da": 352.428,
+     "a": 352.548
+    },
+    {
+     "parola": "contrappesi",
+     "da": 352.578,
+     "a": 353.32
+    },
+    {
+     "parola": "e",
+     "da": 353.358,
+     "a": 353.673
+    },
+    {
+     "parola": "cerchiature,",
+     "da": 353.673,
+     "a": 353.988
+    },
+    {
+     "parola": "continua",
+     "da": 354.258,
+     "a": 354.678
+    },
+    {
+     "parola": "a",
+     "da": 354.678,
+     "a": 354.688
+    },
+    {
+     "parola": "sopportare",
+     "da": 354.687,
+     "a": 355.308
+    },
+    {
+     "parola": "le",
+     "da": 355.308,
+     "a": 355.398
+    },
+    {
+     "parola": "sollecitazioni",
+     "da": 355.398,
+     "a": 356.238
+    },
+    {
+     "parola": "senza",
+     "da": 356.238,
+     "a": 356.568
+    },
+    {
+     "parola": "cedere",
+     "da": 356.568,
+     "a": 356.958
+    },
+    {
+     "parola": "di",
+     "da": 356.958,
+     "a": 357.018
+    },
+    {
+     "parola": "un",
+     "da": 357.018,
+     "a": 357.138
+    },
+    {
+     "parola": "millimetro,",
+     "da": 357.138,
+     "a": 357.798
+    },
+    {
+     "parola": "confermandosi",
+     "da": 358.038,
+     "a": 358.668
+    },
+    {
+     "parola": "tra",
+     "da": 358.668,
+     "a": 358.818
+    },
+    {
+     "parola": "i",
+     "da": 358.818,
+     "a": 358.878
+    },
+    {
+     "parola": "vertici",
+     "da": 358.878,
+     "a": 359.268
+    },
+    {
+     "parola": "assoluti",
+     "da": 359.268,
+     "a": 359.808
+    },
+    {
+     "parola": "dell'ingegneria",
+     "da": 359.808,
+     "a": 360.498
+    },
+    {
+     "parola": "europea",
+     "da": 360.498,
+     "a": 360.888
+    },
+    {
+     "parola": "post-romana.",
+     "da": 360.888,
+     "a": 361.518
+    }
+   ]
+  },
+  {
+   "id": "06-finale",
+   "da": 362.374,
+   "a": 398.919,
+   "parole": [
+    {
+     "parola": "Comprendendo",
+     "da": 362.374,
+     "a": 363.064
+    },
+    {
+     "parola": "la",
+     "da": 363.064,
+     "a": 363.184
+    },
+    {
+     "parola": "croce",
+     "da": 363.184,
+     "a": 363.604
+    },
+    {
+     "parola": "e",
+     "da": 363.604,
+     "a": 363.664
+    },
+    {
+     "parola": "la",
+     "da": 363.664,
+     "a": 363.754
+    },
+    {
+     "parola": "palla",
+     "da": 363.754,
+     "a": 363.994
+    },
+    {
+     "parola": "dorata",
+     "da": 363.994,
+     "a": 364.444
+    },
+    {
+     "parola": "che",
+     "da": 364.444,
+     "a": 364.593
+    },
+    {
+     "parola": "svettano",
+     "da": 364.593,
+     "a": 365.014
+    },
+    {
+     "parola": "sulla",
+     "da": 365.014,
+     "a": 365.194
+    },
+    {
+     "parola": "lanterna,",
+     "da": 365.194,
+     "a": 365.794
+    },
+    {
+     "parola": "l'elevazione",
+     "da": 366.094,
+     "a": 366.694
+    },
+    {
+     "parola": "totale",
+     "da": 366.694,
+     "a": 367.174
+    },
+    {
+     "parola": "dell'intera",
+     "da": 367.174,
+     "a": 367.744
+    },
+    {
+     "parola": "struttura",
+     "da": 367.744,
+     "a": 368.314
+    },
+    {
+     "parola": "raggiunge",
+     "da": 368.374,
+     "a": 368.854
+    },
+    {
+     "parola": "centosedici",
+     "da": 368.854,
+     "a": 369.694
+    },
+    {
+     "parola": "metri",
+     "da": 369.694,
+     "a": 369.964
+    },
+    {
+     "parola": "e",
+     "da": 369.964,
+     "a": 369.994
+    },
+    {
+     "parola": "mezzo,",
+     "da": 369.994,
+     "a": 370.474
+    },
+    {
+     "parola": "indicata",
+     "da": 370.804,
+     "a": 371.284
+    },
+    {
+     "parola": "in",
+     "da": 371.284,
+     "a": 371.374
+    },
+    {
+     "parola": "altre",
+     "da": 371.374,
+     "a": 371.668
+    },
+    {
+     "parola": "descrizioni",
+     "da": 371.674,
+     "a": 372.214
+    },
+    {
+     "parola": "generali",
+     "da": 372.214,
+     "a": 372.694
+    },
+    {
+     "parola": "in",
+     "da": 372.694,
+     "a": 372.784
+    },
+    {
+     "parola": "centosedici",
+     "da": 372.784,
+     "a": 373.414
+    },
+    {
+     "parola": "metri.",
+     "da": 373.414,
+     "a": 373.744
+    },
+    {
+     "parola": "Centosedici",
+     "da": 374.434,
+     "a": 375.334
+    },
+    {
+     "parola": "metri",
+     "da": 375.334,
+     "a": 375.754
+    },
+    {
+     "parola": "di",
+     "da": 375.814,
+     "a": 375.964
+    },
+    {
+     "parola": "muratura",
+     "da": 375.964,
+     "a": 376.384
+    },
+    {
+     "parola": "autoportante,",
+     "da": 376.384,
+     "a": 377.194
+    },
+    {
+     "parola": "nati",
+     "da": 377.374,
+     "a": 377.644
+    },
+    {
+     "parola": "da",
+     "da": 377.644,
+     "a": 377.764
+    },
+    {
+     "parola": "un'intuizione",
+     "da": 377.764,
+     "a": 378.604
+    },
+    {
+     "parola": "che",
+     "da": 378.604,
+     "a": 378.724
+    },
+    {
+     "parola": "nessuno",
+     "da": 378.724,
+     "a": 379.234
+    },
+    {
+     "parola": "aveva",
+     "da": 379.234,
+     "a": 379.474
+    },
+    {
+     "parola": "mai",
+     "da": 379.474,
+     "a": 379.834
+    },
+    {
+     "parola": "osato",
+     "da": 379.834,
+     "a": 380.134
+    },
+    {
+     "parola": "sperimentare",
+     "da": 380.134,
+     "a": 380.734
+    },
+    {
+     "parola": "prima",
+     "da": 380.734,
+     "a": 381.124
+    },
+    {
+     "parola": "e",
+     "da": 381.364,
+     "a": 381.454
+    },
+    {
+     "parola": "che",
+     "da": 381.454,
+     "a": 381.604
+    },
+    {
+     "parola": "nessuno",
+     "da": 381.604,
+     "a": 382.174
+    },
+    {
+     "parola": "ha",
+     "da": 382.174,
+     "a": 382.234
+    },
+    {
+     "parola": "mai",
+     "da": 382.234,
+     "a": 382.534
+    },
+    {
+     "parola": "più",
+     "da": 382.564,
+     "a": 382.684
+    },
+    {
+     "parola": "replicato",
+     "da": 382.684,
+     "a": 383.254
+    },
+    {
+     "parola": "con",
+     "da": 383.254,
+     "a": 383.434
+    },
+    {
+     "parola": "queste",
+     "da": 383.434,
+     "a": 383.674
+    },
+    {
+     "parola": "proporzioni.",
+     "da": 383.674,
+     "a": 384.334
+    },
+    {
+     "parola": "Se",
+     "da": 385.054,
+     "a": 385.264
+    },
+    {
+     "parola": "questa",
+     "da": 385.264,
+     "a": 385.534
+    },
+    {
+     "parola": "titanica",
+     "da": 385.534,
+     "a": 386.044
+    },
+    {
+     "parola": "prova",
+     "da": 386.044,
+     "a": 386.254
+    },
+    {
+     "parola": "d'ingegno",
+     "da": 386.254,
+     "a": 386.644
+    },
+    {
+     "parola": "ti",
+     "da": 386.644,
+     "a": 386.734
+    },
+    {
+     "parola": "ha",
+     "da": 386.734,
+     "a": 386.764
+    },
+    {
+     "parola": "colpito,",
+     "da": 386.764,
+     "a": 387.274
+    },
+    {
+     "parola": "iscriviti",
+     "da": 387.544,
+     "a": 388.024
+    },
+    {
+     "parola": "al",
+     "da": 388.024,
+     "a": 388.114
+    },
+    {
+     "parola": "canale",
+     "da": 388.114,
+     "a": 388.444
+    },
+    {
+     "parola": "per",
+     "da": 388.444,
+     "a": 388.594
+    },
+    {
+     "parola": "non",
+     "da": 388.594,
+     "a": 388.744
+    },
+    {
+     "parola": "perdere",
+     "da": 388.744,
+     "a": 389.104
+    },
+    {
+     "parola": "la",
+     "da": 389.104,
+     "a": 389.224
+    },
+    {
+     "parola": "prossima",
+     "da": 389.224,
+     "a": 389.734
+    },
+    {
+     "parola": "grande",
+     "da": 389.734,
+     "a": 390.064
+    },
+    {
+     "parola": "opera.",
+     "da": 390.064,
+     "a": 390.454
+    },
+    {
+     "parola": "Nel",
+     "da": 390.934,
+     "a": 391.114
+    },
+    {
+     "parola": "prossimo",
+     "da": 391.114,
+     "a": 391.504
+    },
+    {
+     "parola": "video",
+     "da": 391.504,
+     "a": 391.834
+    },
+    {
+     "parola": "esploreremo",
+     "da": 391.894,
+     "a": 392.584
+    },
+    {
+     "parola": "un",
+     "da": 392.584,
+     "a": 392.734
+    },
+    {
+     "parola": "altro",
+     "da": 392.734,
+     "a": 392.974
+    },
+    {
+     "parola": "enigma",
+     "da": 392.974,
+     "a": 393.304
+    },
+    {
+     "parola": "storico:",
+     "da": 393.304,
+     "a": 393.814
+    },
+    {
+     "parola": "quale",
+     "da": 394.144,
+     "a": 394.354
+    },
+    {
+     "parola": "cantiere",
+     "da": 394.354,
+     "a": 394.744
+    },
+    {
+     "parola": "medievale",
+     "da": 394.744,
+     "a": 395.285
+    },
+    {
+     "parola": "ha",
+     "da": 395.285,
+     "a": 395.344
+    },
+    {
+     "parola": "rischiato",
+     "da": 395.344,
+     "a": 395.764
+    },
+    {
+     "parola": "di",
+     "da": 395.764,
+     "a": 395.854
+    },
+    {
+     "parola": "crollare",
+     "da": 395.854,
+     "a": 396.454
+    },
+    {
+     "parola": "per",
+     "da": 396.454,
+     "a": 396.604
+    },
+    {
+     "parola": "un",
+     "da": 396.604,
+     "a": 396.724
+    },
+    {
+     "parola": "singolo",
+     "da": 396.724,
+     "a": 397.264
+    },
+    {
+     "parola": "errore",
+     "da": 397.264,
+     "a": 397.594
+    },
+    {
+     "parola": "di",
+     "da": 397.594,
+     "a": 397.684
+    },
+    {
+     "parola": "calcolo",
+     "da": 397.684,
+     "a": 398.074
+    },
+    {
+     "parola": "nelle",
+     "da": 398.074,
+     "a": 398.284
+    },
+    {
+     "parola": "fondazioni?",
+     "da": 398.284,
+     "a": 398.884
+    }
+   ]
+  }
+ ],
+ "durata_totale": 398.919
+}
